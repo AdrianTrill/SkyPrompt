@@ -1,0 +1,205 @@
+{
+  "purpose": "Things that were in none of the training data of the small model, not even as part of a combination. Picked by chance.",
+  "prompts": [
+    {
+      "id": "u01",
+      "kind": "plain",
+      "text": "a dog"
+    },
+    {
+      "id": "u02",
+      "kind": "plain",
+      "text": "a tiger"
+    },
+    {
+      "id": "u03",
+      "kind": "plain",
+      "text": "a cornflower"
+    },
+    {
+      "id": "u04",
+      "kind": "plain",
+      "text": "an archer"
+    },
+    {
+      "id": "u05",
+      "kind": "plain",
+      "text": "a grandfather"
+    },
+    {
+      "id": "u06",
+      "kind": "plain",
+      "text": "a jellyfish"
+    },
+    {
+      "id": "u07",
+      "kind": "plain",
+      "text": "a parasaurolophus"
+    },
+    {
+      "id": "u08",
+      "kind": "plain",
+      "text": "a sparrow"
+    },
+    {
+      "id": "u09",
+      "kind": "plain",
+      "text": "a student"
+    },
+    {
+      "id": "u10",
+      "kind": "plain",
+      "text": "a weightlifter"
+    },
+    {
+      "id": "u11",
+      "kind": "plain",
+      "text": "a crow"
+    },
+    {
+      "id": "u12",
+      "kind": "plain",
+      "text": "a raccoon"
+    },
+    {
+      "id": "u13",
+      "kind": "plain",
+      "text": "a violinist"
+    },
+    {
+      "id": "u14",
+      "kind": "plain",
+      "text": "a girl"
+    },
+    {
+      "id": "u15",
+      "kind": "plain",
+      "text": "a hedgehog"
+    },
+    {
+      "id": "u16",
+      "kind": "plain",
+      "text": "a narwhal"
+    },
+    {
+      "id": "u17",
+      "kind": "plain",
+      "text": "a condor"
+    },
+    {
+      "id": "u18",
+      "kind": "plain",
+      "text": "a bride"
+    },
+    {
+      "id": "u19",
+      "kind": "plain",
+      "text": "a seagull"
+    },
+    {
+      "id": "u20",
+      "kind": "plain",
+      "text": "a canary"
+    },
+    {
+      "id": "u21",
+      "kind": "plain",
+      "text": "a skyscraper"
+    },
+    {
+      "id": "u22",
+      "kind": "plain",
+      "text": "a hamster"
+    },
+    {
+      "id": "u23",
+      "kind": "plain",
+      "text": "a llama"
+    },
+    {
+      "id": "u24",
+      "kind": "plain",
+      "text": "a panda"
+    },
+    {
+      "id": "u25",
+      "kind": "plain",
+      "text": "a teacher"
+    },
+    {
+      "id": "u26",
+      "kind": "plain",
+      "text": "a guitarist"
+    },
+    {
+      "id": "u27",
+      "kind": "plain",
+      "text": "a mammoth"
+    },
+    {
+      "id": "u28",
+      "kind": "plain",
+      "text": "a hospital"
+    },
+    {
+      "id": "u29",
+      "kind": "plain",
+      "text": "a wizard"
+    },
+    {
+      "id": "u30",
+      "kind": "plain",
+      "text": "a cowboy"
+    },
+    {
+      "id": "u31",
+      "kind": "plain",
+      "text": "an orchid"
+    },
+    {
+      "id": "u32",
+      "kind": "plain",
+      "text": "a treehouse"
+    },
+    {
+      "id": "u33",
+      "kind": "plain",
+      "text": "a moped"
+    },
+    {
+      "id": "u34",
+      "kind": "plain",
+      "text": "a wolf"
+    },
+    {
+      "id": "u35",
+      "kind": "plain",
+      "text": "a squirrel"
+    },
+    {
+      "id": "u36",
+      "kind": "plain",
+      "text": "a woodpecker"
+    },
+    {
+      "id": "u37",
+      "kind": "plain",
+      "text": "a fly"
+    },
+    {
+      "id": "u38",
+      "kind": "plain",
+      "text": "a dalmatian"
+    },
+    {
+      "id": "u39",
+      "kind": "plain",
+      "text": "a bull"
+    },
+    {
+      "id": "u40",
+      "kind": "plain",
+      "text": "a programmer"
+    }
+  ]
+}

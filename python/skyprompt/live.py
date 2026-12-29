@@ -1,9 +1,10 @@
-"""Live mode: your own language model designs whatever you type, on the spot.
+"""Live mode: a model of your own designs whatever you type, on the spot.
 
-    uv run python -m skyprompt.live
+    uv run python -m skyprompt.live               the small model that was trained on this Mac
+    uv run python -m skyprompt.live --model env   any other language model, from .env
 
-Needs the built page (cd web && npm run build) and your model in .env. Only this computer can reach the
-server. The page never learns where the model is, and the public website has no server at all.
+Needs the built page (cd web && npm run build). Only this computer can reach the server. The page never learns
+where a model from .env is, and the public website has no server at all.
 """
 
 import argparse
@@ -22,13 +23,14 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
-from skyprompt.camera import DIST, Camera
+from skyprompt.camera import SITE, Camera
 from skyprompt.designer import DesignError, RefusedError
 from skyprompt.model import Model, ModelError, StoppedError
-from skyprompt.reviewer import Version, versions
+from skyprompt.reviewer import versions
 from skyprompt.settings import SettingsError, load_settings
 
-Designer = Callable[[str, Callable[[], bool]], Iterator[Version]]  # the second says when to stop
+# What a designer yields goes to the page as it is. Its second argument says when to stop.
+Designer = Callable[[str, Callable[[], bool]], Iterator[dict[str, Any]]]
 
 
 class Wish(BaseModel):
@@ -47,8 +49,8 @@ class Workshop:
         if stopped.is_set():
             return
         try:
-            for version in self._designer(prompt, stopped.is_set):
-                yield {"shape": version.shape.to_json()}
+            for made in self._designer(prompt, stopped.is_set):
+                yield made
                 if stopped.is_set():
                     return
         except StoppedError:
@@ -93,40 +95,71 @@ def create_app(designer: Designer) -> FastAPI:
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
 
     @app.get("/")
-    def page() -> HTMLResponse:
-        html = (DIST / "index.html").read_text(encoding="utf-8")
-        return HTMLResponse(
-            html.replace("<html", "<html data-live", 1), headers={"Cache-Control": "no-store"}
-        )
+    @app.get("/{name}/")
+    def page(name: str = "") -> Response:
+        file = SITE / name / "index.html"
+        if not file.resolve().is_relative_to(SITE.resolve()) or not file.exists():
+            return Response(status_code=404)
+        html = file.read_text(encoding="utf-8").replace("<html", "<html data-live", 1)
+        return HTMLResponse(html, headers={"Cache-Control": "no-store"})
 
     @app.post("/design")
     def design(wish: Wish) -> StreamingResponse:
         return StreamingResponse(workshop.design(wish.prompt), media_type="application/x-ndjson")
 
-    app.mount("/", StaticFiles(directory=DIST))
+    app.mount("/", StaticFiles(directory=SITE))
     return app
+
+
+def language_model(rounds: int | None) -> Designer:
+    """Any language model with an OpenAI-compatible API, from .env. It writes every part of a shape itself."""
+    model = Model(load_settings())
+    cameras: list[Camera] = []
+
+    def design(prompt: str, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
+        if rounds != 0 and not cameras and model.sees():
+            cameras.append(Camera().__enter__())
+        for version in versions(model, prompt, cameras[0] if cameras else None, rounds, stopped=stopped):
+            yield {"shape": version.shape.to_json()}
+
+    return design
+
+
+def own_model() -> Designer:
+    """The small trained model and its eyes, both on this Mac."""
+    from skyprompt.apprentice import Apprentice, tries
+    from skyprompt.eyes import SMALL, Eyes
+
+    apprentice, eyes = Apprentice(), Eyes(SMALL)
+    cameras: list[Camera] = []
+
+    def design(prompt: str, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
+        if not cameras:
+            cameras.append(Camera().__enter__())
+        nothing = True
+        for made in tries(apprentice, cameras[0], eyes, prompt, stopped=stopped):
+            nothing = False
+            yield {"recipe": made.recipe, "note": "designed by your own model"}
+        if nothing and not stopped():
+            yield {"problem": "The small model found no recipe for that. Try other words."}
+
+    return design
 
 
 def main() -> None:
     options = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     options.add_argument("--port", type=int, default=8010)
-    options.add_argument("--rounds", type=int, help="how often the model may improve a shape")
+    options.add_argument("--model", choices=["own", "env"], default="own")
+    options.add_argument("--rounds", type=int, help="how often a model from .env may improve a shape")
     chosen = options.parse_args()
-    if not (DIST / "index.html").exists():
+    if not (SITE / "index.html").exists():
         raise SystemExit("The page isn't built yet. Run: cd web && npm run build")
     try:
-        model = Model(load_settings())
-    except (SettingsError, ModelError) as error:
+        designer = own_model() if chosen.model == "own" else language_model(chosen.rounds)
+    except (SettingsError, ModelError, FileNotFoundError) as error:
         raise SystemExit(str(error)) from None
-    cameras: list[Camera] = []
-
-    def design(prompt: str, stopped: Callable[[], bool]) -> Iterator[Version]:
-        if chosen.rounds != 0 and not cameras and model.sees():
-            cameras.append(Camera().__enter__())
-        yield from versions(model, prompt, cameras[0] if cameras else None, chosen.rounds, stopped=stopped)
-
     print(f"Open http://127.0.0.1:{chosen.port} (Ctrl+C stops it)", flush=True)
-    uvicorn.run(create_app(design), host="127.0.0.1", port=chosen.port, log_level="warning")
+    uvicorn.run(create_app(designer), host="127.0.0.1", port=chosen.port, log_level="warning")
 
 
 if __name__ == "__main__":

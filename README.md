@@ -1,72 +1,71 @@
 # SkyPrompt
 
-Type anything, and 2,000 simulated drones form it in the night sky, live in the browser, moving and without colliding.
+**Type anything, and 2,000 simulated drones form it in the night sky, live in your browser, and never collide.**
 
-![2,000 drones form an octopus that plays the drums, above a lake at night](docs/octopus.jpg)
+### [Open it: adriantrill.github.io/SkyPrompt](https://adriantrill.github.io/SkyPrompt/)
 
-*"An octopus playing the drums", designed by DeepSeek V4.1 Flash in half a minute. The drumsticks move.*
+[![A dragon, a cat with a crown on a skateboard, and "hello world", formed by 2,000 drones above a lake](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
 
-**Status:** in development. The sky, the flight planner, text in quotes and dropped pictures work in the browser. On
-your own computer, your own language model can design any shape you type (see [live mode](#live-mode)). Next: a library
-of ready shapes, so that the public page knows more than a heart and a motorcycle.
+There is nothing to install and no server: everything runs in your browser. Try
+
+- `a cat with a crown on a skateboard`, `two red hearts`, `a bear eating pizza`
+- `"marry me"`: text in quotes is written in the sky
+- a picture: drop your logo on the page
+- [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with more than 2,000 shapes
+- **Share**: the link contains the whole show
+
+## In numbers
+
+| | |
+| --- | --- |
+| Drones | 2,000, at least 2.2 m apart when they form a shape, also while wings flap and wheels turn |
+| Near-crashes | **0**, checked over whole flights. With random places it would be more than 6,000 |
+| Planning a flight | 0.12 s in the browser, more than 20 times faster than SciPy's exact solver, with the same total distance |
+| Shapes | more than 2,000 recipes, each formed once by the real flight code before it gets on the page |
+| Finding a shape | a few milliseconds, or about a second if a word is new |
+| Page | 2 MB. The text model for new words (about 40 MB) only loads when you start to type |
 
 ## How it works
 
-1. **A shape is data.** A short list of balls, tubes, cones, boxes, rings and flat panels in JSON, each with a color, a
-   share of the drones and an optional movement. It is never code, so a shape from a stranger's link can't run anything.
-2. **The drones spread evenly** over the shape, at least 2.2 m apart, also while its parts move. Where a turning wheel
-   needs room, other parts give way. The lights are set for the audience, so what is behind something else is dim.
-3. **The planner decides who flies where** so that the total squared distance is as small as possible. This is exact, and
-   every plan carries a proof that no other plan is shorter. By the CAPT theorem ([Turpin, Michael and Kumar,
+```mermaid
+flowchart LR
+  A["a cat with a crown<br/>on a skateboard"] --> B["Recipe<br/>beast … tail up …<br/>wears crown<br/>on skateboard"]
+  B --> C["Parts<br/>balls, tubes,<br/>flat outlines"]
+  C --> D["2,000 places<br/>C++ → WebAssembly"]
+  D --> E["Who flies where?<br/>exact planner"]
+  E --> F["Night sky<br/>WebGPU"]
+```
+
+1. **Words become a recipe.** A recipe is a few words that say which kit to use, how long the legs are, what somebody
+   wears and what they stand on. The [library](web/library) is a set of text files with one recipe per line. The page
+   combines them: "a red fox with a top hat on a sled" needs no language model. If a word is new, a small text model in
+   your browser finds the shape whose name means nearly the same, and the page says so.
+2. **A recipe becomes parts.** [Kits](web/src/kits) for animals, people, vehicles, buildings and so on turn the recipe
+   into balls, tubes, cones, rings and flat outlines. Recipes and parts are data, never code, and every number is checked
+   against strict limits. So a link from a stranger can't run anything.
+3. **Parts become 2,000 places.** The [C++ core](core/src/formation.cpp) spreads the drones evenly, at least 2.2 m apart
+   at every moment of the movement. Where a turning wheel needs room, other parts give way.
+4. **The planner decides who flies where**, so that the total squared distance is as small as possible. This is exact,
+   and every plan carries a proof that no other plan is shorter. By the CAPT theorem ([Turpin, Michael and Kumar,
    2014](https://doi.org/10.1177/0278364913515307)), drones that start and land 2.2 m apart then stay at least 1.55 m
    apart all the way. A real show drone, the HighGreat EMO, needs 1.5 m.
-4. **Every flight is checked** before it starts: all 2 million pairs of drones, over the whole flight, at the exact moment
-   each pair is closest.
+5. **Every flight is checked** before it starts: all 2 million pairs of drones, over the whole flight, at the exact moment
+   each pair is closest. The smallest distance is shown live below the text box.
 
 Speed and acceleration stay within what real show drones can do: 8 m/s sideways, 6 m/s up, 3 m/s down and 4 m/s². The
-page plays the show at 5 times real speed, and one click switches to real speed.
-
-The core is C++20, compiled to WebAssembly for the page and to a library for Python. Both give exactly the same
-positions, which a test checks.
-
-## How a language model designs a shape
-
-![First tries and fixed versions of six shapes](docs/before-after.jpg)
-
-1. **First try.** The model gets [short instructions](python/skyprompt/designer.md) and five worked examples, and answers
-   with the parts as JSON. Its server is told the exact format, and every answer is checked against strict limits. If
-   something is wrong, the model gets the error message and corrects it, up to twice.
-2. **A second look.** The core places the drones, and the model sees the result. If it can read images, it gets a photo of
-   the real page, up to three times. Otherwise it gets a drawing in letters, made from the real drone positions, once.
-   Either way it also gets facts that are easy to measure, such as "the chimney is not connected to the rest". Then it
-   thinks about what is wrong and fixes it.
-3. **An independent judge** measures if that helped. Qwen3-VL-8B sees only the drones, not who designed them or how. It
-   picks the right prompt out of 10, and says how clearly the picture shows it.
-
-<!-- designer -->
-| 20 prompts | Recognized, 1 of 10 | Clear match | Time per shape | Public price |
-| --- | ---: | ---: | ---: | ---: |
-| First try | 19 | 75% | 4 s | $0.0004 |
-| After the second look | 19 | 88% | 23 s | $0.0018 |
-
-All 380 flights from one of these shapes to another, checked over the whole way: 0 near-crashes.
-The closest that two drones ever got was 1.57 m in flight and 2.2 m while a shape moves.
-<!-- /designer -->
-
-These are the 20 development prompts, which the instructions were tuned on, designed by DeepSeek V4.1 Flash with the
-drawing in letters. The final test with 100 other prompts comes later.
-
-Prompts for sexual or hateful content are refused by the same model.
+page plays it at 5 times real speed, and one click switches to real speed.
 
 ## How it got better
 
 ![Four prompts in four stages, from a purple ball to a mug](docs/progress/designs-short.jpg)
 
-[All stages, all 20 prompts, and what did not help](docs/progress/README.md)
+First a large language model wrote every coordinate of a shape itself. It got better with better instructions, but it
+can't see, so heads got lost and legs floated. Now the coordinates come from kits, and a recipe only says what to build.
+[All stages with their original pictures, and what did not help](docs/progress/README.md)
 
-## Measured so far
+## Measured
 
-One core of an Apple M4. The planner finds the same total as SciPy's exact solver, to 14 digits.
+One core of an Apple M4. The planner finds the same total as SciPy, to 14 digits.
 
 <!-- planner -->
 | Flight | Drones | Planned in the browser | SciPy | Closest two drones | Near-crashes | With random spots |
@@ -82,55 +81,75 @@ One core of an Apple M4. The planner finds the same total as SciPy's exact solve
 <!-- /planner -->
 
 A near-crash is a pair of drones that gets closer than 1.5 m. All numbers are in
-[`results/planner.json`](results/planner.json). How shapes will be judged was fixed before the first one existed, in
-[`eval/`](eval/README.md).
+[`results/planner.json`](results/planner.json).
 
-## Run it
+A large language model as the designer (DeepSeek V4.1 Flash, 20 development prompts), judged by Qwen3-VL-8B, which sees
+only the drones:
 
-You need Node 22 or newer, CMake and a C++ compiler. The first build downloads the Emscripten SDK (1.6 GB) into
+<!-- designer -->
+| 20 prompts | Recognized, 1 of 10 | Clear match | Time per shape | Public price |
+| --- | ---: | ---: | ---: | ---: |
+| First try | 19 | 75% | 4 s | $0.0004 |
+| After the second look | 19 | 88% | 23 s | $0.0018 |
+
+All 380 flights from one of these shapes to another, checked over the whole way: 0 near-crashes.
+The closest that two drones ever got was 1.57 m in flight and 2.2 m while a shape moves.
+<!-- /designer -->
+
+How shapes are judged was fixed before the first one existed, in [`eval/`](eval/README.md). The final test with 100 other
+prompts is still to come. Until then everything that belongs to those 100 is left out of the library, so some common words
+only find something similar.
+
+## Run it yourself
+
+You need Node 22.7 or newer, CMake and a C++ compiler. The first build downloads the Emscripten SDK (1.6 GB) into
 `~/.cache/skyprompt`, unless `emcc` is already installed.
 
 ```sh
 cd web
 npm install
 npm run core   # C++ to WebAssembly
-npm run dev    # then open the address it prints
+npm run dev    # forms all shapes once, then open the address it prints
 ```
 
-## Live mode
+**Add a shape:** write a line into one of the text files in [`web/library`](web/library), for example
 
-Any OpenAI-compatible model can design shapes for you. Copy [`.env.example`](.env.example) to `.env`, fill in your model,
-and start a small local server with [uv](https://docs.astral.sh/uv/):
+```
+okapi = beast legs 1.2 .13 neck .9 50 .24 horns goat coat stripes color brown second white
+```
+
+**Live mode:** a language model of your own designs whatever the library doesn't have. Copy [`.env.example`](.env.example)
+to `.env`, fill in any model with an OpenAI-compatible API, and start a small local server with
+[uv](https://docs.astral.sh/uv/). Only that server knows where your model is, and only its own page may use it.
 
 ```sh
-cd web && npm install && npm run core && npm run build && cd ..
+cd web && npm run build && cd ..
 cmake -S core -B build/native && cmake --build build/native
-PYTHONPATH=python uv run python -m skyprompt.live   # then open the address it prints
+PYTHONPATH=python uv run python -m skyprompt.live --model env
 ```
 
-With DeepSeek V4.1 Flash on a private server, the drones take off 4 to 10 seconds after Enter, depending on how busy the
-server is. The improved shape follows after 20 to 50 seconds.
+## Find your way around
 
-The page only talks to the small local server, and only that one knows where your model is. It accepts requests from its
-own page on your computer and from nowhere else. If your model can read images, it also needs Google Chrome, to take
-photos of the shapes.
-
-`python -m skyprompt.batch eval/prompts/dev.json work/dev` designs a whole list of prompts. It can be stopped and
-continued at any time.
+| Folder | What is in it |
+| --- | --- |
+| [`core`](core) | C++20: placing the drones, the planner, the safety checks |
+| [`web/src`](web/src) | The page: Next.js, TypeScript, three.js. `kits` build shapes, `match` finds them, `scene` draws them |
+| [`web/library`](web/library) | All shapes as text, and the builder that forms and checks them |
+| [`python`](python) | Live mode, photos and films of the page, language models as designers |
+| [`eval`](eval), [`results`](results) | How shapes are judged, and all numbers |
 
 ## Tests
-
-With [uv](https://docs.astral.sh/uv/) for Python:
 
 ```sh
 cmake -S core -B build/native && cmake --build build/native && ctest --test-dir build/native
 uv run pytest && uv run ruff check . && uv run mypy
-cd web && npm test
+cd web && npm run library && npm test
 ```
 
-Before you commit, run `git config core.hooksPath .githooks` once. It makes sure that nothing private from your `.env`
-gets into a commit or the built page.
+GitHub runs them all for every change, and publishes the page if they pass. Before you commit, run
+`git config core.hooksPath .githooks` once. It makes sure that nothing private from your `.env` gets into a commit or the
+built page.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The drones are simulated.

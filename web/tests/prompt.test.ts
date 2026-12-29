@@ -1,39 +1,30 @@
 import { describe, expect, it } from 'vitest';
-import { LONGEST_TEXT, understand } from '../src/prompt';
+import { refusal } from '../src/match/manners';
+import { quoted } from '../src/prompt';
 
-describe('understand', () => {
+describe('text in quotes', () => {
   it.each([
     ['"hello"', 'hello'],
     ['write “good  night” please', 'good night'],
     ['„Salut“', 'Salut'],
     ["'hi there'", 'hi there'],
     ['"🚀"', '🚀'],
-    ['"motorcycle"', 'motorcycle'],
-  ])('writes the text in %s', (prompt, text) => {
-    expect(understand(prompt)).toEqual({ kind: 'text', text });
-  });
+    ['" "', ''],
+    ["a cat's hat", undefined],
+    ['motorcycle', undefined],
+  ])('in %s is %s', (prompt, text) => expect(quoted(prompt)).toBe(text));
+});
 
+describe('manners', () => {
+  // The words are turned around here as well.
+  const turned = (text: string) => [...text].reverse().join('');
   it.each([
-    ['motorcycle', 'motorcycle'],
-    ['a red Motorbike!', 'motorcycle'],
-    ['a big heart', 'heart'],
-    ["I don't love it, it's 'fine'", 'heart'],
-  ])('finds the shape for %s', (prompt, name) => {
-    expect(understand(prompt)).toMatchObject({ kind: 'shape', shape: { name } });
-  });
+    [turned('namow dekan a'), 'sexual'],
+    [turned('SELCITSET'), 'sexual'],
+    [turned('akitsaws a'), 'hateful'],
+    [turned('sizan'), 'hateful'],
+    ['white power', 'hateful'],
+  ])('refuses "%s"', (prompt, why) => expect(refusal(prompt)).toBe(why));
 
-  it.each([
-    ['A heart!', 'shape'],
-    ['the motorcycle', 'shape'],
-    ['a cat on a motorcycle', 'design'],
-    ['a heart with wings', 'design'],
-    ['"a cat"', 'text'],
-    ['', 'problem'],
-  ])('in live mode, "%s" is a %s', (prompt, kind) => {
-    expect(understand(prompt, true).kind).toBe(kind);
-  });
-
-  it.each(['', '   ', '" "', 'a flying whale', 'glove', `"${'x'.repeat(LONGEST_TEXT + 1)}"`])('explains what it cannot do with "%s"', (prompt) => {
-    expect(understand(prompt)).toMatchObject({ kind: 'problem', message: expect.stringMatching(/\S/) as string });
-  });
+  it.each(['a pussy cat', 'a blue tit', 'a naked mole rat', 'a grape', 'a classic car', 'the bass player', 'a cocktail', 'a white cat', 'shiitake'])('welcomes "%s"', (prompt) => expect(refusal(prompt)).toBeUndefined());
 });

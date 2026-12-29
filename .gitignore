@@ -17,8 +17,14 @@ compile_commands.json
 
 # Web
 node_modules/
-dist/
-.vite/
+/web/.next/
+/web/out/
+/web/next-env.d.ts
+*.tsbuildinfo
+# Made from /web/library by npm run library
+/web/public/library/
+/web/public/ort/
+/web/public/progress/
 
 # Python
 __pycache__/

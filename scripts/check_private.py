@@ -15,6 +15,7 @@ from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 SKIPPED_FOLDERS = {".git", "node_modules", ".venv"}
+ONLY_NUMBERS = {".safetensors", ".f32"}  # model weights and drones, together several gigabytes
 SHORTEST_KEY = 8
 LOCAL_HOSTS = {"localhost", "127.0.0.1", "::1", "0.0.0.0"}
 
@@ -61,7 +62,7 @@ def all_files() -> list[Path]:
     files = []
     for folder, subfolders, names in os.walk(ROOT):
         subfolders[:] = [name for name in subfolders if name not in SKIPPED_FOLDERS]
-        files += [Path(folder, name) for name in names]
+        files += [Path(folder, name) for name in names if Path(name).suffix not in ONLY_NUMBERS]
     return [
         f for f in files if not (f.parent == ROOT and f.name.startswith(".env") and f.name != ".env.example")
     ]

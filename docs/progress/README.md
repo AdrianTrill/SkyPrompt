@@ -7,11 +7,14 @@ before you change the core: old designs look different on a new one.
 
 ![The heart and the motorcycle in four stages](sky.jpg)
 
-## Shapes designed by a language model
+## The shapes
+
+In stages 1 to 4 a large language model (DeepSeek V4.1 Flash) wrote every part of a shape with all its coordinates. In
+stage 5, kits know how things are built, and a short recipe says which kit to use and how.
 
 Seven of the 20 development prompts. The table below links to all 20 at every stage, so that nothing is hidden.
 
-![Seven prompts in four stages](designs.jpg)
+![Seven prompts in five stages](designs.jpg)
 
 An independent judge, Qwen3-VL-8B, sees only the drones. It picks the right prompt out of 10, and says how sure it is that
 the picture clearly shows the prompt.
@@ -36,3 +39,11 @@ from 2% to 99%, the fox in its balloon from 5% to 100%, and the astronaut from 1
   try.
 - **Thinking longer from the start.** With three designs per prompt, a quick design followed by a second look reached 83%,
   a slow and careful first design 80%. The quick one also lets the drones take off about 10 seconds earlier.
+
+## More from the days of the language model
+
+![An octopus playing the drums](octopus.jpg)
+
+*"An octopus playing the drums", designed by DeepSeek V4.1 Flash in half a minute.*
+
+![First tries and fixed versions of six shapes](before-after.jpg)

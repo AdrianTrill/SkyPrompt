@@ -6,6 +6,7 @@ import { Lights } from './lights';
 
 const EYE = 5; // metres above the water
 const FLOOR = 30; // metres between the water and the lowest drone
+const TEXT_BOX = 0.16; // of the height
 
 /** sRGB to linear light. */
 const linear = (c: number) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
@@ -49,8 +50,9 @@ export class Stage {
   private slowFrames = 0;
   private readonly calm = matchMedia('(prefers-reduced-motion: reduce)');
   private clock = 0;
-  /** Share of the screen height at the bottom that the text box covers. */
-  covered = 0.16;
+  /** Shares of the screen that are covered: by the text box at the bottom, and by a panel at the right. */
+  private covered = TEXT_BOX;
+  private readonly side = new Glide(0);
   /** For photos: a fixed camera, turned by some radians, and if plain nothing but the drones. */
   photo: { turn: number; plain: boolean } | null = null;
 
@@ -88,7 +90,14 @@ export class Stage {
 
   /** Width divided by height of the part of the screen that shapes can fill. */
   get aspect(): number {
-    return (0.86 * innerWidth) / (0.62 * innerHeight);
+    return (0.86 * innerWidth * (1 - this.side.goal)) / (0.62 * innerHeight);
+  }
+
+  /** Moves the show out of the way of a panel. */
+  cover(right: number, bottom: number): void {
+    this.side.goal = right;
+    this.covered = Math.max(TEXT_BOX, bottom);
+    this.frame();
   }
 
   /** Called when a flight begins: where the lights and the camera should go. */
@@ -147,7 +156,7 @@ export class Stage {
       [this.distance.goal, this.pitch.goal] = this.closestView((low, high) => (Math.atan(low) + Math.atan(high)) / 2, 0.9);
       return;
     }
-    const horizon = Math.min(0.62, 1 - 2 * this.covered - 0.2); // below the middle, as a share of half the height
+    const horizon = Math.max(-0.35, Math.min(0.62, 1 - 2 * this.covered - 0.2)); // below the middle, as a share of half the height
     const highest = 0.83;
     // From the water's edge, the shape's top must stay below the upper edge of the screen and its
     // width between the sides.
@@ -179,7 +188,7 @@ export class Stage {
       }
       pitch = pitchFor(low, high);
       const up = (steep: number) => Math.tan(Math.atan(steep) - pitch) / (share * slope);
-      const fits = inFront && up(high) < 1 && up(low) > -1 && side / Math.cos(pitch) < 0.93 * share * slope * this.camera.aspect;
+      const fits = inFront && up(high) < 1 && up(low) > -1 && side / Math.cos(pitch) < 0.93 * share * slope * this.camera.aspect * (1 - this.side.goal);
       if (fits) far = distance;
       else near = distance;
     }
@@ -199,6 +208,9 @@ export class Stage {
     const pitch = this.pitch.step(seconds, 1.6);
     camera.position.set(distance * Math.sin(turn), EYE, distance * Math.cos(turn));
     camera.rotation.set(pitch, turn, 0, 'YXZ');
+    const side = this.side.step(seconds, 0.5);
+    if (side > 1e-3) camera.setViewOffset(innerWidth, innerHeight, (side / 2) * innerWidth, 0, innerWidth, innerHeight);
+    else if (camera.view?.enabled) camera.clearViewOffset();
     camera.updateMatrixWorld();
   }
 

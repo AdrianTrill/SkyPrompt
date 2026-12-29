@@ -9,8 +9,12 @@ dependencies = ["fastapi", "numpy", "openai", "playwright", "pydantic", "uvicorn
 
 [dependency-groups]
 dev = ["mypy", "pytest", "ruff", "scipy"]
-# The judge runs on Macs with Apple chips: uv sync --group judge
+# These need a Mac with an Apple chip. The judge looks at drones: uv sync --group judge
 judge = ["mlx-vlm; sys_platform == 'darwin'"]
+# The small model of our own: uv sync --group judge --group train
+train = [
+    "mlx-lm>=0.32.2 ; sys_platform == 'darwin'",
+]
 
 [tool.uv]
 package = false
@@ -26,10 +30,10 @@ select = ["E", "F", "I", "B", "C4", "UP", "SIM", "RUF", "PTH", "N"]
 strict = true
 mypy_path = "python:scripts:eval"
 files = ["python", "scripts", "eval"]
-untyped_calls_exclude = ["mlx_vlm"]
+untyped_calls_exclude = ["mlx_vlm", "mlx_lm"]
 
 [[tool.mypy.overrides]]
-module = ["scipy.*", "mlx.*", "mlx_vlm.*", "PIL.*"]
+module = ["scipy.*", "mlx.*", "mlx_vlm.*", "mlx_lm.*", "PIL.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

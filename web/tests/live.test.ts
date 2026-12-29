@@ -1,12 +1,12 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { DesignProblem, design, readShape } from '../src/live';
+import { DesignProblem, design, readDesign } from '../src/live';
 import heart from '../src/shapes/heart.json';
 
 describe('live mode', () => {
   afterEach(() => void vi.unstubAllGlobals());
 
   it('reads versions that arrive in arbitrary pieces', async () => {
-    const lines = [{ shape: heart }, { shape: { ...heart, name: 'better heart' } }].map((m) => JSON.stringify(m) + '\n').join('');
+    const lines = [{ recipe: 'cub color tan', note: 'try 2 of 4' }, { shape: heart }].map((m) => JSON.stringify(m) + '\n').join('');
     const bytes = new TextEncoder().encode(lines);
     const body = new ReadableStream({
       start(stream) {
@@ -16,22 +16,23 @@ describe('live mode', () => {
     });
     const fetch = vi.fn((_: string, __: RequestInit) => Promise.resolve(new Response(body)));
     vi.stubGlobal('fetch', fetch);
-    const names = [];
-    for await (const shape of design('a heart', new AbortController().signal)) names.push(shape.name);
-    expect(names).toEqual(['heart', 'better heart']);
-    expect(fetch.mock.calls[0]![1].body).toBe('{"prompt":"a heart"}');
+    const made = [];
+    for await (const one of design('a teddy', new AbortController().signal)) made.push(one);
+    expect(made).toMatchObject([{ recipe: 'cub color tan', note: 'try 2 of 4' }, { shape: { name: 'heart' } }]);
+    expect(fetch.mock.calls[0]![1].body).toBe('{"prompt":"a teddy"}');
   });
 
-  it('checks every shape like one from a stranger', () => {
-    expect(() => readShape(JSON.stringify({ shape: { ...heart, script: 'alert(1)' } }))).toThrow(/script/);
+  it('checks everything like something from a stranger', () => {
+    expect(() => readDesign(JSON.stringify({ shape: { ...heart, script: 'alert(1)' } }))).toThrow(/script/);
+    expect(() => readDesign(JSON.stringify({ recipe: 'cub color javascript:alert(1)' }))).toThrow(/color/);
   });
 
   it.each([
     [{ refused: 'sexual' }, /family-friendly/],
-    [{ refused: 'constructor' }, /rather not/],
+    [{ refused: 'unheard of' }, /rather not/],
     [{ problem: 'The model is busy.' }, /busy/],
   ])('explains %o', (message, words) => {
-    expect(() => readShape(JSON.stringify(message))).toThrow(DesignProblem);
-    expect(() => readShape(JSON.stringify(message))).toThrow(words);
+    expect(() => readDesign(JSON.stringify(message))).toThrow(DesignProblem);
+    expect(() => readDesign(JSON.stringify(message))).toThrow(words);
   });
 });

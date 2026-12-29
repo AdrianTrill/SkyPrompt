@@ -5,24 +5,17 @@ import json
 import time
 from collections.abc import Callable, Iterator
 from pathlib import Path
+from typing import Any
 
 import pytest
 from fastapi.testclient import TestClient
 from skyprompt import live
-from skyprompt.designer import DesignError, RefusedError, Usage
+from skyprompt.designer import DesignError, RefusedError
 from skyprompt.model import ModelError, StoppedError
-from skyprompt.reviewer import Version
-from skyprompt.shape import parse_shape
-
-BALL = {"kind": "ball", "at": [0, 0, 0], "size": [1, 1, 1], "color": "#ff0000", "share": 1}
 
 
-def version(name: str) -> Version:
-    return Version(parse_shape({"name": name, "parts": [BALL]}), Usage())
-
-
-def designer(prompt: str, _: Callable[[], bool]) -> Iterator[Version]:
-    yield version(f"{prompt} 1")
+def designer(prompt: str, _: Callable[[], bool]) -> Iterator[dict[str, Any]]:
+    yield {"recipe": f"{prompt} 1"}
     match prompt:
         case "sexual" | "hateful":
             raise RefusedError(prompt)
@@ -32,26 +25,30 @@ def designer(prompt: str, _: Callable[[], bool]) -> Iterator[Version]:
             raise ModelError("The model's server can't be reached.")
         case "bug":
             raise KeyError("http://private.example")
-    yield version(f"{prompt} 2")
+    yield {"recipe": f"{prompt} 2"}
 
 
 @pytest.fixture
 def page(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> TestClient:
     (tmp_path / "index.html").write_text('<!doctype html><html lang="en"><body></body></html>')
     (tmp_path / "app.js").write_text("fly()")
-    monkeypatch.setattr(live, "DIST", tmp_path)
+    (tmp_path / "gallery").mkdir()
+    (tmp_path / "gallery" / "index.html").write_text("<html>gallery</html>")
+    monkeypatch.setattr(live, "SITE", tmp_path)
     return TestClient(live.create_app(designer), base_url="http://127.0.0.1:8010")
 
 
 def test_marks_its_page_as_live(page: TestClient) -> None:
     assert page.get("/").text.startswith('<!doctype html><html data-live lang="en">')
+    assert page.get("/gallery/").text == "<html data-live>gallery</html>"
     assert page.get("/app.js").text == "fly()"
+    assert page.get("/nothing/").status_code == 404
     assert page.get("/../.env").status_code == 404
 
 
 def test_sends_every_version(page: TestClient) -> None:
     lines = page.post("/design", json={"prompt": "a cat"}).text.splitlines()
-    assert [json.loads(line)["shape"]["name"] for line in lines] == ["a cat 1", "a cat 2"]
+    assert [json.loads(line)["recipe"] for line in lines] == ["a cat 1", "a cat 2"]
 
 
 @pytest.mark.parametrize(
@@ -82,10 +79,10 @@ def test_only_its_own_page_may_ask(page: TestClient) -> None:
 def test_stops_when_nobody_waits_any_more() -> None:
     made: list[str] = []
 
-    def slow(prompt: str, stopped: Callable[[], bool]) -> Iterator[Version]:
+    def slow(prompt: str, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
         for k in range(3):
             made.append(f"{prompt} {k}")
-            yield version(prompt)
+            yield {"recipe": prompt}
             while prompt == "old":  # the model thinks for a long time
                 if stopped():
                     raise StoppedError

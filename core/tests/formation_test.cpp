@@ -58,15 +58,16 @@ static double strain(const Formation& f) {
   return most;
 }
 
-static void check_safe(const char* name, const std::vector<Part>& parts, int drones = 700) {
+static std::optional<Formation> check_safe(const char* name, const std::vector<Part>& parts, int drones = 700) {
   const auto f = form(parts, drones);
   CHECK(f.has_value(), "%s was refused", name);
-  if (!f) return;
+  if (!f) return f;
   CHECK(f->size() == drones && f->colors.size() == f->spots.size() && f->part_of.size() == f->spots.size());
   const float real = measured(*f);
   CHECK(real >= kSpacing, "%s: drones get as close as %f m", name, real);
   CHECK(f->closest <= real + 1e-3f, "%s: promised %f m, but it is %f m", name, f->closest, real);
   CHECK(strain(*f) < 1.002, "%s: drones fly at %.1f%% of what they can", name, 100 * strain(*f));
+  return f;
 }
 
 int main() {
@@ -78,6 +79,24 @@ int main() {
   check_safe("ball", {solid(Kind::ball, {}, {2, 1, 1}, 1)});
   check_safe("box", {solid(Kind::box, {}, {2, 1, 1}, 1)});
   check_safe("thin line", {tube({-1, 0, 0}, {1, 0, 0}, 0, 1)}, 60);
+  {
+    // Lines have so little room that 2,000 drones would need kilometres of them. They get thicker instead.
+    const auto width = [](const std::optional<Formation>& f) {
+      float left = 0, right = 0;
+      for (Vec3 p : f->spots) left = std::min(left, p.x), right = std::max(right, p.x);
+      return right - left;
+    };
+    const Part line = tube({-1, 0, 0}, {1, 0, 0}, 0, 1), upright = tube({0, -1, 0}, {0, 1, 0}, 0, 1);
+    const auto cross = check_safe("cross of two thin lines", {line, upright}, 2000);
+    CHECK(cross && width(cross) < 320, "a drawing of thin lines should stay a reasonable size");
+    // Drones get stuck where a bend is sharper than the tube is thick. This one once failed for 1,900 but not for 2,100.
+    Part numeral = tube({-0.9f, 1.5f, 0}, {-1, -1.3f, 0}, 0.22f, 1);
+    numeral.line = {{-0.9f, 1.5f, 0}, {0, 1.8f, 0}, {0.9f, 1.3f, 0}, {0.6f, 0.4f, 0}, {0, 0.1f, 0}, {0.8f, -0.3f, 0}, {1, -1.1f, 0}, {0, -1.7f, 0}, {-1, -1.3f, 0}};
+    for (int drones : {1900, 2000, 2100}) {
+      const auto formation = check_safe("sharp bend", {numeral}, drones);
+      CHECK(formation && width(formation) < 130, "a sharp bend must not push the other drones apart");
+    }
+  }
   check_safe("wheel with a fork beside it", {ring({}, {0, 0, 1}, 1, 0, 3, spin), tube({-0.6f, 0, 0}, {0.6f, 0, 0}, 0, 1, spin),
                                              tube({0, 0, 0.03f}, {0, 1.6f, 0.03f}, 0.02f, 1)}, 300);
   check_safe("bar through a turning wheel", {ring({}, {0, 0, 1}, 1, 0.2f, 3, spin), solid(Kind::box, {}, {4, 0.2f, 0.2f}, 1)});

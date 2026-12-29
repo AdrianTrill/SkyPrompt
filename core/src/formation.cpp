@@ -16,6 +16,7 @@ constexpr float kDensest = 0.72f;          // no part may be spaced tighter than
 constexpr float kThin = 0.3f;              // tubes thinner than this times the spacing become lines
 constexpr float kFloor = 30;               // metres between the water and the lowest drone
 constexpr float kWidest = 500;             // metres
+constexpr float kWide = 220;               // metres. Thin drawings that would get wider than this get thicker lines
 constexpr int kSoftRounds = 150, kHardRounds = 240;
 constexpr float kApart = 0.9f;             // closest pair on a surface, compared with a perfect grid
 // A shape from a stranger's link could keep a computer busy for hours, so there is a limit. It counts
@@ -189,6 +190,19 @@ class Sampler {
     return high;
   }
 
+  // The longest side of a box around the whole shape at rest.
+  float width() const {
+    Vec3 low{kInfinity, kInfinity, kInfinity}, high{-kInfinity, -kInfinity, -kInfinity};
+    for (const Skin& skin : skins)
+      for (int k = 0; k < 100; k++) {
+        const Surface::Sample sample = sampled(skin, spread(k));
+        if (sample.keep <= 0) continue;
+        low = {std::min(low.x, sample.point.x), std::min(low.y, sample.point.y), std::min(low.z, sample.point.z)};
+        high = {std::max(high.x, sample.point.x), std::max(high.y, sample.point.y), std::max(high.z, sample.point.z)};
+      }
+    return std::max({high.x - low.x, high.y - low.y, high.z - low.z});
+  }
+
   // The distance that every pair of drones can keep, set by the tightest part.
   float apart(float even) const {
     float least = even;
@@ -336,7 +350,12 @@ class Sampler {
     constexpr float kPush = 1.12f, kLook = 1.35f;
     float widest = 0;
     for (int i : skin_of) widest = std::max(widest, skins[i].spacing);
-    std::vector<Vec3> good = points;
+    struct {
+      float distance = 0;
+      std::vector<Vec3> points;
+      std::vector<int> skin_of;
+    } best;
+    std::vector<Vec3> good = points, traps;
     std::vector<float> free(points.size(), 0);
     std::vector<std::pair<int, int>> pairs;
     for (int round = 0; round < kSoftRounds + kHardRounds && !too_much(); round++) {
@@ -347,11 +366,14 @@ class Sampler {
       if (round < 12 ? round % 4 == 0 : round % 10 == 0) {
         if (!soft) {
           const ClosestPair tightest = closest_pair(points);
+          if (tightest.distance > best.distance) best = {tightest.distance, points, skin_of};
           if (tightest.distance > 0.985f * apart) break;
           if (round >= kSoftRounds + 50) {
-            const int stuck = free[tightest.a] < free[tightest.b] ? tightest.a : tightest.b;
-            points[stuck] = good[stuck] = roomiest_place(skin_of[stuck], clearance);
-            free[stuck] = 0;
+            for (int i : stuck_drones(tightest, free, 0.8f * apart)) {
+              traps.push_back(points[i]);
+              find_room(i, clearance, traps, apart);
+              good[i] = points[i], free[i] = 0;
+            }
           }
         }
         pairs.clear();
@@ -382,6 +404,7 @@ class Sampler {
         else good[i] = points[i], free[i] = now;
       }
     }
+    if (closest_pair(points).distance < best.distance) points = best.points, skin_of = best.skin_of;
   }
 
   // Pushing neighbours can't move drones between separate islands, such as the letters of a word.
@@ -417,17 +440,54 @@ class Sampler {
     return moved;
   }
 
-  // Where a drone that is stuck in a corner, with no way to make room, should go instead.
-  Vec3 roomiest_place(int skin, float clearance) const {
-    Vec3 best;
-    float most = -1;
+  // Drones that found no way to make room by now, like in the inside of a sharp bend. Of every pair that is still
+  // much too close, the one with less freedom.
+  std::vector<int> stuck_drones(const ClosestPair& tightest, std::span<const float> free, float close) const {
+    constexpr size_t kMost = 50;
+    const auto less_free = [&](int i, int j) { return free[i] < free[j] ? i : j; };
+    std::vector<int> stuck{less_free(tightest.a, tightest.b)};
+    std::vector<char> out(points.size(), 0);
+    out[stuck[0]] = 1;
+    Grid(points, close).pairs([&](int i, int j) {
+      if (stuck.size() >= kMost || out[i] || out[j] || length(points[j] - points[i]) >= close) return;
+      stuck.push_back(less_free(i, j));
+      out[stuck.back()] = 1;
+    });
+    return stuck;
+  }
+
+  // Moves a drone that is stuck in a corner, with no way to make room, to the roomiest place of its part, or of the
+  // roomiest part if its own is full.
+  void find_room(int drone, float clearance, std::span<const Vec3> traps, float apart) {
+    Place place = roomiest_place(skin_of[drone], clearance, traps, apart);
+    if (place.room < 0.8f * apart) {
+      int best = 0;
+      for (int i = 0; i < int(skins.size()); i++)
+        if (skins[i].spacing_for(float(skins[i].count)) > skins[best].spacing_for(float(skins[best].count))) best = i;
+      const Place other = roomiest_place(best, clearance, traps, apart);
+      if (other.room > place.room) {
+        skins[skin_of[drone]].count--, skins[best].count++;
+        skin_of[drone] = best, place = other;
+      }
+    }
+    if (place.room > 0) points[drone] = place.at;
+  }
+
+  struct Place {
+    Vec3 at;
+    float room = 0;  // the distance to the nearest drone
+  };
+  // Never where a drone was stuck before: it is empty there for a reason.
+  Place roomiest_place(int skin, float clearance, std::span<const Vec3> traps, float apart) const {
+    Place best;
     for (int k = 0, found = 0; k < 2000 && found < 60; k++) {
       const Surface::Sample sample = sampled(skins[skin], spread(k));
       if (sample.keep <= 0 || freedom(sample.point, skin, clearance) < 0) continue;
       found++;
+      if (std::any_of(traps.begin(), traps.end(), [&](Vec3 trap) { return length(trap - sample.point) < apart; })) continue;
       float nearest = kInfinity;
       for (Vec3 p : points) nearest = std::min(nearest, dot(p - sample.point, p - sample.point));
-      if (nearest > most) most = nearest, best = sample.point;
+      if (std::sqrt(nearest) > best.room) best = {sample.point, std::sqrt(nearest)};
     }
     return best;
   }
@@ -567,15 +627,41 @@ class Sampler {
   }
 };
 
+// Gives a tube or ring at least this radius. False if it had that already, or is something else.
+bool thicken(Part& part, float radius) {
+  if (part.kind == Kind::ring) {
+    if (part.thickness >= 2 * radius) return false;
+    part.thickness = 2 * radius;
+    return true;
+  }
+  if (part.kind != Kind::tube || std::min(part.radius, part.end_radius) >= radius) return false;
+  part.radius = std::max(part.radius, radius), part.end_radius = std::max(part.end_radius, radius);
+  return true;
+}
+
 }  // namespace
 
-std::optional<Formation> form(std::span<const Part> parts, int drones) {
+std::optional<Formation> form(std::span<const Part> given, int drones) {
+  std::vector<Part> parts(given.begin(), given.end());
   Sampler sampler;
   // Moving parts come later in the list of motions, so still parts give way to them.
   for (const Part& part : parts) sampler.add(make_surface(part, 0), part.motion, part.share, part.entry);
   sampler.measure_reach();
   sampler.measure_visible(0);
   float even = sampler.even_spacing(drones);
+  // Lines have little room for drones. A drawing with nothing but thin lines would have to be huge, so its lines get
+  // thicker until it isn't.
+  const float widest = kWide * kApart / kSpacing;
+  float thick = 0.5f * sampler.width() / widest;
+  for (int k = 0; k < 12 && sampler.width() > widest * even; k++, thick *= 1.3f) {
+    for (size_t i = 0; i < parts.size(); i++) {
+      if (!thicken(parts[i], thick)) continue;
+      sampler.skins[i].surface = make_surface(parts[i], 0);
+    }
+    sampler.measure_reach();
+    sampler.measure_visible(0);
+    even = sampler.even_spacing(drones);
+  }
   for (size_t i = 0; i < parts.size(); i++) sampler.skins[i].surface = make_surface(parts[i], kThin * even);
   sampler.join_wheels(0.9f * even);
   sampler.measure_reach();

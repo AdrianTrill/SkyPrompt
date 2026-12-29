@@ -15,7 +15,7 @@ from playwright.sync_api import Browser, Page, Playwright, sync_playwright
 from skyprompt.settings import ROOT
 from skyprompt.shape import Shape
 
-DIST = ROOT / "web" / "dist"
+SITE = ROOT / "web" / "out"
 # Without a window, Chrome only uses the graphics card if it is told to.
 CHROME = ["--enable-unsafe-webgpu", "--enable-gpu", "--ignore-gpu-blocklist", "--use-angle=metal"]
 
@@ -27,22 +27,22 @@ class _Quiet(http.server.SimpleHTTPRequestHandler):
 
 class Camera:
     def __init__(self, size: tuple[int, int] = (768, 768), scale: float = 1) -> None:
-        if not (DIST / "index.html").exists():
+        if not (SITE / "index.html").exists():
             raise FileNotFoundError("The page isn't built yet. Run: cd web && npm run build")
         self._size, self._scale = size, scale
 
     def __enter__(self) -> Self:
-        handler = functools.partial(_Quiet, directory=str(DIST))
+        handler = functools.partial(_Quiet, directory=str(SITE))
         self._server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
         threading.Thread(target=self._server.serve_forever, daemon=True).start()
         self._playwright: Playwright = sync_playwright().start()
         self._browser: Browser = self._playwright.chromium.launch(channel="chrome", args=CHROME)
         width, height = self._size
-        self._page: Page = self._browser.new_page(
+        self.page: Page = self._browser.new_page(
             viewport={"width": width, "height": height}, device_scale_factor=self._scale
         )
-        self._page.goto(f"http://127.0.0.1:{self._server.server_port}/?studio")
-        self._page.wait_for_selector("body[data-studio=ready]", timeout=60_000)
+        self.page.goto(f"http://127.0.0.1:{self._server.server_port}/studio/")
+        self.page.wait_for_selector("body[data-studio=ready]", timeout=60_000)
         return self
 
     def __exit__(
@@ -52,16 +52,17 @@ class Camera:
         self._playwright.stop()
         self._server.shutdown()
 
-    def photo(self, shape: Shape, *, plain: bool = False, turn: float = 0, moment: float = 0) -> bytes:
-        """A PNG of the shape. plain shows only the drones, turn walks around it by some degrees and
-        moment is how many seconds its movement has been running."""
+    def photo(self, shape: Shape | str, *, plain: bool = False, turn: float = 0, moment: float = 0) -> bytes:
+        """A PNG of a shape, or of a recipe if it is text. plain shows only the drones, turn walks around it
+        by some degrees and moment is how many seconds its movement has been running."""
         options = {"plain": plain, "turn": math.radians(turn), "moment": moment}
-        problem = self._page.evaluate(
-            "([shape, options]) => photograph(shape, options)", [shape.to_json(), options]
+        problem = self.page.evaluate(
+            "([shape, options]) => photograph(shape, options).catch((error) => error.message)",
+            [shape if isinstance(shape, str) else shape.to_json(), options],
         )
         if problem:
             raise ValueError(problem)
-        return self._page.screenshot()
+        return self.page.screenshot()
 
     def print_page(self, content: str, suffix: str) -> bytes:
         """A picture of a whole HTML page, e.g. with several photos on it."""

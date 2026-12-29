@@ -232,7 +232,10 @@ class BentTube final : public Surface {
     const Vec3 side = normalize(a.side + (b.side - a.side) * w), ahead = normalize(a.ahead + (b.ahead - a.ahead) * w);
     const SinCos angle = sin_cos(u);
     const Vec3 out = side * angle.cos + cross(ahead, side) * angle.sin;
-    return {a.at + (b.at - a.at) * w + out * (r0_ + t * (r1_ - r0_))};
+    const float radius = r0_ + t * (r1_ - r0_);
+    const Vec3 point = a.at + (b.at - a.at) * w + out * radius;
+    // On the inside of a sharp bend the tube runs into itself, and there is no surface.
+    return {point, !line_ && distance(point) < -0.1f * radius ? 0.f : 1.f};
   }
   Vec3 nearest(Vec3 p) const override {
     const Foot foot = foot_of(p);

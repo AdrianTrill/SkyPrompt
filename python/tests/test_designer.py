@@ -94,9 +94,10 @@ def test_refuses(server: FakeServer, model: Model, reason: str) -> None:
 
 
 def test_a_shape_without_room_is_corrected(server: FakeServer, model: Model) -> None:
-    hair = {"kind": "tube", "from": [0, 0, 0], "to": [1, 0, 0], "radius": 0, "color": "#ff0000", "share": 1}
-    server.answers = [shape(hair), shape(BALL)]
-    assert design(model, "a hair").repairs == 1
+    # Thin tubes get thicker by themselves, but a cone without a base has no room at all.
+    needle = {"kind": "cone", "from": [0, 0, 0], "to": [1, 0, 0], "radius": 0, "color": "#ff0000", "share": 1}
+    server.answers = [shape(needle), shape(BALL)]
+    assert design(model, "a needle").repairs == 1
     assert "thicker" in server.words()
 
 

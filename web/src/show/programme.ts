@@ -1,0 +1,2 @@
+/** What flies until somebody asks for something. The page opens with the first one. The library builder checks that all exist. */
+export const PROGRAMME: readonly string[] = ['dragon', 'pirate ship', 'running unicorn', 'fireworks', 'motorcycle', 'rose', 'astronaut', 'teddy bear', 'cat on a skateboard', 'tyrannosaurus', 'clownfish', 'phoenix', 'ufo', 'heart with wings', 'running horse', 'pagoda', 'panda on a scooter'];

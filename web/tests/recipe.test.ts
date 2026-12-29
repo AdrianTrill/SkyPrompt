@@ -1,0 +1,64 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { mashups } from '../library/mashups';
+import { readLibrary } from '../library/read';
+import { ball, place, swing, type Piece } from '../src/kits/pen';
+import { cook, shortest } from '../src/kits/recipe';
+import { recolor } from '../src/kits/variants';
+
+const folder = new URL('../library/', import.meta.url);
+const written = readdirSync(folder).filter((file) => file.endsWith('.txt')).flatMap((file) => readLibrary(readFileSync(new URL(file, folder), 'utf8')));
+const library = [...written, ...mashups(written)];
+
+describe('recipes', () => {
+  it('makes a shape from every entry of the library, also in its shortest form', () => {
+    expect(library.length).toBeGreaterThan(2000);
+    for (const { names, recipe } of library) expect(cook('x', shortest(recipe)), names[0]).toEqual(cook('x', recipe));
+  }, 60_000);
+
+  it.each([
+    ['', /starts with/],
+    ['dog', /no kit called "dog"/],
+    ['beast wings 3', /not an option/],
+    ['beast ears purple', /can't be "purple"/],
+    ['beast color #zzz', /can't be/],
+    ['beast body 1e9 1', /needs numbers/],
+    ['beast body 0 -5', /./],
+    ['constructor', /no kit/],
+    ['beast __proto__ 1', /not an option/],
+    ['ball eye red: 1,2', /size/],
+    ['ball eye red: 1,NaN 2,2', /number/],
+    ['tube x red x999+1,0: 0,0 1,1', /./],
+    ['cub;wears tinfoil', /no hat/],
+    ['cub;holds __proto__', /thing to hold/],
+    ['cub;on cub;on cub;on cub;on cub', /up to four/],
+  ])('says what is wrong with "%s"', (recipe, problem) => expect(() => cook('x', recipe)).toThrow(problem));
+
+  it('puts a hat on the head and a rider on the back', () => {
+    const height = (recipe: string, name: string) => (cook('x', recipe).parts.find((part) => part.name === name) as unknown as { at: number[] }).at[1]!;
+    expect(height('cub;wears top hat', 'brim')).toBeGreaterThan(height('cub;wears top hat', 'eyes'));
+    expect(height('cub;on skateboard', 'wheel')).toBeLessThan(height('cub;on skateboard', 'body'));
+  });
+
+  it('takes the mirror image along when something moves aside', () => {
+    const wing = ball('wing', 'red', [1, 0], [1, 0.4], 30, { mirror: 'x', move: swing([0.5, 0], 20) });
+    const [right, left] = place([wing], 1, 10) as (Piece & { at: number[]; turn: number[]; mirror?: string })[];
+    expect([right!.at[0], left!.at[0]]).toEqual([11, 9]);
+    expect([right!.turn[2], left!.turn[2]]).toEqual([30, -30]);
+    expect([right!.mirror, left!.mirror]).toEqual([undefined, undefined]);
+    // The other wing beats against it, around its own shoulder.
+    expect([right!.move, left!.move]).toMatchObject([{ pivot: [10.5, 0, 0], axis: [0, 0, 1] }, { pivot: [9.5, 0, 0], axis: [0, 0, -1] }]);
+  });
+
+  it('gives a shape another color and keeps its shading', () => {
+    expect(recolor('beast legs 1 color brown', 'red')).toContain('color red');
+    expect(recolor('panel a red: 0,0 1,1 2,0;ball b crimson: 0,0 1,1;ball c yellow: 0,0 1,1', 'blue')).toBe('panel a blue: 0,0 1,1 2,0;ball b navy: 0,0 1,1;ball c yellow: 0,0 1,1');
+  });
+});
+
+describe('the library', () => {
+  it('gives every shape its own names', () => {
+    const names = library.flatMap((entry) => entry.names);
+    expect(names.filter((name, i) => names.indexOf(name) !== i)).toEqual([]);
+  });
+});
