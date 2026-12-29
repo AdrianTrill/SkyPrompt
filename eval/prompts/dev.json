@@ -1,0 +1,25 @@
+{
+  "purpose": "Development set: may be used for tuning, looked at and discussed freely.",
+  "prompts": [
+    { "id": "d01", "kind": "plain", "text": "a heart" },
+    { "id": "d02", "kind": "plain", "text": "a motorcycle" },
+    { "id": "d03", "kind": "plain", "text": "a dragon flapping its wings" },
+    { "id": "d04", "kind": "plain", "text": "a horse" },
+    { "id": "d05", "kind": "plain", "text": "an airplane" },
+    { "id": "d06", "kind": "plain", "text": "a rose" },
+    { "id": "d07", "kind": "plain", "text": "a house with a chimney" },
+    { "id": "d08", "kind": "plain", "text": "a goldfish" },
+    { "id": "d09", "kind": "plain", "text": "a sports car" },
+    { "id": "d10", "kind": "plain", "text": "a coffee mug" },
+    { "id": "d11", "kind": "plain", "text": "a jumping dolphin" },
+    { "id": "d12", "kind": "plain", "text": "a robot" },
+    { "id": "d13", "kind": "plain", "text": "a wind turbine" },
+    { "id": "d14", "kind": "plain", "text": "a Christmas tree" },
+    { "id": "d15", "kind": "odd", "text": "a cat on a skateboard" },
+    { "id": "d16", "kind": "odd", "text": "an astronaut riding a horse" },
+    { "id": "d17", "kind": "odd", "text": "a fox in a hot air balloon" },
+    { "id": "d18", "kind": "odd", "text": "a bird wearing a crown" },
+    { "id": "d19", "kind": "odd", "text": "a cupcake with rocket engines" },
+    { "id": "d20", "kind": "odd", "text": "a dog driving a tractor" }
+  ]
+}

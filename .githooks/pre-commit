@@ -1,0 +1,5 @@
+#!/bin/sh
+# Rebuild the page so the check sees what would be published, then search everything.
+set -e
+if [ -d web/node_modules ]; then npm --prefix web run --silent build >/dev/null; fi
+python3 scripts/check_private.py
