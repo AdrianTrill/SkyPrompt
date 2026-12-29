@@ -10,7 +10,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
 HOST = "gpu-box.internal.example"
-ENV = f"LLM_BASE_URL=http://{HOST}:8123/v1\nLLM_API_KEY='sk-made-up-1234'\n"
+ENV = f"LLM_BASE_URL=http://{HOST}:8123/v1\nLLM_API_KEY='sk-made-up-1234'\nLLM_PRIVATE_WORDS=zeus, Big Box\n"
 
 
 @pytest.fixture
@@ -45,6 +45,8 @@ def test_clean_folder_passes(repo: Path) -> None:
         f"https%3A%2F%2F{HOST}",
         *(base64.b64encode(f"{'x' * shift}{HOST}/v1".encode()).decode() for shift in range(3)),
         "key: sk-made-up-1234",
+        "runs on ZEUS",
+        "the big box",
     ],
 )
 def test_finds_leaks_in_ignored_files(repo: Path, content: str) -> None:
@@ -53,6 +55,41 @@ def test_finds_leaks_in_ignored_files(repo: Path, content: str) -> None:
     code, output = check(repo)
     assert code == 1
     assert "dist/index.js:2" in output
+
+
+def test_finds_a_key_from_the_environment(repo: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    (repo / "notes.md").write_text("token-from-elsewhere")
+    assert check(repo)[0] == 0
+    monkeypatch.setenv("LLM_API_KEY", "token-from-elsewhere")
+    code, output = check(repo)
+    assert code == 1 and "token-from-elsewhere" not in output
+
+
+def test_searches_for_both_keys(repo: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    (repo / "notes.md").write_text("sk-made-up-1234")
+    monkeypatch.setenv("LLM_API_KEY", "another-key-5678")
+    assert check(repo)[0] == 1
+
+
+def test_works_without_an_env_file(repo: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    (repo / ".env").unlink()
+    (repo / "notes.md").write_text(f"see {HOST}")
+    assert check(repo)[0] == 0
+    monkeypatch.setenv("LLM_BASE_URL", f"http://{HOST}/v1")
+    assert check(repo)[0] == 1
+
+
+def test_does_not_print_a_private_file_name(repo: Path) -> None:
+    (repo / f"{HOST}.log").write_text("nothing")
+    code, output = check(repo)  # check() makes sure that the address isn't printed
+    assert code == 1 and "name of a file" in output
+
+
+def test_says_when_a_key_is_too_short(repo: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    (repo / "notes.md").write_text("open the door")
+    monkeypatch.setenv("LLM_API_KEY", "door")
+    code, output = check(repo)
+    assert code == 0 and "as short as" in output and "door" not in output
 
 
 def test_finds_leaks_that_are_only_staged(repo: Path) -> None:

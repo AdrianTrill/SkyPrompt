@@ -1,0 +1,15 @@
+{
+  "request": "fine",
+  "plan": "Seen from the side, driving to the right. People know a delivery van by its tall, long box, the short sloping nose with a side window behind it, and two wheels. One panel follows the exact outline, and a second one behind it gives the van its width. The wheels are larger than in reality, have spokes and turn clockwise.",
+  "name": "delivery van",
+  "parts": [
+    {"kind": "panel", "name": "near side", "corners": [[-2.1, -0.65, 0.5], [-2.1, 1.1, 0.5], [-1.95, 1.25, 0.5], [0.85, 1.25, 0.5], [1.5, 0.4, 0.5], [2.1, 0.15, 0.5], [2.2, -0.05, 0.5], [2.2, -0.65, 0.5]], "color": "#ffa51f", "share": 45},
+    {"kind": "panel", "name": "far side", "corners": [[-2.1, -0.65, -0.5], [-2.1, 1.25, -0.5], [0.85, 1.25, -0.5], [1.5, 0.4, -0.5], [2.2, 0.1, -0.5], [2.2, -0.65, -0.5]], "color": "#ff7a1f", "share": 12},
+    {"kind": "panel", "name": "side window", "corners": [[0.2, 0.35, 0.52], [0.2, 1.0, 0.52], [0.75, 1.0, 0.52], [1.25, 0.35, 0.52]], "color": "#5cd6ff", "share": 8},
+    {"kind": "ball", "name": "headlight", "at": [2.15, -0.15, 0.4], "size": [0.2, 0.3, 0.3], "color": "#ffffff", "share": 2},
+    {"kind": "ring", "name": "tires", "at": [-1.3, -0.75, 0.6], "axis": [0, 0, 1], "radius": 0.46, "thickness": 0.16, "color": "#aebcff", "share": 20, "copies": {"count": 2, "step": [2.6, 0, 0]}},
+    {"kind": "tube", "name": "rear spokes", "from": [-1.3, -0.75, 0.6], "to": [-0.9, -0.75, 0.6], "radius": 0.03, "color": "#ffffff", "share": 4, "copies": {"count": 5, "axis": [0, 0, 1], "center": [-1.3, -0.75, 0.6], "angle": 360}, "move": {"type": "spin", "axis": [0, 0, 1], "pivot": [-1.3, -0.75, 0.6], "turns": -1}},
+    {"kind": "tube", "name": "front spokes", "from": [1.3, -0.75, 0.6], "to": [1.7, -0.75, 0.6], "radius": 0.03, "color": "#ffffff", "share": 4, "copies": {"count": 5, "axis": [0, 0, 1], "center": [1.3, -0.75, 0.6], "angle": 360}, "move": {"type": "spin", "axis": [0, 0, 1], "pivot": [1.3, -0.75, 0.6], "turns": -1}},
+    {"kind": "ball", "name": "hubs", "at": [-1.3, -0.75, 0.64], "size": [0.24, 0.24, 0.14], "color": "#ffa51f", "share": 2, "copies": {"count": 2, "step": [2.6, 0, 0]}}
+  ]
+}

@@ -64,7 +64,7 @@ describe('a whole show in the browser build', () => {
     });
     let hash = 2166136261;
     for (const byte of new Uint8Array(planner.form(500, shape)!.spots.buffer)) hash = Math.imul(hash ^ byte, 16777619);
-    expect(hash >>> 0).toBe(3704529656);
+    expect(hash >>> 0).toBe(1320145979);
   });
 
   it('refuses shapes that make no sense', () => {

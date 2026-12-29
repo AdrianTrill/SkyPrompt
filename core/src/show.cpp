@@ -89,7 +89,9 @@ void Show::fly(Formation next) {
 }
 
 void Show::begin_flight() {
-  from_ = positions_;
+  // Where the drones came to rest, which is what the flight was planned from. positions_ is still
+  // the frame before, and on a slow computer that can be metres away.
+  place(from_, 1, movement_.value());
   now_ = std::move(*next_);
   next_.reset();
   // Every drone flies at the same relative pace, so the slowest one sets it for all.

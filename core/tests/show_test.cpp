@@ -56,8 +56,8 @@ int main() {
   constexpr int kDrones = 400;
   const Motion spin{Move::spin, {0, 0, 1}, {0, 0, 0}, -1, 1, 0}, flap{Move::swing, {0, 0, 1}, {0.3f, 0, 0}, 0.12f, 1, 0};
   std::vector<Part> wheel(2), bird(3);
-  wheel[0].kind = Kind::ring, wheel[0].radius = 1, wheel[0].thickness = 0.2f, wheel[0].motion = spin, wheel[0].share = 3;
-  wheel[1].kind = Kind::tube, wheel[1].from = {0, 0, 0.5f}, wheel[1].to = {0, 2, 0.5f}, wheel[1].radius = wheel[1].end_radius = 0.1f;
+  wheel[0].kind = Kind::ring, wheel[0].frame = {{1, 0, 0}, {0, 0, 1}, {0, -1, 0}}, wheel[0].radius = 1, wheel[0].thickness = 0.2f, wheel[0].motion = spin, wheel[0].share = 3;
+  wheel[1].kind = Kind::tube, wheel[1].line = {{0, 0, 0.5f}, {0, 2, 0.5f}}, wheel[1].radius = wheel[1].end_radius = 0.1f;
   bird[0].size = {0.6f, 0.6f, 2}, bird[0].share = 2;
   bird[1].kind = Kind::panel, bird[1].corners = {{0.3f, 0, -0.5f}, {2, 0, -0.3f}, {0.3f, 0, 0.6f}}, bird[1].motion = flap;
   bird[2] = bird[1];
@@ -96,6 +96,29 @@ int main() {
   show.carry_on();
   watcher.run(3);
   CHECK(show.positions() != still, "the movement must continue");
+  show.fly(planned(show.stop(), *first));
+  show.drop_next();
+  watcher.run(8);
+  const auto now = show.positions();
+  watcher.run(1);
+  CHECK(show.flights() == 4 && show.positions() != now, "without the next flight, the movement must continue");
+
+  // On a slow computer a frame can take a second. The flight must still start exactly where it was planned from.
+  Show slow(kDrones);
+  float strayed = 0;
+  for (int k = 0; k < 30; k++) {
+    for (int wait = 0; wait < 2 + k % 5; wait++) slow.advance(0.3 + 0.13 * (k % 7));
+    const std::vector<Vec3> start = slow.stop();
+    const Formation next = planned(start, k % 2 ? *second : *first);
+    slow.fly(next);
+    while (slow.flights() < k + 1 || slow.flying()) {
+      slow.advance(1.25);
+      if (slow.flights() != k + 1 || !slow.flying()) continue;
+      for (int i = 0; i < kDrones; i++)
+        strayed = std::max(strayed, length(slow.positions()[i] - (start[i] + (next.at(i, 0) - start[i]) * float(slow.flown()))));
+    }
+  }
+  CHECK(strayed < 1e-3f, "a drone was %.2f m beside its planned path", strayed);
 
   std::printf("fastest %.2f m/s sideways, %.2f up, %.2f down, %.2f m/s²; closest %.3f m flying, %.3f m hovering\n",
               watcher.sideways, watcher.up, watcher.down, watcher.acceleration, watcher.closest_flying, watcher.closest_hovering);

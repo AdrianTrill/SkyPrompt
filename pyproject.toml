@@ -5,10 +5,12 @@ description = "Type anything, and 2,000 simulated drones form it in the night sk
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12,<3.13"
-dependencies = []
+dependencies = ["fastapi", "numpy", "openai", "playwright", "pydantic", "uvicorn"]
 
 [dependency-groups]
-dev = ["mypy", "numpy", "playwright", "pytest", "ruff", "scipy"]
+dev = ["mypy", "pytest", "ruff", "scipy"]
+# The judge runs on Macs with Apple chips: uv sync --group judge
+judge = ["mlx-vlm; sys_platform == 'darwin'"]
 
 [tool.uv]
 package = false
@@ -24,9 +26,10 @@ select = ["E", "F", "I", "B", "C4", "UP", "SIM", "RUF", "PTH", "N"]
 strict = true
 mypy_path = "python:scripts:eval"
 files = ["python", "scripts", "eval"]
+untyped_calls_exclude = ["mlx_vlm"]
 
 [[tool.mypy.overrides]]
-module = "scipy.*"
+module = ["scipy.*", "mlx.*", "mlx_vlm.*", "PIL.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

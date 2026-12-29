@@ -48,6 +48,8 @@ class Show {
   const std::vector<Vec3>& stop();
   // Undoes stop(): the movement continues.
   void carry_on() { holding_ = false; }
+  // Calls off a flight that hasn't begun, because something else is wanted now. The movement continues.
+  void drop_next() { next_.reset(), holding_ = false; }
 
   const std::vector<Vec3>& positions() const { return positions_; }
   const Formation& formation() const { return now_; }

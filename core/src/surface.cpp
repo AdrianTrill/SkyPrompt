@@ -10,16 +10,6 @@ namespace {
 
 constexpr float kPi = 3.14159265f;
 
-Frame turned(Vec3 degrees) {
-  Frame f;
-  const auto turn = [&](Vec3 axis, float angle) {
-    const SinCos a = sin_cos(angle / 360);
-    f = {rotate(f.x, axis, a), rotate(f.y, axis, a), rotate(f.z, axis, a)};
-  };
-  turn({1, 0, 0}, degrees.x), turn({0, 1, 0}, degrees.y), turn({0, 0, 1}, degrees.z);
-  return f;
-}
-
 Vec3 on_sphere(float u, float v) {
   const float y = 1 - 2 * v, r = std::sqrt(std::max(0.f, 1 - y * y));
   const SinCos a = sin_cos(u);
@@ -28,7 +18,7 @@ Vec3 on_sphere(float u, float v) {
 
 class Ball final : public Surface {
  public:
-  explicit Ball(const Part& part) : at_(part.at), radii_(part.size * 0.5f), frame_(turned(part.turn)) {
+  explicit Ball(const Part& part) : at_(part.at), radii_(part.size * 0.5f), frame_(part.frame) {
     constexpr int kSteps = 24;
     float sum = 0;
     for (int i = 0; i < kSteps; i++)
@@ -36,25 +26,46 @@ class Ball final : public Surface {
         const float s = stretch(on_sphere((i + 0.5f) / kSteps, (j + 0.5f) / kSteps));
         sum += s, most_ = std::max(most_, s);
       }
-    area = 4 * kPi * sum / (kSteps * kSteps);
+    area = 4 * kPi * sum / (kSteps * kSteps), effort = 6;
   }
   Sample sample(float u, float v) const override {
     const Vec3 q = on_sphere(u, v);
     return {outside(q), stretch(q) / most_};
   }
-  Vec3 nearest(Vec3 p) const override { return outside(normalize(unit(p))); }
+  Vec3 nearest(Vec3 p) const override { return at_ + frame_.out(nearest_inside_frame(frame_.in(p - at_))); }
   Vec3 normal(Vec3 p) const override {
     const Vec3 q = unit(p);
     return frame_.out(normalize({q.x / radii_.x, q.y / radii_.y, q.z / radii_.z}));
   }
   float distance(Vec3 p) const override {
-    const Vec3 q = unit(p);
-    const float k = sky::length(q), slope = sky::length({q.x / radii_.x, q.y / radii_.y, q.z / radii_.z});
-    if (slope < 1e-9f) return -std::min({radii_.x, radii_.y, radii_.z});
-    return k * (k - 1) / slope;
+    const Vec3 q = frame_.in(p - at_);
+    const float away = sky::length(q - nearest_inside_frame(q));
+    return sky::length(unit(p)) < 1 ? -away : away;
   }
 
  private:
+  // The nearest point of an ellipsoid with radii r is r²p / (t + r²) for the one t above -r² that
+  // puts it on the surface (Eberly). Newton's method finds it from below without overshooting.
+  Vec3 nearest_inside_frame(Vec3 p) const {
+    const double r[3] = {radii_.x, radii_.y, radii_.z}, smallest = std::min({r[0], r[1], r[2]});
+    double q[3] = {std::abs(p.x), std::abs(p.y), std::abs(p.z)}, t = -1e30;
+    for (int k = 0; k < 3; k++) {
+      q[k] = std::max(q[k], 1e-6 * smallest);  // a point right in the middle belongs to one side
+      t = std::max(t, r[k] * q[k] - r[k] * r[k]);
+    }
+    for (int step = 0; step < 24; step++) {
+      double value = -1, slope = 0;
+      for (int k = 0; k < 3; k++) {
+        const double below = t + r[k] * r[k], x = r[k] * q[k] / below;
+        value += x * x, slope += x * x / below;
+      }
+      const double change = value / (2 * slope);
+      t += change;
+      if (change < 1e-7 * smallest * smallest) break;
+    }
+    const auto place = [&](int k, float sign) { return std::copysign(float(r[k] * r[k] * q[k] / (t + r[k] * r[k])), sign); };
+    return {place(0, p.x), place(1, p.y), place(2, p.z)};
+  }
   Vec3 unit(Vec3 p) const {
     const Vec3 q = frame_.in(p - at_);
     return {q.x / radii_.x, q.y / radii_.y, q.z / radii_.z};
@@ -71,7 +82,7 @@ class Ball final : public Surface {
 
 class Box final : public Surface {
  public:
-  explicit Box(const Part& part) : at_(part.at), half_(part.size * 0.5f), frame_(turned(part.turn)) {
+  explicit Box(const Part& part) : at_(part.at), half_(part.size * 0.5f), frame_(part.frame) {
     const Vec3 s = part.size;
     sides_ = {s.y * s.z, s.x * s.z, s.x * s.y};
     area = 2 * (sides_[0] + sides_[1] + sides_[2]);
@@ -124,9 +135,9 @@ class Box final : public Surface {
 class Tube final : public Surface {
  public:
   Tube(const Part& part, float thin)
-      : from_(part.from), r0_(part.radius), r1_(part.end_radius) {
+      : from_(part.line[0]), r0_(part.radius), r1_(part.end_radius) {
     if (std::max(r0_, r1_) < thin) r0_ = r1_ = 0;
-    const Vec3 along = part.to - part.from;
+    const Vec3 along = part.line[1] - part.line[0];
     height_ = sky::length(along);
     frame_ = frame_around(along);
     slant_ = std::sqrt(height_ * height_ + (r1_ - r0_) * (r1_ - r0_));
@@ -160,6 +171,8 @@ class Tube final : public Surface {
     const float r = std::sqrt(q.x * q.x + q.z * q.z), t = q.y / height_;
     const float inside = (r0_ + t * (r1_ - r0_) - r) * height_ / slant_;
     if (t > 0 && t < 1 && inside > 0) return -std::min({inside, q.y, height_ - q.y});
+    if (t <= 0 && r < r0_) return -q.y;  // its ends hold no drones, but they do close it
+    if (t >= 1 && r < r1_) return q.y - height_;
     return sky::length(p - nearest(p));
   }
 
@@ -170,14 +183,107 @@ class Tube final : public Surface {
   Frame frame_;
 };
 
+// A tube that follows a smooth curve, for necks, tails and arms. Its ends are round.
+class BentTube final : public Surface {
+ public:
+  BentTube(const Part& part, float thin) : r0_(part.radius), r1_(part.end_radius) {
+    if (std::max(r0_, r1_) < thin) r0_ = r1_ = 0;
+    // A Catmull-Rom curve goes through all the points without corners.
+    constexpr int kSteps = 6;
+    const std::vector<Vec3>& p = part.line;
+    const int last = int(p.size()) - 1;
+    for (int i = 0; i < last; i++) {
+      const Vec3 a = i > 0 ? p[i - 1] : p[0] * 2 - p[1], d = i + 2 <= last ? p[i + 2] : p[last] * 2 - p[last - 1];
+      for (int k = 0; k < kSteps; k++) {
+        const float t = float(k) / kSteps, u = t * t, w = u * t;
+        nodes_.emplace_back().at = (a * (-w + 2 * u - t) + p[i] * (3 * w - 5 * u + 2) + p[i + 1] * (-3 * w + 4 * u + t) + d * (w - u)) * 0.5f;
+      }
+    }
+    nodes_.emplace_back().at = p[last];
+    float total = 0;
+    for (size_t i = 0; i < nodes_.size(); i++) {
+      if (i > 0) total += sky::length(nodes_[i].at - nodes_[i - 1].at);
+      nodes_[i].along = total;
+      nodes_[i].ahead = normalize(nodes_[std::min(i + 1, nodes_.size() - 1)].at - nodes_[i > 0 ? i - 1 : 0].at);
+      // Carry the side direction along, so that rows of drones don't twist around the tube.
+      const Vec3 side = i > 0 ? nodes_[i - 1].side : frame_around(nodes_[0].ahead).x;
+      nodes_[i].side = normalize(side - nodes_[i].ahead * dot(side, nodes_[i].ahead), frame_around(nodes_[i].ahead).x);
+    }
+    line_ = r0_ + r1_ == 0, effort = int(nodes_.size()) / 3;
+    start_ = 2 * kPi * r0_ * r0_, end_ = 2 * kPi * r1_ * r1_, side_ = kPi * (r0_ + r1_) * total;
+    if (line_) length = total, ends = 1;
+    else area = start_ + side_ + end_;
+  }
+  Sample sample(float u, float v) const override {
+    if (!line_) {
+      const float place = v * area;
+      if (place < start_) return {on_half_ball(nodes_.front(), r0_, -1, u, place / start_)};
+      if (place > area - end_) return {on_half_ball(nodes_.back(), r1_, 1, u, (area - place) / end_)};
+      v = std::clamp((place - start_) / std::max(side_, 1e-12f), 0.f, 1.f);
+    }
+    float t = v;
+    if (!line_ && std::abs(r1_ - r0_) > 1e-6f)
+      t = (std::sqrt(r0_ * r0_ + v * (r1_ * r1_ - r0_ * r0_)) - r0_) / (r1_ - r0_);
+    const float along = t * nodes_.back().along;
+    size_t i = 1;
+    while (i + 1 < nodes_.size() && nodes_[i].along < along) i++;
+    const Node &a = nodes_[i - 1], &b = nodes_[i];
+    const float w = (along - a.along) / std::max(b.along - a.along, 1e-9f);
+    const Vec3 side = normalize(a.side + (b.side - a.side) * w), ahead = normalize(a.ahead + (b.ahead - a.ahead) * w);
+    const SinCos angle = sin_cos(u);
+    const Vec3 out = side * angle.cos + cross(ahead, side) * angle.sin;
+    return {a.at + (b.at - a.at) * w + out * (r0_ + t * (r1_ - r0_))};
+  }
+  Vec3 nearest(Vec3 p) const override {
+    const Foot foot = foot_of(p);
+    return foot.at + outwards(p, foot) * foot.radius;
+  }
+  Vec3 normal(Vec3 p) const override { return line_ ? Vec3{} : outwards(p, foot_of(p)); }
+  float distance(Vec3 p) const override {
+    const Foot foot = foot_of(p);
+    return sky::length(p - foot.at) - foot.radius;
+  }
+
+ private:
+  struct Node {
+    Vec3 at, ahead, side;
+    float along = 0;
+  };
+  struct Foot {  // the nearest point of the middle line
+    Vec3 at, ahead;
+    float radius;
+  };
+  static Vec3 on_half_ball(const Node& node, float radius, float side, float u, float height) {
+    const SinCos a = sin_cos(u);
+    const Vec3 around = node.side * a.cos + cross(node.ahead, node.side) * a.sin;
+    return node.at + (around * std::sqrt(std::max(0.f, 1 - height * height)) + node.ahead * (side * height)) * radius;
+  }
+  Foot foot_of(Vec3 p) const {
+    float closest = std::numeric_limits<float>::infinity(), along = 0;
+    Foot foot{};
+    for (size_t i = 1; i < nodes_.size(); i++) {
+      const Node &a = nodes_[i - 1], &b = nodes_[i];
+      const Vec3 step = b.at - a.at;
+      const float t = std::clamp(dot(p - a.at, step) / std::max(dot(step, step), 1e-12f), 0.f, 1.f);
+      const Vec3 at = a.at + step * t;
+      const float d = dot(p - at, p - at);
+      if (d < closest) closest = d, along = a.along + t * (b.along - a.along), foot.at = at, foot.ahead = normalize(a.ahead + (b.ahead - a.ahead) * t);
+    }
+    const float total = nodes_.back().along;
+    foot.radius = r0_ + (r1_ - r0_) * along / std::max(total, 1e-9f);
+    return foot;
+  }
+  static Vec3 outwards(Vec3 p, const Foot& foot) { return normalize(p - foot.at, frame_around(foot.ahead).x); }
+  float r0_, r1_, start_, side_, end_;  // two radii, three areas
+  bool line_ = false;
+  std::vector<Node> nodes_;
+};
+
 class Ring final : public Surface {
  public:
-  Ring(const Part& part, float thin) : at_(part.at), big_(part.radius), small_(part.thickness / 2), frame_(frame_around(part.axis)) {
+  Ring(const Part& part, float thin)
+      : at_(part.at), big_(part.radius), small_(part.thickness / 2), frame_(part.frame), from_(part.from), span_(part.turns) {
     if (small_ < thin) small_ = 0;
-    // Angles start on the right and go up, as seen from the side the axis points to.
-    const Vec3 y = frame_.y, right = normalize(Vec3{1, 0, 0} - y * y.x, normalize(Vec3{0, 0, -1} + y * y.z));
-    frame_ = {right, y, cross(right, y)};
-    from_ = part.arc_from / 360, span_ = (part.arc_to - part.arc_from) / 360;
     first_ = direction(from_), last_ = direction(from_ + span_), middle_ = direction(from_ + span_ / 2);
     reach_ = span_ < 1 ? sin_cos(span_ / 2).cos : -2;
     if (small_ == 0) length = 2 * kPi * span_ * big_, ends = span_ < 1;
@@ -243,7 +349,7 @@ class Panel final : public Surface {
       twice += a.x * b.z - b.x * a.z;
       edge += sky::length(b - a);
     }
-    area = std::max(std::abs(twice) / 2, 1e-6f);
+    area = std::max(std::abs(twice) / 2, 1e-6f), effort = 1 + int(count) / 3;
   }
   Sample sample(float u, float v) const override {
     const Vec3 q{low_.x + u * (high_.x - low_.x), 0, low_.z + v * (high_.z - low_.z)};
@@ -379,12 +485,42 @@ class Mask final : public Surface {
 
 }  // namespace
 
+// Balls and boxes thinner than this become a flat sheet, or even a line, because their two sides
+// are too close to each other to hold drones of their own.
+static std::unique_ptr<Surface> flattened(const Part& part, float thin) {
+  const std::array<Vec3, 3> axes{part.frame.x * (part.size.x / 2), part.frame.y * (part.size.y / 2), part.frame.z * (part.size.z / 2)};
+  std::array<int, 3> order{0, 1, 2};
+  std::stable_sort(order.begin(), order.end(), [&](int a, int b) { return length(axes[a]) > length(axes[b]); });
+  const Vec3 longest = axes[order[0]], middle = axes[order[1]];
+  if (length(axes[order[2]]) >= thin) return nullptr;
+  Part flat;
+  if (length(middle) < thin) {
+    flat.line = {part.at - longest, part.at + longest};
+    return std::make_unique<Tube>(flat, thin);
+  }
+  constexpr int kRound = 24;
+  if (part.kind == Kind::box) {
+    flat.corners = {part.at - longest - middle, part.at + longest - middle, part.at + longest + middle, part.at - longest + middle};
+  } else {
+    for (int k = 0; k < kRound; k++) {
+      const SinCos a = sin_cos(double(k) / kRound);
+      flat.corners.push_back(part.at + longest * a.cos + middle * a.sin);
+    }
+  }
+  return std::make_unique<Panel>(flat);
+}
+
 std::unique_ptr<Surface> make_surface(const Part& part, float thin) {
   switch (part.kind) {
-    case Kind::ball: return std::make_unique<Ball>(part);
-    case Kind::box: return std::make_unique<Box>(part);
+    case Kind::ball:
+    case Kind::box:
+      if (auto flat = flattened(part, thin)) return flat;
+      if (part.kind == Kind::ball) return std::make_unique<Ball>(part);
+      return std::make_unique<Box>(part);
     case Kind::tube:
-    case Kind::cone: return std::make_unique<Tube>(part, thin);
+    case Kind::cone:
+      if (part.line.size() > 2) return std::make_unique<BentTube>(part, thin);
+      return std::make_unique<Tube>(part, thin);
     case Kind::ring: return std::make_unique<Ring>(part, thin);
     case Kind::panel: return std::make_unique<Panel>(part);
   }

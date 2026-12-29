@@ -12,13 +12,14 @@ using namespace sky;
 
 static Part ring(Vec3 at, Vec3 axis, float radius, float thickness, float share, Motion motion = {}) {
   Part part;
-  part.kind = Kind::ring, part.at = at, part.axis = axis, part.radius = radius, part.thickness = thickness;
+  part.kind = Kind::ring, part.at = at, part.radius = radius, part.thickness = thickness;
+  part.frame = {{1, 0, 0}, axis, cross({1, 0, 0}, axis)};
   part.share = share, part.motion = motion;
   return part;
 }
 static Part tube(Vec3 from, Vec3 to, float radius, float share, Motion motion = {}) {
   Part part;
-  part.kind = Kind::tube, part.from = from, part.to = to, part.radius = part.end_radius = radius;
+  part.kind = Kind::tube, part.line = {from, to}, part.radius = part.end_radius = radius;
   part.share = share, part.motion = motion;
   return part;
 }
@@ -26,6 +27,11 @@ static Part solid(Kind kind, Vec3 at, Vec3 size, float share, Motion motion = {}
   Part part;
   part.kind = kind, part.at = at, part.size = size, part.share = share, part.motion = motion;
   return part;
+}
+
+static std::vector<Part> list(std::vector<Part> parts) {
+  for (size_t i = 0; i < parts.size(); i++) parts[i].entry = int(i);
+  return parts;
 }
 
 // The smallest distance at 1,500 moments of the movement, measured without the code under test.
@@ -88,12 +94,48 @@ int main() {
              {solid(Kind::ball, {}, {1, 1, 1}, 1, {Move::slide, {0, 1, 0}, {}, 0.8f, 8, 0}),
               solid(Kind::ball, {1.2f, 0, 0}, {1, 1, 1}, 1, {Move::slide, {0, 1, 0}, {}, 0.8f, 1, 0})});
 
+  Part snake = tube({-1.5f, 0, 0}, {1.5f, 0.2f, 0}, 0.2f, 1);
+  snake.line = {{-1.5f, 0, 0}, {-0.7f, 0.6f, 0.2f}, {0.2f, -0.5f, 0}, {1, 0.4f, -0.3f}, {1.6f, 0.2f, 0}}, snake.end_radius = 0.03f;
+  check_safe("bent tube that gets thinner", {snake, solid(Kind::ball, {-1.6f, 0, 0}, {0.6f, 0.4f, 0.4f}, 0.4f)});
+  // Its drones sit at the right distance from the curve, and the curve passes through its points.
+  const auto skin = make_surface(snake, 0);
+  for (Vec3 p : snake.line) CHECK(skin->distance(p) < 0, "the curve misses one of its points");
+  for (int k = 0; k < 500; k++) {
+    const Vec3 p = skin->sample(float(k % 25) / 25, float(k) / 500).point;
+    CHECK(std::abs(skin->distance(p)) < 0.02f && length(skin->nearest(p) - p) < 0.02f, "off by %f", skin->distance(p));
+  }
+
+  // The nearest point of a long, flat ball: no point of the surface may be nearer.
+  const Part needle = solid(Kind::ball, {0.3f, 0, 0}, {0.16f, 1.8f, 0.1f}, 1);
+  const auto thin_ball = make_surface(needle, 0);
+  for (Vec3 p : random_points(60, 1.6f, 3)) {
+    float least = 1e9f;
+    for (int k = 0; k < 40000; k++) least = std::min(least, length(thin_ball->sample(float(k % 200) / 200, (float(k) + 0.5f) / 40000).point - p));
+    const float found = length(thin_ball->nearest(p) - p);
+    CHECK(found <= least + 1e-4f && found > least - 0.02f, "%f instead of %f", found, least);
+    CHECK(std::abs(thin_ball->distance(thin_ball->nearest(p))) < 1e-4f);
+  }
+  for (int drones : {100, 300, 1000}) check_safe("three long blades", {needle, solid(Kind::ball, {0.3f, 0, 0}, {1.8f, 0.16f, 0.1f}, 1)}, drones);
+  check_safe("sheet of paper", {solid(Kind::box, {}, {2, 1, 0.002f}, 1)});
+  check_safe("needle", {solid(Kind::ball, {}, {0.004f, 1, 0.004f}, 1)}, 80);
+
   // The share decides how many drones a part gets.
-  const auto shares = form(std::vector{solid(Kind::ball, {-2, 0, 0}, {1, 1, 1}, 1), solid(Kind::ball, {2, 0, 0}, {1, 1, 1}, 1.5f)}, 1000);
+  const auto shares = form(list({solid(Kind::ball, {-2, 0, 0}, {1, 1, 1}, 1), solid(Kind::ball, {2, 0, 0}, {1, 1, 1}, 1.5f)}), 1000);
   CHECK(shares && std::count(shares->part_of.begin(), shares->part_of.end(), 1) == 600);
 
+  // A tire turns along with the spokes that touch it, and so does the hub. A box beside them doesn't.
+  const auto wheel = form(list({ring({}, {0, 0, 1}, 1, 0.3f, 4), solid(Kind::ball, {}, {0.4f, 0.4f, 0.2f}, 1), tube({-1, 0, 0}, {1, 0, 0}, 0.04f, 1, spin),
+                                solid(Kind::box, {0, 0, -1}, {3, 0.5f, 0.5f}, 2)}), 600);
+  CHECK(wheel.has_value());
+  if (wheel) {
+    int turning[4] = {}, all[4] = {};
+    for (int i = 0; i < wheel->size(); i++) all[wheel->part_of[i]]++, turning[wheel->part_of[i]] += wheel->motion_of[i] != 0;
+    CHECK(all[0] > 200 && turning[0] == all[0] && all[1] > 20 && turning[1] == all[1], "%d of %d and %d of %d turn", turning[0], all[0], turning[1], all[1]);
+    CHECK(all[3] > 100 && turning[3] == 0);
+  }
+
   // Nothing hides inside a solid part.
-  const auto hidden = form(std::vector{solid(Kind::ball, {}, {2, 2, 2}, 1), tube({0, -3, 0}, {0, 3, 0}, 0.1f, 1)}, 800);
+  const auto hidden = form(list({solid(Kind::ball, {}, {2, 2, 2}, 1), tube({0, -3, 0}, {0, 3, 0}, 0.1f, 1)}), 800);
   CHECK(hidden.has_value());
   if (hidden) {
     Vec3 middle;
@@ -163,21 +205,70 @@ int main() {
 
   // Numbers outside the limits are refused, one at a time.
   std::vector<float> ball(kPartFloats, 0);
-  ball[1] = 1, ball[7] = 1;
-  ball[19] = ball[20] = ball[21] = 1;
+  ball[1] = 1, ball[7] = 1, ball[16] = 1, ball[18] = 1;  // share, two axes, one copy
+  ball[2] = 1;                                           // red
+  ball[28] = 2, ball[31] = ball[32] = ball[33] = 1;      // a ball of size 1 at x = 2
   CHECK(read_parts(ball.data(), 1).has_value());
   const float nan = std::numeric_limits<float>::quiet_NaN(), infinity = std::numeric_limits<float>::infinity();
-  const std::pair<int, float> bad[] = {{0, 6}, {0, 0.5f}, {1, 0}, {1, nan}, {2, 1.5f}, {5, 9}, {16, 101}, {16, infinity}, {17, nan}, {19, 0}, {19, 500}, {22, 1000}};
+  const std::pair<int, float> bad[] = {{0, 6}, {0, 0.5f}, {1, 0}, {1, nan}, {2, 1.5f}, {5, 9}, {15, 4},
+                                       {16, 0}, {16, 49}, {23, 400}, {28, 101}, {28, infinity}, {29, nan}, {31, 0}, {31, 500}, {34, 1000}};
   for (auto [index, value] : bad) {
     auto numbers = ball;
     numbers[index] = value;
     CHECK(!read_parts(numbers.data(), 1), "number %d = %f was accepted", index, value);
   }
-  CHECK(!read_parts(ball.data(), 0) && !read_parts(ball.data(), kMaxParts + 1));
+  CHECK(!read_parts(ball.data(), 0) && !read_parts(ball.data(), kMaxEntries + 1));
+
+  // Mirrored parts and copies: a wing that flaps, eight petals, and a row of three.
+  auto wing_numbers = ball;
+  wing_numbers[5] = 2, wing_numbers[7] = 0, wing_numbers[8] = 1, wing_numbers[9] = 0.5f, wing_numbers[12] = 0.1f, wing_numbers[13] = 1;
+  wing_numbers[15] = 1;
+  const auto wings = read_parts(wing_numbers.data(), 1);
+  CHECK(wings && wings->size() == 2 && (*wings)[0].share == 0.5f && (*wings)[1].entry == 0);
+  if (wings)
+    for (double phase : {0.1, 0.3, 0.8}) {
+      const Vec3 left = (*wings)[1].motion.moved((*wings)[1].at, phase), right = (*wings)[0].motion.moved((*wings)[0].at, phase);
+      CHECK(length(left - Vec3{-right.x, right.y, right.z}) < 1e-5f, "wings must flap like in a mirror");
+    }
+  auto petals = ball;
+  petals[16] = 8, petals[18] = 0, petals[19] = 1, petals[23] = 360, petals[5] = 1, petals[7] = 0, petals[8] = 1, petals[12] = 1, petals[13] = 1;
+  const auto flower = read_parts(petals.data(), 1);
+  CHECK(flower && flower->size() == 8);
+  if (flower) {
+    CHECK(length((*flower)[2].at - Vec3{0, 2, 0}) < 1e-5f && length((*flower)[4].at - Vec3{-2, 0, 0}) < 1e-5f);
+    for (const Part& petal : *flower) CHECK(petal.motion == (*flower)[0].motion, "petals must turn together");
+  }
+  // A smooth outline goes through its corners and bulges between them: eight make nearly a circle.
+  auto disc = ball;
+  disc[0] = 5, disc[27] = 8, disc[28] = 1;
+  for (int k = 0; k < 8; k++) {
+    const SinCos a = sin_cos(k / 8.0);
+    disc[29 + 3 * k] = a.cos, disc[30 + 3 * k] = a.sin, disc[31 + 3 * k] = 0;
+  }
+  const auto smooth = read_parts(disc.data(), 1);
+  CHECK(smooth && std::abs(make_surface((*smooth)[0], 0)->area - 3.1416f) < 0.05f);
+  if (smooth) for (Vec3 p : (*smooth)[0].corners) CHECK(std::abs(length(p) - 1) < 0.02f, "%f from the middle", length(p));
+  disc[28] = 0;
+  const auto sharp = read_parts(disc.data(), 1);
+  CHECK(sharp && std::abs(make_surface((*sharp)[0], 0)->area - 2.8284f) < 1e-3f);
+
+  auto row = ball;
+  row[16] = 3, row[24] = 1.5f;
+  const auto three = read_parts(row.data(), 1);
+  CHECK(three && three->size() == 3 && (*three)[2].at.x == 5);
+  row[15] = 2, row[19] = 1, row[23] = 90;  // also mirrored and turned
+  const auto six = read_parts(row.data(), 1);
+  CHECK(six && six->size() == 6);
+  if (six) for (const Part& part : *six) CHECK(part.motion == Motion{}, "copies of a still part must be as still as any other");
+  auto crowd = ball;
+  crowd[16] = 48, crowd[15] = 2;
+  std::vector<float> two = crowd;
+  two.insert(two.end(), crowd.begin(), crowd.end());
+  CHECK(read_parts(crowd.data(), 1) && !read_parts(two.data(), 2), "too many parts in total");
 
   // The browser build must get the same result. web/tests/core.test.ts has the same shape.
   const auto same = form(std::vector{ring({}, {0, 0, 1}, 1, 0.25f, 2, spin), solid(Kind::ball, {2.5f, 0.5f, 0}, {1.5f, 1, 0.75f}, 1),
                                      tube({1, 0, 0.5f}, {2, 0.5f, 0.25f}, 0.125f, 1)}, 500);
-  CHECK(same && fingerprint(same->spots) == 3704529656u, "fingerprint %u", same ? fingerprint(same->spots) : 0);
+  CHECK(same && fingerprint(same->spots) == 1320145979u, "fingerprint %u", same ? fingerprint(same->spots) : 0);
   return finish();
 }

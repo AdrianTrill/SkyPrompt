@@ -6,7 +6,6 @@ import { Lights } from './lights';
 
 const EYE = 5; // metres above the water
 const FLOOR = 30; // metres between the water and the lowest drone
-const DARK_SIDE = 0.16; // brightness of drones on the far side of a solid part
 
 /** sRGB to linear light. */
 const linear = (c: number) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
@@ -40,7 +39,7 @@ export class Stage {
   private from: Float32Array; // light of every drone at the start and end of the current flight
   private to: Float32Array;
 
-  private box: { width: number; bottom: number; top: number } | null = null;
+  private box: { bottom: number; top: number; spots: Float32Array } | null = null;
   private readonly distance = new Glide(260);
   private readonly pitch = new Glide(0.1);
   private readonly middle = new Glide(40);
@@ -52,6 +51,8 @@ export class Stage {
   private clock = 0;
   /** Share of the screen height at the bottom that the text box covers. */
   covered = 0.16;
+  /** For photos: a fixed camera, turned by some radians, and if plain nothing but the drones. */
+  photo: { turn: number; plain: boolean } | null = null;
 
   private constructor(
     private readonly renderer: WebGPURenderer,
@@ -73,7 +74,6 @@ export class Stage {
   static async create(canvas: HTMLCanvasElement, count: number, forceWebGL: boolean): Promise<Stage> {
     const renderer = new WebGPURenderer({ canvas, antialias: false, forceWebGL, powerPreference: 'high-performance' });
     renderer.toneMapping = NoToneMapping;
-    renderer.setClearColor(0x000000, 0);
     await renderer.init();
     const stage = new Stage(renderer, count);
     stage.resize();
@@ -95,22 +95,15 @@ export class Stage {
   aim(plan: Plan): void {
     const { positions, colors, from, to } = this;
     from.set(colors);
-    let width = 0;
     let top = 0;
     let bottom = Infinity;
     for (let i = 0; i < positions.length; i += 3) {
-      width = Math.max(width, 2 * Math.abs(plan.spots[i]!));
       top = Math.max(top, plan.spots[i + 1]!);
       bottom = Math.min(bottom, plan.spots[i + 1]!);
-      // Drones have no body to hide what is behind them. Dimming the far side keeps shapes clear.
-      const [nx, nz] = [plan.normals[i]!, plan.normals[i + 2]!];
-      const round = nx !== 0 || nz !== 0 || plan.normals[i + 1] !== 0;
-      const facing = round ? Math.min(1, Math.max(0, (nz + 0.35) / 0.6)) : 1;
-      const light = DARK_SIDE + (1 - DARK_SIDE) * facing;
-      for (let k = 0; k < 3; k++) to[i + k] = linear(plan.colors[i + k]!) * light;
+      for (let k = 0; k < 3; k++) to[i + k] = linear(plan.colors[i + k]!) * plan.lights[i / 3]!;
     }
     const first = !this.box;
-    this.box = { width, bottom, top };
+    this.box = { bottom, top, spots: plan.spots };
     this.frame();
     if (first) {
       // The first shape rises into a view that is already right and only comes a little closer.
@@ -134,7 +127,12 @@ export class Stage {
     this.clock += seconds;
     this.lake.time.value = this.clock;
     this.moveCamera(seconds);
-    this.lake.renderReflection(this.renderer, this.camera);
+    const plain = this.photo?.plain ?? false;
+    if (this.photo) this.drones.twinkle.value = 0; // the same shape must always give the same photo
+    this.lake.show(!plain);
+    this.renderer.setClearColor(0x000000, 0); // the lake tells hills from sky by their alpha
+    if (!plain) this.lake.renderReflection(this.renderer, this.camera);
+    this.renderer.setClearColor(0x000000, 1);
     this.renderer.render(this.scene, this.camera);
     this.adapt(seconds);
   }
@@ -144,23 +142,58 @@ export class Stage {
     const { camera, box } = this;
     if (!box) return;
     const slope = Math.tan((camera.fov * Math.PI) / 360);
+    if (this.photo?.plain) {
+      // Fill the picture, seen from where the audience stands.
+      [this.distance.goal, this.pitch.goal] = this.closestView((low, high) => (Math.atan(low) + Math.atan(high)) / 2, 0.9);
+      return;
+    }
     const horizon = Math.min(0.62, 1 - 2 * this.covered - 0.2); // below the middle, as a share of half the height
     const highest = 0.83;
     // From the water's edge, the shape's top must stay below the upper edge of the screen and its
     // width between the sides.
     const pitch = Math.atan(horizon * slope);
-    const byHeight = (box.top - EYE) / Math.tan(pitch + Math.atan(highest * slope));
-    const byWidth = box.width / 2 / (0.86 * slope * camera.aspect);
-    this.distance.goal = Math.max(byHeight, byWidth, 60) + 12;
+    [this.distance.goal] = this.closestView(() => pitch, highest);
     this.middle.goal = (Math.max(box.bottom, FLOOR / 2) + box.top) / 2;
     // On a tall screen the shape would sit too low, so look down a little.
     const centre = Math.atan((this.middle.goal - EYE) / this.distance.goal);
     this.pitch.goal = Math.min(pitch, centre - Math.atan(0.12 * slope));
   }
 
+  /** The smallest distance from which all drones stay within a share of the screen. The pitch may
+   * depend on how steeply the audience looks at the lowest and the highest drone. */
+  private closestView(pitchFor: (low: number, high: number) => number, share: number): [number, number] {
+    const slope = Math.tan((this.camera.fov * Math.PI) / 360);
+    const spots = this.box!.spots;
+    let [near, far, pitch] = [40, 3000, 0];
+    for (let step = 0; step < 18; step++) {
+      const distance = (near + far) / 2;
+      let [low, high, side] = [Infinity, -Infinity, 0];
+      let inFront = true;
+      for (let i = 0; i < spots.length; i += 3) {
+        const away = distance - spots[i + 2]!;
+        if (away < 5) inFront = false;
+        const steep = (spots[i + 1]! - EYE) / away;
+        if (steep < low) low = steep;
+        if (steep > high) high = steep;
+        side = Math.max(side, Math.abs(spots[i]!) / away);
+      }
+      pitch = pitchFor(low, high);
+      const up = (steep: number) => Math.tan(Math.atan(steep) - pitch) / (share * slope);
+      const fits = inFront && up(high) < 1 && up(low) > -1 && side / Math.cos(pitch) < 0.93 * share * slope * this.camera.aspect;
+      if (fits) far = distance;
+      else near = distance;
+    }
+    return [far, pitch];
+  }
+
   private moveCamera(seconds: number): void {
     const { camera } = this;
-    const drift = this.calm.matches ? 0 : 0.16 * Math.sin(this.clock * 0.11);
+    if (this.photo) {
+      this.frame();
+      for (const glide of [this.distance, this.pitch, this.middle]) glide.value = glide.goal;
+      this.turn.value = this.turn.goal = this.photo.turn;
+    }
+    const drift = this.photo || this.calm.matches ? 0 : 0.16 * Math.sin(this.clock * 0.11);
     const distance = this.distance.step(seconds, 1.6) * this.zoom.step(seconds, 0.25);
     const turn = this.turn.step(seconds, 0.3) + drift;
     const pitch = this.pitch.step(seconds, 1.6);

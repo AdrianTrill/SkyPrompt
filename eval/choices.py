@@ -21,6 +21,8 @@ def choices(prompts: list[dict[str, str]], prompt_id: str) -> list[str]:
     """Ten prompt ids in a fixed random order. Hashes keep this the same in any language."""
     kind = next(p["kind"] for p in prompts if p["id"] == prompt_id)
     others = [p["id"] for p in prompts if p["kind"] == kind and p["id"] != prompt_id]
+    if len(others) < 9:  # the development set is too small for that
+        others = [p["id"] for p in prompts if p["id"] != prompt_id]
     order = {other: sha256(f"{SEED}/{prompt_id}/{other}".encode()).digest() for other in others}
     ten = [prompt_id, *sorted(others, key=order.__getitem__)[:9]]
     return sorted(ten, key=lambda i: sha256(f"{SEED}/order/{prompt_id}/{i}".encode()).digest())

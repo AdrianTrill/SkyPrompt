@@ -27,21 +27,23 @@ struct Motion {
 
 struct Part {
   Kind kind = Kind::ball;
+  int entry = 0;    // where it stands in the shape's list. Mirrored parts and copies share theirs
   float share = 1;  // of the drones, compared with the other parts
   Vec3 color{1, 1, 1};
   Motion motion;
-  Vec3 at, size, turn;                             // ball, box: centre, full size, degrees around x, y, z
-  Vec3 from, to;                                   // tube, cone
-  float radius = 0, end_radius = 0;                // tube, cone, and the ring's radius
-  Vec3 axis{0, 0, 1};                              // ring
-  float thickness = 0, arc_from = 0, arc_to = 360;  // ring
-  std::vector<Vec3> corners;                       // panel
+  Frame frame;                              // ball, box: its axes. ring: y is its axis, x points to angle 0
+  Vec3 at, size;                            // ball, box, ring: centre. ball, box: full size
+  std::vector<Vec3> line;                   // tube, cone: the middle line, a smooth curve through 2 or more points
+  float radius = 0, end_radius = 0;         // tube, cone: at both ends. ring: radius
+  float thickness = 0, from = 0, turns = 1;  // ring: where its arc begins and how long it is, in full turns
+  std::vector<Vec3> corners;                // panel: its outline
 };
 
-// Every part arrives as kPartFloats numbers. The order is defined in shape.cpp.
-constexpr int kMaxParts = 64, kMaxCorners = 16, kPartFloats = 64;
+// Every entry of the list arrives as kPartFloats numbers, in the order that shape.cpp reads them.
+constexpr int kMaxEntries = 64, kMaxParts = 128, kMaxCorners = 16, kMaxLine = 12, kPartFloats = 80;
 
-// Checks every number against strict limits and returns nothing if one is outside.
-std::optional<std::vector<Part>> read_parts(const float* numbers, int count);
+// Checks every number against strict limits, and returns nothing if one is outside. Then adds the
+// mirrored parts and the copies.
+std::optional<std::vector<Part>> read_parts(const float* numbers, int entries);
 
 }  // namespace sky

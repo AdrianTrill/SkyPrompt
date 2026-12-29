@@ -1,6 +1,7 @@
 #pragma once
 #include <cstdint>
 #include <memory>
+#include <vector>
 
 #include "shape.h"
 
@@ -24,9 +25,10 @@ class Surface {
   float edge = 0;    // length of its open borders, where drones need only half their space inside
   float length = 0;  // of a thin line
   int ends = 0;      // drones that a line fits besides one per spacing: 1, or 0 if it closes
+  int effort = 1;    // how long distance() takes, compared with the simplest surface
 };
 
-// Tubes and rings thinner than `thin` become a line, or their few drones would zigzag.
+// Parts thinner than `thin` become a line or a flat sheet, or their few drones would zigzag.
 std::unique_ptr<Surface> make_surface(const Part& part, float thin);
 
 // A flat picture or text: drones go wherever the image isn't transparent. One unit is one pixel,

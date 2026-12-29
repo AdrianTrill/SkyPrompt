@@ -30,6 +30,7 @@ export class Lights {
   /** Pixels per metre at a distance of one metre. */
   readonly focal = uniform(1000);
   readonly leastPixels = uniform(1);
+  readonly twinkle = uniform(0);
 
   constructor({ positions, colors, radius, leastPixels, twinkle, mirrored = false }: LightsOptions) {
     const geometry = new InstancedBufferGeometry();
@@ -42,12 +43,13 @@ export class Lights {
     geometry.setAttribute('light', this.colors);
 
     this.leastPixels.value = leastPixels;
+    this.twinkle.value = twinkle;
     const GLOW = 4.5; // size of the glow compared with the core
     const corner = attribute<'vec3'>('position', 'vec3').xy;
     const spot = attribute<'vec3'>('spot', 'vec3');
     const own = hash(instanceIndex);
     const waver = sin(time.mul(own.mul(5).add(2)).add(own.mul(400))).mul(0.5).add(0.5);
-    const light = varying(attribute<'vec3'>('light', 'vec3').mul(waver.mul(twinkle).oneMinus()));
+    const light = varying(attribute<'vec3'>('light', 'vec3').mul(waver.mul(this.twinkle).oneMinus()));
     const across = varying(corner);
     const size = varying(float(1), 'coreSize'); // radius of the core in pixels
 

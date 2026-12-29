@@ -37,3 +37,6 @@ htmlcov/
 
 # The compiled core, built by scripts/build_core.sh
 /web/src/core/build/
+
+# Shapes that are being made, by python -m skyprompt.batch
+/work/

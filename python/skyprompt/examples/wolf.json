@@ -1,0 +1,19 @@
+{
+  "request": "fine",
+  "plan": "Seen from the side, looking right. People know a wolf by its long snout, two pointed ears, deep chest, slim belly, thin legs in a stride and a bushy hanging tail. The head is larger than in reality and light, so it stands out from the blue body.",
+  "name": "wolf",
+  "parts": [
+    {"kind": "ball", "name": "body", "at": [-0.15, 0, 0], "size": [2.2, 0.85, 0.7], "color": "#8fb0ff", "share": 20},
+    {"kind": "ball", "name": "chest", "at": [0.7, 0.08, 0], "size": [1.15, 1.2, 0.8], "color": "#8fb0ff", "share": 13},
+    {"kind": "tube", "name": "neck", "from": [0.95, 0.35, 0], "to": [1.55, 1.0, 0], "radius": 0.38, "end_radius": 0.3, "color": "#8fb0ff", "share": 8},
+    {"kind": "ball", "name": "head", "at": [1.72, 1.15, 0], "size": [0.85, 0.68, 0.6], "color": "#e6eeff", "share": 11},
+    {"kind": "tube", "name": "snout", "from": [1.95, 1.08, 0], "to": [2.62, 0.88, 0], "radius": 0.23, "end_radius": 0.11, "color": "#e6eeff", "share": 6},
+    {"kind": "cone", "name": "ears", "from": [1.5, 1.38, 0.17], "to": [1.4, 1.95, 0.22], "radius": 0.17, "color": "#e6eeff", "share": 5, "mirror": "z"},
+    {"kind": "ball", "name": "eyes", "at": [1.98, 1.27, 0.24], "size": [0.15, 0.15, 0.1], "color": "#ffc400", "share": 1.5, "mirror": "z"},
+    {"kind": "tube", "name": "near front leg", "from": [0.85, -0.2, 0.22], "via": [[1.12, -0.85, 0.22]], "to": [1.0, -1.65, 0.22], "radius": 0.2, "end_radius": 0.1, "color": "#8fb0ff", "share": 6.5},
+    {"kind": "tube", "name": "far front leg", "from": [0.6, -0.25, -0.22], "via": [[0.45, -0.9, -0.22]], "to": [0.15, -1.6, -0.22], "radius": 0.19, "end_radius": 0.1, "color": "#5c7cff", "share": 6},
+    {"kind": "tube", "name": "near hind leg", "from": [-0.85, -0.05, 0.2], "via": [[-0.75, -0.65, 0.2], [-1.2, -1.05, 0.2]], "to": [-1.05, -1.65, 0.2], "radius": 0.3, "end_radius": 0.1, "color": "#8fb0ff", "share": 8},
+    {"kind": "tube", "name": "far hind leg", "from": [-0.95, -0.1, -0.2], "via": [[-1.2, -0.7, -0.2], [-1.75, -1.0, -0.2]], "to": [-1.85, -1.55, -0.2], "radius": 0.28, "end_radius": 0.1, "color": "#5c7cff", "share": 7},
+    {"kind": "tube", "name": "tail", "from": [-1.15, 0.2, 0], "via": [[-1.75, 0.15, 0]], "to": [-2.35, -0.55, 0], "radius": 0.13, "end_radius": 0.17, "color": "#8fb0ff", "share": 7, "move": {"type": "swing", "axis": [0, 0, 1], "pivot": [-1.15, 0.2, 0], "angle": 9}}
+  ]
+}

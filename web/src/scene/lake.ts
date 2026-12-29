@@ -5,6 +5,7 @@ import {
   BufferAttribute,
   BufferGeometry,
   DataTexture,
+  Group,
   HalfFloatType,
   LinearFilter,
   LinearMipmapLinearFilter,
@@ -62,18 +63,26 @@ export class Lake {
   private readonly mirrored = new Scene();
   private readonly lights: Lights[] = [];
 
+  private readonly night = new Group();
+
   constructor(scene: Scene) {
-    this.addSky(scene);
-    this.addStars(scene);
-    this.addHills(scene);
-    this.addShore(scene);
-    this.addWater(scene);
+    scene.add(this.night);
+    this.addSky(this.night);
+    this.addStars(this.night);
+    this.addHills(this.night);
+    this.addShore(this.night);
+    this.addWater(this.night);
   }
 
   /** Lights that the water should reflect. */
   reflect(lights: Lights): void {
     this.mirrored.add(lights.mesh);
     this.lights.push(lights);
+  }
+
+  /** Without the night there is nothing but the drones on black. */
+  show(visible: boolean): void {
+    this.night.visible = visible;
   }
 
   setFocal(focal: number): void {
@@ -91,7 +100,7 @@ export class Lake {
     renderer.setRenderTarget(null);
   }
 
-  private addSky(scene: Scene): void {
+  private addSky(scene: Group): void {
     const material = new MeshBasicNodeMaterial({ side: BackSide, depthWrite: false });
     material.colorNode = skyColor(normalize(positionWorld.sub(cameraPosition)).y);
     const sky = new Mesh(new SphereGeometry(7000, 32, 24), material);
@@ -100,7 +109,7 @@ export class Lake {
     scene.add(sky);
   }
 
-  private addStars(scene: Scene): void {
+  private addStars(scene: Group): void {
     const random = randomFrom(11);
     const count = 1400;
     const positions = new Float32Array(3 * count);
@@ -120,7 +129,7 @@ export class Lake {
     this.lights.push(stars);
   }
 
-  private addHills(scene: Scene): void {
+  private addHills(scene: Group): void {
     for (const [seed, distance, height, shade] of [
       [3, 2600, 330, 0x07101d],
       [8, 1900, 170, 0x040911],
@@ -140,7 +149,7 @@ export class Lake {
     }
   }
 
-  private addShore(scene: Scene): void {
+  private addShore(scene: Group): void {
     const random = randomFrom(21);
     const count = 230;
     const positions = new Float32Array(3 * count);
@@ -169,7 +178,7 @@ export class Lake {
     this.reflect(new Lights({ positions, colors: colors.map((c) => c * 1.6), radius: 0.8, leastPixels: 0.8, twinkle: 0.15, mirrored: true }));
   }
 
-  private addWater(scene: Scene): void {
+  private addWater(scene: Group): void {
     const waves = waveTexture();
     const mirror = texture(this.mirror.texture);
     const material = new NodeMaterial();

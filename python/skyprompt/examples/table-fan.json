@@ -1,0 +1,12 @@
+{
+  "request": "fine",
+  "plan": "Seen from the front. People know a fan by its round wire cage with big blades inside, on a stand with a round foot. The blades turn. Cage and blades get different colors so that both stay readable.",
+  "name": "table fan",
+  "parts": [
+    {"kind": "ball", "name": "blades", "at": [0, 1.62, 0], "size": [0.62, 1.0, 0.1], "turn": [0, 0, -18], "color": "#2fd6ff", "share": 40, "copies": {"count": 4, "axis": [0, 0, 1], "center": [0, 1, 0], "angle": 360}, "move": {"type": "spin", "axis": [0, 0, 1], "pivot": [0, 1, 0], "turns": -1}},
+    {"kind": "ball", "name": "hub", "at": [0, 1, 0.2], "size": [0.4, 0.4, 0.2], "color": "#ffd23f", "share": 5},
+    {"kind": "ring", "name": "cage", "at": [0, 1, 0.2], "axis": [0, 0, 1], "radius": 1.32, "thickness": 0.09, "color": "#f4f8ff", "share": 22, "mirror": "z"},
+    {"kind": "tube", "name": "stand", "from": [0, -0.35, -0.1], "to": [0, -1.55, 0], "radius": 0.12, "color": "#f4f8ff", "share": 9},
+    {"kind": "cone", "name": "foot", "from": [0, -1.85, 0], "to": [0, -1.45, 0], "radius": 0.85, "color": "#ff5a4f", "share": 16}
+  ]
+}

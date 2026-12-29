@@ -9,8 +9,8 @@ declare module '*/build/skyprompt.js' {
     _sky_form_parts(numbers: number, count: number, drones: number): number;
     _sky_form_picture(rgba: number, width: number, height: number, drones: number): number;
     _sky_spots(): number;
-    _sky_normals(): number;
     _sky_colors(): number;
+    _sky_lights(): number;
     _sky_motion_of(): number;
     _sky_motions(): number;
     _sky_motion_count(): number;
@@ -29,6 +29,7 @@ declare module '*/build/skyprompt.js' {
     _sky_show_advance(seconds: number): void;
     _sky_show_stop(): number;
     _sky_show_carry_on(): void;
+    _sky_show_drop_next(): void;
     _sky_show_positions(): number;
     _sky_show_flying(): number;
     _sky_show_flights(): number;

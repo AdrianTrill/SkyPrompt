@@ -1,0 +1,13 @@
+{
+  "request": "fine",
+  "plan": "Seen from the side, swimming to the right. People know a swan by its long neck in the shape of an S, the orange beak and a full white body with a tail that points up. Smooth outlines draw the body and the folded wing, a bent tube the neck. The wing is a little bluer than the body, so that both can be seen. The body needs no legs, but water lines that drift below it.",
+  "name": "swan",
+  "parts": [
+    {"kind": "panel", "name": "body", "corners": [[-2.35, 0.75, 0], [-1.7, 0.5, 0], [-0.6, 0.72, 0], [0.5, 0.5, 0], [1.2, 0.35, 0], [1.45, -0.3, 0], [0.9, -0.95, 0], [-0.6, -1.1, 0], [-1.7, -0.55, 0]], "smooth": true, "color": "#f4f8ff", "share": 38},
+    {"kind": "panel", "name": "wing", "corners": [[-1.95, 0.95, 0.15], [-0.9, 0.85, 0.15], [0.45, 0.35, 0.15], [0.55, -0.25, 0.15], [-0.3, -0.55, 0.15], [-1.3, 0.0, 0.15]], "smooth": true, "color": "#8fc4ff", "share": 22},
+    {"kind": "tube", "name": "neck", "from": [1.0, 0.0, 0], "via": [[1.55, 0.65, 0], [1.2, 1.35, 0], [1.05, 1.95, 0]], "to": [1.5, 2.35, 0], "radius": 0.27, "end_radius": 0.17, "color": "#f4f8ff", "share": 17},
+    {"kind": "ball", "name": "head", "at": [1.65, 2.3, 0], "size": [0.65, 0.5, 0.45], "color": "#f4f8ff", "share": 8},
+    {"kind": "cone", "name": "beak", "from": [1.9, 2.25, 0], "to": [2.6, 1.98, 0], "radius": 0.17, "color": "#ff7a1a", "share": 6},
+    {"kind": "tube", "name": "water lines", "from": [-1.9, -1.35, 0.1], "to": [1.7, -1.35, 0.1], "radius": 0.02, "color": "#2f7dff", "share": 7, "copies": {"count": 2, "step": [0.5, -0.3, 0]}, "move": {"type": "slide", "axis": [1, 0, 0], "distance": 0.3}}
+  ]
+}

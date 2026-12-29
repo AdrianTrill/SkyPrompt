@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import heart from '../src/shapes/heart.json';
 import motorcycle from '../src/shapes/motorcycle.json';
+import examples from '../../tests/shapes.json';
+import { Planner } from '../src/core/core';
 import { PART_FLOATS, ShapeError, encodeShape, parseShape } from '../src/shape';
 
 const ball = { kind: 'ball', at: [0, 0, 0], size: [1, 1, 1], color: '#ff0000', share: 1 };
@@ -11,34 +13,34 @@ describe('parseShape', () => {
     for (const value of [heart, motorcycle]) expect(encodeShape(parseShape(value))).toHaveLength(value.parts.length * PART_FLOATS);
   });
 
+  // Python refuses the same ones, in python/tests/test_shape.py.
+  it.each(examples.invalid.map(({ why, shape }) => [why, shape] as const))('refuses %s', (_, value) => {
+    expect(() => parseShape(value)).toThrow(ShapeError);
+  });
+
+  // What JSON files can't contain, but a page could still pass on.
   it.each([
-    ['not an object', 'alert(1)'],
-    ['no parts', { name: 'test', parts: [] }],
-    ['too many parts', { name: 'test', parts: Array.from({ length: 65 }, () => ball) }],
-    ['a long name', { name: 'x'.repeat(81), parts: [ball] }],
-    ['an unknown field', shape({ ...ball, script: 'alert(1)' })],
-    ['an unknown field on the shape', { ...shape(ball), url: 'https://example.com' }],
-    ['a field from the prototype', shape(JSON.parse('{"kind":"ball","at":[0,0,0],"size":[1,1,1],"color":"#ff0000","share":1,"__proto__":{}}') as object)],
-    ['an unknown kind', shape({ ...ball, kind: 'constructor' })],
-    ['a missing field', shape({ ...ball, size: undefined })],
-    ['text instead of a number', shape({ ...ball, share: '1' })],
     ['not a number', shape({ ...ball, at: [0, NaN, 0] })],
     ['infinity', shape({ ...ball, at: [0, Infinity, 0] })],
-    ['a point with two numbers', shape({ ...ball, at: [0, 0] })],
-    ['a huge size', shape({ ...ball, size: [1, 1, 1e6] })],
-    ['a color name', shape({ ...ball, color: 'red' })],
-    ['a color with extra text', shape({ ...ball, color: '#ff0000;background:url(x)' })],
-    ['a tube without length', shape({ kind: 'tube', from: [1, 1, 1], to: [1, 1, 1], radius: 1, color: '#ff0000', share: 1 })],
-    ['an unknown movement', shape({ ...ball, move: { type: 'toString' } })],
-    ['no movement at all', shape({ ...ball, move: null })],
-    ['a wheel that does not turn', shape({ ...ball, move: { type: 'spin', axis: [0, 0, 1], turns: 0 } })],
-    ['half a turn per cycle', shape({ ...ball, move: { type: 'spin', axis: [0, 0, 1], turns: 0.5 } })],
-    ['an axis without direction', shape({ ...ball, move: { type: 'spin', axis: [0, 0, 0], turns: 1 } })],
+    ['a field from the prototype', shape(JSON.parse('{"kind":"ball","at":[0,0,0],"size":[1,1,1],"color":"#ff0000","share":1,"__proto__":{}}') as object)],
   ])('refuses %s', (_, value) => {
     expect(() => parseShape(value)).toThrow(ShapeError);
   });
 
   it('says what is wrong', () => {
     expect(() => parseShape(shape({ ...ball, size: [1, -1, 1] }))).toThrow('parts[0].size[1] must be a number from 0.001 to 200');
+  });
+});
+
+describe('encodeShape', () => {
+  it('turns shapes into the same drone positions as Python', async () => {
+    const planner = await Planner.load();
+    for (const { why, shape, fingerprint } of examples.valid) {
+      const encoded = encodeShape(parseShape(shape));
+      const formation = planner.form(500, { kind: 'parts', numbers: encoded, count: shape.parts.length });
+      let hash = 2166136261;
+      for (const byte of new Uint8Array(formation!.spots.buffer)) hash = Math.imul(hash ^ byte, 16777619);
+      expect(hash >>> 0, why).toBe(fingerprint);
+    }
   });
 });

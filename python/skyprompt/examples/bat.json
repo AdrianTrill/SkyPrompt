@@ -1,0 +1,12 @@
+{
+  "request": "fine",
+  "plan": "Seen from the front with the wings spread. People know a bat by its wide wings with a scalloped lower edge, a small furry body between them and two big pointed ears. Each wing is one panel that follows the outline. The wings flap around the shoulders in the plane of the picture, because that is easy to see. The body is lighter than the wings.",
+  "name": "bat",
+  "parts": [
+    {"kind": "panel", "name": "wings", "corners": [[0.2, 0.4, 0], [0.75, 0.8, 0], [1.35, 1.35, 0], [2.7, 0.75, 0], [2.6, -0.45, 0], [2.05, -0.05, 0], [1.65, -0.65, 0], [1.2, -0.2, 0], [0.75, -0.75, 0], [0.2, -0.35, 0]], "color": "#8a5cff", "share": 52, "mirror": "x", "move": {"type": "swing", "axis": [0, 0, 1], "pivot": [0.2, 0.1, 0], "angle": 14}},
+    {"kind": "ball", "name": "body", "at": [0, -0.2, 0.1], "size": [0.72, 1.3, 0.55], "color": "#ffb45c", "share": 17},
+    {"kind": "ball", "name": "head", "at": [0, 0.72, 0.15], "size": [0.86, 0.78, 0.6], "color": "#ffb45c", "share": 17},
+    {"kind": "cone", "name": "ears", "from": [0.24, 0.98, 0.15], "to": [0.46, 1.72, 0.15], "radius": 0.2, "color": "#ffb45c", "share": 9, "mirror": "x"},
+    {"kind": "ball", "name": "eyes", "at": [0.18, 0.78, 0.45], "size": [0.2, 0.2, 0.1], "color": "#eaffff", "share": 3, "mirror": "x"}
+  ]
+}

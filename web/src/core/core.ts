@@ -10,8 +10,8 @@ export type Target =
 /** Where the drones of a shape belong and how they move there. Distances in metres. */
 export interface Formation {
   spots: Float32Array;
-  normals: Float32Array;
   colors: Float32Array; // sRGB
+  lights: Float32Array; // brightness, lower for drones that the audience shouldn't see
   motionOf: Uint8Array;
   motions: Float32Array;
   pace: number;
@@ -94,8 +94,8 @@ export class Planner {
     const { core } = this.memory;
     return {
       spots: this.memory.floats(core._sky_spots(), 3 * drones),
-      normals: this.memory.floats(core._sky_normals(), 3 * drones),
       colors: this.memory.floats(core._sky_colors(), 3 * drones),
+      lights: this.memory.floats(core._sky_lights(), drones),
       motionOf: this.memory.bytes(core._sky_motion_of(), drones),
       motions: this.memory.floats(core._sky_motions(), MOTION_FLOATS * core._sky_motion_count()),
       pace: core._sky_pace(),
@@ -111,7 +111,11 @@ export class Show {
     private readonly memory: Memory,
     readonly drones: number,
   ) {
-    memory.core._sky_show_begin(drones);
+    this.restart();
+  }
+  /** Puts all drones back on the launch pad. */
+  restart(): void {
+    this.memory.core._sky_show_begin(this.drones);
   }
   static async load(drones: number): Promise<Show> {
     return new Show(new Memory(await createCore()), drones);
@@ -123,6 +127,10 @@ export class Show {
   }
   carryOn(): void {
     this.memory.core._sky_show_carry_on();
+  }
+  /** Calls off a flight that hasn't begun yet. */
+  dropNext(): void {
+    this.memory.core._sky_show_drop_next();
   }
   /** Starts as soon as the drones are at rest. */
   fly(plan: Plan): void {

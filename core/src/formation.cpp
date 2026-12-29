@@ -18,6 +18,10 @@ constexpr float kFloor = 30;               // metres between the water and the l
 constexpr float kWidest = 500;             // metres
 constexpr int kSoftRounds = 150, kHardRounds = 240;
 constexpr float kApart = 0.9f;             // closest pair on a surface, compared with a perfect grid
+// A shape from a stranger's link could keep a computer busy for hours, so there is a limit. It counts
+// steps instead of seconds, because then every computer refuses the same shapes. Of the first 377
+// designs of the language model, none needed more than a seventh of it.
+constexpr int kMostLooks = 60'000'000, kMostPairs = 60'000'000;
 
 // Sorts points into cubes, to find the ones that are near each other.
 class Grid {
@@ -102,6 +106,9 @@ struct Skin {
   float share = 1;
   float visible = 1;  // fraction of the surface that isn't inside another part
   float reach = 0;    // farthest it ever gets from its motion's pivot
+  Vec3 middle;        // of a sphere around the whole part at rest
+  float around = 0;   // the radius of that sphere
+  int entry = 0;
   int count = 0;      // drones
   float spacing = 0;  // that a perfect grid of `count` drones would have
 
@@ -124,6 +131,13 @@ class Sampler {
   std::vector<Motion> motions{Motion{}};
   std::vector<Vec3> points;
   std::vector<int> skin_of;
+
+  bool too_much() const { return looks_ > kMostLooks; }
+
+  void add(std::unique_ptr<Surface> surface, const Motion& motion, float share, int entry) {
+    Skin& skin = skins.emplace_back();
+    skin.surface = std::move(surface), skin.motion = motion_index(motion), skin.share = share, skin.entry = entry;
+  }
 
   int motion_index(const Motion& motion) {
     const auto found = std::find(motions.begin(), motions.end(), motion);
@@ -176,24 +190,28 @@ class Sampler {
   }
 
   // The distance that every pair of drones can keep, set by the tightest part.
-  float apart() const {
-    float least = kInfinity;
+  float apart(float even) const {
+    float least = even;
     for (const Skin& skin : skins)
       if (skin.count > 1) least = std::min(least, skin.apart());
     return least;
   }
 
   // Parts that move need room. Where another part would be in their way, that part gives up its
-  // spots. Parts inside a solid part are hidden too, as they only blur the outline.
+  // spots. Parts inside a solid part are hidden too, as they only blur the outline. Where two parts
+  // touch, the one that comes later in the list wins, like a door painted on a wall.
   //
   // Returns how far p can move before it could be blocked, or a negative number if it is now.
   float freedom(Vec3 p, int me, float clearance) const {
+    if (too_much()) return -1;
     float free = kInfinity;
     for (int other = 0; other < int(skins.size()) && free >= 0; other++) {
       if (other == me) continue;
       const Skin& it = skins[other];
-      if (it.motion == skins[me].motion) free = std::min(free, it.surface->distance(p) + 0.02f * clearance);
-      else if (it.motion > skins[me].motion) free = std::min(free, room_beside(p, skins[me].motion, it, clearance));
+      if (it.motion == skins[me].motion) {
+        const float margin = other > me ? 0.45f * clearance : -0.02f * clearance;
+        if (length(p - it.middle) - it.around - margin < free) free = std::min(free, look(it, p) - margin);
+      } else if (it.motion > skins[me].motion) free = std::min(free, room_beside(p, skins[me].motion, it, clearance));
     }
     return free;
   }
@@ -209,7 +227,8 @@ class Sampler {
     const float fastest = top_speed(mine, my_reach) + top_speed(its, its_reach) + 1e-3f;
     float least = kInfinity;
     for (double phase = 0; phase < 1;) {
-      const float gap = it.surface->distance(rest_of(its, mine.moved(p, phase), phase)) - clearance;
+      looks_ += 4;  // turning a point costs more than looking at a simple surface
+      const float gap = look(it, rest_of(its, mine.moved(p, phase), phase)) - clearance;
       if (gap < 0) return gap;
       least = std::min(least, gap);
       phase += std::max(double(gap / fastest), 1.0 / 256);
@@ -220,16 +239,51 @@ class Sampler {
   void measure_reach() {
     for (Skin& skin : skins) {
       const Motion& motion = motions[skin.motion];
-      if (motion.move == Move::still) continue;
-      skin.reach = 0;
-      for (int k = 0; k < 400; k++) {
+      std::vector<Vec3> some;
+      for (int k = 0; k < 400 && some.size() < 200; k++) {
         const Spread s = spread(k);
         const Surface::Sample sample = skin.surface->sample(s.u, s.v);
-        if (sample.keep > 0) skin.reach = std::max(skin.reach, length(sample.point - motion.pivot));
+        if (sample.keep > 0) some.push_back(sample.point);
       }
+      skin.middle = {};
+      for (Vec3 p : some) skin.middle += p * (1.f / float(some.size()));
+      skin.around = skin.reach = 0;
+      for (Vec3 p : some) {
+        skin.around = std::max(skin.around, 1.1f * length(p - skin.middle));
+        skin.reach = std::max(skin.reach, length(p - motion.pivot));
+      }
+      if (some.empty()) skin.around = kInfinity;
+      if (motion.move == Move::still) continue;
       const float grow = motion.move == Move::pulse ? 1 + motion.amount : 1;
       skin.reach = 1.1f * grow * skin.reach + (motion.move == Move::slide ? std::abs(motion.amount) : 0);
     }
+  }
+
+  // A still tire would have to make room for the spokes that turn inside it, and a hub too. But nobody
+  // can see whether something round turns, so such a part turns along, like on a real wheel.
+  void join_wheels(float clearance) {
+    for (Skin& skin : skins)
+      for (int m = 1; m < int(motions.size()) && skin.motion == 0; m++)
+        if (motions[m].move == Move::spin && is_round(skin, motions[m], 0.1f * clearance) && blocks(skin, m, clearance)) skin.motion = m;
+  }
+  bool is_round(const Skin& skin, const Motion& motion, float tolerance) const {
+    for (int k = 0; k < 60; k++) {
+      const Spread s = spread(k);
+      const Surface::Sample sample = sampled(skin, s);
+      if (sample.keep <= 0) continue;
+      const Vec3 turned = motion.pivot + rotate(sample.point - motion.pivot, motion.axis, sin_cos(s.w));
+      if (length(skin.surface->nearest(turned) - turned) > tolerance) return false;
+    }
+    return true;
+  }
+  bool blocks(const Skin& still, int motion, float clearance) const {
+    for (int k = 0; k < 60 && !too_much(); k++) {
+      const Surface::Sample sample = sampled(still, spread(k));
+      if (sample.keep <= 0) continue;
+      for (const Skin& skin : skins)
+        if (skin.motion == motion && room_beside(sample.point, 0, skin, clearance) < 0) return true;
+    }
+    return false;
   }
 
   void measure_visible(float clearance) {
@@ -237,8 +291,7 @@ class Sampler {
     for (int i = 0; i < int(skins.size()); i++) {
       float all = 0, seen = 0;
       for (int k = 0; k < kTries; k++) {
-        const Spread s = spread(k);
-        const Surface::Sample sample = skins[i].surface->sample(s.u, s.v);
+        const Surface::Sample sample = sampled(skins[i], spread(k));
         all += sample.keep;
         if (sample.keep > 0 && freedom(sample.point, i, clearance) >= 0) seen += sample.keep;
       }
@@ -250,9 +303,9 @@ class Sampler {
     std::vector<int> tried(skins.size(), 0);
     const auto fill = [&](int i, int wanted) {
       const int limit = tried[i] + 400 * wanted + 4000;
-      while (wanted > 0 && tried[i] < limit) {
+      while (wanted > 0 && tried[i] < limit && !too_much()) {
         const Spread s = spread(tried[i]++);
-        const Surface::Sample sample = skins[i].surface->sample(s.u, s.v);
+        const Surface::Sample sample = sampled(skins[i], s);
         if (sample.keep < s.w || sample.keep <= 0 || freedom(sample.point, i, clearance) < 0) continue;
         points.push_back(sample.point), skin_of.push_back(i);
         wanted--;
@@ -286,7 +339,7 @@ class Sampler {
     std::vector<Vec3> good = points;
     std::vector<float> free(points.size(), 0);
     std::vector<std::pair<int, int>> pairs;
-    for (int round = 0; round < kSoftRounds + kHardRounds; round++) {
+    for (int round = 0; round < kSoftRounds + kHardRounds && !too_much(); round++) {
       const bool soft = round < kSoftRounds;
       const auto wanted = [&](int i, int j) {
         return soft ? kPush * 0.5f * (skins[skin_of[i]].spacing + skins[skin_of[j]].spacing) : apart;
@@ -350,8 +403,7 @@ class Sampler {
       const float hole = 0.85f * skins[me].spacing;
       size_t next = 0;
       for (int k = 0; k < 2 * int(mine.size()) && 8 * next < mine.size(); k++) {
-        const Spread s = spread(round * 1000 + k);
-        const Surface::Sample sample = skins[me].surface->sample(s.u, s.v);
+        const Surface::Sample sample = sampled(skins[me], spread(round * 1000 + k));
         if (sample.keep <= 0) continue;
         bool empty = true;
         const auto look = [&](int j) { empty &= length(points[j] - sample.point) > hole; };
@@ -370,8 +422,7 @@ class Sampler {
     Vec3 best;
     float most = -1;
     for (int k = 0, found = 0; k < 2000 && found < 60; k++) {
-      const Spread s = spread(k);
-      const Surface::Sample sample = skins[skin].surface->sample(s.u, s.v);
+      const Surface::Sample sample = sampled(skins[skin], spread(k));
       if (sample.keep <= 0 || freedom(sample.point, skin, clearance) < 0) continue;
       found++;
       float nearest = kInfinity;
@@ -381,24 +432,51 @@ class Sampler {
     return best;
   }
 
+  // The drones make up only the surface of things, so one would see right through them. As in a real
+  // show, the lights are set for the audience: the far side of a solid part, and what is behind
+  // another part, is dim.
+  float light(Vec3 p, int me, float step) const {
+    constexpr float kDim = 0.13f;
+    const Vec3 audience = normalize({0, -0.22f, 1});  // in front, and a little lower
+    const Vec3 normal = skins[me].surface->normal(p);
+    const float facing = normal == Vec3{} ? 1 : std::clamp((dot(normal, audience) + 0.3f) / 0.5f, 0.f, 1.f);
+    if (facing == 0) return kDim;
+    for (int other = 0; other < int(skins.size()); other++) {
+      const Skin& it = skins[other];
+      if (other == me || it.motion != skins[me].motion) continue;  // what moves differently hides it only at times
+      const Vec3 to_middle = it.middle - p;
+      const float ahead = dot(to_middle, audience);
+      if (ahead < -it.around || length(to_middle - audience * ahead) > it.around) continue;
+      // Walk towards the audience, always as far as nothing can be in the way.
+      for (float s = 0.6f * step; s < ahead + it.around;) {
+        const float gap = look(it, p + audience * s);
+        if (gap < 0.05f * step || too_much()) return kDim;
+        s += std::max(gap, 0.05f * step);
+      }
+    }
+    return kDim + (1 - kDim) * facing;
+  }
+
   // `calm` is the shortest time in seconds that a cycle of the movement may take.
   std::optional<Formation> finish(float unit, double calm) {
     Formation f;
     f.motions = motions;
     f.spots = points;
     for (size_t i = 0; i < points.size(); i++) {
-      f.normals.push_back(skins[skin_of[i]].surface->normal(points[i]));
-      f.part_of.push_back(uint8_t(skin_of[i]));
+      f.lights.push_back(light(points[i], skin_of[i], skins[skin_of[i]].spacing));
+      f.part_of.push_back(uint8_t(skins[skin_of[i]].entry));
       f.motion_of.push_back(uint8_t(skins[skin_of[i]].motion));
     }
+    if (too_much()) return {};
     // Scale the shape until the two closest drones are far enough apart.
     f.closest = closest_in_cycle(f);
     if (!(f.closest > unit * 1e-4f)) return {};
     const float scale = kSpacing * 1.0005f / f.closest;
     Vec3 low{kInfinity, kInfinity, kInfinity}, high{-kInfinity, -kInfinity, -kInfinity};
-    for (int step = 0; step < 32; step++)
+    const int moments = 32 * most_repeats(f);
+    for (int step = 0; step < moments; step++)
       for (int i = 0; i < f.size(); i++) {
-        const Vec3 p = f.at(i, step / 32.0) * scale;
+        const Vec3 p = f.at(i, double(step) / moments) * scale;
         low = {std::min(low.x, p.x), std::min(low.y, p.y), std::min(low.z, p.z)};
         high = {std::max(high.x, p.x), std::max(high.y, p.y), std::max(high.z, p.z)};
       }
@@ -430,6 +508,17 @@ class Sampler {
     }
     return p;
   }
+
+  // Every use of a surface goes through one of these two, which count the work.
+  float look(const Skin& skin, Vec3 p) const {
+    looks_ += 1 + skin.surface->effort;
+    return skin.surface->distance(p);
+  }
+  Surface::Sample sampled(const Skin& skin, Spread s) const {
+    looks_ += 1 + skin.surface->effort;
+    return skin.surface->sample(s.u, s.v);
+  }
+  mutable int looks_ = 0;
 
   // The most a point can move per cycle at this distance from the pivot, to skip ahead safely.
   static float top_speed(const Motion& motion, float reach) {
@@ -483,18 +572,19 @@ class Sampler {
 std::optional<Formation> form(std::span<const Part> parts, int drones) {
   Sampler sampler;
   // Moving parts come later in the list of motions, so still parts give way to them.
-  for (const Part& part : parts)
-    sampler.skins.push_back({make_surface(part, 0), sampler.motion_index(part.motion), part.share});
+  for (const Part& part : parts) sampler.add(make_surface(part, 0), part.motion, part.share, part.entry);
   sampler.measure_reach();
   sampler.measure_visible(0);
   float even = sampler.even_spacing(drones);
   for (size_t i = 0; i < parts.size(); i++) sampler.skins[i].surface = make_surface(parts[i], kThin * even);
+  sampler.join_wheels(0.9f * even);
+  sampler.measure_reach();
   sampler.measure_visible(0.9f * even);
   even = sampler.even_spacing(drones);
   sampler.count(drones);
-  const float clearance = 1.02f * sampler.apart();
+  const float clearance = 1.02f * sampler.apart(even);
   if (!sampler.place(drones, clearance)) return {};
-  sampler.relax(clearance, sampler.apart());
+  sampler.relax(clearance, sampler.apart(even));
   auto formation = sampler.finish(even, 3);
   if (!formation) return {};
   for (int i : sampler.skin_of) formation->colors.push_back(parts[i].color);
@@ -505,11 +595,11 @@ std::optional<Formation> form(const Picture& picture, int drones) {
   Sampler sampler;
   // Flat pictures turn slowly from side to side, which shows that they hang in the sky.
   const Motion sway{Move::swing, {0, 1, 0}, {}, 0.035f, 1, 0};
-  sampler.skins.push_back({make_surface(picture), sampler.motion_index(sway), 1});
+  sampler.add(make_surface(picture), sway, 1, 0);
   if (sampler.skins[0].surface->area < 16) return {};
   sampler.count(drones);
   if (!sampler.place(drones, 0)) return {};
-  sampler.relax(0, sampler.apart());
+  sampler.relax(0, sampler.apart(sampler.even_spacing(drones)));
   auto formation = sampler.finish(1, 45);
   if (!formation) return {};
   for (Vec3 p : sampler.points) formation->colors.push_back(picture.color_at(p));
@@ -567,7 +657,9 @@ float closest_in_cycle(const Formation& f) {
   if (!any) return closest;
 
   const int steps = 128 * most_repeats(f);
+  int looked_at = 0;
   for (int step = 0; step < steps; step++) {
+    if (closest <= 0 || looked_at > kMostPairs) return 0;
     const double from = double(step) / steps, to = double(step + 1) / steps;
     float longest = 0, curve = 0;
     for (int i = 0; i < n; i++) {
@@ -584,6 +676,7 @@ float closest_in_cycle(const Formation& f) {
       const int mine = f.motion_of[i];
       if (mine == 0) continue;
       grid.around(now[i], [&](int j) {
+        looked_at++;
         const int its = f.motion_of[j];
         if ((its != 0 && j < i) || !needs_steps(mine, its)) return;
         const Vec3 d = now[j] - now[i];

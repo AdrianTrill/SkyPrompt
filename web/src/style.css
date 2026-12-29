@@ -26,6 +26,9 @@ body {
 .open #sky {
   opacity: 1;
 }
+.still #sky {
+  transition: none;
+}
 main {
   position: fixed;
   inset: auto 0 0;

@@ -56,8 +56,14 @@ SKY_API int sky_form_picture(const uint8_t* rgba, int width, int height, int dro
   return keep(fine ? sky::form(sky::Picture{width, height, rgba}, drones) : std::nullopt);
 }
 SKY_API const float* sky_spots() { return floats(formation.spots); }
-SKY_API const float* sky_normals() { return floats(formation.normals); }
+// Where the movement begins, which is where a flight ends. Not always the spots: a part can start halfway.
+SKY_API const float* sky_beginning() {
+  goals.resize(formation.size());
+  for (int i = 0; i < formation.size(); i++) goals[i] = formation.at(i, 0);
+  return floats(goals);
+}
 SKY_API const float* sky_colors() { return floats(formation.colors); }
+SKY_API const float* sky_lights() { return formation.lights.data(); }
 SKY_API const uint8_t* sky_part_of() { return formation.part_of.data(); }
 SKY_API const uint8_t* sky_motion_of() { return formation.motion_of.data(); }
 SKY_API const float* sky_motions() { return motions.data(); }
@@ -80,7 +86,7 @@ SKY_API int sky_plan(const float* from, int drones) {
   const Formation before = formation;
   for (int i = 0; i < drones; i++) {
     const int j = assignment.goal_of[i];
-    formation.spots[i] = before.spots[j], formation.normals[i] = before.normals[j];
+    formation.spots[i] = before.spots[j], formation.lights[i] = before.lights[j];
     formation.colors[i] = before.colors[j], formation.motion_of[i] = before.motion_of[j];
     formation.part_of[i] = before.part_of[j];
   }
@@ -130,6 +136,7 @@ SKY_API void sky_show_fly(const float* spots, const uint8_t* motion_of, const fl
 SKY_API void sky_show_advance(double seconds) { show->advance(seconds); }
 SKY_API const float* sky_show_stop() { return floats(show->stop()); }
 SKY_API void sky_show_carry_on() { show->carry_on(); }
+SKY_API void sky_show_drop_next() { show->drop_next(); }
 SKY_API const float* sky_show_positions() { return floats(show->positions()); }
 SKY_API int sky_show_flying() { return show->flying(); }
 SKY_API int sky_show_flights() { return show->flights(); }

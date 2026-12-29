@@ -1,0 +1,252 @@
+{
+  "designer": "deepseek-v4.1-flash-1017",
+  "judge": "Qwen3-VL-8B-Instruct, 4 bit",
+  "prompts": 20,
+  "notes": "recognized: the judge picked the right prompt out of 10. clear_match: how sure it is, on average, that the picture clearly shows the prompt. dollars: at the public price per shape.",
+  "first": {
+    "recognized": 19,
+    "clear_match": 0.7509,
+    "valid": 20,
+    "seconds": 4.0,
+    "input_tokens": 4814,
+    "output_tokens": 696,
+    "dollars": 0.000401
+  },
+  "fixed": {
+    "recognized": 19,
+    "clear_match": 0.8778,
+    "valid": 20,
+    "seconds": 23.2,
+    "input_tokens": 11345,
+    "output_tokens": 4361,
+    "dollars": 0.001762
+  },
+  "flights": {
+    "flights": 380,
+    "near_crashes": 0,
+    "closest_m": 1.57,
+    "closest_while_moving_m": 2.2
+  },
+  "each": [
+    {
+      "prompt": "a heart",
+      "first": [
+        true,
+        1.0
+      ],
+      "fixed": [
+        true,
+        0.9999
+      ]
+    },
+    {
+      "prompt": "a motorcycle",
+      "first": [
+        true,
+        0.023
+      ],
+      "fixed": [
+        true,
+        0.9914
+      ]
+    },
+    {
+      "prompt": "a dragon flapping its wings",
+      "first": [
+        true,
+        1.0
+      ],
+      "fixed": [
+        true,
+        1.0
+      ]
+    },
+    {
+      "prompt": "a horse",
+      "first": [
+        true,
+        0.7311
+      ],
+      "fixed": [
+        true,
+        0.9999
+      ]
+    },
+    {
+      "prompt": "an airplane",
+      "first": [
+        true,
+        0.9997
+      ],
+      "fixed": [
+        true,
+        0.9948
+      ]
+    },
+    {
+      "prompt": "a rose",
+      "first": [
+        true,
+        0.0953
+      ],
+      "fixed": [
+        true,
+        0.0601
+      ]
+    },
+    {
+      "prompt": "a house with a chimney",
+      "first": [
+        true,
+        1.0
+      ],
+      "fixed": [
+        true,
+        1.0
+      ]
+    },
+    {
+      "prompt": "a goldfish",
+      "first": [
+        true,
+        1.0
+      ],
+      "fixed": [
+        true,
+        0.9999
+      ]
+    },
+    {
+      "prompt": "a sports car",
+      "first": [
+        true,
+        0.9999
+      ],
+      "fixed": [
+        true,
+        0.9999
+      ]
+    },
+    {
+      "prompt": "a coffee mug",
+      "first": [
+        true,
+        0.9993
+      ],
+      "fixed": [
+        true,
+        0.9975
+      ]
+    },
+    {
+      "prompt": "a jumping dolphin",
+      "first": [
+        false,
+        0.0001
+      ],
+      "fixed": [
+        false,
+        0.7773
+      ]
+    },
+    {
+      "prompt": "a robot",
+      "first": [
+        true,
+        1.0
+      ],
+      "fixed": [
+        true,
+        0.9999
+      ]
+    },
+    {
+      "prompt": "a wind turbine",
+      "first": [
+        true,
+        1.0
+      ],
+      "fixed": [
+        true,
+        1.0
+      ]
+    },
+    {
+      "prompt": "a Christmas tree",
+      "first": [
+        true,
+        1.0
+      ],
+      "fixed": [
+        true,
+        1.0
+      ]
+    },
+    {
+      "prompt": "a cat on a skateboard",
+      "first": [
+        true,
+        0.9981
+      ],
+      "fixed": [
+        true,
+        0.9993
+      ]
+    },
+    {
+      "prompt": "an astronaut riding a horse",
+      "first": [
+        true,
+        0.148
+      ],
+      "fixed": [
+        true,
+        0.7311
+      ]
+    },
+    {
+      "prompt": "a fox in a hot air balloon",
+      "first": [
+        true,
+        0.0474
+      ],
+      "fixed": [
+        true,
+        0.9981
+      ]
+    },
+    {
+      "prompt": "a bird wearing a crown",
+      "first": [
+        true,
+        0.9999
+      ],
+      "fixed": [
+        true,
+        1.0
+      ]
+    },
+    {
+      "prompt": "a cupcake with rocket engines",
+      "first": [
+        true,
+        0.9985
+      ],
+      "fixed": [
+        true,
+        0.0067
+      ]
+    },
+    {
+      "prompt": "a dog driving a tractor",
+      "first": [
+        true,
+        0.977
+      ],
+      "fixed": [
+        true,
+        0.9999
+      ]
+    }
+  ]
+}

@@ -24,6 +24,12 @@ jobs:
         run: cmake -S core -B build/native && cmake --build build/native --parallel
       - name: Test the core
         run: ctest --test-dir build/native --output-on-failure
+      - name: Look for memory errors in extreme shapes
+        run: |
+          cmake -S core -B build/checked -DCMAKE_BUILD_TYPE=RelWithDebInfo \
+            -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-sanitize-recover=undefined"
+          cmake --build build/checked --parallel
+          build/checked/tests/extreme_test 40 5000
       - name: Check the Python code
         run: |
           uv sync --locked
