@@ -34,3 +34,6 @@ htmlcov/
 # System
 .DS_Store
 .idea/
+
+# The compiled core, built by scripts/build_core.sh
+/web/src/core/build/

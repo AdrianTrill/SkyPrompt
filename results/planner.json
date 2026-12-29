@@ -1,0 +1,110 @@
+{
+  "machine": "arm64, 10 cores, one used",
+  "notes": "browser: WebAssembly in V8, median of 15 runs (7 for 5,000). Others: best run. A near-crash is a pair of drones that gets closer than 1.5 m at any moment of the flight.",
+  "flights": [
+    {
+      "flight": "launch to heart",
+      "drones": 500,
+      "browser_ms": 7.0,
+      "browser_best_ms": 5.6,
+      "native_ms": 4.6,
+      "scipy_ms": 91.0,
+      "total_difference_to_scipy": 3.1550498627309083e-16,
+      "closest_m": 1.579,
+      "near_crashes": 0,
+      "near_crashes_random_spots": 1422,
+      "closest_random_spots_m": 0.039
+    },
+    {
+      "flight": "heart to motorcycle",
+      "drones": 500,
+      "browser_ms": 6.5,
+      "browser_best_ms": 5.5,
+      "native_ms": 5.1,
+      "scipy_ms": 95.0,
+      "total_difference_to_scipy": 0.0,
+      "closest_m": 1.575,
+      "near_crashes": 0,
+      "near_crashes_random_spots": 1760,
+      "closest_random_spots_m": 0.021
+    },
+    {
+      "flight": "launch to heart",
+      "drones": 1000,
+      "browser_ms": 27.7,
+      "browser_best_ms": 24.7,
+      "native_ms": 33.5,
+      "scipy_ms": 933.2,
+      "total_difference_to_scipy": 6.535888620219952e-16,
+      "closest_m": 1.564,
+      "near_crashes": 0,
+      "near_crashes_random_spots": 2981,
+      "closest_random_spots_m": 0.023
+    },
+    {
+      "flight": "heart to motorcycle",
+      "drones": 1000,
+      "browser_ms": 28.7,
+      "browser_best_ms": 18.2,
+      "native_ms": 15.0,
+      "scipy_ms": 530.0,
+      "total_difference_to_scipy": 6.499227080158304e-16,
+      "closest_m": 1.642,
+      "near_crashes": 0,
+      "near_crashes_random_spots": 3563,
+      "closest_random_spots_m": 0.017
+    },
+    {
+      "flight": "launch to heart",
+      "drones": 2000,
+      "browser_ms": 119.8,
+      "browser_best_ms": 75.5,
+      "native_ms": 46.5,
+      "scipy_ms": 2927.2,
+      "total_difference_to_scipy": 7.043783951820871e-16,
+      "closest_m": 1.57,
+      "near_crashes": 0,
+      "near_crashes_random_spots": 6164,
+      "closest_random_spots_m": 0.009
+    },
+    {
+      "flight": "heart to motorcycle",
+      "drones": 2000,
+      "browser_ms": 68.9,
+      "browser_best_ms": 62.4,
+      "native_ms": 33.8,
+      "scipy_ms": 1749.2,
+      "total_difference_to_scipy": 2.648968136710206e-16,
+      "closest_m": 1.649,
+      "near_crashes": 0,
+      "near_crashes_random_spots": 7633,
+      "closest_random_spots_m": 0.008
+    },
+    {
+      "flight": "launch to heart",
+      "drones": 5000,
+      "browser_ms": 649.5,
+      "browser_best_ms": 442.4,
+      "native_ms": 442.4,
+      "scipy_ms": 111390.1,
+      "total_difference_to_scipy": 4.410708887147122e-15,
+      "closest_m": 1.571,
+      "near_crashes": 0,
+      "near_crashes_random_spots": 17003,
+      "closest_random_spots_m": 0.009
+    },
+    {
+      "flight": "heart to motorcycle",
+      "drones": 5000,
+      "browser_ms": 734.4,
+      "browser_best_ms": 510.8,
+      "native_ms": 375.3,
+      "scipy_ms": 79408.4,
+      "total_difference_to_scipy": 1.988388085023621e-15,
+      "closest_m": 1.58,
+      "near_crashes": 0,
+      "near_crashes_random_spots": 16621,
+      "closest_random_spots_m": 0.011
+    }
+  ]
+}

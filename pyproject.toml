@@ -1,0 +1,34 @@
+[project]
+name = "skyprompt"
+version = "0.1.0"
+description = "Type anything, and 2,000 simulated drones form it in the night sky."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[dependency-groups]
+dev = ["mypy", "numpy", "playwright", "pytest", "ruff", "scipy"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "C4", "UP", "SIM", "RUF", "PTH", "N"]
+
+[tool.mypy]
+strict = true
+mypy_path = "python:scripts:eval"
+files = ["python", "scripts", "eval"]
+
+[[tool.mypy.overrides]]
+module = "scipy.*"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["python/tests"]
+pythonpath = ["python", "scripts", "eval"]
