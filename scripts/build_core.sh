@@ -11,7 +11,7 @@ if ! command -v emcc >/dev/null 2>&1; then
     "$SDK/emsdk" install "$VERSION"
     "$SDK/emsdk" activate "$VERSION"
   fi
-  . "$SDK/emsdk_env.sh" >/dev/null 2>&1
+  PATH="$SDK/upstream/emscripten:$PATH"  # its own emsdk_env.sh only works in bash and zsh
 fi
 emcmake cmake -S core -B build/wasm -DCMAKE_BUILD_TYPE=Release >/dev/null
 cmake --build build/wasm --parallel
