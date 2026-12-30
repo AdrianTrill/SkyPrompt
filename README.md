@@ -9,12 +9,16 @@
 There is nothing to install and no server: everything runs in your browser. Try
 
 - `a wizard fighting a dragon`, `storm in a teacup`, `when pigs fly`, `a trash can monster`
-- then talk to it: `make the dragon tiny`, `add a moon`, `he looks too happy`
-- `happy birthday anna`, `la mulți ani maria`, `ein Hund im Regen`
+- `happy birthday anna`, `la mulți ani maria`
 - `"marry me"`: text in quotes is written in the sky
 - a picture: drop your logo on the page
 - [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with more than 8,700 shapes
 - **Share**: the link contains the whole show
+
+> **The AI isn't on the public site yet.** It is switched on last, when the rest of the app is finished. Until then the site shows
+> its 8,759 shapes, puts them together, and finds the closest one. [On your own computer](#run-it-yourself) the AI already
+> works: it designs what nobody has drawn before, and you can talk to it: `make the dragon tiny`, `he looks too happy`.
+> It also understands some Romanian, German, French, Spanish and Italian: `ein Hund im Regen`.
 
 ## In numbers
 
@@ -26,7 +30,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 | From Enter to the first movement | 0.4 to 1.4 s on the public site, with an Apple M4 |
 | Shapes | 8,759 recipes, each formed once by the real flight code before it gets on the page |
 | The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [How good is it?](#how-good-is-the-ai) |
-| Page | 0.9 MB. The text model for new words (about 40 MB) only loads when you start to type, and the AI (465 MB) only if you say yes |
+| Page | 0.9 MB. The text model for new words (about 40 MB) only loads when you start to type, and later the AI (465 MB) only if you say yes |
 
 ## How it works
 

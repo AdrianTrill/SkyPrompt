@@ -1,8 +1,8 @@
 'use client';
 // The small model that designs new shapes: what it has in mind, its sketch, and the question if it may be downloaded.
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { MEGABYTES as EYES } from '../designer/critic';
-import { MEGABYTES } from '../designer/model';
+import { MEGABYTES, modelAddress } from '../designer/model';
 import { drawSketch } from '../designer/sketch';
 import { useShow, withTheater } from './useShow';
 
@@ -42,4 +42,11 @@ export function Offer() {
       </div>
     </div>
   );
+}
+
+/** Says so on a page that has no model. */
+export function NotHereYet() {
+  const [missing, setMissing] = useState(false);
+  useEffect(() => setMissing(!modelAddress()), []);
+  return missing ? <p>This part isn&apos;t on the public page yet. It is switched on last, when everything else is finished. Until then the page finds the closest shape that it knows.</p> : null;
 }

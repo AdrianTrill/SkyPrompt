@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import type { Metadata } from 'next';
 import { BASE } from '../../base';
+import { NotHereYet } from '../../components/Designer';
 import { Picture } from '../../components/Picture';
 import { Sheet } from '../../components/Sheet';
 
@@ -44,6 +45,7 @@ export default function Page() {
         </p>
 
         <h2>2. A small AI thinks of the rest</h2>
+        <NotHereYet />
         <p>
           For everything else there is a small language model. It says in one sentence what it has in mind, then it writes the recipe, and you can watch its sketch grow. While the drones fly, it tries a few more ideas, looks at a picture of each, and changes the show if one of them is clearly better.
         </p>
