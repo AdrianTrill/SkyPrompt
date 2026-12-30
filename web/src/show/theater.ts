@@ -31,6 +31,9 @@ interface Wish {
   prepare: () => Promise<Target> | Target;
 }
 
+/** The shapes didn't arrive. */
+class Offline extends Error {}
+
 export class Theater {
   private latest = 0;
   private flights = 0;
@@ -55,7 +58,10 @@ export class Theater {
   static async open(canvas: HTMLCanvasElement, base: string): Promise<Theater> {
     const planner = new PlannerClient();
     const forceWebGL = new URLSearchParams(location.search).has('webgl');
-    const rows = fetch(`${base}/library/shapes.json`).then((reply) => reply.json() as Promise<[string[], string, string][]>);
+    const rows = fetch(`${base}/library/shapes.json`).then(
+      (reply) => reply.json() as Promise<[string[], string, string][]>,
+      () => Promise.reject(new Offline()),
+    );
     const [stage, show, library] = await Promise.all([Stage.create(canvas, DRONES, forceWebGL), Show.load(DRONES), rows.then((r) => Library.from(r))]);
     const theater = new Theater(stage, show, planner, library, new Meaning(library, base));
     setState({ shapes: library.entries.length });
@@ -286,7 +292,12 @@ export function openTheater(canvas?: HTMLCanvasElement, base = ''): Promise<Thea
     opening = true;
     Theater.open(canvas, base).then(opened, (error: unknown) => {
       console.error(error);
-      setState({ message: 'This browser cannot show 3D graphics, so the drones stay on the ground. Please try another one.' });
+      setState({
+        message:
+          error instanceof Offline
+            ? 'The connection broke before the shapes arrived. Please load the page again.'
+            : 'This browser cannot show 3D graphics, so the drones stay on the ground. Please try another one.',
+      });
     });
   }
   return theater;

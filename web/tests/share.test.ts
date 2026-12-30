@@ -30,6 +30,13 @@ describe('links that hold a show', () => {
     expect(await unpack(await link({ t: 'x'.repeat(61) }))).toBeNull();
   });
 
+  it('refuses words that nobody may type either', async () => {
+    const rude = [...'sizan'].reverse().join('');
+    expect(await unpack(await link({ t: rude }))).toBeNull();
+    expect(await unpack(await link({ r: 'cub', n: `${rude} bear` }))).toBeNull();
+    expect(await unpack(await link({ p: { ...motorcycle, name: rude } }))).toBeNull();
+  });
+
   it('does not unpack a bomb', async () => {
     const bomb = await link({ t: ' '.repeat(5_000_000) });
     expect(bomb.length).toBeLessThan(16_000);

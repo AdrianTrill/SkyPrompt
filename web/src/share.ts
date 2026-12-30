@@ -1,6 +1,7 @@
 // Links that contain the show itself, so sharing needs no server. What the link holds is a short recipe, a list of
 // parts, or text: data that is checked like everything else, never code.
 import { cook, shortest } from './kits/recipe.ts';
+import { refusal } from './match/manners.ts';
 import { parseShape, type Shape } from './shape.ts';
 
 export type Shared =
@@ -41,12 +42,14 @@ export async function pack(show: Shared): Promise<string> {
   return KEY + toText(await through(new TextEncoder().encode(JSON.stringify(short)), new CompressionStream('deflate-raw')));
 }
 
-/** Reads the part behind the #. Null if it isn't a show or isn't valid. */
+/** Reads the part behind the #. Null if it isn't a show, isn't valid, or says something that nobody may type either. */
 export async function unpack(hash: string): Promise<Shared | null> {
   const text = hash.replace(/^#/, '');
   if (!text.startsWith(KEY) || text.length > LONGEST_LINK) return null;
   try {
     const show = JSON.parse(new TextDecoder().decode(await through(toBytes(text.slice(KEY.length)), new DecompressionStream('deflate-raw')))) as Record<string, unknown>;
+    const words = [show.t, show.n, (show.p as Partial<Shape> | undefined)?.name].filter((text) => typeof text === 'string');
+    if (words.some(refusal)) return null;
     if (typeof show.t === 'string' && show.t.trim() && [...show.t].length <= 60) return { kind: 'text', text: show.t };
     if (typeof show.r === 'string' && typeof show.n === 'string') {
       const title = show.n.replace(/\s+/g, ' ').slice(0, 80);
