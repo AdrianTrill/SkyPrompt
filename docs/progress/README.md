@@ -25,14 +25,32 @@ the picture clearly shows the prompt.
 | 2. Better instructions | Best view, proportions, connected parts, details larger than in reality | 19 of 20 | 69% | [see](designs-2.jpg) |
 | 3. Exact outlines | Outlines as flat panels with smooth curves, round ends, five worked examples | 20 of 20 | 75% | [see](designs-3.jpg) |
 | 4. A second look | Copies and wheels fixed in the core. The model sees its result, thinks and fixes it once | 19 of 20 | 88% | [see](designs-4.jpg) |
+| 5. Kits | No language model. Kits know how things are built, and a recipe of about 60 tokens says which one and how | 20 of 20 | 93% | [see](designs-5.jpg) |
 
 The designs of stage 1 were judged afterwards, on today's page. One of them, the cupcake, was not a valid shape, which
 counts as not recognized. With 20 prompts, a few points more or less are chance.
 
-The last step still makes some shapes worse: the cupcake's clear match fell from 100% to 1%. But the motorcycle rose
+Stage 4 still made some shapes worse: the cupcake's clear match fell from 100% to 1%. But the motorcycle rose
 from 2% to 99%, the fox in its balloon from 5% to 100%, and the astronaut from 15% to 73%.
 
-### What did not help
+In stage 5 the cupcake is just a cupcake: the library knows no rocket engines, and the page says so. The judge still picked
+it, because nothing else on its list looked like one, but the clear match was 0%.
+
+**Stage 5 is not a fair race.** The library was written with these 20 prompts in view. The wind turbine, for example, is
+there because it was missing here. So this only shows that kits can build such things well. The fair test comes with the
+100 final prompts, which nobody looked at and which a program keeps out of the library.
+
+## A small model of our own
+
+![A barber with a red balloon, a butler and a dentist, designed by the small model](small-model-1.jpg)
+
+*"A barber with a red balloon", "a butler carrying a cake" and "a skiing dentist": wishes that the library doesn't know,
+designed in about 2 seconds by a model with 0.6 billion numbers on a MacBook. The cake and the skis got lost.*
+
+Its first version is recognized 16 times out of 20 on the development prompts, with a clear match of 62%. More about it
+and about what comes next is in [`training`](../../training/README.md).
+
+## What did not help
 
 - **More rounds of fixes.** A model that can't see pictures always finds something to change. On 20 good designs, the
   clear match fell from 92% to 69% after one round and to 62% after two. So it now gets one round, after a quick first

@@ -83,6 +83,10 @@ export default function Page() {
           </li>
         </ol>
 
+        <h2>5. A small model of our own</h2>
+        <p>Recipes are so short that a very small language model can learn to write them. This one has 0.6 billion numbers, about a thousandth of a large one, and was trained on a MacBook. It runs when you start the project on your own computer, and designs what the library doesn&apos;t have.</p>
+        <p>It can&apos;t see, so it makes five tries. Each is photographed on this very page, and a small vision model picks the best one.</p>
+
         <h2>Look inside</h2>
         <p>
           The code is open: <a href={CODE}>github.com/AdrianTrill/SkyPrompt</a>. The drones are simulated. No real drone was harmed, or even switched on.

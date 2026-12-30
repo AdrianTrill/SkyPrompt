@@ -3,6 +3,7 @@ import { Show, type Plan, type Target } from '../core/core';
 import { cook } from '../kits/recipe.ts';
 import { DesignProblem, design } from '../live';
 import { decide } from '../match/decide.ts';
+import { chooseExamples, question } from '../match/examples.ts';
 import { Library, type Entry } from '../match/library.ts';
 import { refusal, REFUSALS } from '../match/manners.ts';
 import { Meaning } from '../match/meaning';
@@ -20,7 +21,8 @@ const FAST = 5; // times real speed
 const REST = 8; // seconds that a shape stays before the next one, as long as nobody asks for anything
 const fromShape = (shape: Shape): Target => ({ kind: 'parts', numbers: encodeShape(shape), count: shape.parts.length });
 const fromRaster = ({ data, width, height }: Raster): Target => ({ kind: 'picture', rgba: data, width, height });
-const isLive = () => document.documentElement.dataset.live !== undefined; // set by python/skyprompt/live.py
+/** Set by python/skyprompt/live.py: "own" for the small trained model, "env" for any other. */
+const isLive = () => document.documentElement.dataset.live;
 
 interface Wish {
   title: string;
@@ -116,14 +118,20 @@ export class Theater {
 
     const signal = this.newWish();
     if (isLive() && !this.library.answer(input)?.exact) return this.flyDesigns(input, signal);
+    const found = await this.closestTo(input);
+    if (signal.aborted) return;
+    if (!found) return this.say('The drones have never seen that. Try an animal, a vehicle, or "any text in quotes".');
+    await this.fly(found);
+  }
+
+  /** What the library has for a wish, without any language model. */
+  private async closestTo(input: string): Promise<Wish | null> {
     const found = await decide(input, this.library, (words) => {
       this.say('Looking for the closest shape …', Infinity, true);
       return this.meaning.nearest(words).catch((error: unknown) => void console.warn('The text model is not available.', error));
     });
-    if (signal.aborted) return;
-    if (!found) return this.say('The drones have never seen that. Try an animal, a vehicle, or "any text in quotes".');
     const asked = input.length > 48 ? `${input.slice(0, 47)}…` : input;
-    await this.fly(this.fromRecipe(found.title, found.recipe, found.exact ? '' : `closest to “${asked}”`));
+    return found && this.fromRecipe(found.title, found.recipe, found.exact ? '' : `closest to “${asked}”`);
   }
 
   /** A shape from the gallery. */
@@ -145,7 +153,7 @@ export class Theater {
   /** Called as soon as somebody wants to type, so that the text model is there when it is needed. */
   expectWords(): void {
     this.touched = true;
-    if (!isLive()) this.meaning.prepare();
+    if (isLive() !== 'env') this.meaning.prepare();
   }
 
   toggleSpeed(): void {
@@ -244,7 +252,9 @@ export class Theater {
     this.say(`Designing ${prompt} …`, Infinity, true);
     let version = 0;
     try {
-      for await (const made of design(prompt, signal)) {
+      // The small model knows little about the world, so it gets the recipes of the closest shapes as examples.
+      const examples = isLive() === 'own' ? chooseExamples(await this.meaning.closest(prompt)) : [];
+      for await (const made of design(prompt, question(prompt, examples), signal)) {
         if (signal.aborted) return;
         const flying = await this.fly('recipe' in made ? this.fromRecipe(prompt, made.recipe, made.note) : { title: prompt, shared: { kind: 'shape', shape: made.shape }, prepare: () => fromShape(made.shape) });
         if (version++ > 0 && flying) this.say('A better version is on its way.');
@@ -252,6 +262,9 @@ export class Theater {
     } catch (error) {
       if (signal.aborted) return;
       if (!(error instanceof DesignProblem)) console.error(error);
+      const closest = version === 0 && isLive() === 'own' ? await this.closestTo(prompt) : null;
+      if (signal.aborted) return;
+      if (closest) return void (await this.fly(closest));
       this.say(error instanceof DesignProblem ? error.message : 'The design did not arrive. Please try again.');
     }
   }

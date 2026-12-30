@@ -18,9 +18,35 @@ These rules were written before any shape existed.
   finds "yes". It shows differences where picking 1 of 10 is too easy.
 - The development set has only six odd prompts, so there the nine wrong answers come from all 20.
 
+- That table with DeepSeek is made like this:
+
 ```sh
 uv sync --group judge
 PYTHONPATH=python uv run python -m skyprompt.batch eval/prompts/dev.json work/dev   # designs, needs .env
 PYTHONPATH=python uv run python eval/judge.py dev work/dev                          # answers of the judge
-PYTHONPATH=python uv run python eval/report.py dev work/dev                         # table and results/designer-dev.json
+PYTHONPATH=python uv run python eval/report.py dev work/dev                         # results/designer-dev.json
+```
+
+## Details added with milestone 3, before the final test
+
+- [`prompts/unseen.json`](prompts/unseen.json): 40 things from the library, picked by chance before the small model was
+  trained. They were in none of its training data, not even as part of a combination.
+- **The yardstick:** for the same 40 things, the site picks the closest shape among those that the small model was trained
+  with. A model that can't beat that is of no use.
+- The small model gets five tries. A small vision model (Qwen3-VL-2B) picks the best one, so the judge never sees shapes
+  that it chose itself.
+- Library and training data are filtered by a program that never says what it removed: everything that contains all the
+  words of a final prompt, or whose name means nearly the same.
+
+```sh
+uv sync --group judge --group train
+cd web && npm run library
+node --experimental-transform-types library/ask.ts ../eval/prompts/dev.json ../work/site
+node --experimental-transform-types library/ask.ts ../eval/prompts/dev.json ../work/questions-dev trained
+node --experimental-transform-types library/ask.ts ../eval/prompts/unseen.json ../work/closest-unseen trained && cd ..
+PYTHONPATH=python uv run python -m skyprompt.apprentice work/questions-dev work/own
+PYTHONPATH=python uv run python -m skyprompt.apprentice work/closest-unseen work/own-unseen
+PYTHONPATH=python uv run python eval/judge.py dev work/site work/own
+PYTHONPATH=python uv run python eval/judge.py unseen work/closest-unseen work/own-unseen
+PYTHONPATH=python uv run python eval/small.py                                       # results/small-model.json
 ```

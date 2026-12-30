@@ -2,6 +2,7 @@
 
 import asyncio
 import json
+import threading
 import time
 from collections.abc import Callable, Iterator
 from pathlib import Path
@@ -14,8 +15,9 @@ from skyprompt.designer import DesignError, RefusedError
 from skyprompt.model import ModelError, StoppedError
 
 
-def designer(prompt: str, _: Callable[[], bool]) -> Iterator[dict[str, Any]]:
-    yield {"recipe": f"{prompt} 1"}
+def designer(wish: live.Wish, _: Callable[[], bool]) -> Iterator[dict[str, Any]]:
+    prompt = wish.prompt
+    yield {"recipe": f"{prompt} 1", "note": wish.question}
     match prompt:
         case "sexual" | "hateful":
             raise RefusedError(prompt)
@@ -39,15 +41,18 @@ def page(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> TestClient:
 
 
 def test_marks_its_page_as_live(page: TestClient) -> None:
-    assert page.get("/").text.startswith('<!doctype html><html data-live lang="en">')
-    assert page.get("/gallery/").text == "<html data-live>gallery</html>"
+    assert page.get("/").text.startswith('<!doctype html><html data-live="own" lang="en">')
+    assert page.get("/gallery/").text == '<html data-live="own">gallery</html>'
+    assert page.head("/gallery/").status_code == 200
     assert page.get("/app.js").text == "fly()"
     assert page.get("/nothing/").status_code == 404
     assert page.get("/../.env").status_code == 404
 
 
 def test_sends_every_version(page: TestClient) -> None:
-    lines = page.post("/design", json={"prompt": "a cat"}).text.splitlines()
+    ask = {"prompt": "a cat", "question": "a cat\n\nfox:\nbeast"}
+    lines = page.post("/design", json=ask).text.splitlines()
+    assert json.loads(lines[0])["note"] == ask["question"]
     assert [json.loads(line)["recipe"] for line in lines] == ["a cat 1", "a cat 2"]
 
 
@@ -74,12 +79,14 @@ def test_only_its_own_page_may_ask(page: TestClient) -> None:
     plain = page.post("/design", content=json.dumps(ask), headers={"content-type": "text/plain"})
     assert plain.status_code == 422
     assert page.post("/design", json={"prompt": "x" * 201}).status_code == 422
+    assert page.post("/design", json={**ask, "question": "x" * 8001}).status_code == 422
 
 
 def test_stops_when_nobody_waits_any_more() -> None:
     made: list[str] = []
 
-    def slow(prompt: str, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
+    def slow(wish: live.Wish, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
+        prompt = wish.prompt
         for k in range(3):
             made.append(f"{prompt} {k}")
             yield {"recipe": prompt}
@@ -90,10 +97,25 @@ def test_stops_when_nobody_waits_any_more() -> None:
 
     async def change_of_mind() -> list[str]:
         workshop = live.Workshop(slow)
-        old = workshop.design("old")
+        old = workshop.design(live.Wish(prompt="old"))
         await anext(old)
         await old.aclose()
-        return [message async for message in workshop.design("new")]
+        return [message async for message in workshop.design(live.Wish(prompt="new"))]
 
     assert len(asyncio.run(change_of_mind())) == 3
     assert made == ["old 0", "new 0", "new 1", "new 2"]
+
+
+def test_prepares_in_the_thread_that_designs() -> None:
+    # The models of MLX and Playwright's browser only work in the thread that opened them.
+    threads: list[int] = []
+
+    def design(_: live.Wish, __: Callable[[], bool]) -> Iterator[dict[str, Any]]:
+        threads.append(threading.get_ident())
+        yield {"recipe": "cub"}
+
+    app = live.create_app(design, prepare=lambda: threads.append(threading.get_ident()))
+    TestClient(app, base_url="http://127.0.0.1:8010").post("/design", json={"prompt": "a cat"})
+    assert len(threads) == 2
+    assert len(set(threads)) == 1
+    assert threads[0] != threading.get_ident()

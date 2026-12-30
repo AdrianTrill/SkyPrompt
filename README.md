@@ -16,24 +16,30 @@ There is nothing to install and no server: everything runs in your browser. Try
 
 ## In numbers
 
-| | |
+| What | How much |
 | --- | --- |
 | Drones | 2,000, at least 2.2 m apart when they form a shape, also while wings flap and wheels turn |
 | Near-crashes | **0**, checked over whole flights. With random places it would be more than 6,000 |
 | Planning a flight | 0.12 s in the browser, more than 20 times faster than SciPy's exact solver, with the same total distance |
+| From Enter to the first movement | 0.4 to 1.4 s on the public site, with an Apple M4 |
 | Shapes | more than 2,000 recipes, each formed once by the real flight code before it gets on the page |
-| Finding a shape | a few milliseconds, or about a second if a word is new |
-| Page | 2 MB. The text model for new words (about 40 MB) only loads when you start to type |
+| Recognized by an independent vision model | 20 of 20 development prompts. The final test with 100 others is still to come |
+| Page | 0.6 MB. The text model for new words (about 40 MB) only loads when you start to type |
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A["a cat with a crown<br/>on a skateboard"] --> B["Recipe<br/>beast … tail up …<br/>wears crown<br/>on skateboard"]
-  B --> C["Parts<br/>balls, tubes,<br/>flat outlines"]
-  C --> D["2,000 places<br/>C++ → WebAssembly"]
-  D --> E["Who flies where?<br/>exact planner"]
-  E --> F["Night sky<br/>WebGPU"]
+```
+a cat with a crown on a skateboard           what you type
+                 ↓
+beast … ears pointed tail up color orange    the recipe
+wears crown
+on skateboard
+                 ↓
+balls, tubes and flat outlines               the parts
+                 ↓
+2,000 places, at least 2.2 m apart           the formation
+                 ↓
+2,000 flights, no near-crash                 the plan
 ```
 
 1. **Words become a recipe.** A recipe is a few words that say which kit to use, how long the legs are, what somebody
@@ -83,18 +89,30 @@ One core of an Apple M4. The planner finds the same total as SciPy, to 14 digits
 A near-crash is a pair of drones that gets closer than 1.5 m. All numbers are in
 [`results/planner.json`](results/planner.json).
 
-A large language model as the designer (DeepSeek V4.1 Flash, 20 development prompts), judged by Qwen3-VL-8B, which sees
-only the drones:
+## Who designs best?
 
-<!-- designer -->
-| 20 prompts | Recognized, 1 of 10 | Clear match | Time per shape | Public price |
-| --- | ---: | ---: | ---: | ---: |
-| First try | 19 | 75% | 4 s | $0.0004 |
-| After the second look | 19 | 88% | 23 s | $0.0018 |
+An independent judge, Qwen3-VL-8B, sees only the drones. It picks the right prompt out of 10, and says how sure it is that
+the picture clearly shows the prompt.
 
-All 380 flights from one of these shapes to another, checked over the whole way: 0 near-crashes.
-The closest that two drones ever got was 1.57 m in flight and 2.2 m while a shape moves.
-<!-- /designer -->
+<!-- small-model -->
+| Who designs | Prompts | Recognized, 1 of 10 | Clear match | Time per shape |
+| --- | --- | ---: | ---: | ---: |
+| The site: library, combining and closest meaning | 20 for development | 20 of 20 | 93% | at once |
+| Small trained model, first try | 20 for development | 17 of 20 | 59% | 2 s |
+| Small trained model, best of 5 | 20 for development | 16 of 20 | 62% | 6 s |
+| DeepSeek V4.1 Flash, first try | 20 for development | 19 of 20 | 75% | 4 s |
+| DeepSeek V4.1 Flash, after a second look | 20 for development | 19 of 20 | 88% | 23 s |
+| The closest shape among those that it was trained with | 40 never seen | 21 of 40 | 10% | at once |
+| Small trained model, first try | 40 never seen | 21 of 40 | 18% | 2 s |
+| Small trained model, best of 5 | 40 never seen | 24 of 40 | 21% | 9 s |
+<!-- /small-model -->
+
+- **The site** needs no language model, and its kits build these things better than a large language model that writes every
+  coordinate. But the library was written with the 20 development prompts in view, so this is not a fair race yet. The fair
+  one is the final test with 100 prompts that are kept out of the library.
+- **The small model** is Qwen3-0.6B, [trained on a MacBook](training/README.md) with recipes from the library. It mostly
+  gets right who wears, holds or rides what, but it knows little about the world: of something that it has never seen it
+  often picks the wrong features. These are the numbers of its first version.
 
 How shapes are judged was fixed before the first one existed, in [`eval/`](eval/README.md). The final test with 100 other
 prompts is still to come. Until then everything that belongs to those 100 is left out of the library, so some common words
@@ -118,15 +136,18 @@ npm run dev    # forms all shapes once, then open the address it prints
 okapi = beast legs 1.2 .13 neck .9 50 .24 horns goat coat stripes color brown second white
 ```
 
-**Live mode:** a language model of your own designs whatever the library doesn't have. Copy [`.env.example`](.env.example)
-to `.env`, fill in any model with an OpenAI-compatible API, and start a small local server with
-[uv](https://docs.astral.sh/uv/). Only that server knows where your model is, and only its own page may use it.
+**Live mode:** a model of your own designs whatever the library doesn't have. A small local server
+([uv](https://docs.astral.sh/uv/) starts it) passes the wish on, and only its own page may use it.
 
 ```sh
 cd web && npm run build && cd ..
 cmake -S core -B build/native && cmake --build build/native
-PYTHONPATH=python uv run python -m skyprompt.live --model env
+PYTHONPATH=python uv run python -m skyprompt.live               # the small model, after you trained it
+PYTHONPATH=python uv run python -m skyprompt.live --model env   # any model with an OpenAI-compatible API
 ```
+
+For the second one, copy [`.env.example`](.env.example) to `.env` and fill in your model. Only the local server knows where
+it is.
 
 ## Find your way around
 
@@ -136,6 +157,7 @@ PYTHONPATH=python uv run python -m skyprompt.live --model env
 | [`web/src`](web/src) | The page: Next.js, TypeScript, three.js. `kits` build shapes, `match` finds them, `scene` draws them |
 | [`web/library`](web/library) | All shapes as text, and the builder that forms and checks them |
 | [`python`](python) | Live mode, photos and films of the page, language models as designers |
+| [`training`](training) | How the small model learns recipes |
 | [`eval`](eval), [`results`](results) | How shapes are judged, and all numbers |
 
 ## Tests

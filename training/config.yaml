@@ -3,6 +3,7 @@
 model: Qwen/Qwen3-0.6B
 train: true
 data: work/training
+examples: true # not for mlx-lm. It is stored with the trained model, so that live mode asks the same way
 adapter_path: work/training/adapter
 # The recipes are a language that the model has never seen, so whole layers learn it, not just a small addition (LoRA).
 # The upper half of the 28 layers learned just as fast as all of them, in 60% of the time.

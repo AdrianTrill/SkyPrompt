@@ -9,8 +9,10 @@ const SAME_MEANING = 0.78; // "airplane" and "aeroplane"
 const CONNECTORS = new Set('on in at to with and for from by over under into onto out up down wearing riding holding sitting standing driving having eating carrying playing'.split(' '));
 const contentWords = (text: string) => plainWords(text).filter((word) => !CONNECTORS.has(word));
 
+const letters = (text: string) => text.toLowerCase().replace(/^(an?|the) /, '').replace(/[^a-z0-9]/g, '');
+
 /** The entries that have nothing to do with the prompts of these sets, "final" or "dev". */
-export async function without(entries: readonly Entry[], sets: readonly ('final' | 'dev')[]): Promise<Entry[]> {
+export async function without<T extends Entry>(entries: readonly T[], sets: readonly ('final' | 'dev')[]): Promise<T[]> {
   const prompts = sets.flatMap((set) => {
     const file = new URL(`../../eval/prompts/${set}.json`, import.meta.url);
     return (JSON.parse(readFileSync(file, 'utf8')) as { prompts: { text: string }[] }).prompts;
@@ -26,9 +28,10 @@ export async function without(entries: readonly Entry[], sets: readonly ('final'
       if (alike >= SAME_MEANING) out.add(i);
     }
   });
+  const joined = new Set(prompts.map(({ text }) => letters(text))); // "sportscar" is a sports car
   entries.forEach((entry, i) => {
     const words = new Set(contentWords(entry.names.join(' ')));
-    if (wanted.some((prompt) => prompt.every((word) => words.has(word)))) out.add(i);
+    if (wanted.some((prompt) => prompt.every((word) => words.has(word))) || entry.names.some((name) => joined.has(letters(name)))) out.add(i);
   });
   return entries.filter((_, i) => !out.has(i));
 }

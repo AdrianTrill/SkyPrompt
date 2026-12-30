@@ -23,6 +23,7 @@ RACES = [
     ("Small trained model, best of 5", "dev", "own", -1),
     ("DeepSeek V4.1 Flash, first try", "dev", "dev", 0),
     ("DeepSeek V4.1 Flash, after a second look", "dev", "dev", -1),
+    ("The closest shape among those that it was trained with", "unseen", "closest-unseen", 0),
     ("Small trained model, first try", "unseen", "own-unseen", 0),
     ("Small trained model, best of 5", "unseen", "own-unseen", -1),
 ]

@@ -1,7 +1,7 @@
 // Photographs shapes for the tools on the Mac (python/skyprompt/camera.py), exactly as the page shows them.
 import { BASE } from '../base';
 import { Planner, Show, type Plan, type Target } from '../core/core';
-import { cook } from '../kits/recipe.ts';
+import { cook, mend } from '../kits/recipe.ts';
 import { Library } from '../match/library.ts';
 import { drawText } from '../picture';
 import { quoted } from '../prompt';
@@ -68,6 +68,6 @@ export async function openStudio(canvas: HTMLCanvasElement): Promise<void> {
     return show.flying || upcoming !== null;
   }
 
-  Object.assign(window, { photograph, takeOff, step });
+  Object.assign(window, { photograph, mend, takeOff, step });
   document.body.dataset.studio = 'ready';
 }

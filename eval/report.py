@@ -1,12 +1,11 @@
 """Sums up what the judge said about a folder of designs: python eval/report.py dev work/dev
 
-Also plans every flight between the shapes and checks it for near-crashes. Writes results/designer-dev.json
-and the part between the designer marks in the README. Prompts without a shape count as not recognized.
+Also plans every flight between the shapes and checks it for near-crashes. Writes results/designer-dev.json.
+Prompts without a shape count as not recognized.
 """
 
 import argparse
 import json
-import re
 from pathlib import Path
 from statistics import mean
 from typing import Any
@@ -110,10 +109,6 @@ def main() -> None:
         f"The closest that two drones ever got was {f['closest_m']} m in flight and "
         f"{f['closest_while_moving_m']} m while a shape moves.",
     ]
-    readme = ROOT / "README.md"
-    table = "<!-- designer -->\n" + "\n".join(lines) + "\n<!-- /designer -->"
-    text = re.sub(r"<!-- designer -->.*<!-- /designer -->", table, readme.read_text(), flags=re.DOTALL)
-    readme.write_text(text)
     print("\n".join(lines))
 
 

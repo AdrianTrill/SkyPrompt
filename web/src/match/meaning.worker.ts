@@ -31,13 +31,10 @@ scope.onmessage = async ({ data }) => {
   try {
     const { model, names } = await ready!;
     const meaning = (await model([data.text], { pooling: 'mean', normalize: true })).data as Float32Array;
-    let [best, most] = [0, -Infinity];
-    for (let name = 0; name * SIZE < names.length; name++) {
-      let alike = 0;
-      for (let k = 0; k < SIZE; k++) alike += meaning[k]! * names[name * SIZE + k]!;
-      if (alike > most) [most, best] = [alike, name];
-    }
-    scope.postMessage({ id: data.id, name: best, alike: most / 254 });
+    const alike = new Float32Array(names.length / SIZE);
+    for (let name = 0; name < alike.length; name++) for (let k = 0; k < SIZE; k++) alike[name]! += (meaning[k]! * names[name * SIZE + k]!) / 254;
+    const order = [...alike.keys()].sort((a, b) => alike[b]! - alike[a]!);
+    scope.postMessage({ id: data.id, order, alike: alike[order[0]!] });
   } catch (error) {
     scope.postMessage({ id: data.id, error: String(error) });
   }

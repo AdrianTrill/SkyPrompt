@@ -64,6 +64,16 @@ class Camera:
             raise ValueError(problem)
         return self.page.screenshot()
 
+    def mend(self, recipe: str) -> str:
+        """The recipe without what a small model made up. Raises a ValueError if too little is left."""
+        attempt = (
+            "recipe => { try { return [mend(recipe), ''] } catch (error) { return ['', error.message] } }"
+        )
+        mended, problem = self.page.evaluate(attempt, recipe)
+        if problem:
+            raise ValueError(problem)
+        return str(mended)
+
     def print_page(self, content: str, suffix: str) -> bytes:
         """A picture of a whole HTML page, e.g. with several photos on it."""
         page = self._browser.new_page(viewport={"width": 200, "height": 200})

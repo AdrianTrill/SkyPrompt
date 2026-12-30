@@ -239,16 +239,60 @@ export function shortest(recipe: string): string {
     .join('\n');
 }
 
-/** Turns a recipe into a shape. Throws a RecipeError or a ShapeError that says what is wrong. */
-export function cook(name: string, recipe: string): Shape {
-  const lines = recipe.split(/[;\n]/).map((line) => line.trim().replace(/\s+/g, ' ')).filter(Boolean);
-  // Every connector starts a new block. The lines after it belong to it.
-  const blocks: { connector: string; lines: string[] }[] = [{ connector: '', lines: [] }];
-  for (const line of lines) {
+interface Block {
+  connector: string; // empty for the first one
+  lines: string[];
+}
+/** Every connector starts a new block. The lines after it belong to it. */
+function readBlocks(recipe: string): Block[] {
+  const blocks: Block[] = [{ connector: '', lines: [] }];
+  for (const line of recipe.split(/[;\n]/).map((line) => line.trim().replace(/\s+/g, ' ')).filter(Boolean)) {
     const word = CONNECTORS.find((c) => line.startsWith(`${c} `));
     if (word) blocks.push({ connector: word, lines: [line.slice(word.length + 1)] });
     else blocks.at(-1)!.lines.push(line);
   }
+  return blocks;
+}
+
+const works = (attempt: () => unknown): boolean => {
+  try {
+    attempt();
+    return true;
+  } catch {
+    return false;
+  }
+};
+
+/** Leaves out what a small language model made up, like "color barber", and keeps the rest. Throws if too little is left. */
+export function mend(recipe: string): string {
+  const mendLine = (line: string): string => {
+    const [name, ...words] = line.split(' ') as [string, ...string[]];
+    if (isSketch(line)) return works(() => sketch([line])) ? line : '';
+    if (!Object.hasOwn(KITS, name)) return line; // a ride, or nothing that can be saved
+    const said: string[][] = [];
+    for (const word of words) {
+      if (Object.hasOwn(KITS[name]!.defaults, word)) said.push([word]);
+      else said.at(-1)?.push(word);
+    }
+    return [name, ...said.filter((option) => works(() => readOptions(name, [...option]))).flat()].join(' ');
+  };
+  const mendBlock = ({ connector, lines }: Block): Block[] => {
+    if (connector === 'wears') return works(() => named(HATS, lines[0]!, 'hat')) ? [{ connector, lines: [lines[0]!] }] : [];
+    if (connector === 'holds') return works(() => propPieces(lines[0]!)) ? [{ connector, lines: [lines[0]!] }] : [];
+    const good = isSketch(lines[0] ?? '') ? lines.map(mendLine).filter(Boolean) : lines.slice(0, 1).map(mendLine);
+    return works(() => readModel(good, connector !== 'with')) ? [{ connector, lines: good }] : [];
+  };
+  const [first, ...others] = readBlocks(recipe);
+  const blocks = [...mendBlock(first!), ...others.flatMap(mendBlock).slice(0, 3)];
+  if (blocks[0]?.connector !== '') throw new RecipeError('nothing in this recipe says what to build');
+  const mended = blocks.map(({ connector, lines }) => `${connector} ${lines.join('\n')}`.trim()).join('\n');
+  cook('mended', mended);
+  return mended;
+}
+
+/** Turns a recipe into a shape. Throws a RecipeError or a ShapeError that says what is wrong. */
+export function cook(name: string, recipe: string): Shape {
+  const blocks = readBlocks(recipe);
   if (blocks[0]!.lines.length === 0) throw new RecipeError('a recipe starts with a kit or a sketch');
   if (blocks.length > 4) throw new RecipeError('a recipe can combine up to four things');
   const model = blocks.slice(1).reduce((m, block) => combine(m, block.connector, block.lines), readModel(blocks[0]!.lines));

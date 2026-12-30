@@ -1,11 +1,12 @@
 """The small model that was trained on this Mac: 0.6 billion numbers that turn words into recipes.
 
 It can't see, and its first try isn't always its best. So it makes several, every one is photographed on the
-real page, and a small vision model picks the one that shows best what was asked for.
+real page, and a small vision model picks the one that shows best what was asked for. It also knows little
+about the world. If it was trained with the recipes of the closest known shapes, it gets them here too.
 
-    uv run python -m skyprompt.apprentice eval/prompts/dev.json work/own
+    uv run python -m skyprompt.apprentice work/closest-dev work/own
 
-designs a whole list of prompts. It can be stopped and continued at any time.
+designs a whole folder of questions, made by web/library/ask.ts. It can be stopped and continued at any time.
 """
 
 import argparse
@@ -36,17 +37,24 @@ class Try:
     clear: float = 0  # how sure the small eyes are that it shows the prompt
 
 
+def check_trained(adapter: Path = TRAINED) -> None:
+    if not (adapter / "adapters.safetensors").exists():
+        raise FileNotFoundError(f"There is no trained model in {adapter}. See training/README.md")
+
+
 class Apprentice:
     """`adapter` is what the training changed. None is the untrained model, to compare."""
 
     def __init__(self, adapter: Path | None = TRAINED) -> None:
-        if adapter and not (adapter / "adapters.safetensors").exists():
-            raise FileNotFoundError(f"There is no trained model in {adapter}. See training/README.md")
+        if adapter:
+            check_trained(adapter)
         self._model, self._tokenizer = load(BASE, adapter_path=str(adapter) if adapter else None)[:2]
+        config = json.loads((adapter / "adapter_config.json").read_text()) if adapter else {}
+        self.wants_examples = bool(config.get("examples"))
 
-    def write(self, prompt: str, count: int = 1, daring: float = 0) -> list[str]:
+    def write(self, question: str, count: int = 1, daring: float = 0) -> list[str]:
         """Writes some recipes. With daring at 0 it is always the one that it finds likeliest."""
-        message = [{"role": "user", "content": prompt}]
+        message = [{"role": "user", "content": question}]
         tokens: Any = self._tokenizer.apply_chat_template(
             message, add_generation_prompt=True, enable_thinking=False
         )
@@ -65,56 +73,67 @@ def tries(
     camera: Camera,
     eyes: Eyes | None,
     prompt: str,
+    question: str = "",
     count: int = TRIES,
     stopped: Callable[[], bool] = lambda: False,
 ) -> Iterator[Try]:
     """Yields the first recipe that works, and later a better one if the eyes find one."""
 
+    seen: set[str] = set()
+
     def photograph(recipe: str) -> Try | None:
+        """None if it isn't a recipe, if the drones don't fit, or if it came before."""
         try:
-            return Try(recipe, camera.photo(recipe, plain=True))
-        except ValueError:  # it isn't a recipe, or the drones don't fit
+            mended = camera.mend(recipe)
+            if mended in seen:
+                return None
+            seen.add(mended)
+            return Try(mended, camera.photo(mended, plain=True))
+        except ValueError:
             return None
 
-    first = photograph(apprentice.write(prompt)[0])
+    asked = question if question and apprentice.wants_examples else prompt
+    first = photograph(apprentice.write(asked)[0])
     if first:
         yield first
     if eyes is None or stopped():
         return
-    recipes = dict.fromkeys(apprentice.write(prompt, count, daring=0.8))  # without what came twice
-    made = [
-        one for recipe in recipes if (one := photograph(recipe)) and one.recipe != (first and first.recipe)
-    ]
-    for one in [*([first] if first else []), *made]:
+    made = [first, *map(photograph, apprentice.write(asked, count, daring=0.8))]
+    good = [one for one in made if one]
+    for one in good:
         if stopped():
             return
         one.clear = eyes.agrees(one.photo, prompt)
-    best = max([*([first] if first else []), *made], key=lambda one: one.clear, default=None)
+    best = max(good, key=lambda one: one.clear, default=None)
     if best and best is not first:
         yield best
 
 
 def main() -> None:
     options = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    options.add_argument("prompts", type=Path)
+    options.add_argument("questions", type=Path)
     options.add_argument("folder", type=Path)
     options.add_argument("--adapter", type=Path, default=TRAINED)
     chosen = options.parse_args()
     chosen.folder.mkdir(parents=True, exist_ok=True)
     apprentice, eyes = Apprentice(chosen.adapter), Eyes(SMALL)
     with Camera() as camera:
-        for wish in json.loads(chosen.prompts.read_text())["prompts"]:
-            path = chosen.folder / f"{wish['id']}.json"
+        for asked in sorted(chosen.questions.glob("[a-z][0-9]*.json")):
+            wish, path = json.loads(asked.read_text()), chosen.folder / asked.name
             if path.exists():
                 continue
-            start, versions = time.perf_counter(), []
-            for made in tries(apprentice, camera, eyes, wish["text"]):
-                seconds = round(time.perf_counter() - start, 1)
-                versions.append({"recipe": made.recipe, "seconds": seconds, "clear": round(made.clear, 3)})
+            start, made, seconds = time.perf_counter(), [], []
+            for one in tries(apprentice, camera, eyes, wish["prompt"], wish["question"]):
+                made.append(one)
+                seconds.append(round(time.perf_counter() - start, 1))
+            versions = [
+                {"recipe": one.recipe, "seconds": took, "clear": round(one.clear, 3)}
+                for one, took in zip(made, seconds, strict=True)
+            ]
             path.write_text(
-                json.dumps({"id": wish["id"], "prompt": wish["text"], "versions": versions}, indent=1)
+                json.dumps({"id": wish["id"], "prompt": wish["prompt"], "versions": versions}, indent=1)
             )
-            print(f"{wish['text']}: {len(versions)} versions", flush=True)
+            print(f"{wish['prompt']}: {len(versions)} versions", flush=True)
 
 
 if __name__ == "__main__":

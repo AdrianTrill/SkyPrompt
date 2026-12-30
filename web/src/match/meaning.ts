@@ -6,12 +6,7 @@ export interface Nearest {
   entry: Entry;
   alike: number; // 1 means the same, below 0.4 has hardly anything to do with it
 }
-interface Reply {
-  id: number;
-  name?: number;
-  alike?: number;
-  error?: string;
-}
+type Reply = { id: number; order: number[]; alike: number } | { id: number; error: string }; // the closest name comes first
 
 /** The full address of the site, with a slash at the end. The worker needs it, because its own address is another one. */
 export const siteAddress = (base: string, origin: string): string => new URL(`${base}/`, origin).href;
@@ -44,14 +39,24 @@ export class Meaning {
     this.worker.postMessage({ base: siteAddress(this.base, location.origin) });
   }
 
-  async nearest(text: string): Promise<Nearest> {
+  private async compare(text: string): Promise<{ order: number[]; alike: number }> {
     this.prepare();
     const id = this.next++;
     const reply = await new Promise<Reply>((resolve, reject) => {
       this.waiting.set(id, { resolve, reject });
       this.worker!.postMessage({ id, text });
     });
-    if (reply.name === undefined) throw new Error(reply.error);
-    return { entry: this.owners[reply.name]!, alike: reply.alike! };
+    if ('error' in reply) throw new Error(reply.error);
+    return reply;
+  }
+
+  async nearest(text: string): Promise<Nearest> {
+    const { order, alike } = await this.compare(text);
+    return { entry: this.owners[order[0]!]!, alike };
+  }
+
+  /** All shapes, the closest one first. A shape with several names comes up several times. */
+  async closest(text: string): Promise<Entry[]> {
+    return (await this.compare(text)).order.map((name) => this.owners[name]!);
   }
 }

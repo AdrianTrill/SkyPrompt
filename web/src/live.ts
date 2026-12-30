@@ -21,12 +21,13 @@ export function readDesign(line: string): Design {
   return { shape: parseShape(message.shape) };
 }
 
-/** Yields the first version of a shape after a few seconds, and better ones as the model improves it. */
-export async function* design(prompt: string, signal: AbortSignal): AsyncGenerator<Design> {
+/** Yields the first version of a shape after a few seconds, and better ones as the model improves it. The question is
+ * the prompt with some examples, for a model that needs them. */
+export async function* design(prompt: string, question: string, signal: AbortSignal): AsyncGenerator<Design> {
   const reply = await fetch('/design', {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ prompt }),
+    body: JSON.stringify({ prompt, question }),
     signal,
   });
   if (!reply.ok || !reply.body) throw new DesignProblem('The local server did not answer. Is it still running?');

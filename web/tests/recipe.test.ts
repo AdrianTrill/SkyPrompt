@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { mashups } from '../library/mashups';
 import { readLibrary } from '../library/read';
 import { ball, place, swing, type Piece } from '../src/kits/pen';
-import { cook, shortest } from '../src/kits/recipe';
+import { cook, mend, shortest } from '../src/kits/recipe';
 import { recolor } from '../src/kits/variants';
 
 const folder = new URL('../library/', import.meta.url);
@@ -33,6 +33,18 @@ describe('recipes', () => {
     ['cub;holds __proto__', /thing to hold/],
     ['cub;on cub;on cub;on cub;on cub', /up to four/],
   ])('says what is wrong with "%s"', (recipe, problem) => expect(() => cook('x', recipe)).toThrow(problem));
+
+  it.each([
+    // These really came from the small model.
+    ['person pose hold outfit apron color barber second black\nwears beanie red\nholds balloon red', 'person pose hold outfit apron second black\nwears beanie red\nholds balloon red'],
+    ['person outfit suit color navy\nwears sombrero\nholds cake', 'person outfit suit color navy\nwears sombrero'],
+    ['car style mop wheels .5', 'car wheels .5'],
+    ['cub wings big color tan;on ball eye;on skateboard', 'cub color tan\non skateboard'],
+    ['ball body red: 0,0 2,2\nball eye what: 1\nball nose blue: 1,0 .5,.5', 'ball body red: 0,0 2,2\nball nose blue: 1,0 .5,.5'],
+    ['cub', 'cub'],
+  ])('mends "%s"', (recipe, mended) => expect(mend(recipe)).toBe(mended));
+
+  it.each(['', 'dragon', 'a nice cat', 'wears crown', 'ball', 'constructor', 'holds __proto__'])('cannot save "%s"', (recipe) => expect(() => mend(recipe)).toThrow());
 
   it('puts a hat on the head and a rider on the back', () => {
     const height = (recipe: string, name: string) => (cook('x', recipe).parts.find((part) => part.name === name) as unknown as { at: number[] }).at[1]!;

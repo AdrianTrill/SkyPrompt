@@ -29,27 +29,31 @@ from skyprompt.model import Model, ModelError, StoppedError
 from skyprompt.reviewer import versions
 from skyprompt.settings import SettingsError, load_settings
 
-# What a designer yields goes to the page as it is. Its second argument says when to stop.
-Designer = Callable[[str, Callable[[], bool]], Iterator[dict[str, Any]]]
-
 
 class Wish(BaseModel):
     prompt: str = Field(min_length=1, max_length=200)
+    # The prompt with the recipes of the closest shapes, for the small model.
+    question: str = Field(default="", max_length=8000)
+
+
+# What a designer yields goes to the page as it is. Its second argument says when to stop.
+Designer = Callable[[Wish, Callable[[], bool]], Iterator[dict[str, Any]]]
 
 
 class Workshop:
-    """Designs one prompt at a time, in a thread of its own, because Playwright's browser only works in
-    the thread that opened it. A design stops when nobody is waiting for it any more."""
+    """Designs one wish at a time, in a thread of its own, because both Playwright's browser and the models of
+    MLX only work in the thread that opened them. A design stops when nobody is waiting for it any more."""
 
-    def __init__(self, designer: Designer) -> None:
+    def __init__(self, designer: Designer, prepare: Callable[[], None] = lambda: None) -> None:
         self._designer = designer
         self._thread = ThreadPoolExecutor(1)
+        self._thread.submit(prepare)
 
-    def _work(self, prompt: str, stopped: threading.Event) -> Iterator[dict[str, Any]]:
+    def _work(self, wish: Wish, stopped: threading.Event) -> Iterator[dict[str, Any]]:
         if stopped.is_set():
             return
         try:
-            for made in self._designer(prompt, stopped.is_set):
+            for made in self._designer(wish, stopped.is_set):
                 yield made
                 if stopped.is_set():
                     return
@@ -63,12 +67,12 @@ class Workshop:
             traceback.print_exc()
             yield {"problem": "Something went wrong while designing."}
 
-    async def design(self, prompt: str) -> AsyncGenerator[str]:
+    async def design(self, wish: Wish) -> AsyncGenerator[str]:
         loop, ready = asyncio.get_running_loop(), asyncio.Queue[dict[str, Any] | None]()
         stopped = threading.Event()
 
         def work() -> None:
-            for message in self._work(prompt, stopped):
+            for message in self._work(wish, stopped):
                 loop.call_soon_threadsafe(ready.put_nowait, message)
             loop.call_soon_threadsafe(ready.put_nowait, None)
 
@@ -80,9 +84,9 @@ class Workshop:
             stopped.set()
 
 
-def create_app(designer: Designer) -> FastAPI:
+def create_app(designer: Designer, model: str = "own", prepare: Callable[[], None] = lambda: None) -> FastAPI:
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
-    workshop = Workshop(designer)
+    workshop = Workshop(designer, prepare)
 
     @app.middleware("http")
     async def only_this_page(request: Request, answer: Callable[[Request], Awaitable[Response]]) -> Response:
@@ -94,18 +98,19 @@ def create_app(designer: Designer) -> FastAPI:
 
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
 
-    @app.get("/")
-    @app.get("/{name}/")
+    # Next.js asks with HEAD if a page exists before somebody clicks on its link.
+    @app.api_route("/", methods=["GET", "HEAD"])
+    @app.api_route("/{name}/", methods=["GET", "HEAD"])
     def page(name: str = "") -> Response:
         file = SITE / name / "index.html"
         if not file.resolve().is_relative_to(SITE.resolve()) or not file.exists():
             return Response(status_code=404)
-        html = file.read_text(encoding="utf-8").replace("<html", "<html data-live", 1)
+        html = file.read_text(encoding="utf-8").replace("<html", f'<html data-live="{model}"', 1)
         return HTMLResponse(html, headers={"Cache-Control": "no-store"})
 
     @app.post("/design")
     def design(wish: Wish) -> StreamingResponse:
-        return StreamingResponse(workshop.design(wish.prompt), media_type="application/x-ndjson")
+        return StreamingResponse(workshop.design(wish), media_type="application/x-ndjson")
 
     app.mount("/", StaticFiles(directory=SITE))
     return app
@@ -116,34 +121,38 @@ def language_model(rounds: int | None) -> Designer:
     model = Model(load_settings())
     cameras: list[Camera] = []
 
-    def design(prompt: str, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
+    def design(wish: Wish, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
         if rounds != 0 and not cameras and model.sees():
             cameras.append(Camera().__enter__())
-        for version in versions(model, prompt, cameras[0] if cameras else None, rounds, stopped=stopped):
+        for version in versions(model, wish.prompt, cameras[0] if cameras else None, rounds, stopped=stopped):
             yield {"shape": version.shape.to_json()}
 
     return design
 
 
-def own_model() -> Designer:
-    """The small trained model and its eyes, both on this Mac."""
-    from skyprompt.apprentice import Apprentice, tries
+def own_model() -> tuple[Designer, Callable[[], None]]:
+    """The small trained model and its eyes, both on this Mac. The second function loads them in advance."""
+    from skyprompt.apprentice import Apprentice, check_trained, tries
     from skyprompt.eyes import SMALL, Eyes
 
-    apprentice, eyes = Apprentice(), Eyes(SMALL)
-    cameras: list[Camera] = []
+    check_trained()
+    tools: list[tuple[Apprentice, Eyes, Camera]] = []
 
-    def design(prompt: str, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
-        if not cameras:
-            cameras.append(Camera().__enter__())
+    def prepare() -> None:
+        if not tools:
+            tools.append((Apprentice(), Eyes(SMALL), Camera().__enter__()))
+
+    def design(wish: Wish, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
+        prepare()
+        apprentice, eyes, camera = tools[0]
         nothing = True
-        for made in tries(apprentice, cameras[0], eyes, prompt, stopped=stopped):
+        for made in tries(apprentice, camera, eyes, wish.prompt, wish.question, stopped=stopped):
             nothing = False
             yield {"recipe": made.recipe, "note": "designed by your own model"}
         if nothing and not stopped():
             yield {"problem": "The small model found no recipe for that. Try other words."}
 
-    return design
+    return design, prepare
 
 
 def main() -> None:
@@ -155,11 +164,15 @@ def main() -> None:
     if not (SITE / "index.html").exists():
         raise SystemExit("The page isn't built yet. Run: cd web && npm run build")
     try:
-        designer = own_model() if chosen.model == "own" else language_model(chosen.rounds)
+        if chosen.model == "own":
+            designer, prepare = own_model()
+        else:
+            designer, prepare = language_model(chosen.rounds), lambda: None
     except (SettingsError, ModelError, FileNotFoundError) as error:
         raise SystemExit(str(error)) from None
     print(f"Open http://127.0.0.1:{chosen.port} (Ctrl+C stops it)", flush=True)
-    uvicorn.run(create_app(designer), host="127.0.0.1", port=chosen.port, log_level="warning")
+    app = create_app(designer, chosen.model, prepare)
+    uvicorn.run(app, host="127.0.0.1", port=chosen.port, log_level="warning")
 
 
 if __name__ == "__main__":

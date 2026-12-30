@@ -1,0 +1,1193 @@
+{
+  "notes": "judge: Qwen3-VL-8B-Instruct, 4 bit. recognized: it picked the right prompt out of 10. clear_match: how sure it is, on average, that the picture clearly shows the prompt. dev: the 20 development prompts. unseen: 40 things that were in none of the training data. The small model saw neither set.",
+  "results": [
+    {
+      "designer": "The site: library, combining and closest meaning",
+      "set": "dev",
+      "prompts": 20,
+      "designed": 20,
+      "recognized": 20,
+      "clear_match": 0.9311,
+      "seconds": null,
+      "each": [
+        {
+          "prompt": "a heart",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a motorcycle",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a dragon flapping its wings",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a horse",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "an airplane",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a rose",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a house with a chimney",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a goldfish",
+          "recognized": true,
+          "clear": 0.9998
+        },
+        {
+          "prompt": "a sports car",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a coffee mug",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a jumping dolphin",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a robot",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a wind turbine",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a Christmas tree",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cat on a skateboard",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "an astronaut riding a horse",
+          "recognized": true,
+          "clear": 0.9991
+        },
+        {
+          "prompt": "a fox in a hot air balloon",
+          "recognized": true,
+          "clear": 0.6225
+        },
+        {
+          "prompt": "a bird wearing a crown",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cupcake with rocket engines",
+          "recognized": true,
+          "clear": 0.0006
+        },
+        {
+          "prompt": "a dog driving a tractor",
+          "recognized": true,
+          "clear": 0.9999
+        }
+      ]
+    },
+    {
+      "designer": "Small trained model, first try",
+      "set": "dev",
+      "prompts": 20,
+      "designed": 16,
+      "recognized": 17,
+      "clear_match": 0.5851,
+      "seconds": 2.5,
+      "each": [
+        {
+          "prompt": "a heart",
+          "recognized": true,
+          "clear": 0.9399
+        },
+        {
+          "prompt": "a motorcycle",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a dragon flapping its wings",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a horse",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an airplane",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a rose",
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a house with a chimney",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a goldfish",
+          "recognized": true,
+          "clear": 0.977
+        },
+        {
+          "prompt": "a sports car",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a coffee mug",
+          "recognized": true,
+          "clear": 0.982
+        },
+        {
+          "prompt": "a jumping dolphin",
+          "recognized": false,
+          "clear": 0.7773
+        },
+        {
+          "prompt": "a robot",
+          "recognized": false,
+          "clear": 0.011
+        },
+        {
+          "prompt": "a wind turbine",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a Christmas tree",
+          "recognized": true,
+          "clear": 0.9707
+        },
+        {
+          "prompt": "a cat on a skateboard",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "an astronaut riding a horse",
+          "recognized": true,
+          "clear": 0.0032
+        },
+        {
+          "prompt": "a fox in a hot air balloon",
+          "recognized": true,
+          "clear": 0.8176
+        },
+        {
+          "prompt": "a bird wearing a crown",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cupcake with rocket engines",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a dog driving a tractor",
+          "recognized": true,
+          "clear": 0.2227
+        }
+      ]
+    },
+    {
+      "designer": "Small trained model, best of 5",
+      "set": "dev",
+      "prompts": 20,
+      "designed": 18,
+      "recognized": 16,
+      "clear_match": 0.6228,
+      "seconds": 5.5,
+      "each": [
+        {
+          "prompt": "a heart",
+          "recognized": true,
+          "clear": 0.9399
+        },
+        {
+          "prompt": "a motorcycle",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a dragon flapping its wings",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a horse",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an airplane",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a rose",
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a house with a chimney",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a goldfish",
+          "recognized": true,
+          "clear": 0.9526
+        },
+        {
+          "prompt": "a sports car",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a coffee mug",
+          "recognized": true,
+          "clear": 0.982
+        },
+        {
+          "prompt": "a jumping dolphin",
+          "recognized": false,
+          "clear": 0.7773
+        },
+        {
+          "prompt": "a robot",
+          "recognized": false,
+          "clear": 0.011
+        },
+        {
+          "prompt": "a wind turbine",
+          "recognized": false,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a Christmas tree",
+          "recognized": true,
+          "clear": 0.9707
+        },
+        {
+          "prompt": "a cat on a skateboard",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "an astronaut riding a horse",
+          "recognized": true,
+          "clear": 0.0032
+        },
+        {
+          "prompt": "a fox in a hot air balloon",
+          "recognized": true,
+          "clear": 0.8176
+        },
+        {
+          "prompt": "a bird wearing a crown",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cupcake with rocket engines",
+          "recognized": true,
+          "clear": 0.0032
+        },
+        {
+          "prompt": "a dog driving a tractor",
+          "recognized": true,
+          "clear": 0.9988
+        }
+      ]
+    },
+    {
+      "designer": "DeepSeek V4.1 Flash, first try",
+      "set": "dev",
+      "prompts": 20,
+      "designed": 20,
+      "recognized": 19,
+      "clear_match": 0.7509,
+      "seconds": 4.0,
+      "each": [
+        {
+          "prompt": "a heart",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a motorcycle",
+          "recognized": true,
+          "clear": 0.023
+        },
+        {
+          "prompt": "a dragon flapping its wings",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a horse",
+          "recognized": true,
+          "clear": 0.7311
+        },
+        {
+          "prompt": "an airplane",
+          "recognized": true,
+          "clear": 0.9997
+        },
+        {
+          "prompt": "a rose",
+          "recognized": true,
+          "clear": 0.0953
+        },
+        {
+          "prompt": "a house with a chimney",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a goldfish",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a sports car",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a coffee mug",
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "a jumping dolphin",
+          "recognized": false,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a robot",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a wind turbine",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a Christmas tree",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cat on a skateboard",
+          "recognized": true,
+          "clear": 0.9981
+        },
+        {
+          "prompt": "an astronaut riding a horse",
+          "recognized": true,
+          "clear": 0.148
+        },
+        {
+          "prompt": "a fox in a hot air balloon",
+          "recognized": true,
+          "clear": 0.0474
+        },
+        {
+          "prompt": "a bird wearing a crown",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a cupcake with rocket engines",
+          "recognized": true,
+          "clear": 0.9985
+        },
+        {
+          "prompt": "a dog driving a tractor",
+          "recognized": true,
+          "clear": 0.977
+        }
+      ]
+    },
+    {
+      "designer": "DeepSeek V4.1 Flash, after a second look",
+      "set": "dev",
+      "prompts": 20,
+      "designed": 20,
+      "recognized": 19,
+      "clear_match": 0.8778,
+      "seconds": 23.2,
+      "each": [
+        {
+          "prompt": "a heart",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a motorcycle",
+          "recognized": true,
+          "clear": 0.9914
+        },
+        {
+          "prompt": "a dragon flapping its wings",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a horse",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "an airplane",
+          "recognized": true,
+          "clear": 0.9948
+        },
+        {
+          "prompt": "a rose",
+          "recognized": true,
+          "clear": 0.0601
+        },
+        {
+          "prompt": "a house with a chimney",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a goldfish",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a sports car",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a coffee mug",
+          "recognized": true,
+          "clear": 0.9975
+        },
+        {
+          "prompt": "a jumping dolphin",
+          "recognized": false,
+          "clear": 0.7773
+        },
+        {
+          "prompt": "a robot",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a wind turbine",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a Christmas tree",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cat on a skateboard",
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "an astronaut riding a horse",
+          "recognized": true,
+          "clear": 0.7311
+        },
+        {
+          "prompt": "a fox in a hot air balloon",
+          "recognized": true,
+          "clear": 0.9981
+        },
+        {
+          "prompt": "a bird wearing a crown",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cupcake with rocket engines",
+          "recognized": true,
+          "clear": 0.0067
+        },
+        {
+          "prompt": "a dog driving a tractor",
+          "recognized": true,
+          "clear": 0.9999
+        }
+      ]
+    },
+    {
+      "designer": "The closest shape among those that it was trained with",
+      "set": "unseen",
+      "prompts": 40,
+      "designed": 16,
+      "recognized": 21,
+      "clear_match": 0.1031,
+      "seconds": null,
+      "each": [
+        {
+          "prompt": "a dog",
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "a tiger",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cornflower",
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "an archer",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a grandfather",
+          "recognized": false,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a jellyfish",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a parasaurolophus",
+          "recognized": true,
+          "clear": 0.0032
+        },
+        {
+          "prompt": "a sparrow",
+          "recognized": true,
+          "clear": 0.023
+        },
+        {
+          "prompt": "a student",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a weightlifter",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a crow",
+          "recognized": false,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a raccoon",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a violinist",
+          "recognized": true,
+          "clear": 0.0004
+        },
+        {
+          "prompt": "a girl",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hedgehog",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a narwhal",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a condor",
+          "recognized": true,
+          "clear": 0.1824
+        },
+        {
+          "prompt": "a bride",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a seagull",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a canary",
+          "recognized": true,
+          "clear": 0.0601
+        },
+        {
+          "prompt": "a skyscraper",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hamster",
+          "recognized": true,
+          "clear": 0.2227
+        },
+        {
+          "prompt": "a llama",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a panda",
+          "recognized": true,
+          "clear": 0.3775
+        },
+        {
+          "prompt": "a teacher",
+          "recognized": false,
+          "clear": 0.2689
+        },
+        {
+          "prompt": "a guitarist",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a mammoth",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hospital",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a wizard",
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "a cowboy",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an orchid",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a treehouse",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a moped",
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a wolf",
+          "recognized": true,
+          "clear": 0.982
+        },
+        {
+          "prompt": "a squirrel",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a woodpecker",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a fly",
+          "recognized": false,
+          "clear": 0.0052
+        },
+        {
+          "prompt": "a dalmatian",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bull",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a programmer",
+          "recognized": false,
+          "clear": 0.0
+        }
+      ]
+    },
+    {
+      "designer": "Small trained model, first try",
+      "set": "unseen",
+      "prompts": 40,
+      "designed": 21,
+      "recognized": 21,
+      "clear_match": 0.1811,
+      "seconds": 1.8,
+      "each": [
+        {
+          "prompt": "a dog",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a tiger",
+          "recognized": true,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "a cornflower",
+          "recognized": true,
+          "clear": 0.0019
+        },
+        {
+          "prompt": "an archer",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a grandfather",
+          "recognized": true,
+          "clear": 0.0067
+        },
+        {
+          "prompt": "a jellyfish",
+          "recognized": true,
+          "clear": 0.9859
+        },
+        {
+          "prompt": "a parasaurolophus",
+          "recognized": true,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a sparrow",
+          "recognized": true,
+          "clear": 0.0015
+        },
+        {
+          "prompt": "a student",
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a weightlifter",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a crow",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a raccoon",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a violinist",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a girl",
+          "recognized": true,
+          "clear": 0.9997
+        },
+        {
+          "prompt": "a hedgehog",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a narwhal",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a condor",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bride",
+          "recognized": true,
+          "clear": 0.0006
+        },
+        {
+          "prompt": "a seagull",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a canary",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a skyscraper",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hamster",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a llama",
+          "recognized": true,
+          "clear": 0.0009
+        },
+        {
+          "prompt": "a panda",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a teacher",
+          "recognized": false,
+          "clear": 0.2227
+        },
+        {
+          "prompt": "a guitarist",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a mammoth",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hospital",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a wizard",
+          "recognized": true,
+          "clear": 0.9959
+        },
+        {
+          "prompt": "a cowboy",
+          "recognized": true,
+          "clear": 0.023
+        },
+        {
+          "prompt": "an orchid",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a treehouse",
+          "recognized": false,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a moped",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a wolf",
+          "recognized": false,
+          "clear": 0.0004
+        },
+        {
+          "prompt": "a squirrel",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a woodpecker",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a fly",
+          "recognized": true,
+          "clear": 0.0052
+        },
+        {
+          "prompt": "a dalmatian",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bull",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a programmer",
+          "recognized": false,
+          "clear": 0.0001
+        }
+      ]
+    },
+    {
+      "designer": "Small trained model, best of 5",
+      "set": "unseen",
+      "prompts": 40,
+      "designed": 26,
+      "recognized": 24,
+      "clear_match": 0.2055,
+      "seconds": 9.4,
+      "each": [
+        {
+          "prompt": "a dog",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a tiger",
+          "recognized": true,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "a cornflower",
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "an archer",
+          "recognized": true,
+          "clear": 0.023
+        },
+        {
+          "prompt": "a grandfather",
+          "recognized": true,
+          "clear": 0.0067
+        },
+        {
+          "prompt": "a jellyfish",
+          "recognized": true,
+          "clear": 0.9859
+        },
+        {
+          "prompt": "a parasaurolophus",
+          "recognized": true,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "a sparrow",
+          "recognized": true,
+          "clear": 0.0015
+        },
+        {
+          "prompt": "a student",
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a weightlifter",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a crow",
+          "recognized": true,
+          "clear": 0.0007
+        },
+        {
+          "prompt": "a raccoon",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a violinist",
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a girl",
+          "recognized": true,
+          "clear": 0.9997
+        },
+        {
+          "prompt": "a hedgehog",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a narwhal",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a condor",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bride",
+          "recognized": true,
+          "clear": 0.0006
+        },
+        {
+          "prompt": "a seagull",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a canary",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a skyscraper",
+          "recognized": false,
+          "clear": 0.0025
+        },
+        {
+          "prompt": "a hamster",
+          "recognized": true,
+          "clear": 0.0025
+        },
+        {
+          "prompt": "a llama",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a panda",
+          "recognized": false,
+          "clear": 0.0004
+        },
+        {
+          "prompt": "a teacher",
+          "recognized": false,
+          "clear": 0.2227
+        },
+        {
+          "prompt": "a guitarist",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a mammoth",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hospital",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a wizard",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cowboy",
+          "recognized": true,
+          "clear": 0.9707
+        },
+        {
+          "prompt": "an orchid",
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a treehouse",
+          "recognized": false,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a moped",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a wolf",
+          "recognized": false,
+          "clear": 0.0004
+        },
+        {
+          "prompt": "a squirrel",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a woodpecker",
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a fly",
+          "recognized": true,
+          "clear": 0.0019
+        },
+        {
+          "prompt": "a dalmatian",
+          "recognized": false,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a bull",
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a programmer",
+          "recognized": false,
+          "clear": 0.0001
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { readLibrary } from '../library/read';
 import { cook } from '../src/kits/recipe';
+import { chooseExamples, kindOf, question } from '../src/match/examples';
 import { Library, typos } from '../src/match/library';
 import { siteAddress } from '../src/match/meaning';
 import { plain } from '../src/match/words';
@@ -65,5 +66,13 @@ describe('finding a shape', () => {
   it('finds its files at home and in a folder of GitHub Pages', () => {
     expect(siteAddress('', 'http://localhost:3000')).toBe('http://localhost:3000/');
     expect(siteAddress('/SkyPrompt', 'https://name.github.io')).toBe('https://name.github.io/SkyPrompt/');
+  });
+
+  it('asks the small model with one example of every kind, the closest one last', () => {
+    expect(['running horse', 'white horse', 'golden horse', 'sea horse'].map(kindOf)).toEqual(['horse', 'horse', 'horse', 'sea horse']);
+    const row = (name: string, recipe: string, category = 'Animals') => ({ names: [name], category, recipe });
+    const examples = chooseExamples([row('running fox', 'beast tail bushy color orange'), row('fox', 'beast'), row('fox with a hat', 'beast;wears top hat', 'Odd combinations'), row('map', 'x'.repeat(601)), row('wolf cub', 'cub color grey;wears beanie')]);
+    expect(question('a wolf', examples)).toBe('a wolf\n\nwolf cub:\ncub color grey\nwears beanie\n\nfox:\nbeast tail bushy color orange');
+    expect(question('a wolf', [])).toBe('a wolf');
   });
 });
