@@ -11,6 +11,15 @@ const SAME: Readonly<Record<string, string>> = {
 /** Words that end in s without being more than one. */
 const SINGLE = new Set('bus glass dress chess cactus octopus walrus swiss cross moss grass pegasus tyrannosaurus triceratops stegosaurus brontosaurus spinosaurus allosaurus diplodocus parasaurolophus ankylosaurus hibiscus lotus glasses sunglasses headphones jeans trousers pants scissors pliers circus venus uranus mars paris christmas compass bass canvas virus gas lens iris this his its is was yes princess wheelchairless goddess waitress business wireless atlas cosmos'.split(' '));
 
+const MANY: Readonly<Record<string, string>> = { man: 'men', woman: 'women', child: 'children', mouse: 'mice', goose: 'geese', wolf: 'wolves', leaf: 'leaves', knife: 'knives', foot: 'feet', tooth: 'teeth', fish: 'fish', sheep: 'sheep', deer: 'deer', person: 'people', reindeer: 'reindeer', elf: 'elves', dwarf: 'dwarves' };
+
+/** "red fox" becomes "red foxes". */
+export function plural(name: string): string {
+  const [, before, word] = /^(.*?)([^ ]*)$/.exec(name)!;
+  const many = MANY[word!] ?? (/[^aeiou]y$/.test(word!) ? `${word!.slice(0, -1)}ies` : /(s|x|z|ch|sh)$/.test(word!) ? `${word}es` : `${word}s`);
+  return before + many;
+}
+
 function singular(word: string): string {
   if (word.length < 4 || !word.endsWith('s') || word.endsWith('ss') || SINGLE.has(word)) return word;
   if (word.endsWith('ies') && word.length > 4) return word.slice(0, -3) + 'y';

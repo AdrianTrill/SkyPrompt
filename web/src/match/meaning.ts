@@ -13,6 +13,9 @@ interface Reply {
   error?: string;
 }
 
+/** The full address of the site, with a slash at the end. The worker needs it, because its own address is another one. */
+export const siteAddress = (base: string, origin: string): string => new URL(`${base}/`, origin).href;
+
 export class Meaning {
   private worker: Worker | undefined;
   private readonly waiting = new Map<number, { resolve(reply: Reply): void; reject(error: Error): void }>();
@@ -38,7 +41,7 @@ export class Meaning {
       for (const { reject } of this.waiting.values()) reject(new Error(event.message));
       this.waiting.clear();
     };
-    this.worker.postMessage({ base: new URL(this.base || '/', location.origin).href });
+    this.worker.postMessage({ base: siteAddress(this.base, location.origin) });
   }
 
   async nearest(text: string): Promise<Nearest> {

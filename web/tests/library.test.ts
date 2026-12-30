@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { readLibrary } from '../library/read';
 import { cook } from '../src/kits/recipe';
 import { Library, typos } from '../src/match/library';
+import { siteAddress } from '../src/match/meaning';
 import { plain } from '../src/match/words';
 
 const folder = new URL('../library/', import.meta.url);
@@ -16,7 +17,8 @@ describe('finding a shape', () => {
     ['a horse that is running', 'running horse'],
     ['firetruck', 'fire engine'],
     ['a big fluffy dog', 'dog'],
-    ['two red cats', 'two × red cat'],
+    ['two red cats', 'two red cats'],
+    ['three foxes', 'three foxes'],
     ['a cat with a crown on a skateboard', 'cat with a crown on a skateboard'],
     ['a frog in a teacup holding a red umbrella', 'frog in a teacup with a red umbrella'],
     ['a surfing lion', 'lion on a surfboard'],
@@ -58,5 +60,10 @@ describe('finding a shape', () => {
   it('counts typos', () => {
     expect([typos('cat', 'cat'), typos('cat', 'cut'), typos('form', 'from'), typos('dragon', 'dragn'), typos('cat', 'elephant')]).toEqual([0, 1, 1, 1, 3]);
     expect(plain('The CATS, on Skateboards!')).toBe('cat on skateboard');
+  });
+
+  it('finds its files at home and in a folder of GitHub Pages', () => {
+    expect(siteAddress('', 'http://localhost:3000')).toBe('http://localhost:3000/');
+    expect(siteAddress('/SkyPrompt', 'https://name.github.io')).toBe('https://name.github.io/SkyPrompt/');
   });
 });

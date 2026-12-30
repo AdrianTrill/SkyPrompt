@@ -5,7 +5,7 @@ import { HATS, PROPS, SKETCHED_PROPS } from '../kits/people.ts';
 import { cook } from '../kits/recipe.ts';
 import { RIDES } from '../kits/rides.ts';
 import { DOING, inRide, onRide, recolor, withOption } from '../kits/variants.ts';
-import { plain, plainWords } from './words.ts';
+import { plain, plainWords, plural } from './words.ts';
 
 export interface Entry {
   index: number;
@@ -194,7 +194,7 @@ export class Library {
     if (count > 1) {
       const several = [recipe, ...Array.from({ length: count - 1 }, () => `with ${recipe}`)].join(';');
       if (/;(wears|holds|on|in|with) /.test(recipe)) exact = false;
-      else [recipe, name] = [several, `${count === 2 ? 'two' : 'three'} × ${name}`];
+      else [recipe, name] = [several, `${count === 2 ? 'two' : 'three'} ${plural(name)}`];
     }
     return { recipe, name, exact, ...(unsure && { unsure }) };
   }

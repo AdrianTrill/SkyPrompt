@@ -13,7 +13,7 @@ import { Stage } from '../scene/stage';
 import { encodeShape, type Shape } from '../shape';
 import { pack, unpack, type Shared } from '../share';
 import { PROGRAMME } from './programme.ts';
-import { getState, setState } from './state';
+import { setState } from './state';
 
 const DRONES = 2000;
 const FAST = 5; // times real speed
@@ -206,6 +206,7 @@ export class Theater {
       if (plan?.nearCrashes === 0) {
         this.upcoming = { plan, wish };
         this.show.fly(plan);
+        void this.offerLink(wish);
         this.noticeTakeoff(); // at once, because in a hidden tab another plan can arrive before the next frame
         return true;
       }
@@ -228,11 +229,14 @@ export class Theater {
     this.stage.aim(plan);
     if (performance.getEntriesByName('skyprompt:enter').length) performance.measure('skyprompt:first-movement', 'skyprompt:enter');
     performance.clearMarks('skyprompt:enter');
-    setState({ title: wish.title, note: wish.note ?? '', shared: '' });
-    if (wish.shared)
-      void pack(wish.shared).then((shared) => {
-        if (getState().title === wish.title) setState({ shared });
-      });
+    setState({ title: wish.title, note: wish.note ?? '' });
+  }
+
+  /** The link changes as soon as a flight is certain, so whoever copies it gets what they asked for last. */
+  private async offerLink({ shared }: Wish): Promise<void> {
+    const mine = this.latest;
+    const link = shared ? await pack(shared) : '';
+    if (mine === this.latest) setState({ shared: link });
   }
 
   /** Flies every version that the visitor's own model designs, in live mode. */
