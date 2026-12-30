@@ -106,8 +106,9 @@ def test_stops_when_nobody_waits_any_more() -> None:
     assert made == ["old 0", "new 0", "new 1", "new 2"]
 
 
-def test_prepares_in_the_thread_that_designs() -> None:
+def test_prepares_in_the_thread_that_designs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     # The models of MLX and Playwright's browser only work in the thread that opened them.
+    monkeypatch.setattr(live, "SITE", tmp_path)
     threads: list[int] = []
 
     def design(_: live.Wish, __: Callable[[], bool]) -> Iterator[dict[str, Any]]:
