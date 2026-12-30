@@ -48,5 +48,33 @@ PYTHONPATH=python uv run python -m skyprompt.apprentice work/questions-dev work/
 PYTHONPATH=python uv run python -m skyprompt.apprentice work/closest-unseen work/own-unseen
 PYTHONPATH=python uv run python eval/judge.py dev work/site work/own
 PYTHONPATH=python uv run python eval/judge.py unseen work/closest-unseen work/own-unseen
+```
+
+The results are in [`results/small-model-1.json`](../results/small-model-1.json).
+
+## Details added with the second small model, before the final test
+
+- [`prompts/wild.json`](prompts/wild.json): 40 open wishes, the way people type them. They were written before the examples that the model
+  learns from, and a program keeps everything near them out of the training.
+- [`prompts/new.json`](prompts/new.json): 34 single things, picked by chance from the examples and then taken out of them. For this test they are
+  taken out of the library too.
+- [`prompts/changes.json`](prompts/changes.json): 24 changes such as "he looks too happy, make him grumpy", in other words than in the training
+  data. A program checks that the change is there and everything else is still the same.
+- The earlier `unseen` list isn't used any more, because it has everyday things such as a wolf, which the second model may know.
+- What visitors get is measured **on the real page**: [`page.py`](page.py) types every wish in Chrome, with the model in the browser, and
+  keeps what the drones show first, and after the second look.
+- The small vision model that gives the designs their second look (TinyCLIP) is another one than the judge.
+
+```sh
+uv sync --group judge --group train
+cd web && npm run build
+node --experimental-transform-types library/ask.ts ../eval/prompts/wild.json ../work/wild-site
+node --experimental-transform-types library/ask.ts ../eval/prompts/new.json ../work/new-site unseen
+node --experimental-transform-types library/ask-changes.ts > ../work/changes.jsonl && cd ..
+PYTHONPATH=python uv run python eval/page.py wild work/wild-page
+PYTHONPATH=python uv run python eval/page.py new work/new-page --unseen
+PYTHONPATH=python uv run python eval/judge.py wild work/wild-site work/wild-v1 work/wild-page
+PYTHONPATH=python uv run python eval/judge.py new work/new-site work/new-v1 work/new-page
+PYTHONPATH=python uv run python eval/changes.py
 PYTHONPATH=python uv run python eval/small.py                                       # results/small-model.json
 ```

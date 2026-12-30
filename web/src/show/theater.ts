@@ -7,6 +7,7 @@ import { Model, canRun, modelAddress } from '../designer/model.ts';
 import { DesignProblem, design } from '../live';
 import { followUp, inOne, readable } from '../match/change.ts';
 import { decide } from '../match/decide.ts';
+import { greeting } from '../match/greetings.ts';
 import { Library, type Entry } from '../match/library.ts';
 import { refusal, REFUSALS } from '../match/manners.ts';
 import { Meaning, siteAddress, type Nearest } from '../match/meaning';
@@ -164,7 +165,8 @@ export class Theater {
     if (known?.exact) return void (await this.fly(this.fromRecipe(known.title, known.recipe)));
     if (isLive()) return this.flyDesigns(input, signal);
     if (this.model) return this.think(input, signal, wished ? now : undefined);
-    const found = await this.closestTo(input);
+    const message = greeting(input);
+    const found = message ? this.fromRecipe(input, message) : await this.closestTo(input);
     if (signal.aborted) return;
     if (!found) this.say('The drones have never seen that. Try an animal, a vehicle, or "any text in quotes".');
     else await this.fly(found);
@@ -272,7 +274,8 @@ export class Theater {
     setState({ idea: '', sketch: null });
     if (signal.aborted) return;
     if (now && followUp(wish, there) === 'change') return this.say('The drones did not understand that. Please try it in other words.');
-    const found = await this.closestTo(wish);
+    const message = greeting(wish);
+    const found = message ? this.fromRecipe(wish, message) : await this.closestTo(wish);
     if (!signal.aborted && found) await this.fly(found);
   }
 

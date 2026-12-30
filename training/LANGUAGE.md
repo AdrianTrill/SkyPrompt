@@ -61,6 +61,8 @@ where it is (`top bottom left right sides front back inside around`), where exac
 
 - `front` is on it, `sides` is left and right, `around` is several of them all around, `inside` is in something hollow.
 - Sizes compare a part with what it is attached to. Without a word it is about half as large.
+- With `of`, everything belongs to that part: `two white triangle bottom of oval upside-down`. What stands on the `left` is mirrored.
+- `tall narrow` is slim. `long` makes the longer side longer, whichever that is.
 
 **Forms:** box (wide), block (square), pillow, triangle, roof, wedge, kite, gem, hexagon, dome, bowl, bucket, lampshade,
 barrel, bell, hourglass, drop, egg, heart, moon, leaf, bolt, plus, arrow, shield, crown, mountain, hill, rock, bottle, vase,

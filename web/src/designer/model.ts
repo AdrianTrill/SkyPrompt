@@ -9,9 +9,10 @@ export const modelAddress = (): string => document.documentElement.dataset.model
 interface Adapter {
   features: ReadonlySet<string>;
 }
-/** The model needs a graphics card that the browser may use, with short numbers. */
+/** The model needs a graphics card that the browser may use, with short numbers, and more memory than most phones have. */
 export async function canRun(): Promise<boolean> {
-  const { gpu } = navigator as unknown as { gpu?: { requestAdapter(): Promise<Adapter | null> } };
+  const { gpu, deviceMemory = 4 } = navigator as unknown as { gpu?: { requestAdapter(): Promise<Adapter | null> }; deviceMemory?: number };
+  if (matchMedia('(pointer: coarse)').matches && deviceMemory < 8) return false;
   try {
     return (await gpu?.requestAdapter())?.features.has('shader-f16') ?? false;
   } catch {

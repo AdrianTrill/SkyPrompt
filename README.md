@@ -8,10 +8,12 @@
 
 There is nothing to install and no server: everything runs in your browser. Try
 
-- `a cat with a crown on a skateboard`, `two red hearts`, `a bear eating pizza`
+- `a wizard fighting a dragon`, `storm in a teacup`, `when pigs fly`, `a trash can monster`
+- then talk to it: `make the dragon tiny`, `add a moon`, `he looks too happy`
+- `happy birthday anna`, `la mulți ani maria`, `ein Hund im Regen`
 - `"marry me"`: text in quotes is written in the sky
 - a picture: drop your logo on the page
-- [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with more than 2,000 shapes
+- [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with more than 8,700 shapes
 - **Share**: the link contains the whole show
 
 ## In numbers
@@ -22,30 +24,31 @@ There is nothing to install and no server: everything runs in your browser. Try
 | Near-crashes | **0**, checked over whole flights. With random places it would be more than 6,000 |
 | Planning a flight | 0.12 s in the browser, more than 20 times faster than SciPy's exact solver, with the same total distance |
 | From Enter to the first movement | 0.4 to 1.4 s on the public site, with an Apple M4 |
-| Shapes | more than 2,000 recipes, each formed once by the real flight code before it gets on the page |
-| Recognized by an independent vision model | 20 of 20 development prompts. The final test with 100 others is still to come |
-| Page | 0.6 MB. The text model for new words (about 40 MB) only loads when you start to type |
+| Shapes | 8,759 recipes, each formed once by the real flight code before it gets on the page |
+| The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [How good is it?](#how-good-is-the-ai) |
+| Page | 0.9 MB. The text model for new words (about 40 MB) only loads when you start to type, and the AI (465 MB) only if you say yes |
 
 ## How it works
 
 ```
-a cat with a crown on a skateboard           what you type
+a wizard fighting a dragon                    what you type
                  ↓
-beast … ears pointed tail up color orange    the recipe
-wears crown
-on skateboard
+person, reaching angry, purple robe,          the recipe
+wearing purple wizard hat, holding staff
+right big the dragon, facing left
                  ↓
-balls, tubes and flat outlines               the parts
+balls, tubes and flat outlines                the parts
                  ↓
-2,000 places, at least 2.2 m apart           the formation
+2,000 places, at least 2.2 m apart            the formation
                  ↓
-2,000 flights, no near-crash                 the plan
+2,000 flights, no near-crash                  the plan
 ```
 
-1. **Words become a recipe.** A recipe is a few words that say which kit to use, how long the legs are, what somebody
-   wears and what they stand on. The [library](web/library) is a set of text files with one recipe per line. The page
-   combines them: "a red fox with a top hat on a sled" needs no language model. If a word is new, a small text model in
-   your browser finds the shape whose name means nearly the same, and the page says so.
+1. **Words become a recipe,** a few phrases in plain words that say what is there, what it looks like, and where it is.
+   The [library](web/library) knows thousands of them, and the page combines them: "a red fox with a top hat on a sled"
+   needs no AI. For everything else there is [a small language model](training/README.md). It says what it has in mind, and
+   you can watch its sketch grow. While the drones fly, it tries more ideas, looks at a picture of each, and changes the
+   show if one is clearly better. You can also tell it what should be different.
 2. **A recipe becomes parts.** [Kits](web/src/kits) for animals, people, vehicles, buildings and so on turn the recipe
    into balls, tubes, cones, rings and flat outlines. Recipes and parts are data, never code, and every number is checked
    against strict limits. So a link from a stranger can't run anything.
@@ -89,34 +92,23 @@ One core of an Apple M4. The planner finds the same total as SciPy, to 14 digits
 A near-crash is a pair of drones that gets closer than 1.5 m. All numbers are in
 [`results/planner.json`](results/planner.json).
 
-## Who designs best?
+## How good is the AI?
 
-An independent judge, Qwen3-VL-8B, sees only the drones. It picks the right prompt out of 10, and says how sure it is that
-the picture clearly shows the prompt.
+An independent judge, Qwen3-VL-8B, sees only the drones. It picks the right wish out of 10, and says how sure it is that the
+picture clearly shows the wish. No model has seen any of these wishes in its training.
 
 <!-- small-model -->
-| Who designs | Prompts | Recognized, 1 of 10 | Clear match | Time per shape |
-| --- | --- | ---: | ---: | ---: |
-| The site: library, combining and closest meaning | 20 for development | 20 of 20 | 93% | at once |
-| Small trained model, first try | 20 for development | 17 of 20 | 59% | 2 s |
-| Small trained model, best of 5 | 20 for development | 16 of 20 | 62% | 6 s |
-| DeepSeek V4.1 Flash, first try | 20 for development | 19 of 20 | 75% | 4 s |
-| DeepSeek V4.1 Flash, after a second look | 20 for development | 19 of 20 | 88% | 23 s |
-| The closest shape among those that it was trained with | 40 never seen | 21 of 40 | 10% | at once |
-| Small trained model, first try | 40 never seen | 21 of 40 | 18% | 2 s |
-| Small trained model, best of 5 | 40 never seen | 24 of 40 | 21% | 9 s |
 <!-- /small-model -->
 
-- **The site** needs no language model, and its kits build these things better than a large language model that writes every
-  coordinate. But the library was written with the 20 development prompts in view, so this is not a fair race yet. The fair
-  one is the final test with 100 prompts that are kept out of the library.
-- **The small model** is Qwen3-0.6B, [trained on a MacBook](training/README.md) with recipes from the library. It mostly
-  gets right who wears, holds or rides what, but it knows little about the world: of something that it has never seen it
-  often picks the wrong features. These are the numbers of its first version.
+- **It learned from 6,456 examples** that a large language model wrote and checked by looking at the pictures, and from
+  thousands of scenes and changes made of their parts. [What it learned, and what I found out on the way](training/README.md)
+- **It is good at scenes:** who does what, with what, and where. It is weaker at what a rare thing looks like, because it knows
+  much less about the world than a large model.
+- **The library doesn't need it.** Without the AI the page shows known shapes, puts them together, or finds the closest one.
 
-How shapes are judged was fixed before the first one existed, in [`eval/`](eval/README.md). The final test with 100 other
-prompts is still to come. Until then everything that belongs to those 100 is left out of the library, so some common words
-only find something similar.
+How shapes are judged was fixed before the first one existed, in [`eval/`](eval/README.md). The final test with 100 other prompts
+is still to come. Until then everything that belongs to those 100 is left out of the library and the training, so some common
+words only find something similar.
 
 ## Run it yourself
 
@@ -136,28 +128,27 @@ npm run dev    # forms all shapes once, then open the address it prints
 okapi = beast legs 1.2 .13 neck .9 50 .24 horns goat coat stripes color brown second white
 ```
 
-**Live mode:** a model of your own designs whatever the library doesn't have. A small local server
-([uv](https://docs.astral.sh/uv/) starts it) passes the wish on, and only its own page may use it.
+**The AI on your own computer:** [train it](training/README.md), which takes about 3 hours on a MacBook, or use any other language
+model. A small local server ([uv](https://docs.astral.sh/uv/) starts it) hands out the page, and only its own page may use it.
 
 ```sh
 cd web && npm run build && cd ..
-cmake -S core -B build/native && cmake --build build/native
-PYTHONPATH=python uv run python -m skyprompt.live               # the small model, after you trained it
+PYTHONPATH=python uv run python -m skyprompt.live               # the small model, in your browser
 PYTHONPATH=python uv run python -m skyprompt.live --model env   # any model with an OpenAI-compatible API
 ```
 
-For the second one, copy [`.env.example`](.env.example) to `.env` and fill in your model. Only the local server knows where
-it is.
+For the second one, copy [`.env.example`](.env.example) to `.env` and fill in your model. It designs whatever the library doesn't
+have, and only the local server knows where it is.
 
 ## Find your way around
 
 | Folder | What is in it |
 | --- | --- |
 | [`core`](core) | C++20: placing the drones, the planner, the safety checks |
-| [`web/src`](web/src) | The page: Next.js, TypeScript, three.js. `kits` build shapes, `match` finds them, `scene` draws them |
+| [`web/src`](web/src) | The page: Next.js, TypeScript, three.js. `kits` build shapes, `match` finds them, `designer` invents them, `scene` draws them |
 | [`web/library`](web/library) | All shapes as text, and the builder that forms and checks them |
 | [`python`](python) | Live mode, photos and films of the page, language models as designers |
-| [`training`](training) | How the small model learns recipes |
+| [`training`](training) | How the small model learns, and its 7,434 examples |
 | [`eval`](eval), [`results`](results) | How shapes are judged, and all numbers |
 
 ## Tests
