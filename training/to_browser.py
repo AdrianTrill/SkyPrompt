@@ -143,13 +143,7 @@ def main() -> None:
     template = Path(snapshot_download(official, allow_patterns=None if chosen.check else small))
     weights = trained(base, adapter)
     ours = convert(weights, template, out)
-    for name in (
-        "mlc-chat-config.json",
-        "tokenizer.json",
-        "tokenizer_config.json",
-        "vocab.json",
-        "merges.txt",
-    ):
+    for name in SMALL_FILES:
         (out / name).unlink(missing_ok=True)  # the cache of Hugging Face is read-only, and so is a copy of it
         shutil.copy(hf_hub_download(official, name), out / name)
     # The model was trained without a system message, so WebLLM must not add one.
