@@ -1,0 +1,27 @@
+# The larger one, Qwen3-1.7B: 5 hours on a MacBook with 24 GB, and best at night, because it needs most of the memory.
+#   uv run --group train python -m mlx_lm lora --config training/config-large.yaml
+# To continue after a stop, add: --resume-adapter-file work/training/large/adapters.safetensors
+model: Qwen/Qwen3-1.7B
+train: true
+data: work/training
+adapter_path: work/training/large
+fine_tune_type: full
+num_layers: 14
+optimizer: adamw
+mask_prompt: true # only the answer counts, not the words that somebody typed
+# Two times 8 examples per step, because 16 at once don't fit.
+batch_size: 8
+grad_accumulation_steps: 2
+max_seq_length: 256
+# Four fifths of the examples, once. It learns faster than the small one, and learns things by heart sooner.
+iters: 4000
+learning_rate: 1.0e-4
+lr_schedule:
+  name: cosine_decay
+  warmup: 100
+  arguments: [1.0e-4, 2000, 1.0e-6]
+steps_per_report: 50
+steps_per_eval: 500
+val_batches: -1
+save_every: 1000
+seed: 7

@@ -5,7 +5,7 @@ import { cook } from '../src/kits/recipe';
 import { Library, typos } from '../src/match/library';
 import { siteAddress } from '../src/match/meaning';
 import { knownIn, plainName, question } from '../src/match/question';
-import { plain } from '../src/match/words';
+import { isForeign, plain } from '../src/match/words';
 
 const folder = new URL('../library/', import.meta.url);
 const written = readdirSync(folder).filter((file) => file.endsWith('.txt')).flatMap((file) => readLibrary(readFileSync(new URL(file, folder), 'utf8')));
@@ -75,4 +75,9 @@ describe('finding a shape', () => {
     expect(question('A wolf & 3 pigs?!', ['wolf', 'pig'], ['wolf'])).toBe('a wolf & 3 pigs?!\nknown: wolf, pig');
     expect(question('a gizmo', [])).toBe('a gizmo');
   });
+});
+
+describe('the language of a wish', () => {
+  it.each(['un câine care doarme', 'ein hund im regen', 'le chat', 'une maison bleue', 'el perro con sombrero', 'il gatto', 'o casa pe deal', 'pisică'])('"%s" is not English', (wish) => expect(isForeign(wish)).toBe(true));
+  it.each(['a kettledrum', 'dingo', 'crème brûlée on a plate', 'the café', 'two dogs playing', 'happy new year', 'a cat in la'])('"%s" is English, or nobody can tell', (wish) => expect(isForeign(wish)).toBe(false));
 });

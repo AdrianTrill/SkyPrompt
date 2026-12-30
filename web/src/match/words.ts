@@ -42,3 +42,12 @@ export function plainWords(text: string): string[] {
     .filter((word) => word && !EMPTY.has(word));
 }
 export const plain = (text: string): string => plainWords(text).join(' ');
+
+const ELSEWHERE = new Set('un une ein eine einen einem einer der das dem den und mit im auf für ist les des du et avec dans sur qui el los las una con y que il lo gli che di della nel cu pe si care de la le o ce'.split(' '));
+const HERE = new Set('a an the of with and on is my'.split(' '));
+/** If a wish is in another language than English, as far as its small words and accents tell. A single word tells little. */
+export function isForeign(text: string): boolean {
+  const words = text.toLowerCase().split(/[^\p{L}]+/u).filter(Boolean);
+  if (words.some((word) => HERE.has(word))) return false;
+  return /[^\x00-\x7f’]/.test(text) || words.some((word) => ELSEWHERE.has(word));
+}

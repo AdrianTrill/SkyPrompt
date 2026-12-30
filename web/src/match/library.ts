@@ -106,12 +106,10 @@ interface Found {
 export class Library {
   private readonly byWords = new Map<string, Entry>();
   private readonly joined = new Map<string, Entry>(); // "firetruck" is a fire truck
-  private readonly words = new Set<string>();
   constructor(readonly entries: readonly Entry[]) {
     for (const entry of entries)
       for (const name of entry.names) {
         const words = plainWords(name);
-        for (const word of words) this.words.add(word);
         const key = sorted(words);
         if (key && !this.byWords.has(key)) this.byWords.set(key, entry);
         const joined = words.join('');
@@ -127,12 +125,6 @@ export class Library {
   named(text: string): Entry | undefined {
     const words = plainWords(text);
     return this.byWords.get(sorted(words)) ?? this.joined.get(words.join(''));
-  }
-
-  /** If a wish is in English, as far as thousands of names can tell. */
-  isEnglish(text: string): boolean {
-    const words = plainWords(text);
-    return words.filter((word) => this.words.has(word)).length > 0.6 * words.length;
   }
 
   /** The recipe behind "the cat". A small language model may also say "the old lighthouse", which is a lighthouse. */

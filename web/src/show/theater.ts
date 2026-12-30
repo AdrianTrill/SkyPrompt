@@ -12,6 +12,7 @@ import { Library, type Entry } from '../match/library.ts';
 import { refusal, REFUSALS } from '../match/manners.ts';
 import { Meaning, siteAddress, type Nearest } from '../match/meaning';
 import { beside, knownIn, plainName, question } from '../match/question.ts';
+import { isForeign } from '../match/words.ts';
 import { PictureError, drawPicture, drawText, type Raster } from '../picture';
 import { PlannerClient } from '../planner';
 import { quoted, LONGEST_TEXT } from '../prompt';
@@ -285,7 +286,7 @@ export class Theater {
    */
   private async lookAgain(wish: string, asked: string, first: Answer, signal: AbortSignal): Promise<void> {
     const { critic, model } = this;
-    if (!critic || !model || !this.library.isEnglish(wish)) return;
+    if (!critic || !model || isForeign(wish)) return; // the critic only reads English
     const { known } = this.library;
     const ideas = [{ ...first, shape: cook('idea', first.recipe, known) }];
     setState({ looking: true });
