@@ -1,0 +1,640 @@
+# One person who does something: sports, dance, music, hobbies and everyday things.
+
+a woman playing tennis | tennis player | girl with a tennis racket
+> a tennis player with a white skirt and a blond ponytail holds a red racket, a yellow ball flies high above her
+person, reaching smiling, white shirt, white skirt, yellow ponytail hair, tan skin, holding racket
+above tiny the tennis ball
+
+a man skiing down a mountain | skiing in the snow
+> a skier with a red jacket, a blue helmet and dark glasses crouches on two long skis in the snow
+person, riding smiling, red shirt, navy trousers, wearing blue helmet, wearing sunglasses
+on skis
+
+a boxer hitting a punching bag | boxing training | man punching a bag
+> an angry boxer with red shorts hits a long red punching bag that hangs on a chain
+person, punching angry, skin shirt, red shorts, short black hair, holding red ball
+right object, tall red can, white band front, silver chain top
+
+two boxers fighting | boxing fight
+> two boxers with red and blue shorts and big boxing gloves punch at each other
+person, punching angry, tan shirt, red shorts, short black hair, tan skin, holding red ball
+right person, punching angry, brown shirt, blue shorts, bald, brown skin, holding blue ball, facing left
+
+an archer shooting at a target | woman with a bow and arrow
+> an archer with a green shirt and a long red ponytail aims with a bow at a red and white target
+person, reaching, green shirt, brown trousers, red ponytail hair, holding bow
+right small the dartboard
+
+swimming | man swimming in the sea | guy doing the front crawl
+> a man with red shorts and a blue swimming cap swims forward on the waves of the blue sea
+person, flying, skin shirt, red shorts, skin shoes, wearing blue helmet
+below sea
+
+jumping headfirst into the water | diving into the pool | man diving from above
+> a man with orange shorts dives with his head first and stretched arms into blue water
+person, swimming, tan shirt, orange shorts, tan shoes, black hair, tan skin, upside-down
+below sea
+
+a gymnast on the balance beam | handstand on a beam | girl doing gymnastics
+> a gymnast in a light blue suit does a handstand on a long brown beam with two legs
+person, lifting, cyan shirt, cyan trousers, white shoes, brown bun hair, upside-down
+on object, long brown bar, two brown legs
+
+rhythmic gymnastics | gymnast with a ribbon | dancing with a ribbon
+> a gymnast in a purple dress kicks one leg up and swings a long pink curly ribbon
+person, kicking smiling, purple dress, white shoes, black bun hair, brown skin, holding magenta spiral
+
+a karate kick | karate fighter kicking | martial arts guy
+> a karate fighter with a white suit and black hair kicks high against two brown wooden boards
+person, kicking angry, white shirt, white trousers, skin shoes, short black hair, tan skin
+right small object, two tall narrow brown block
+
+a judo throw | judo fight | two people doing judo
+> a fighter in white lifts another fighter in blue high over his head
+person, lifting angry, white shirt, white trousers, black details, short black hair
+top big person, lying surprised, blue shirt, blue trousers, short yellow hair
+
+a surfer riding a big wave | surfing | surfer dude
+> a surfer with long blond hair and orange shorts balances with outstretched arms on a big blue wave
+person, bowing smiling, tan shirt, orange shorts, long yellow hair, tan skin
+on wave
+
+a football player scoring a goal | scoring a goal | soccer player shooting
+> a football player in a red shirt and white shorts kicks a white ball into a goal with a net
+person, kicking smiling, red shirt, white shorts, black shoes, short brown hair
+front tiny the soccer ball
+right the football goal
+
+a goalkeeper catching the ball | goalie jumping | keeper saves the ball
+> a goalkeeper in a lime green shirt jumps and catches the ball in front of a wide white goal
+person, jumping, lime shirt, black shorts, short black hair, brown skin, holding the soccer ball
+behind object, wide white frame, white grid
+
+a woman celebrating a goal | female soccer player | goal celebration
+> a laughing football player with a blue shirt and a brown ponytail slides on her knees, a ball lies next to her
+person, kneeling laughing, blue shirt, white shorts, brown ponytail hair
+right small the soccer ball
+below grass
+
+a slam dunk | basketball player jumping to the hoop | dunking
+> a tall basketball player in a red shirt jumps high with the ball towards the hoop
+person, tall jumping, red shirt, red shorts, bald, brown skin, holding the basketball
+right the basketball hoop
+
+a volleyball player | girl playing volleyball
+> a volleyball player with a yellow shirt jumps and stretches her arms up to a white ball next to a net
+person, jumping smiling, yellow shirt, blue shorts, brown ponytail hair, tan skin
+right object, wide white frame, white grid, two long silver legs
+above tiny the volleyball
+
+a baseball player hitting the ball | batter
+> a baseball player with a blue cap and a white shirt lifts a thick brown bat, a white ball flies high above him
+person, waving, white shirt, white trousers, black shoes, wearing blue baseball cap, holding brown drop upside-down
+above tiny object, white ball, red stripes
+
+a golfer | man on the golf course
+> a golfer with a white cap and a pink shirt stands on green grass next to a red flag and a white ball
+person, reaching smiling, magenta shirt, white trousers, wearing white baseball cap, holding thin silver pole
+front tiny object, white ball
+right object, red flag
+below grass
+
+an ice hockey player | playing hockey on ice | hockey player
+> a hockey player with a red shirt and a black helmet runs over the ice behind a long hockey stick
+person, running, red shirt, navy trousers, white shoes, wearing black helmet
+right small the hockey stick
+below snow
+
+a figure skater | woman dancing on the ice
+> a figure skater in a short violet dress glides over white ice with one leg stretched out
+person, kicking smiling, violet dress, white shoes, yellow bun hair
+below snow
+
+a guy lifting weights | man lifting a heavy barbell
+> a strong man with a red shirt lifts a huge barbell with red and yellow plates over his head
+person, strong lifting angry, red shirt, blue shorts, short black hair, holding barbell
+
+a bodybuilder | muscle man showing his muscles | strong guy flexing
+> a very strong bald man with red shorts raises both arms and shows his muscles
+person, strong cheering smiling, tan shirt, red shorts, tan shoes, bald, tan skin
+
+a fencer | two people fencing | fencing with swords
+> two fencers in white suits with silver and gold helmets hold their thin swords against each other
+person, punching, white shirt, white trousers, wearing silver helmet, holding sword
+right person, punching, white shirt, white trousers, wearing gold helmet, holding sword, facing left
+
+a girl riding a bicycle | riding a bike | cycling to school
+> a girl with a yellow shirt and a red helmet rides a cyan bicycle
+person, riding smiling, yellow shirt, navy trousers, brown ponytail hair, wearing red helmet
+on bike, bicycle, cyan frame
+
+riding a unicycle | man on one wheel | balancing on a unicycle
+> a man with a green shirt stretches out his arms and balances on a high unicycle
+person, bowing smiling, green shirt, navy trousers, short black hair, brown skin
+on the unicycle
+
+a kid on a skateboard | skateboarding | skater boy
+> a boy with a red cap and a purple sweater balances on a pink skateboard with cyan wheels
+person, bowing smiling, purple sweater, blue trousers, black hair, brown skin, wearing red baseball cap
+on skateboard
+
+a snowboarder jumping | guy on a snowboard
+> a snowboarder with a yellow jacket, dark glasses and a pink beanie stands on a green board in the snow
+person, bowing smiling, yellow shirt, purple trousers, wearing magenta beanie, wearing sunglasses
+on snowboard
+
+a rock climber | climbing a wall | woman climbing a cliff
+> a climber with a pink shirt and a yellow helmet climbs up a high grey wall with orange stones
+person, climbing, magenta shirt, navy trousers, brown hair, wearing yellow helmet
+behind object, tall grey block, six orange dots
+
+a mountaineer on the summit | reaching the top of the mountain | climber with a flag on a peak
+> a mountaineer with an orange jacket raises a red flag on the snowy top of a blue mountain
+person, waving laughing, orange shirt, navy trousers, wearing green beanie, holding red flag
+on the mountain
+
+a runner crossing the finish line | marathon winner
+> a laughing runner in cyan and orange runs with raised arms towards a black and white finish flag
+person, running laughing, cyan shirt, orange shorts, red shoes, black ponytail hair, brown skin
+right the race flag
+
+jumping over a hurdle | hurdler
+> a runner with a red shirt and white shorts jumps over a red and white hurdle
+person, jumping, red shirt, white shorts, short black hair, brown skin
+below object, wide red bar, two white legs
+
+throwing a javelin | javelin thrower | athlete with a spear
+> an athlete with a yellow shirt leans forward and throws a long brown spear
+person, waving, yellow shirt, green shorts, short red hair, holding spear, tilted right
+
+a man bowling | playing bowling with friends
+> a man with a green shirt holds a big blue ball next to three white bowling pins
+person, reaching smiling, green shirt, tan trousers, short black beard, holding blue ball
+right small object, three narrow white gourd
+
+playing darts | man throwing a dart | darts player
+> a man with a purple shirt points at a big round red and white dartboard
+person, pointing, purple shirt, black trousers, short brown hair
+right small the dartboard
+
+playing table tennis | ping pong player | table tennis match
+> a woman with a blue shirt holds a red ping pong bat next to a green table with a white net
+person, reaching smiling, blue shirt, black shorts, black bun hair, tan skin, holding the ping pong
+right small object, thick wide green bar, two long silver legs, short thick white pole top
+
+playing billiards | pool player | man playing snooker
+> a man in a white shirt pushes a long stick towards a green pool table with a red and a yellow ball
+person, pushing, white shirt, black trousers, short black hair
+right big object, thick wide green bar, thick brown legs, long tan pole left, tiny red ball top left, tiny yellow ball top right
+
+jumping on a trampoline | kids on a trampoline | trampoline jump
+> a laughing girl with an orange shirt jumps high above a wide blue trampoline
+person, jumping laughing, orange shirt, blue shorts, yellow ponytail hair
+below object, wide blue plate, four silver legs
+
+a girl jumping rope | skipping rope
+> a girl with a green shirt and an orange ponytail jumps over a long yellow rope
+person, jumping smiling, green shirt, blue shorts, orange ponytail hair
+behind small object, thin yellow arch upside-down
+
+a girl with a hula hoop | hula hoop | spinning a hoop
+> a girl with a yellow shirt and long black hair dances with a wide pink hoop
+person, dancing smiling, yellow shirt, blue shorts, long black hair, brown skin
+front huge object, magenta hoop
+
+a skydiver | parachute jump
+> a skydiver with a red suit and a yellow helmet hangs with raised arms under a wide orange parachute
+person, cheering laughing, red shirt, red trousers, wearing yellow helmet
+above huge object, orange canopy, white strings bottom
+
+an american football player | football player running with the ball | touchdown
+> a football player with a green shirt, wide silver shoulders and a helmet runs with a brown ball
+person, strong running, forest armor, white trousers, black shoes, gold details, wearing forest helmet, holding the american football
+
+a cheerleader | cheerleader with pom poms | cheer girl
+> a cheerleader with a red shirt and a white skirt stretches out her arms with two round yellow pompoms
+person, bowing laughing, red shirt, white skirt, white shoes, brown ponytail hair
+around two tiny object, yellow ball
+
+a wrestler | wrestler with a mask | mexican wrestler
+> a strong bald wrestler with a pink mask, green trousers and pink shoes raises both arms
+person, strong cheering masked, tan shirt, green trousers, magenta details, bald, tan skin
+
+a woman doing yoga | yoga pose | relaxing with yoga
+> a woman with a teal shirt and a brown bun meditates with her hands over her head on a pink mat
+person, meditating smiling, teal shirt, purple trousers, brown bun hair
+on object, long magenta bar
+
+a rowing athlete | man rowing a boat | rower
+> a man with a white shirt and strong arms sits in a green rowing boat with a long oar on blue waves
+person, sitting, white shirt, navy trousers, short yellow hair
+in the rowing boat
+
+running on a treadmill | woman at the gym | cardio workout
+> a woman with a cyan shirt and a red ponytail runs on a black treadmill with a screen
+person, running, cyan shirt, navy shorts, red ponytail hair
+on object, long black bar, tall silver pole top right, cyan block top of pole
+
+a ballerina | girl dancing ballet
+> a ballerina with a brown bun, a pink top and a wide rose tutu dances on one leg
+person, dancing smiling, pink shirt, rose tutu, brown bun hair
+
+swan lake | ballet dancer in white | prima ballerina
+> a ballet dancer in white with a black bun kicks one leg high, a white swan stands next to her
+person, kicking, white shirt, white tutu, black bun hair
+right small the swan
+
+a couple dancing tango | tango | tango dancers with a rose
+> a man in a black suit and a woman in a long red gown dance close together, a red rose floats above them
+person, dancing, black suit, black trousers, red tie, short black hair
+right person, dancing smiling, red gown, black belt, black bun hair, tan skin, facing left
+above tiny the red rose
+
+a disco dancer | saturday night disco | man dancing under a disco ball
+> a dancer with a white suit and a black afro points up to the side under a big silver disco ball
+person, dancing smiling, white suit, white trousers, magenta tie, black afro hair, brown skin
+above small the disco ball
+
+breakdancing | breakdancer | street dance
+> a breakdancer with a red cap and yellow clothes spins on his head with his legs in the air
+person, kicking, yellow shirt, purple trousers, white shoes, black hair, brown skin, wearing red baseball cap, upside-down
+
+a flamenco dancer | spanish dancer | woman dancing flamenco
+> a flamenco dancer with a long red gown, a black bun and a black belt holds a big red fan
+person, dancing smiling, red gown, black belt, black bun hair, tan skin, holding red gold fan
+
+a belly dancer | oriental dance | woman belly dancing
+> a belly dancer with a gold top, a purple skirt and long black hair moves her arms and hips
+person, dancing smiling, gold shirt, purple skirt, gold shoes, long black hair, tan skin
+
+a waltz | dancing the waltz | couple at the ball
+> a man in a navy suit dances with a woman in a wide golden gown
+person, hugging smiling, navy suit, navy trousers, short brown hair
+right person, bowing smiling, gold gown, white belt, brown bun hair, facing left
+
+a hula dancer | hawaii dance | aloha girl
+> a hula dancer with a green grass skirt, a flower crown and long black hair dances next to a palm tree
+person, dancing smiling, magenta shirt, lime skirt, brown shoes, long black hair, tan skin, wearing flower crown
+right the palm island
+
+friends dancing at a party | people dancing in a club
+> three friends in pink, green and blue dance under a sparkling silver disco ball
+person, dancing laughing, magenta dress, white shoes, long yellow hair
+right person, dancing laughing, green shirt, navy trousers, short black hair, brown skin
+right person, dancing laughing, cyan shirt, purple trousers, short red hair, facing left
+above small the disco ball
+
+a robot dance | man dancing like a robot | dancing the robot
+> a man with silver clothes, dark glasses and a silver helmet dances stiffly like a robot
+person, dancing, silver shirt, silver trousers, cyan shoes, wearing silver helmet, wearing sunglasses
+
+a drummer | man playing the drums | rock drummer
+> a laughing drummer with long black hair raises a stick behind a big red and blue drum kit
+person, cheering laughing, purple shirt, black trousers, long black hair, holding brown pole
+front huge the drum kit
+
+a pianist | man playing the piano | piano player
+> a pianist in a black suit with white hair sits at a big black piano with white keys
+person, riding smiling, black suit, black trousers, white hair
+right object, wide low black box, white keys, black wedge top, three gold legs
+
+a girl playing the keyboard | piano lesson | kid learning piano
+> a girl with a yellow dress sits in front of a purple keyboard, pink music notes float above it
+person, riding smiling, yellow dress, orange ponytail hair
+right small object, wide low purple box, white keys, two silver legs
+above tiny the two notes
+
+a singer on stage | woman singing
+> a singer with a sparkling pink gown and curly black hair sings into a microphone, a music note floats next to her
+person, reaching laughing, magenta gown, gold belt, black afro hair, brown skin, holding microphone
+right small the music note
+
+a violinist | playing the violin | girl with a violin
+> a violinist in a green gown with long red hair plays a brown violin, a golden clef floats next to her
+person, reaching smiling, green gown, gold belt, long red hair, holding violin
+right small the treble clef
+
+a rock guitarist | rockstar with a guitar | man playing electric guitar
+> a rock guitarist with long yellow hair and black clothes kicks one leg up and plays his red guitar next to a yellow lightning
+person, kicking laughing, black shirt, black trousers, long yellow hair, holding guitar
+right small object, yellow bolt
+
+a jazz saxophonist | man playing the saxophone | saxophone player
+> a jazz musician with a blue suit, a hat and dark glasses plays a big golden saxophone
+person, reaching smiling, blue suit, blue trousers, brown skin, wearing black cowboy hat, wearing sunglasses, holding the saxophone
+
+a cello player | woman playing the cello | cellist
+> a cello player with a purple gown and a brown bun sits behind a big brown cello
+person, reaching, purple gown, white belt, brown bun hair
+right the cello
+
+a harp player | woman playing the harp | harpist
+> a harp player with a long light blue gown and blond hair stretches her hands towards a big golden harp
+person, hugging smiling, sky gown, white belt, long yellow hair
+right the harp
+
+a trumpet player | man playing the trumpet | jazz trumpeter
+> a trumpet player with a purple suit and a black hat holds up a golden trumpet next to a cyan music note
+person, reaching smiling, purple suit, black trousers, black hair, brown skin, wearing purple top hat, holding trumpet
+right small the music note
+
+an accordion player | man with an accordion | folk musician
+> a man with a green shirt, a green hat and a grey beard plays a red and white accordion
+person, reaching smiling, green shirt, brown trousers, short grey beard, wearing green cowboy hat, holding the accordion
+
+a choir | children singing | kids singing in a choir
+> three singing children in blue robes with white belts stand in a row under two pink music notes
+three person, child laughing, blue robe, white belt, short brown hair
+above small the two notes
+
+a rock band | band on stage | concert with guitar and drums
+> a singer with a microphone and a guitarist stand on both sides of a colorful drum kit
+person, reaching laughing, red shirt, black trousers, long black hair, holding microphone
+right the drum kit
+right person, reaching laughing, purple shirt, black trousers, long orange hair, holding guitar
+
+a bongo player | man playing the drums with his hands | african drummer
+> a man with a yellow shirt and brown skin sits behind a big red drum with white zigzag lines
+person, sitting laughing, yellow shirt, green trousers, black hair, brown skin
+front object, red barrel, white zigzag, cream band top
+
+reading a book in an armchair | man reading a book | cozy reading evening
+> a man with a green sweater and grey hair sits in a big red armchair and reads a blue book
+person, sitting smiling, green sweater, brown trousers, short grey hair, holding blue book
+behind small the armchair
+
+a girl reading | kid with a book
+> a girl with a pink shirt and a brown ponytail sits next to a high stack of books and reads an open red book
+person, child sitting smiling, pink shirt, sky trousers, brown ponytail hair, holding red book
+right small the stack of books
+
+fishing from a pier | man fishing | grandpa goes fishing
+> an old man with a tan hat sits on a brown wooden pier over the blue sea and holds a long fishing rod
+person, sitting smiling, olive shirt, brown trousers, short grey beard, wearing tan cowboy hat, holding fishing rod
+on object, long brown bar, two brown legs
+below sea
+
+cooking dinner | woman cooking soup | mom in the kitchen
+> a woman with a pink apron and a brown bun holds a wooden spoon next to a big steaming red pot
+person, reaching smiling, white shirt, pink apron, brown bun hair, tan skin, holding brown spoon
+right object, big red pot, silver lid, steam
+
+taking a selfie | girl taking a selfie | selfie with my phone
+> a laughing girl with long pink hair and a yellow dress holds her phone up high to take a picture of herself
+person, waving laughing, yellow dress, white shoes, long pink hair, holding the smartphone
+
+playing video games | boy playing on the console
+> a laughing boy with cyan headphones holds a game controller in front of a big screen with a green picture
+person, sitting laughing, orange shirt, navy trousers, brown hair, wearing cyan headphones, holding the game controller
+right the television
+
+camping | man sitting at the campfire | camping with a tent
+> a man with a red shirt sits between an orange tent and a burning campfire
+person, sitting smiling, red shirt, blue trousers, short brown beard, wearing green beanie
+left the camping tent
+right small the campfire
+
+roasting a marshmallow | marshmallow over the fire | boy at the campfire
+> a boy with a green sweater holds a long brown stick with a white marshmallow at its end next to a burning campfire
+person, reaching smiling, green sweater, navy trousers, short black hair, brown skin, holding white staff
+right small the campfire
+
+knitting a scarf | grandma knitting | old lady with wool
+> an old woman with a white bun sits and holds a long red scarf, a ball of red wool lies next to her
+person, sitting smiling, purple shirt, navy trousers, white bun hair, holding red scarf
+right tiny object, red ball, white stripes
+
+two men playing chess | chess players | playing chess in the park
+> two men sit on both sides of a table with a white chess king on it and think
+person, riding, green shirt, navy trousers, short grey beard
+right small object, brown bar, two brown legs, the chess king top
+right person, riding, red shirt, black trousers, short black hair, brown skin, facing left
+
+flying a kite | boy with a kite | kid flying a kite in the wind
+> a running boy with a blue shirt flies a big red and yellow kite with a tail of ribbons
+person, child running laughing, blue shirt, orange trousers, short brown hair
+right the kite
+
+looking at the stars | lying in the grass at night
+> a man lies on green grass and looks up at three big yellow stars
+person, lying smiling, blue shirt, brown trousers, short brown hair
+below grass
+above three small object, yellow star
+
+sunbathing on the beach | woman relaxing at the beach
+> a woman with a red swimsuit and sunglasses lies on a cyan towel on the yellow sand under a shining sun
+person, lying smiling, red shirt, red shorts, black bun hair, brown skin, wearing sunglasses
+on object, long cyan bar
+below sand
+above small object, yellow ball, rays
+
+building a sandcastle | kid playing in the sand | child with a sand castle
+> a child with a yellow hat kneels in the sand in front of a big golden sandcastle
+person, child kneeling smiling, sky shirt, red shorts, orange hair, wearing yellow cowboy hat
+right the sand castle
+below sand
+
+building a snowman | girl making a snowman | playing in the snow
+> a girl with a red jacket and a cyan beanie stands next to a big snowman with a black hat and an orange nose
+person, child waving laughing, red shirt, purple trousers, yellow hair, wearing cyan beanie
+right object, big white ball, white ball top, black hat top of ball, small orange cone front of ball, black eyes front of ball, black buttons
+below snow
+
+a snowball fight | throwing snowballs | kids fighting with snow
+> two laughing children in red and blue jackets with colorful hats throw big white snowballs at each other
+person, child punching laughing, red shirt, navy trousers, wearing green beanie, holding white ball
+right person, child punching laughing, blue shirt, purple trousers, wearing yellow beanie, holding white ball, facing left
+below snow
+
+sledding down a hill | girl on a sled | winter fun with the sled
+> a laughing girl with a pink jacket and a cyan beanie sits on a red sled in the snow
+person, child sitting laughing, pink shirt, blue trousers, brown hair, wearing cyan beanie
+on sled
+below snow
+
+a girl on a swing | child on the swing | swinging in the park
+> a laughing girl with a yellow dress and an orange ponytail sits on a red swing that hangs on a branch
+person, child sitting laughing, yellow dress, orange ponytail hair
+on swing
+
+playing fetch with the dog | throwing a ball for the dog | boy and his dog
+> a boy with a green shirt throws a red ball, a brown dog jumps up to catch it
+person, child reaching laughing, green shirt, blue shorts, short red hair, holding red ball
+right the jumping dog, facing left
+below grass
+
+blowing soap bubbles | kid with bubbles | child making bubbles
+> a child with an orange shirt blows many round cyan soap bubbles into the air
+person, child reaching smiling, orange shirt, navy trousers, curly black hair, brown skin
+around eight tiny object, cyan ring
+
+eating an ice cream | boy with a big ice cream | girl licking ice cream
+> a happy girl with a sky blue dress and curly hair holds a giant ice cream with three colorful scoops
+person, child reaching loving, sky dress, curly brown hair, tan skin
+right small object, amber cone upside-down, pink ball top, cream ball top of ball, lime ball top of ball
+
+eating spaghetti | man eating pasta | hungry man with a fork
+> a hungry man with a white shirt holds a big fork next to a bowl with yellow noodles
+person, reaching loving, white shirt, navy trousers, short black hair, holding fork
+right small the noodles
+
+drinking a coffee in the morning | tired man with coffee | first coffee of the day
+> a tired man with blue pajamas and messy hair holds a big red cup of steaming coffee
+person, reaching asleep, sky shirt, sky trousers, curly brown hair, holding the coffee cup
+
+singing in the shower | man in the shower
+> a laughing man with cyan shorts raises his arms under a silver shower with falling water drops
+person, swimming laughing, skin shirt, cyan shorts, short brown hair
+above object, silver dome, big cyan drops
+
+brushing my teeth | kid brushing his teeth
+> a child with yellow pajamas holds a giant toothbrush next to a big smiling mouth with white teeth
+person, child reaching smiling, yellow shirt, yellow trousers, short brown hair, holding the toothbrush
+right small the smiling mouth
+
+sleeping in bed | man sleeping
+> a man with light blue pajamas sleeps on a brown bed with a white blanket under a golden moon
+person, lying asleep, sky shirt, blue trousers, short brown hair
+on object, wide low brown box, tall brown block left, white band top
+above small object, gold moon
+
+snoring on the sofa | falling asleep on the couch | tired dad on the sofa
+> a fat man sleeps on a long red sofa, the white letters ZZZ rise above him
+person, fat lying asleep, green shirt, navy trousers, short grey beard
+on object, wide low red pillow, red block left upper, red block right upper, short black legs
+above small white text ZZZ
+
+waking up from the alarm clock | alarm clock in the morning | i hate mornings
+> an angry woman with a pink shirt and wild hair stands next to a huge red alarm clock
+person, cheering angry, pink shirt, purple trousers, curly red hair
+right small object, red disc, white clock, two small gold dome top, two red feet
+
+waiting for the bus | woman at the bus stop | here comes the bus
+> a woman with a red coat and long black hair waves at a long green bus that arrives
+person, waving smiling, red coat, navy trousers, long black hair, brown skin
+right big the city bus, facing left
+
+pushing a stroller | mom with a baby carriage | walking with the baby
+> a mother with a long brown ponytail pushes a baby stroller with big wheels
+person, pushing smiling, green shirt, blue trousers, brown ponytail hair
+right small the baby stroller, facing left
+
+carrying a heavy box | man with a big box
+> a man with a yellow shirt carries a very big brown box over his head
+person, lifting, yellow shirt, blue trousers, short black hair, brown skin
+top object, tan box, cream bars, cream band
+
+climbing a ladder | man on a ladder | climbing up
+> a man with an orange shirt and a yellow helmet climbs up a long yellow ladder
+person, climbing, orange shirt, blue trousers, wearing yellow helmet
+on the ladder
+
+vacuuming the living room | woman with a vacuum cleaner
+> a woman with a purple shirt and a red bun pushes a big red vacuum cleaner with a silver tube
+person, pushing smiling, purple shirt, blue trousers, red bun hair
+right the vacuum cleaner, facing left
+
+mowing the lawn | man with a lawn mower
+> a man with a white cap and a red shirt pushes a green lawn mower over the grass
+person, pushing smiling, red shirt, blue shorts, wearing white baseball cap
+right small object, wide low lime box, big black wheels, orange block top, long silver pole left tilted left
+below grass
+
+pushing a shopping cart | woman at the supermarket
+> a woman with a green sweater pushes a silver shopping cart
+person, pushing smiling, green sweater, navy trousers, long black hair, tan skin
+right small the shopping cart, facing left
+
+a shopping queen | shopping spree
+> a laughing woman with a light blue dress and sunglasses holds a pink handbag between two big shopping bags
+person, reaching laughing, sky dress, red shoes, long yellow hair, wearing sunglasses, holding the handbag
+left tiny object, yellow block, white handle top
+right tiny object, lime block, white handle top
+
+washing the car | man cleaning his car
+> a man with a white shirt holds a yellow sponge next to a red car with big bubbles above it
+person, reaching smiling, white shirt, navy shorts, short black hair, brown skin, holding yellow pillow
+right big object, the red car, big cyan bubbles top
+
+ironing a shirt | man ironing | doing the ironing
+> a man with a green shirt holds a clean white shirt next to an ironing board with a red iron
+person, reaching smiling, green sweater, navy trousers, short brown hair, holding white shirt
+right small object, long cream bar, two silver legs, red wedge top, black handle top of wedge
+
+hanging up the laundry | washing line | woman doing laundry
+> a woman with a yellow dress reaches out to a line with colorful clothes
+person, reaching smiling, yellow dress, brown bun hair
+right the washing line
+
+driving a convertible | woman driving a cabriolet | road trip in an open car
+> a laughing woman with sunglasses and long hair drives in an open red car on a road
+person, riding laughing, sky shirt, navy trousers, long yellow hair, wearing sunglasses
+in big the red convertible
+below road
+
+walking in the rain | woman with an umbrella in the rain | rainy day walk
+> a woman with a yellow coat and red boots walks with a big red umbrella, blue raindrops fall from a cloud
+person, waving smiling, yellow coat, navy trousers, red shoes, brown hair, holding red umbrella
+above small object, wide silver cloud, big cyan drops
+
+jumping into a puddle | kid in rubber boots | child splashing in the rain
+> a laughing child with a yellow raincoat and red boots jumps into a big blue puddle
+person, child jumping laughing, yellow shirt, yellow trousers, red shoes, brown hair, wearing yellow beanie
+below object, wide flat blue oval, big cyan drops top
+
+unwrapping a present | opening a gift | girl with a present
+> a surprised girl with a green shirt kneels in front of a big red gift with a golden ribbon
+person, child kneeling surprised, green shirt, navy trousers, red ponytail hair
+right small the gift
+
+blowing out the birthday candles | birthday boy with cake | kid with a birthday cake
+> a boy with a colorful party hat stands next to a big cream cake with three burning candles
+person, child cheering laughing, sky shirt, navy trousers, black hair, brown skin, wearing party hat
+right object, wide cream box, pink icing, three thick red pole top, three yellow flame top of pole
+
+hugging a tree | tree hugger | girl hugs a tree
+> a smiling woman with a purple shirt stretches her arms around a big green tree
+person, hugging smiling, purple shirt, brown trousers, orange ponytail hair
+right the oak tree
+
+jogging in the park | man jogging with headphones | morning run
+> a man with a white shirt and red headphones runs past a big green tree on the grass
+person, running smiling, white shirt, navy shorts, short black hair, brown skin, wearing red headphones
+right the tree
+below grass
+
+reading the newspaper on the toilet | toilet time
+> a man with a light blue shirt sits on a white toilet and reads a newspaper
+person, riding smiling, sky shirt, navy trousers, short brown hair, holding the newspaper
+on small object, wide thick white bar, white bowl bottom, white bucket bottom of bowl, tall white block top left
+
+combing my hair | girl looking in the mirror | brushing hair
+> a girl with very long black hair and a pink dress looks into a big golden mirror
+person, reaching smiling, pink dress, long black hair, tan skin, holding cyan comb
+right the mirror
+
+talking on the phone | woman on the phone | long phone call
+> a woman with a teal dress holds a red telephone, a cyan speech bubble floats above her
+person, saluting laughing, teal dress, brown bun hair, brown skin
+right small the old telephone
+above small the speech bubble
+
+meditating at sunrise | man meditating
+> a calm bald man with white clothes meditates in front of a huge orange sun
+person, meditating, white shirt, white trousers, tan shoes, bald, tan skin
+behind object, orange disc, amber rays
+
+a man thinking hard | man with a question | what should i do
+> a man with a green sweater holds his chin and thinks, a big cyan question mark floats above him
+person, thinking, green sweater, brown trousers, short brown hair
+above small the question mark
+
+having a great idea | man with an idea | eureka moment
+> a laughing man with a purple shirt raises his arms under a big glowing light bulb
+person, cheering laughing, purple shirt, navy trousers, short brown hair
+above big object, yellow pear upside-down, small silver block bottom, yellow rays
+
+voting | man voting
+> a man in a blue suit holds a white envelope next to a big dark box with the word VOTE
+person, reaching smiling, blue suit, navy trousers, short grey hair, holding envelope
+right small object, black block, big white text VOTE front, silver bar top

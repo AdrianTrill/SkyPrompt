@@ -11,9 +11,11 @@ import { availableParallelism } from 'node:os';
 import { cook } from '../src/kits/recipe.ts';
 import { PER_FILE, packPicture, type Drones } from '../src/match/pictures.ts';
 import type { Shape } from '../src/shape.ts';
+import { Library } from '../src/match/library.ts';
 import { PROGRAMME } from '../src/show/programme.ts';
 import { copyAssets } from './assets.ts';
 import { embed } from './embed.ts';
+import { asEntries, handwritten } from './examples.ts';
 import { without } from './keep-out.ts';
 import { mashups } from './mashups.ts';
 import { readLibrary, type Entry } from './read.ts';
@@ -32,8 +34,11 @@ async function entries(): Promise<Entry[]> {
     if (seen.has(name)) throw new Error(`two shapes are called "${name}"`);
     seen.add(name);
   }
-  const kept = await without(all, ['final']);
-  console.log(`${all.length} shapes, ${kept.length} without the prompts of the final test`);
+  const allowed = await without(all, ['final']);
+  const { known } = Library.from(allowed.map(({ names, category, recipe }) => [names, category, recipe]));
+  const examples = await without(handwritten(known).map((example) => ({ ...example, says: example.names, names: [...example.names, example.idea] })), ['final']);
+  const kept = [...allowed, ...asEntries(examples.map((example) => ({ ...example, names: example.says })), allowed.flatMap(({ names }) => names))];
+  console.log(`${kept.length} shapes, of ${all.length + handwritten(known).length} before everything near the final test was taken out`);
   const missing = PROGRAMME.filter((name) => !kept.some((entry) => entry.names.includes(name)));
   if (missing.length > 0) throw new Error(`The opening programme needs ${missing.join(', ')}`);
   return kept;
@@ -73,7 +78,9 @@ const drones = (file: URL): Drones => {
 };
 
 const all = await entries();
-const files = await formAll(all.map(({ names, recipe }) => cook(names[0]!, recipe)));
+// A scene can use other shapes by their name: "the cat".
+const { known } = Library.from(all.map(({ names, category, recipe }) => [names, category, recipe]));
+const files = await formAll(all.map(({ names, recipe }) => cook(names[0]!, recipe, known)));
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 writeFileSync(new URL('shapes.json', out), JSON.stringify(all.map(({ names, category, recipe }) => [names, category, recipe])));

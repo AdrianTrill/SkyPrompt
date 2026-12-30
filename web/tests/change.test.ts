@@ -1,0 +1,102 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { change } from '../../training/changes';
+import { readChanges, readShapes } from '../../training/read_changes';
+import { readExamples } from '../../training/read';
+import { spell } from '../src/designer/answer';
+import { cook } from '../src/kits/recipe';
+import { followUp, inOne, readable } from '../src/match/change';
+import { Library } from '../src/match/library';
+
+const HEART = 'panel heart red smooth: 0,-1.9 -1.6,-.1 -1.9,.9 -1.4,1.7 -.6,1.7 0,1 .6,1.7 1.4,1.7 1.9,.9 1.6,-.1;ball dot white: 0,0 .4,.4';
+const library = Library.from([
+  [['cat'], 'Animals', 'beast legs .5 .14 tail up color orange'],
+  [['heart', 'red heart'], 'Signs and symbols', HEART],
+  [['teddy bear'], 'Things', 'cub color brown'],
+  [['two friends'], 'Stories', 'person, waving, red shirt\nright person, blue shirt, facing left'],
+]);
+
+describe('talking about what is in the sky', () => {
+  it.each([
+    'make it blue', 'now make it blue please', 'blue', 'in red', 'a green one', 'give him a crown', 'Add a moon above it!', 'put it on a skateboard', 'without the hat', 'remove the moon',
+    'with longer legs', 'bigger ears', 'the hat should be red', 'he should dance', 'turn it upside down', 'write anna above it', 'a bear instead of the cat', 'three of them', 'add another one',
+    'make it rain', 'at night', 'on the beach', 'let her smile', 'can it breathe fire', 'and a small dog next to him', 'how about a top hat',
+  ])('"%s" is a change', (wish) => expect(followUp(wish)).toBe('change'));
+
+  it.each([
+    'a cat', 'make me a cat', 'can you make a dragon', 'a snail with a tent instead of a shell', 'a muffin with blueberries in it', 'a black and white cat', 'happy birthday anna', 'in love', 'just married',
+    'a red car', 'no smoking', 'the end', 'the lion king of the jungle', 'a man on the moon', 'write a letter', 'under construction', 'a peach', 'three ducks in a row', 'a ship with a ghost over it',
+  ])('"%s" is a new wish', (wish) => expect(followUp(wish)).toBeUndefined());
+
+  it('knows how to go back, and when somebody wants another idea', () => {
+    expect(['undo', 'go back', 'Undo that please'].map((wish) => followUp(wish))).toEqual(['back', 'back', 'back']);
+    expect(['try again', 'another idea', 'something else', 'again!'].map((wish) => followUp(wish))).toEqual(['again', 'again', 'again', 'again']);
+  });
+
+  it('takes "red shoes" as a change only if somebody wears shoes', () => {
+    expect(followUp('red shoes', 'person, waving, blue shirt, white shoes')).toBe('change');
+    expect(followUp('red shoes', 'the cat')).toBeUndefined();
+  });
+
+  it.each([
+    ['cat', 'make it red', 'red cat'],
+    ['orange cat', 'blue please', 'blue cat'],
+    ['cat', 'give it a crown', 'cat with a crown'],
+    ['cat', 'put a top hat on its head', 'cat with a top hat'],
+    ['cat', 'let it ride on a skateboard', 'cat on a skateboard'],
+    ['cat', 'make it look sad', undefined],
+  ])('%s, %s: %s', (title, wish, whole) => expect(inOne(title, wish)).toBe(whole));
+
+  it.each([
+    ['cat with a crown', 'beast legs .5 .14 tail up color orange;wears crown red;on skateboard', /^animal, orange body, .*wearing red crown\non skateboard$/],
+    ['heart', HEART, /^the heart$/],
+    ['blue heart', HEART.replace('red', 'blue'), /^the heart, blue$/],
+    ['teddy bear and a cat', 'cub color brown;with beast legs .5 .14 tail up color orange', /^cub, brown body.*\nright animal, orange body/],
+    ['two friends', 'person, waving, red shirt\nright person, blue shirt, facing left', /^person, waving, red shirt\nright person, blue shirt, facing left$/],
+  ])('says %s in phrases', (title, recipe, said) => {
+    const phrases = readable(title, recipe, library)!;
+    expect(phrases).toMatch(said);
+    expect(cook('x', phrases, library.known).parts.length).toBeGreaterThan(0);
+  });
+});
+
+describe('spelling', () => {
+  it.each([
+    ['pink text HAPPY ANNIHNEER', 'happy anniversary', 'pink text HAPPY ANNIVERSARY'],
+    ['text CONGRATULATIONS ALEXENDRA', 'congratulations alexandra', 'text CONGRATULATIONS ALEXANDRA'],
+    ['text THANK YOU', 'thanks for everything', 'text THANK YOU'],
+    ['text GOOD LUCK', 'good night luca', 'text GOOD LUCK'],
+    ['gold text WELCOME HOME', 'welcome home dad', 'gold text WELCOME HOME'],
+  ])('%s', (written, asked, right) => expect(spell(written, asked)).toBe(right));
+});
+
+describe('examples of changes for the small model', () => {
+  const folder = new URL('../../training/', import.meta.url);
+  const text = (file: string) => readFileSync(new URL(file, folder), 'utf8');
+  const files = (name: string) => readdirSync(new URL(name, folder)).filter((file) => file.endsWith('.txt'));
+
+  it('can all be drawn, and the page notices nearly all of them', () => {
+    let state = 1;
+    const roll = () => (state = (state * 16807) % 2147483647) / 2147483647;
+    const pick = <T>(list: readonly T[]): T => list[Math.floor(roll() * list.length)]!;
+    const sources = files('data').flatMap((file) => readExamples(text(`data/${file}`))).filter(({ recipe }) => !recipe.includes('the ')).map(({ prompts, recipe }) => ({ title: prompts[0]!, recipe }));
+    const extras = [{ name: 'cat', line: 'the cat', group: 'animal' }, { name: 'heart', line: 'the heart', group: 'object' }];
+    const made = Array.from({ length: 600 }, () => change(pick(sources), { roll, pick, chance: (p) => roll() < p }, extras)).filter((one) => one !== undefined);
+    expect(made.length).toBeGreaterThan(300);
+    const broken = made.filter(({ after }) => { try { cook('x', after, library.known); return false; } catch { return true; } });
+    expect(broken.length).toBeLessThan(6);
+    expect(made.filter(({ say, before }) => followUp(say, before) !== 'change').length).toBeLessThan(12);
+  });
+
+  it.each(files('changes'))('keeps what nobody wanted to change, in %s', (file) => {
+    const changes = readChanges(text(`changes/${file}`), readShapes(text(`changes/shapes/${file}`)));
+    expect(changes.length).toBeGreaterThan(300);
+    for (const { before, idea, recipe, wishes } of changes) {
+      expect(idea, wishes[0]).toMatch(/^now /);
+      expect(recipe, wishes[0]).not.toBe(before.recipe);
+    }
+    const phrases = (recipe: string) => recipe.split(/, |\n/);
+    const kept = changes.map(({ before, recipe }) => phrases(before.recipe).filter((phrase) => recipe.includes(phrase)).length / phrases(before.recipe).length);
+    expect(kept.reduce((a, b) => a + b, 0) / kept.length).toBeGreaterThan(0.7);
+  });
+});

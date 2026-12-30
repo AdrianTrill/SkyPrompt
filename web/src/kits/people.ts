@@ -1,5 +1,6 @@
 // People and faces from the front, what they wear and hold, and flags.
 import type { Vec3 } from '../shape.ts';
+import { WINGS } from './birds.ts';
 import { star } from './places.ts';
 import { ball, box, cone, hex, isColor, panel, ring, shade, swing, toward, tube, type Model, type Piece, type Point } from './pen.ts';
 import { RecipeError } from './sketch.ts';
@@ -23,6 +24,12 @@ export const HATS: Record<string, (color: string) => Piece[]> = {
   'flower crown': () => [0, 1, 2, 3, 4].map((k) => ball('flower', ['pink', 'yellow', 'white', 'violet', 'rose'][k]!, toward([0, -0.36], 30 + k * 30, 0.56, 0.1), [0.32, 0.3, 0.2], 0, { weight: 1.8 })),
   'baseball cap': (c) => [panel('cap', c || 'red', flat([[-0.54, 0], [-0.5, 0.34], [-0.2, 0.56], [0.2, 0.56], [0.5, 0.34], [0.54, 0]], 0.05), { smooth: true, weight: 1.5 }), panel('visor', c || 'red', flat([[0.2, 0.08], [1.0, 0.02], [1.02, -0.1], [0.24, -0.08]], 0.12), { weight: 1.7 })],
   sombrero: () => [ball('brim', 'gold', [0, 0.06, 0.1], [2.5, 0.34, 1.2], 0, { weight: 1.4 }), cone('hat', 'amber', [0, 0.08], [0, 0.95], 0.44, { weight: 1.4 }), tube('band', 'red', [[-0.4, 0.2, 0.3], [0.4, 0.2, 0.3]], 0.06, 0.06, { weight: 2 })],
+  turban: (c) => [ball('turban', c || 'white', [0, 0.14], [1.24, 0.84, 0.8], 0, { weight: 1.5 }), tube('fold', c ? shade(c, 0.7) : 'silver', [[-0.56, 0.02, 0.36], [0.02, 0.44, 0.44], [0.54, 0.0, 0.36]], 0.04, 0.04, { weight: 1.9 }), ball('jewel', 'red', [0, 0.18, 0.46], [0.22, 0.26, 0.1], 0, { weight: 2.2 })],
+  beret: (c) => [ball('beret', c || 'red', [-0.14, 0.2], [1.36, 0.46, 0.8], 12, { weight: 1.5 }), ball('stalk', c || 'red', [-0.1, 0.48], [0.14, 0.18, 0.1], 0, { weight: 1.8 })],
+  'viking helmet': () => [panel('helmet', 'silver', flat([[-0.54, -0.06], [-0.5, 0.32], [-0.22, 0.6], [0.22, 0.6], [0.5, 0.32], [0.54, -0.06]], 0.08), { weight: 1.6 }), tube('horns', 'cream', [[0.46, 0.2, 0.1], [0.92, 0.36, 0.1], [0.94, 0.9, 0.1]], 0.16, 0.03, { mirror: 'x', weight: 1.6 }), tube('rim', 'gold', [[-0.54, 0, 0.2], [0.54, 0, 0.2]], 0.06, 0.06, { weight: 1.9 })],
+  'straw hat': (c) => [panel('hat', c || 'tan', flat([[-1.1, -0.06], [-0.2, 0.62], [0, 0.7], [0.2, 0.62], [1.1, -0.06], [0, 0.04]], 0.1), { weight: 1.6 })],
+  headscarf: (c) => [ring('scarf', c || 'red', [0, -0.42, 0.02], 0.5, 0.2, { arc: [-50, 230], weight: 1.6 }), panel('knot', c || 'red', flat([[-0.1, -0.88], [-0.36, -1.2], [0, -1.02], [0.36, -1.2], [0.1, -0.88]], 0.2), { weight: 1.8 })],
+  'fur hat': (c) => [ball('fur', c || 'brown', [0, 0.2], [1.3, 0.72, 0.8], 0, { weight: 1.5 }), ball('flaps', c || 'brown', [0.52, -0.32], [0.34, 0.72, 0.4], 0, { mirror: 'x', weight: 1.5 }), ball('front', 'cream', [0, 0.12, 0.4], [0.7, 0.36, 0.16], 0, { weight: 1.7 })],
   headphones: (c) => [ring('band', c || 'cyan', [0, -0.42], 0.62, 0.12, { arc: [0, 180], weight: 1.8 }), ball('ear cups', c || 'cyan', [0.62, -0.46, 0.1], [0.3, 0.52, 0.4], 0, { mirror: 'x', weight: 1.8 })],
   halo: () => [ring('halo', 'gold', [0, 0.42], 0.52, 0.08, { axis: [0, 1, 0.35], weight: 2.2 })],
   sunglasses: () => [ball('lenses', 'blue', [0.26, -0.36, 0.5], [0.44, 0.34, 0.08], 0, { mirror: 'x', weight: 2.2 }), tube('bridge', 'white', [[-0.5, -0.3, 0.5], [0.5, -0.3, 0.5]], 0, 0, { weight: 2.4 })],
@@ -86,11 +93,13 @@ export const PROPS: Record<string, (color: string) => Piece[]> = {
 };
 
 export const personDefaults = {
-  pose: 'stand', // wave, dance, run, jump, sit, yoga, kick, cheer, walk, bow, hero, swim, hold
+  pose: 'stand', // wave, dance, run, jump, sit, yoga, kick, cheer, walk, bow, hero, swim, hold, kneel, lie, fly, point, think, climb, punch, pray, lift, ride, push, salute, embrace
   build: [1, 1], // width and height
   outfit: 'plain', // dress, gown, suit, robe, armor, coat, apron, tutu, shorts, spacesuit, cape, tail, skirt, kimono, bones
   haircut: 'short', // long, bun, ponytail, bald, afro, curly, beard, bigbeard
-  look: 'plain', // smile, mask, skull, visor, clown, zombie, ghost
+  wings: 'none', // angel, bat, butterfly, dragon
+  feathers: 'white', // color of the wings
+  look: 'plain', // smile, mask, skull, visor, clown, zombie, ghost, sad, angry, surprised, laugh, cry, love, asleep
   skin: 'skin',
   hair: 'brown',
   color: 'blue', // top
@@ -115,6 +124,19 @@ const POSES: Record<string, { arms: readonly (readonly [number, number])[]; legs
   yoga: { arms: [[58, 112], [122, 68]], legs: [[-20, -168], [-160, -12]] },
   bow: { arms: [[4, 0], [176, 160]], legs: [[-70, -84], [-110, -96]] },
   swim: { arms: [[60, 60], [120, 120]], legs: [[-80, -86], [-100, -94]] },
+  kneel: { arms: [[-16, 14], [-118, -96]], legs: [[-8, -92], [-94, -176]], lift: -0.5 },
+  lie: { arms: [[-14, -4], [168, 176]], legs: [[-4, -2], [4, 2]], lean: 88, lift: -1.2 },
+  fly: { arms: [[12, 10], [196, 188]], legs: [[192, 188], [176, 180]], lean: -74 },
+  point: { arms: [[6, 4], [-126, -50]], legs: [[-78, -86], [-102, -94]] },
+  think: { arms: [[-58, 128], [-120, -14]], legs: [[-82, -88], [-98, -92]] },
+  climb: { arms: [[62, 84], [128, 98]], legs: [[-22, -104], [-104, -90]], lean: -6 },
+  punch: { arms: [[2, 0], [-140, 36]], legs: [[-52, -84], [-124, -104]], lean: -8 },
+  pray: { arms: [[-62, 142], [-118, 38]], legs: [[-84, -88], [-96, -92]] },
+  lift: { arms: [[58, 96], [122, 84]], legs: [[-70, -84], [-110, -96]] },
+  ride: { arms: [[-34, 4], [-70, -10]], legs: [[-24, -98], [-46, -112]], lean: -10 },
+  push: { arms: [[-6, 2], [-34, 2]], legs: [[-58, -96], [-128, -116]], lean: -18 },
+  salute: { arms: [[22, 148], [-112, -98]], legs: [[-84, -88], [-96, -92]] },
+  embrace: { arms: [[-12, 14], [-52, -4]], legs: [[-82, -88], [-98, -92]], lean: -5 },
 };
 
 export function person(o: Person): Model {
@@ -133,6 +155,13 @@ export function person(o: Person): Model {
   const top = bones ? 'white' : o.color;
   const sleeve = o.outfit === 'armor' ? 'silver' : ['tutu', 'dress', 'shorts', 'tail'].includes(o.outfit) ? o.skin : top;
   const trouser = ['dress', 'tutu', 'shorts', 'skirt'].includes(o.outfit) ? o.skin : bones ? 'white' : o.second;
+  if (o.wings !== 'none') {
+    const outline = o.wings === 'butterfly' ? [[0.06, 0.1], [0.3, 0.9], [0.86, 1.15], [1, 0.6], [0.62, 0.08], [0.94, -0.3], [0.66, -0.86], [0.24, -0.5]] as const : WINGS[o.wings]!;
+    const back = side(neck, 0, -0.42);
+    const feathers = outline.map(([x, y]): Point => [back[0] + 0.1 + x * 1.62, back[1] + y * 1.05, -0.3]);
+    const other = feathers.map(([x, y]): Point => [2 * back[0] - x, y, -0.3]);
+    pieces.push(panel('wing', o.feathers, feathers, { smooth: o.wings === 'butterfly', move: swing([back[0], back[1], -0.3], 7) }), panel('wing', o.feathers, other, { smooth: o.wings === 'butterfly', move: swing([back[0], back[1], -0.3], -7) }));
+  }
   if (o.outfit === 'cape' || o.outfit === 'coat') pieces.push(panel('cape', o.outfit === 'cape' ? o.accent : shade(top, 0.8), [side(neck, -0.4 * wide, -0.05, -0.2), side(neck, 0.4 * wide, -0.05, -0.2), side(hip, 1.0 * wide, -1.1, -0.25), side(hip, 0.3 * wide, -0.95, -0.25), side(hip, -0.3 * wide, -1.05, -0.25), side(hip, -1.0 * wide, -0.95, -0.25)], { weight: 0.9, move: swing([neck[0], neck[1], -0.2], 3) }));
   const limb = (name: string, color: string, from: Vec3, [a, b]: readonly [number, number], upper: number, lower: number, r: number, end: string): Vec3 => {
     const joint = toward(from, a, upper);
@@ -153,6 +182,7 @@ export function person(o: Person): Model {
   if (bones) pieces.push(tube('spine', 'white', [side(hip, 0, 0), side(neck, 0, 0.1)], 0.06, 0.06, { weight: 1.4 }), ...[0.3, 0.52, 0.74, 0.96].map((y, i) => tube('rib', 'white', [side(hip, -0.36 + Math.abs(i - 2) * 0.05, y, 0.1), side(hip, 0, y + 0.1, 0.16), side(hip, 0.36 - Math.abs(i - 2) * 0.05, y, 0.1)], 0.05, 0.05, { weight: 1.5 })), ball('hips', 'white', side(hip, 0, 0.04), [0.62, 0.26, 0.24], 0, { weight: 1.3 }));
   else if (long) pieces.push(panel('robe', top, [side(neck, -0.36 * wide, 0), side(neck, 0.36 * wide, 0), side(hip, 0.36 * wide, 0.3), side(hip, 0.92 * wide, -1.42 * tall), side(hip, 0, -1.5 * tall), side(hip, -0.92 * wide, -1.42 * tall), side(hip, -0.36 * wide, 0.3)], { weight: 1.1 }), panel('belt', o.accent, [side(hip, -0.37 * wide, 0.2, 0.08), side(hip, -0.37 * wide, 0.36, 0.08), side(hip, 0.37 * wide, 0.36, 0.08), side(hip, 0.37 * wide, 0.2, 0.08)], { weight: 1.6 }));
   else pieces.push(panel('body', top, [side(neck, -0.42 * wide, -0.02), side(neck, 0.42 * wide, -0.02), side(neck, 0.44 * wide, -0.34), side(hip, 0.34 * wide, -0.02), side(hip, -0.34 * wide, -0.02), side(neck, -0.44 * wide, -0.34)], { weight: 1.2 }));
+  if (wide > 1.45 && !bones) pieces.push(ball('round belly', top, side(hip, 0, 0.42, 0.12), [0.94 * wide, 1.05, 0.7], lean, { weight: 1.2 }));
   if (o.outfit === 'dress' || o.outfit === 'skirt') pieces.push(panel('skirt', o.outfit === 'skirt' ? o.second : top, [side(hip, -0.32 * wide, 0.3, 0.05), side(hip, 0.32 * wide, 0.3, 0.05), side(hip, 0.8 * wide, -0.62, 0.05), side(hip, 0, -0.7, 0.05), side(hip, -0.8 * wide, -0.62, 0.05)], { weight: 1.2 }));
   if (o.outfit === 'tutu') pieces.push(ball('tutu', o.accent, side(hip, 0, 0.06, 0.05), [2.1 * wide, 0.44, 0.9], lean, { weight: 1.2 }));
   if (o.outfit === 'suit') pieces.push(panel('shirt', 'white', [side(neck, -0.14, -0.02, 0.08), side(neck, 0.14, -0.02, 0.08), side(neck, 0, -0.62, 0.08)], { weight: 1.7 }), panel('tie', o.accent, [side(neck, -0.04, -0.06, 0.14), side(neck, 0.04, -0.06, 0.14), side(neck, 0.07, -0.42, 0.14), side(neck, 0, -0.56, 0.14), side(neck, -0.07, -0.42, 0.14)], { weight: 2.4 }));
@@ -180,12 +210,23 @@ export function person(o: Person): Model {
     if (o.look === 'mask') pieces.push(panel('mask', o.accent, [side(headAt, -0.4, 0.14, 0.37), side(headAt, 0.4, 0.14, 0.37), side(headAt, 0.34, -0.14, 0.37), side(headAt, 0.05, -0.05, 0.39), side(headAt, -0.05, -0.05, 0.39), side(headAt, -0.34, -0.14, 0.37)], { weight: 1.7 }));
     const eye = o.look === 'zombie' ? 'red' : o.look === 'mask' ? 'white' : 'blue';
     const big = bones || o.look === 'skull' || o.look === 'ghost';
-    for (const s of [-1, 1]) pieces.push(ball('eye', big ? 'black' : eye, side(headAt, s * 0.16, big ? 0.04 : -0.02, 0.42), big ? [0.22, 0.24, 0.08] : [0.13, 0.15, 0.06], 0, { weight: big ? 2 : 2.6 }));
-    if (o.look === 'smile' || o.look === 'clown') pieces.push(tube('mouth', 'red', [side(headAt, -0.17, -0.18, 0.4), side(headAt, 0, -0.27, 0.42), side(headAt, 0.17, -0.16, 0.4)], 0.03, 0.03, { weight: 2.4 }));
+    const shut = o.look === 'asleep' || o.look === 'laugh';
+    for (const s of [-1, 1]) {
+      if (shut) pieces.push(tube('eye', 'blue', [side(headAt, s * 0.16 - 0.08, -0.03, 0.42), side(headAt, s * 0.16, o.look === 'laugh' ? 0.05 : -0.08, 0.43), side(headAt, s * 0.16 + 0.08, -0.03, 0.42)], 0.03, 0.03, { weight: 2.4 }));
+      else if (o.look === 'love') pieces.push(panel('heart eye', 'red', [[0, -0.12], [-0.12, 0.02], [-0.07, 0.1], [0, 0.05], [0.07, 0.1], [0.12, 0.02]].map(([x, y]) => side(headAt, s * 0.17 + x!, y!, 0.43)), { smooth: true, weight: 2.6 }));
+      else pieces.push(ball('eye', big ? 'black' : eye, side(headAt, s * 0.16, big ? 0.04 : -0.02, 0.42), big ? [0.22, 0.24, 0.08] : o.look === 'surprised' ? [0.17, 0.2, 0.06] : [0.13, 0.15, 0.06], 0, { weight: big ? 2 : 2.6 }));
+      if (o.look === 'angry' || o.look === 'sad' || o.look === 'cry') pieces.push(tube('brow', hair, [side(headAt, s * 0.06, o.look === 'angry' ? 0.06 : 0.16, 0.43), side(headAt, s * 0.27, o.look === 'angry' ? 0.17 : 0.07, 0.42)], 0.035, 0.035, { weight: 2.4 }));
+      if (o.look === 'cry') pieces.push(tube('tears', 'cyan', [side(headAt, s * 0.18, -0.12, 0.44), side(headAt, s * 0.21, -0.36, 0.42)], 0.05, 0.06, { weight: 2.2 }));
+    }
+    if (o.look === 'sad' || o.look === 'cry' || o.look === 'angry') pieces.push(tube('mouth', 'red', [side(headAt, -0.15, -0.29, 0.4), side(headAt, 0, -0.2, 0.42), side(headAt, 0.15, -0.29, 0.4)], 0.03, 0.03, { weight: 2.4 }));
+    if (o.look === 'surprised') pieces.push(ball('mouth', 'red', side(headAt, 0, -0.24, 0.42), [0.15, 0.2, 0.06], 0, { weight: 2.4 }));
+    if (o.look === 'laugh') pieces.push(panel('mouth', 'red', [side(headAt, -0.2, -0.12, 0.42), side(headAt, 0.2, -0.12, 0.42), side(headAt, 0.12, -0.29, 0.42), side(headAt, -0.12, -0.29, 0.42)], { weight: 2.2 }));
+    if (o.look === 'smile' || o.look === 'clown' || o.look === 'love' || o.look === 'asleep') pieces.push(tube('mouth', 'red', [side(headAt, -0.17, -0.18, 0.4), side(headAt, 0, -0.27, 0.42), side(headAt, 0.17, -0.16, 0.4)], 0.03, 0.03, { weight: 2.4 }));
     if (o.look === 'clown') pieces.push(ball('nose', 'red', side(headAt, 0, -0.06, 0.46), [0.2, 0.2, 0.14], 0, { weight: 2.4 }));
     if (big) pieces.push(tube('teeth', 'black', [side(headAt, -0.16, -0.24, 0.38), side(headAt, 0.16, -0.24, 0.38)], 0.03, 0.03, { weight: 2.4 }));
   }
-  const low = o.pose === 'sit' ? lift - 0.75 * tall : o.pose === 'yoga' ? lift - 0.3 : lift - 1.48 * tall;
+  const lows: Record<string, number> = { sit: 0.75 * tall, ride: 0.9 * tall, yoga: 0.3, kneel: 0.86 * tall, lie: 0.34, fly: 0.4 };
+  const low = lift - (lows[o.pose] ?? 1.48 * tall);
   return { pieces, head: { at: side(headAt, 0, 0.02), size: space ? 1.15 : 0.85 }, back: [0, lift, 0], hand: hands[0]!, ground: low };
 }
 

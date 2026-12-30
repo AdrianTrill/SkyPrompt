@@ -1,28 +1,56 @@
 # The small model
 
-Qwen3-0.6B, trained on a MacBook to turn words into recipes. It runs in live mode, on your own computer:
+Qwen3-0.6B, trained on a MacBook to turn anything that somebody types into a drone show. It runs in the visitor's browser:
 
 ```
-a wolf  →  beast body 1.9 .8 legs 1 .13 ears pointed tail bushy color grey second white
+what is typed   a wizard fighting a dragon
+the idea        an angry wizard with a long white beard raises his staff against a green dragon with red wings
+the recipe      person, reaching angry, purple robe, long white beard, wearing purple wizard hat, holding staff
+                right big the dragon, facing left
+```
+
+And it can be talked to. It sees what is in the sky, and decides by itself if a wish is about that:
+
+```
+what is typed   he looks too friendly
+in the sky      person, reaching smiling, purple robe, long white beard, wearing purple wizard hat, holding staff
+the idea        now he looks angry
+the recipe      person, reaching angry, purple robe, long white beard, wearing purple wizard hat, holding staff
 ```
 
 ## Why a small model can do this
 
-A large language model wrote every coordinate of a shape itself, about 700 tokens. A recipe says the same in about 60,
-because [kits](../web/src/kits) know how a dog, a ship or a house is built. That is short and regular enough for a model
-with 0.6 billion numbers, which is about 1/1000 of a large one.
+A large language model wrote every coordinate of a shape itself, about 700 tokens. This one writes about 40 tokens in a
+[language](LANGUAGE.md) that is close to English: "short thick legs", "wearing gold crown", "below sea". The code in
+[`web/src/kits`](../web/src/kits) knows how a dog, a ship or a teapot is built. So the model only has to know what things look
+like, and it says that in words that it already knew before the training.
+
+The first version of this language was made of numbers (`legs .55 .22`). The model learned it, but numbers mean nothing to a
+language model, so it hardly learned anything about new things.
 
 ## What it learns from
 
-[`make_data.ts`](make_data.ts) makes 10,000 pairs of a prompt and its recipe: the plain shapes of the library, and random
-combinations such as "a pink walking snow leopard riding a sheep". Every recipe is built once, so there are no broken
-ones among them.
+[`make_data.ts`](make_data.ts) puts together 40,000 pairs of a question and its answer.
+
+| Pairs | From where |
+| ---: | --- |
+| 18,676 | 6,456 of the 7,434 [examples](data), each with two to four ways to ask for it: things, scenes, feelings, sayings, messages. The others are too close to a test |
+| 9,529 | changes: 681 [natural ones](changes) ("what is he so afraid of? let's see a ghost next to him"), the rest from [a program](changes.ts) that changes one thing in a recipe |
+| 8,540 | new scenes, put together from the parts of the examples |
+| 2,090 | the same wishes and changes in [Romanian, German, French, Spanish and Italian](languages) |
+| 1,191 | the shape library, translated into words |
+
+**Who wrote the examples?** A large language model, the coding assistant that this project was built with. It wrote each
+example, drew it with the real code, looked at the picture, and changed what couldn't be recognized. So this is a small model
+that learned from a large one. That is called distillation.
 
 These stay out, to test it honestly:
 
-- the 100 prompts of the final test and the 20 development prompts
-- [40 things picked by chance](../eval/prompts/unseen.json), such as a wolf, a jellyfish and a hospital, also as a part of
-  any combination
+- the [100 prompts of the final test](../eval/README.md), and everything that comes near them. A program takes them out and only says how
+  many there were
+- [40 open wishes](../eval/prompts/wild.json), written before the examples
+- [34 things](../eval/prompts/new.json), picked by chance, also as a part of any scene
+- [160 examples](checks.json) that show how well it does during the training
 
 ## Train it
 
@@ -30,29 +58,36 @@ Needs a Mac with an Apple chip.
 
 ```sh
 uv sync --group judge --group train
-cd web && npm run training-data && cd ..
-uv run python -m mlx_lm lora --config training/config.yaml   # 2 to 3 hours
+cd web && npm run library && npm run training-data && cd ..
+uv run python -m mlx_lm lora --config training/config.yaml             # 2 to 3 hours
+uv run python training/checkup.py work/training/adapter                # how good is it? 2 minutes
+uv run python training/to_browser.py work/training/adapter work/browser/model
 ```
 
-The recipes are a language that the model has never seen, so whole layers learn it, not just a small addition (LoRA).
-Training the upper 14 of the 28 layers was as good as training all of them, in 60% of the time.
+What I found out on the way:
 
-## How good it is
+- **Whole layers learn it**, not just a small addition (LoRA). The upper 14 of 28 layers are as good as all of them, in 60% of the time.
+- **Once is enough.** When it saw the same examples a second time, it learned them by heart and drew new wishes worse: CLIP recognized 27%
+  of 160 new drawings after 600 steps, 36% after 1,200, and 32% after 1,500, when the second round had begun. More different examples help,
+  more rounds don't.
 
-In the [comparison](../README.md#who-designs-best) it recognizes the structure of a wish almost always: who wears, holds or
-rides what. Of something that it has never seen it often picks the wrong features, such as cow spots for a wolf. It knows
-too little about the world.
+## In the browser
 
-Two things have changed since that measurement. An invented word, such as the color "barber", no longer spoils a whole
-recipe: [`mend`](../web/src/kits/recipe.ts) leaves out what doesn't exist and keeps the rest. And the training data now
-contains the recipes of the three closest shapes with every prompt: for a wolf those of a fox, a coyote and a husky. The
-next model learns to use them.
+[WebLLM](https://github.com/mlc-ai/web-llm) runs it on the visitor's graphics card. It needs its own file format, with 4 bits per number.
+[`to_browser.py`](to_browser.py) writes that directly. I checked it with the original model: 99.6% of the numbers are the same as in the
+file that the makers of WebLLM publish, and the rounding errors are equally large.
+
+A [grammar](../web/src/kits/grammar.ts), made from the same tables that read the recipes, only lets the model write what can be drawn.
+
+## The second look
+
+The drones fly the first idea at once. Meanwhile the model writes three more, and a small vision model
+([TinyCLIP](https://github.com/wkcn/TinyCLIP), 117 MB) looks at a picture of each. If one fits the wish clearly better, the drones change into
+it. How much better is "clearly"? I compared it with the judge, a vision model that is 90 times larger, on 379 pictures: from a
+difference of 0.03 on, the judge finds the preferred picture better 6 to 20 times as often as worse.
 
 ## Use it
 
 ```sh
 PYTHONPATH=python uv run python -m skyprompt.live
 ```
-
-It writes one recipe, and the drones take off. Then it writes four more, each is photographed on the real page, and a
-small vision model (Qwen3-VL-2B) picks the one that shows best what was asked for.

@@ -33,8 +33,8 @@ scope.onmessage = async ({ data }) => {
     const meaning = (await model([data.text], { pooling: 'mean', normalize: true })).data as Float32Array;
     const alike = new Float32Array(names.length / SIZE);
     for (let name = 0; name < alike.length; name++) for (let k = 0; k < SIZE; k++) alike[name]! += (meaning[k]! * names[name * SIZE + k]!) / 254;
-    const order = [...alike.keys()].sort((a, b) => alike[b]! - alike[a]!);
-    scope.postMessage({ id: data.id, order, alike: alike[order[0]!] });
+    const order = [...alike.keys()].sort((a, b) => alike[b]! - alike[a]!).slice(0, 8);
+    scope.postMessage({ id: data.id, closest: order.map((name) => [name, alike[name]!]) });
   } catch (error) {
     scope.postMessage({ id: data.id, error: String(error) });
   }

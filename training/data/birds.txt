@@ -1,0 +1,506 @@
+# Birds: standing, swimming and flying, and what belongs to them
+
+a robin | robin redbreast | little bird with an orange chest
+> a small round brown robin with a bright orange belly, a big head and a tiny beak
+bird, short brown body, orange belly, tan wings, no neck, big head, short yellow pointed beak, short tail
+
+a sparrow | small brown bird | sparrow
+> a small round tan sparrow with brown wings, a cream belly and a short beak
+bird, short tan body, cream belly, brown wings, no neck, big head, short amber pointed beak, short tail
+
+a blue jay | bluejay | blue bird with a crest
+> a light blue jay with dark blue wings, a long blue tail and a pointed crest on its head
+bird, sky body, blue wings, short neck, big head, short navy pointed beak, tuft crest, long tail
+
+a cardinal bird | red cardinal | a red bird with a pointy crest
+> a bright red cardinal with crimson wings, a pointed red crest and a long tail
+bird, short red body, crimson wings, no neck, big head, short red pointed beak, tuft crest, long tail
+
+a raven | black raven | a crow
+> a black raven with navy wings, a thick neck and a strong silver beak stands on silver legs
+bird, black body, navy wings, short thick neck, silver pointed beak, short tail
+
+a pigeon | city pigeon | pigeon from the park
+> a plump grey pigeon with silver wings, a violet chest and a small head with a pink beak
+bird, stout grey body, violet belly, silver wings, short neck, small head, short pink pointed beak, short tail
+
+the dove of peace | white dove with an olive branch | dove with a green twig
+> a white dove with silver wings carries a green olive leaf in its orange beak
+bird, white body, silver wings, short neck, short orange pointed beak, short tail, holding green leaf
+
+a macaw | red and blue parrot | parrot
+> an upright red macaw with blue wings, a white hooked beak and a very long blue tail
+bird, upright red body, blue wings, short neck, big head, white hooked beak, long tail, short legs
+
+a budgie | green and yellow budgerigar | parakeet
+> a small slim budgie with a yellow head, a lime belly, green wings and a long tail
+bird, short slim upright yellow body, lime belly, green wings, no neck, big head, short orange hooked beak, long tail, short legs
+
+a cockatoo | white parrot with a yellow crest
+> a white cockatoo with cream wings, a hooked yellow beak and a tall yellow crest
+bird, upright white body, cream wings, short neck, big head, short yellow hooked beak, tuft crest, short tail, short legs
+
+a toucan | tucan | tropical bird with a huge beak
+> a dark blue toucan with a white chest and a huge orange beak as long as its body
+bird, upright black body, white belly, navy wings, short neck, endless orange huge beak, short tail, short legs
+
+a bald eagle | proud american eagle | eagle sitting
+> a bald eagle with a white head and neck, big brown wings and a strong yellow hooked beak sits upright
+bird, upright white body, brown belly, rust wings, short thick neck, yellow hooked beak, short tail, short legs
+
+a flamingo | pink flamingo | show me a flamingo standing in the water
+> a pink flamingo with a very long thin neck, a curved beak and very long thin legs
+bird, short pink body, rose wings, endless thin neck, small head, short magenta curved beak, short tail, long legs
+below sea
+
+a swan | white swan on a lake | beautiful swan swimming
+> a white swan with a very long curved neck and an orange beak swims on blue water
+bird, swimming, long white body, silver wings, endless thin neck, small head, short orange pointed beak, short tail
+below sea
+
+a mallard | duck with a green head | male duck
+> a mallard duck with a green head, a yellow flat beak, brown wings and a tan belly swims on water
+bird, swimming, long green body, tan belly, brown wings, short neck, big head, yellow flat beak, short tail
+below sea
+
+a duckling | baby duck | cute yellow duck
+> a fluffy yellow duckling with a big round head, a flat orange beak and tiny orange legs
+bird, short stout yellow body, gold wings, no neck, big head, short orange flat beak, no tail, short legs
+
+a goose | white goose | farm goose
+> a big white goose with a long neck, silver wings, a flat orange beak and orange legs
+bird, long stout white body, silver wings, long thick neck, orange flat beak, short tail, short legs
+
+a pelican | pelican with a big pouch
+> a white pelican with a huge orange beak and a big yellow pouch hanging under it
+bird, stout white body, silver wings, long neck, endless orange pouch beak, short tail, short legs
+
+a stork | white stork | stork standing
+> a white stork with black wings, a long thin red beak and very long red legs
+bird, short slim white body, black wings, long thin neck, small head, endless red straight beak, short tail, long legs
+
+a heron | grey heron | heron fishing in a pond
+> a slim blue grey heron with a very long neck, a long yellow beak and long legs stands in water
+bird, short slim silver body, grey wings, endless thin neck, small head, long amber straight beak, short tail, long legs
+below sea
+
+a scarlet ibis | red bird with a curved beak
+> a bright red ibis with a long thin beak that bends down, a long neck and long legs
+bird, short slim red body, crimson wings, long thin neck, small head, endless rose curved beak, short tail, long legs
+
+a rooster | cockerel | rooster crowing in the morning
+> a proud orange rooster with a red comb, rust wings and a big curved tail of green feathers
+bird, stout amber body, rust wings, thick neck, small head, short yellow pointed beak, comb crest, rooster tail
+
+a hen | chicken | a white chicken standing around
+> a round white hen with a red comb, cream wings and a short orange beak
+bird, stout white body, cream wings, short thick neck, small head, short orange pointed beak, comb crest, short tail
+
+a turkey | thanksgiving turkey | turkey with its tail spread
+> a fat brown turkey with a red comb spreads a large round fan of orange and rust feathers
+bird, stout brown body, amber belly, rust wings, neck, small head, short yellow pointed beak, comb crest, fan tail
+
+a peacock | peacock showing its feathers | i want a beautiful peacock
+> a slim blue peacock spreads a giant fan of green and teal tail feathers with golden eyes
+bird, slim blue body, green belly, teal wings, long thin neck, small head, short gold pointed beak, plume crest, fan tail
+
+an ostrich | ostrich | the biggest bird in the world
+> an ostrich with a round dark body, white wings, a very long bare neck and long pink legs
+bird, stout black body, white wings, endless thin neck, tiny head, short rose flat beak, short tail, long legs
+
+a kiwi bird | kiwi from new zealand | round bird without wings
+> a round fluffy brown kiwi with a very long thin cream beak, no tail and short legs
+bird, short stout level brown body, tan wings, no neck, small head, endless cream straight beak, no tail, short legs
+
+a puffin | puffin bird | sea bird with a colorful beak
+> a small black puffin with a white chest, a big bright orange beak and orange legs
+bird, short stout upright black body, white belly, navy wings, no neck, big head, orange huge beak, short tail, short legs
+
+a kingfisher | small blue bird with an orange belly
+> a small bright blue kingfisher with an orange belly and a long straight beak
+bird, short stout blue body, orange belly, cyan wings, no neck, big head, long amber straight beak, short tail, short legs
+
+a penguin | cute pinguin | make a penguin please | funny penguin
+> a round black penguin from the front with a big white belly, an orange beak, two flippers and orange feet
+object, tall black egg, big white egg front lower, two white eyes, small orange triangle upside-down front, small black fin sides, two orange feet
+
+an owl | brown owl | can you draw an owl
+> a round brown owl with huge yellow eyes, a small orange beak, pointed ears and a tan belly
+object, brown egg, big tan oval front lower, two huge yellow eyes, small orange triangle upside-down front, brown ears, two orange feet
+
+a snowy owl | white owl | arctic owl
+> a round white owl with grey spots on its belly, big yellow eyes and a small black beak
+object, white egg, grey dots, two huge yellow eyes, small black triangle upside-down front, two orange feet
+
+a barn owl | owl with a heart shaped face
+> a tan owl with a big white heart as its face, two black eyes, a small orange beak and folded brown wings
+object, tan egg, big white heart front, two black eyes of heart, small orange triangle upside-down front, tall brown leaf sides, two orange feet
+
+an owl on a branch | owl sitting in a tree at night | an owl sits on a tree branch
+> a round brown owl with huge yellow eyes and pointed ears sits on a long branch with green leaves
+object, brown egg, big tan oval front lower, two huge yellow eyes, small orange triangle upside-down front, brown ears, two orange feet
+on object, long brown pole lying, green leaf top left, green leaf top right
+
+a duck with ducklings | mother duck and her babies | duck family swimming
+> a brown duck with a green beak swims on blue water, and two small yellow ducklings follow it
+bird, swimming, long brown body, tan wings, short neck, big head, green flat beak, short tail
+left two tiny bird, swimming, short stout yellow body, gold wings, no neck, big head, short orange flat beak, no tail
+below sea
+
+a hen with chicks | chicken with her chicks | mother hen
+> a big white hen with a red comb stands next to three tiny yellow chicks on green grass
+bird, stout white body, cream wings, short thick neck, small head, short orange pointed beak, comb crest, short tail
+right three tiny the chick
+below grass
+
+a parrot saying HELLO | parrot that says hello | parrot that can speak
+> a red parrot with blue wings and a long tail stands below the word HELLO in yellow letters
+bird, upright red body, blue wings, short neck, big head, white hooked beak, long tail, short legs
+above big yellow text HELLO
+
+a bird with a worm in its beak | bird eating a worm | bird found a worm
+> a small blue bird with a yellow belly holds a long pink worm in its beak
+bird, short blue body, yellow belly, sky wings, no neck, big head, short amber pointed beak, short tail, holding pink curve
+
+birds on a wire | three birds on a power line | birds sitting on a wire
+> a blue, a yellow and a red bird sit side by side on a long thin silver wire
+bird, short stout yellow body, gold wings, no neck, big head, short orange pointed beak, short tail, short legs
+left bird, short stout blue body, sky wings, no neck, big head, short orange pointed beak, short tail, short legs
+right bird, short stout red body, crimson wings, no neck, big head, short orange pointed beak, short tail, short legs
+on object, long thin silver pole lying
+
+a bird feeding its babies | mother bird with chicks in the nest | birds in a nest
+> two small yellow chicks sit in a brown nest, and their red mother stands next to them with a pink worm
+bird, short stout yellow body, gold wings, no neck, big head, orange pointed beak, no tail, no legs
+right bird, short stout yellow body, gold wings, no neck, big head, orange pointed beak, no tail, no legs
+in object, wide brown bowl, tan zigzag
+left huge bird, short red body, crimson wings, no neck, big head, yellow pointed beak, short tail, holding pink curve
+
+a bird nest with eggs | nest | nest with blue eggs
+> a wide brown nest made of twigs with three light blue eggs in it
+object, wide brown bowl, three sky egg top, tan zigzag
+
+an egg | white egg | just an egg
+> one big smooth cream egg with a narrow top and a round bottom
+object, cream egg
+
+a robin's egg | speckled blue egg | blue bird egg
+> a light blue egg with small brown spots all over
+object, sky egg, brown dots
+
+a hatching chick | chick coming out of its egg | baby bird hatching
+> a yellow chick with an orange beak looks out of the lower half of a cracked cream egg
+bird, short stout yellow body, gold wings, no neck, big head, short orange pointed beak, no tail, short legs
+in object, cream bowl, cream spikes top
+
+a birdhouse | bird house on a pole | house for birds
+> a small wooden birdhouse with a red roof and a round black hole stands on a brown pole
+object, tan block, red roof top, black disc front upper, brown pole bottom
+
+a bird in a cage | canary in a cage | bird cage
+> a small yellow bird stands in a golden cage with a round top and many thin bars
+bird, short yellow body, gold wings, no neck, big head, short orange pointed beak, short tail, short legs
+behind object, gold frame, gold strings, gold dome top
+
+a feather | white feather | a light feather floating down
+> a long white feather with a thin stem bends a little to the side
+object, tall white leaf, silver pole bottom, tilted right
+
+a peacock feather | feather of a peacock
+> a green feather with a big shining eye of gold, teal and blue in its middle
+object, green leaf, big gold egg front, teal egg front, small blue disc front, short thin lime pole bottom
+
+a flying bald eagle | eagle spreading its wings | soaring eagle
+> a bald eagle with a white head and a yellow beak spreads its huge brown wings
+flyer, brown body, huge rust feather wings, bird face, fan tail, white markings
+
+a seagull | flying gull | seagull in the wind
+> a slim white seagull glides with long narrow grey wings and a white tail
+flyer, slim white body, wide silver feather wings, small head, bird face, fan tail, white markings
+
+a swallow | swallow bird flying | swift
+> a small navy swallow with a red face spreads blue wings, with a deeply forked tail
+flyer, slim short navy body, blue feather wings, small head, bird face, forked tail, orange markings
+
+a flying owl | owl spreading its wings | owl in flight
+> a brown owl with a huge round head and big white eyes spreads its wide tan wings
+flyer, stout short brown body, tan feather wings, huge head, ears face, fan tail
+
+a flying parrot | macaw flying | colorful parrot in the air
+> a red macaw flies with wide wings of red and blue feathers and a long split tail
+flyer, red body, wide blue feather wings, beak face, forked tail
+
+a hummingbird | hummingbird drinking from a flower | colibri
+> a tiny green hummingbird with a magenta throat and a very long thin beak drinks from a red flower
+bird, short slim upright green body, magenta belly, teal wings, no neck, big head, endless black straight beak, forked tail, no legs
+right small flower, cup, red petals, short stem
+
+a vulture | condor | big black bird with a bald head
+> a big black vulture with a pink bald head spreads its huge navy wings
+flyer, black body, huge navy feather wings, big head, bird face, fan tail, rose markings
+
+an eagle catching a fish | sea eagle with a fish in its claws | hunting eagle
+> a brown eagle with a white head and spread wings carries a blue fish in its claws
+flyer, brown body, huge rust feather wings, bird face, no tail, white markings
+below small fish, blue body, cyan fins
+
+geese flying in a v | wild geese flying south | migrating birds
+> five grey geese with spread wings fly in the shape of a V
+five flyer, slim white body, grey feather wings, small head, bird face, no tail, amber markings
+
+two lovebirds | birds in love | two birds kissing
+> a green bird and a pink bird with red beaks look at each other, and a red heart floats above them
+bird, short lime body, green wings, no neck, big head, short red pointed beak, short tail
+right bird, short pink body, magenta wings, no neck, big head, short red pointed beak, short tail, facing left
+above small object, red heart
+
+two swans making a heart | swans in love | pair of swans
+> two white swans with long curved necks look at each other on the water, with a red heart above
+bird, swimming, long white body, silver wings, endless thin neck, small head, short orange pointed beak, short tail
+right bird, swimming, long white body, silver wings, endless thin neck, small head, short orange pointed beak, short tail, facing left
+above small object, red heart
+below sea
+
+a penguin family | penguin parents with their baby | mom and dad penguin with a chick
+> two big black penguins with white bellies stand left and right of their small grey chick, with a red heart above
+object, silver egg, big white egg front lower, two black eyes, small orange triangle upside-down front, two orange feet
+left big object, tall black egg, big white egg front lower, two white eyes, small orange triangle upside-down front, small black fin sides, two orange feet
+right big object, tall black egg, big white egg front lower, two white eyes, small orange triangle upside-down front, small black fin sides, two orange feet
+above small object, red heart
+
+a penguin with a red scarf | penguin in winter | freezing penguin
+> a round black penguin with a big white belly, an orange beak and a warm red scarf around its neck
+object, black egg, big white egg front lower, black ball top, two white eyes of ball, orange triangle upside-down front of ball, huge red scarf bottom of ball, two orange feet of egg
+
+a penguin on an iceberg | penguin standing on ice
+> a black penguin with a big white belly, an orange beak and orange feet stands on a floating blue iceberg
+object, tall black egg, big white egg front lower, two white eyes, small orange triangle upside-down front, small black fin sides, two orange feet
+on iceberg
+
+a woodpecker on a tree | woodpecker knocking | bird pecking a tree trunk
+> a black and white woodpecker with a red crest hits a thick brown tree trunk with its long red beak
+bird, upright black body, white wings, short neck, long red straight beak, tuft crest, short tail, short legs
+right big object, tall narrow brown block, small black disc front upper, green leaf right upper
+
+a stork bringing a baby | stork with a baby bundle | stork delivers a baby
+> a white stork with black wings and long red legs brings a smiling baby that is wrapped in a sky blue blanket
+bird, short slim white body, black wings, long thin neck, small head, endless red straight beak, short tail, long legs
+right small object, sky egg, peach ball top, two black eyes of ball, smile of ball
+
+a carrier pigeon | pigeon with a letter | bird delivering mail
+> a plump grey pigeon with silver wings and a violet chest carries a white envelope on its back
+bird, stout grey body, violet belly, silver wings, short neck, small head, short pink pointed beak, short tail, carrying small white envelope
+
+a duck in a bathtub | duck taking a bath | bath time duck
+> a round yellow duck with an orange beak sits in a white bathtub full of bubbles
+bird, swimming, short stout yellow body, gold wings, short neck, big head, orange flat beak, short tail
+in small bathtub
+
+a duck with an umbrella | duck in the rain | rainy day duck
+> a yellow duck with an orange beak holds a red umbrella
+bird, short stout yellow body, gold wings, short neck, big head, orange flat beak, short tail, short legs, holding red umbrella
+
+a duck in rubber boots | duck with red boots | rainy weather duck
+> a white duck with a big flat orange beak stands in two big red boots
+bird, stout white body, silver wings, short neck, big head, orange flat beak, short tail, no legs
+on two small object, red boot
+
+a flamingo wearing sunglasses | cool flamingo | flamingo on vacation
+> a pink flamingo with a long curved neck, long thin legs and dark blue sunglasses
+bird, short pink body, rose wings, endless thin neck, big head, magenta curved beak, short tail, long legs, wearing sunglasses
+
+two flamingos looking at each other | pair of flamingos | flamingo love
+> two pink flamingos with long curved necks and long legs look at each other under a red heart
+bird, short pink body, rose wings, endless thin neck, small head, short magenta curved beak, short tail, long legs
+right bird, short pink body, rose wings, endless thin neck, small head, short magenta curved beak, short tail, long legs, facing left
+above small object, red heart
+
+a black swan | dark swan with a red beak
+> a dark blue swan with a very long curved neck and a bright red beak swims on the water
+bird, swimming, long black body, indigo wings, endless thin neck, small head, short red pointed beak, short tail
+below sea
+
+a swan with a crown | swan princess | royal swan
+> a white swan with a long curved neck wears a small golden crown and swims on blue water
+bird, swimming, long white body, silver wings, endless thin neck, small head, short orange pointed beak, short tail, wearing gold crown
+below sea
+
+a peacock from the front | peacock with its tail open | peacock fan
+> a slim blue peacock stands in front of a huge round wheel of long green feathers
+object, tall blue egg, blue ball top, two white eyes of ball, small gold triangle upside-down front of ball, two gold feet of egg
+behind small flower, eighteen long narrow lime petals, huge teal center, no stem, no leaves
+
+an emu | big brown bird that can't fly
+> a tall emu with a round brown body, tan wings, a long brown neck and long grey legs
+bird, stout level brown body, tan wings, long neck, small head, short grey flat beak, no tail, long legs
+
+a cassowary | dangerous bird from australia
+> a big black cassowary with a blue wing, a red comb on its head and long strong legs
+bird, stout black body, blue wings, long neck, small head, short amber pointed beak, comb crest, no tail, long legs
+
+a dodo | dodo bird | bird that died out
+> a fat grey dodo with tiny legs, a big head and a huge hooked yellow beak
+bird, stout grey body, silver wings, short thick neck, big head, long amber hooked beak, short tail, short legs
+
+a hoopoe | orange bird with a big crest
+> an orange hoopoe with a tall pointed crest, white wings and a long thin beak that bends down
+bird, slim orange body, white wings, short neck, long rust curved beak, tuft crest, long tail, short legs
+
+a japanese crane | red crowned crane | crane bird
+> a tall white crane with black wings, a red crest, a long neck and very long legs
+bird, short slim white body, black wings, endless thin neck, small head, long red straight beak, tuft crest, short tail, long legs
+
+a roseate spoonbill | pink bird with a spoon beak
+> a pink spoonbill with a long neck, long legs and a very long flat beak like a spoon
+bird, short slim pink body, magenta wings, long thin neck, small head, endless silver flat beak, short tail, long legs
+
+a sandpiper on the beach | little beach bird | bird running on the sand
+> a small brown bird with a white belly and a long thin beak walks on yellow sand
+bird, short slim brown body, white belly, tan wings, short neck, small head, long amber straight beak, short tail
+below sand
+
+a seagull stealing an ice cream | seagull took my ice cream | cheeky seagull
+> a white seagull with grey wings and orange legs holds a stolen ice cream in its beak
+bird, white body, grey wings, short neck, orange pointed beak, short tail, holding ice cream
+
+a quail | little round bird with a feather on its head
+> a small round brown quail with a curled plume on its head, a cream belly and a tiny beak
+bird, short stout brown body, cream belly, rust wings, no neck, small head, short amber pointed beak, plume crest, short tail, short legs
+
+a pheasant | bird with a very long tail
+> a rust colored pheasant with golden wings, a slim neck and a very long pointed tail
+bird, level rust body, amber wings, neck, small head, short cream pointed beak, long tail, short legs
+
+a magpie stealing a ring | thieving magpie | magpie
+> a black and white magpie with a long tail holds a shiny golden ring in its beak
+bird, slim black body, white belly, blue wings, short neck, silver pointed beak, long tail, holding gold ring
+
+a chick | baby chicken | cute fluffy chick
+> a tiny round yellow chick with a big head, a small orange beak and little orange legs
+bird, short stout yellow body, gold wings, no neck, big head, short orange pointed beak, no tail, short legs
+
+the goose that lays golden eggs | goose with a golden egg | golden egg
+> a white goose with a long neck and an orange beak stands next to a big shining golden egg
+bird, long stout white body, silver wings, long thick neck, orange flat beak, short tail, short legs
+left small object, gold egg
+
+a singing bird | bird singing a song | songbird
+> a small yellow bird with an orange beak sings, and a cyan music note floats above it
+bird, short yellow body, white belly, gold wings, no neck, big head, short orange pointed beak, short tail
+above the music note
+
+a robin in the snow | winter bird | christmas robin
+> a round brown robin with an orange chest wears a red santa hat and stands in white snow
+bird, short stout brown body, orange belly, tan wings, no neck, big head, short yellow pointed beak, short tail, wearing santa hat
+below snow
+
+a broken egg | egg yolk falling out | egg that broke
+> a cream eggshell broken into two halves with zigzag edges, and a round yellow yolk between them
+object, cream bowl, cream spikes top
+above small object, yellow ball
+above object, cream dome, cream spikes bottom
+
+a wise owl with a book | professor owl | studying owl
+> a brown owl with huge yellow eyes wears a graduation cap and has a red book in front of its belly
+object, brown egg, two huge yellow eyes, small orange triangle upside-down front, small red book front lower, two orange feet, wearing graduation cap
+
+an owl in front of the full moon | owl at midnight | owl sitting in the moonlight
+> a purple owl with big yellow eyes and pointed ears sits in front of a big round pale moon
+object, purple egg, big violet oval front lower, two huge yellow eyes, small orange triangle upside-down front, purple ears, two orange feet
+behind object, cream disc
+
+a falcon diving | diving falcon | fastest bird in the world
+> a slim brown falcon with narrow pointed wings dives straight down with its head first
+flyer, slim brown body, short tan feather wings, beak face, fan tail, upside-down
+
+a flying duck | mallard in flight | wild duck flying
+> a brown duck with a green head and a yellow beak spreads its tan wings
+flyer, stout brown body, tan feather wings, big head, bird face, fan tail, green markings
+
+a bird of paradise | exotic bird with long tail feathers
+> a colorful bird with a yellow head, wide orange and red wings and a long split tail
+flyer, slim crimson body, wide orange feather wings, bird face, forked tail, yellow markings
+
+ravens at night | three crows flying | creepy crows
+> three dark crows with spread navy wings fly below a golden crescent moon
+three flyer, black body, navy feather wings, beak face, fan tail
+above object, gold moon
+
+a dove carrying a heart | love dove | dove with a red heart
+> a white dove spreads its silver wings above a big red heart
+flyer, short white body, silver feather wings, bird face, fan tail, white markings
+below object, red heart
+
+an albatross | bird with the longest wings | big seabird
+> a slim white albatross with a small head glides on extremely long grey wings
+flyer, slim white body, huge grey feather wings, small head, bird face, no tail, white markings
+
+a chicken crossing the road | chicken crosses the street | hen walking on the street
+> a white hen with a red comb walks over a grey road with white lines
+bird, stout white body, cream wings, short thick neck, small head, short orange pointed beak, comb crest, short tail
+below road
+
+a rooster on the roof | rooster crowing on top of a house
+> an orange rooster with a red comb and a big green tail stands on top of a red roof
+bird, stout amber body, rust wings, thick neck, small head, short yellow pointed beak, comb crest, rooster tail
+on object, wide red roof
+
+the ugly duckling | grey duckling and a swan
+> a small grey duckling looks up at a big beautiful white swan with a long neck on the water
+bird, swimming, short stout grey body, silver wings, no neck, big head, short orange flat beak, no tail
+right huge bird, swimming, long white body, silver wings, endless thin neck, small head, short orange pointed beak, short tail, facing left
+below sea
+
+two parrots on a branch | parrot couple | a red and a green parrot
+> a red parrot with blue wings and a green parrot with yellow wings sit on a long brown branch
+bird, upright red body, blue wings, short neck, big head, white hooked beak, short tail, short legs
+right bird, upright green body, yellow wings, short neck, big head, white hooked beak, short tail, short legs, facing left
+on object, long brown pole lying
+
+a goldfinch | small yellow bird with dark wings
+> a small golden bird with a white belly, dark blue wings and a short orange beak
+bird, short gold body, white belly, navy wings, no neck, big head, short orange pointed beak, short tail
+
+a blue tit | blue and yellow garden bird
+> a tiny round bird with a sky blue head, a bright yellow belly and blue wings
+bird, short stout sky body, yellow belly, blue wings, no neck, big head, short silver pointed beak, short tail
+
+a pelican with a fish | pelican eating a fish
+> a white pelican opens its huge orange beak above a blue fish that jumps out of the water
+bird, stout white body, silver wings, long neck, endless orange pouch beak, short tail, short legs
+right small fish, jumping, blue body, cyan fins
+
+what came first the chicken or the egg | chicken and egg | a hen and her egg
+> a white hen with a red comb stands next to a big cream egg
+bird, stout white body, cream wings, short thick neck, small head, short orange pointed beak, comb crest, short tail
+right small object, cream egg
+
+a little bird sitting on my hand | bird eating from a hand | tame bird
+> a small blue bird with a yellow belly stands on the fingers of a big open hand
+bird, short stout blue body, yellow belly, sky wings, no neck, big head, short amber pointed beak, short tail, short legs
+on object, skin hand
+
+a flock of birds at sunset | birds flying in front of the sun | evening sky with birds
+> five dark birds with spread wings fly in a V above a big orange sun
+five flyer, slim navy body, indigo feather wings, small head, beak face, no tail
+below object, orange disc, rays
+
+an owl family | owl mother with two babies | cute owls
+> a big brown owl with yellow eyes sits between two small tan owls with yellow eyes
+object, brown egg, big tan oval front lower, two huge yellow eyes, small orange triangle upside-down front, brown ears, two orange feet
+left small object, tan egg, two huge yellow eyes, small orange triangle upside-down front, tan ears, two orange feet
+right small object, tan egg, two huge yellow eyes, small orange triangle upside-down front, tan ears, two orange feet
+
+a tree with a bird nest | bird nest in a tree | bare tree with a nest
+> a bare brown tree with a small nest full of white eggs on its branch
+tree, brown bare crown, nest
+
+a rubber duck | toy duck | yellow rubber ducky
+> a shiny yellow toy duck with a round head and a thick orange beak swims on the water
+bird, swimming, short stout level yellow body, yellow wings, no neck, big head, orange flat beak, short tail
+below sea
+
+an eagle with a snake | eagle carrying a snake | eagle hunting a snake
+> a brown eagle with a white head and huge spread wings flies above a long green snake
+flyer, brown body, huge rust feather wings, bird face, fan tail, white markings
+below the snake

@@ -1,0 +1,226 @@
+# Saludos y mensajes: greetings and messages in Spanish, the words in letters, and one picture that goes with them.
+
+feliz cumpleaños lucía | feliz cumpleanos lucia | felicidades lucía
+> the pink words FELIZ CUMPLE LUCIA above a cupcake with lilac cream and a red cherry
+pink text FELIZ CUMPLE LUCIA
+below object, wide low amber bucket, brown bars, big lilac cloud top, red ball top of cloud
+
+feliz cumpleaños carlos | feliz cumpleanos carlos | felicidades carlos
+> the lime words FELIZ CUMPLE CARLOS above a white soccer ball with black dots
+lime text FELIZ CUMPLE CARLOS
+below small the soccer ball
+
+feliz cumpleaños mamá | feliz cumpleanos mama | hoy es el cumple de mi mamá
+> the red words FELIZ CUMPLE MAMA above a brown chocolate cake with white cream and three cyan candles
+red text FELIZ CUMPLE MAMA
+below object, wide brown box, white icing, three thin cyan pole top, three tiny yellow flame top of pole
+
+las mañanitas para diego | las mananitas para diego | feliz cumple diego
+> the golden words FELICIDADES DIEGO above a guitar player with a big golden sombrero and a red guitar
+gold text FELICIDADES DIEGO
+below the guitarist, wearing sombrero
+
+fiesta de quinceañera | fiesta de quinceanera | mis quince
+> the magenta words MIS QUINCE above a girl with a wide pink gown and a golden crown
+magenta text MIS QUINCE
+below person, smiling, pink gown, long brown hair, wearing gold crown
+
+muchas gracias | mil gracias | gracias a todos
+> the yellow words MUCHAS GRACIAS above a big sunflower with long green leaves
+yellow text MUCHAS GRACIAS
+below flower, eighteen amber petals, big brown center, long leaves
+
+gracias por todo | muchísimas gracias por todo | muchisimas gracias por todo
+> the orange words GRACIAS POR TODO above two hands that shake
+orange text GRACIAS POR TODO
+below the handshake
+
+te quiero mucho | te quiero un montón | te quiero un monton
+> the red words TE QUIERO MUCHO above a red heart with two white wings
+red text TE QUIERO MUCHO
+below the heart with wings
+
+te amo | te amo con todo mi corazón | te amo con todo mi corazon
+> the pink words TE AMO next to a red rose with a green stem
+pink text TE AMO
+right small the rose
+
+te echo de menos | te echo mucho de menos | te hecho de menos
+> the sky blue words TE ECHO DE MENOS above a sad yellow face with a blue tear
+sky text TE ECHO DE MENOS
+below small face, yellow face, sad mouth, teardrop
+
+cásate conmigo | casate conmigo | quieres casarte conmigo
+> the white words CASATE CONMIGO above a man in a blue suit who kneels and holds up a golden ring
+white text CASATE CONMIGO
+below person, kneeling smiling, blue suit, short brown hair, holding gold ring
+
+vivan los novios | que vivan los novios | felicidades a los novios
+> the golden words VIVAN LOS NOVIOS above a bride in white next to her groom in a dark suit
+gold text VIVAN LOS NOVIOS
+below the wedding couple
+
+felicidades | enhorabuena | felicitaciones
+> the cyan word FELICIDADES under a bunch of colorful balloons
+cyan text FELICIDADES
+above small the balloons
+
+ya me gradué | ya me gradue | por fin graduada
+> the white words YA ME GRADUE above a brown owl with a graduation cap
+white text YA ME GRADUE
+below the owl, wearing graduation cap
+
+bienvenido mateo | ya nació mateo | ya nacio mateo
+> the sky blue words BIENVENIDO MATEO above a white stork that carries a baby
+sky text BIENVENIDO MATEO
+below the stork, holding the baby
+
+feliz navidad familia | feliz navidad a toda la familia | feliz navidad a todos
+> the green words FELIZ NAVIDAD FAMILIA above a red poinsettia with a yellow center
+green text FELIZ NAVIDAD FAMILIA
+below flower, six long red petals, two layers, small yellow center, no stem
+
+feliz año nuevo | feliz ano nuevo | próspero año nuevo
+> the golden words FELIZ 2027 above a bunch of lime and lilac grapes with a green leaf
+gold text FELIZ 2027
+below the grapes, lime
+
+felices reyes | feliz día de reyes | feliz dia de reyes
+> the golden words FELICES REYES above a camel with two humps and a golden crown
+gold text FELICES REYES
+below animal, walking, tan body, long legs, long neck, two humps, small ears, tufted tail, wearing gold crown
+
+feliz carnaval | viva el carnaval | ya es carnaval
+> the violet words FELIZ CARNAVAL above a carnival mask with feathers
+violet text FELIZ CARNAVAL
+below the carnival mask
+
+feliz san valentín | feliz san valentin | feliz día de los enamorados
+> the red words FELIZ SAN VALENTIN above a cat face with red hearts as eyes
+red text FELIZ SAN VALENTIN
+below the cat face with heart eyes
+
+feliz día de la madre | feliz dia de la madre | feliz día mamá
+> the red words FELIZ DIA MAMA above three pink carnations on green stems
+red text FELIZ DIA MAMA
+below three the carnation
+
+feliz día del padre | feliz dia del padre | feliz día papá
+> the blue words FELIZ DIA PAPA above a smiling father with a brown beard who holds his baby
+sky text FELIZ DIA PAPA
+below person, smiling, orange shirt, blue trousers, short brown hair, short brown beard, holding the baby
+
+feliz día de muertos | feliz dia de muertos | día de los muertos
+> the orange words DIA DE MUERTOS above a white skull with a wreath of colorful flowers
+orange text DIA DE MUERTOS
+below object, white skull, big flower crown top
+
+viva méxico | viva méxico lindo y querido | viva mexico lindo y querido
+> the white words VIVA MEXICO above the green, white and red flag of mexico
+white text VIVA MEXICO
+below the flag of mexico
+
+mucha suerte | buena suerte | que tengas mucha suerte
+> the green words MUCHA SUERTE above a silver horseshoe with a red bow
+lime text MUCHA SUERTE
+below object, silver arch upside-down, big red ribbon bottom
+
+sí se puede | si se puede | tú puedes
+> the red words SI SE PUEDE above a raised fist
+red text SI SE PUEDE
+below the fist
+
+ánimo | animo | mucho ánimo
+> the yellow word ANIMO above a sun that comes out from behind a cloud
+yellow text ANIMO
+below the sun behind a cloud
+
+que te mejores | recupérate pronto | recuperate pronto
+> the lime words QUE TE MEJORES above a blue bowl of hot soup with white steam
+lime text QUE TE MEJORES
+below object, blue bowl, wide low amber oval top, white steam
+
+buenos días | buenos dias | buen día a todos
+> the orange words BUENOS DIAS above a proud rooster with a red comb
+amber text BUENOS DIAS
+below the rooster
+
+buenas noches | que descanses | buenas noches mi amor
+> the white words BUENAS NOCHES under a golden crescent moon with a small star
+white text BUENAS NOCHES
+above object, big gold moon, small yellow star right
+
+dulces sueños | dulces suenos | que sueñes con los angelitos
+> the lilac words DULCES SUENOS above a golden crescent moon with two eyes and a blue nightcap
+lilac text DULCES SUENOS
+below object, gold moon, eyes, cyan beanie top left
+
+por fin es viernes | ya es viernes | gracias a dios es viernes
+> the magenta words POR FIN ES VIERNES above a big glass of beer with white foam
+magenta text POR FIN ES VIERNES
+below the beer
+
+salud | chin chin | brindemos
+> the golden word SALUD above two glasses of red wine
+gold text SALUD
+below two the glass of wine
+
+olé | olé olé olé | ole ole ole
+> the yellow word OLE next to a flamenco dancer with a long red gown and a red fan
+yellow text OLE
+right person, dancing smiling, red gown, black belt, black bun hair, tan skin, holding red gold fan
+
+qué golazo | que golazo | gol gol gol
+> the lime word GOLAZO above a football player in red who kicks a white ball
+lime text GOLAZO
+below big the soccer player
+
+esta noche hay fiesta | vamos de fiesta | hoy hay fiesta
+> the magenta word FIESTA above a cyan star pinata with a yellow star in the middle and a magenta fringe
+magenta text FIESTA
+below object, big cyan star, yellow star front, magenta fringe
+
+hola qué tal | hola que tal | hola cómo estás
+> the yellow words HOLA QUE TAL above a white llama with a red hat
+yellow text HOLA QUE TAL
+below the llama, wearing red beanie
+
+bienvenidos | bienvenidos a todos | bienvenido a casa
+> the green word BIENVENIDOS above a blue door with a red heart and a golden knob
+green text BIENVENIDOS
+below object, tall narrow blue block, small red heart front upper, tiny gold ball front right
+
+hasta luego cocodrilo | hasta luego cocodrilo no pasaste de caiman | nos vemos cocodrilo
+> the lime words HASTA LUEGO COCODRILO above a green crocodile
+lime text HASTA LUEGO COCODRILO
+below big the crocodile
+
+perdón | perdon | lo siento mucho
+> the white word PERDON above a sad grey rabbit that holds a red flower
+white text PERDON
+below cub, sitting, grey body, white belly, long ears, sad face, holding red flower
+
+jajaja | jajajaja | qué risa
+> the yellow word JAJAJA above a tilted yellow face that laughs with closed eyes and a wide grin
+yellow text JAJAJA
+below face, yellow face, happy eyes, grinning mouth, tilted right
+
+buen provecho | que aproveche | a comer
+> the red words BUEN PROVECHO above a round black pan of yellow rice with red shrimps and green peas
+red text BUEN PROVECHO
+below object, amber disc, big black ring back, black handle sides of ring, big red dots, small green dots
+
+buen viaje | feliz viaje | que tengas un buen viaje
+> the sky blue words BUEN VIAJE under a white airplane
+sky text BUEN VIAJE
+above the jet
+
+te extraño | te extrano | te extraño mucho
+> the violet words TE EXTRANO above a smartphone that shows a big red heart on its bright screen
+violet text TE EXTRANO
+below object, tall narrow navy pillow, huge sky screen, red heart front
+
+otra vez lunes | odio los lunes | ya es lunes otra vez
+> the blue words OTRA VEZ LUNES above a red alarm clock that rings
+sky text OTRA VEZ LUNES
+below object, red ring, white clock, two red dome top, red feet, big yellow sparks

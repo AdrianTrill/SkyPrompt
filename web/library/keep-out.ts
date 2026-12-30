@@ -11,8 +11,8 @@ const contentWords = (text: string) => plainWords(text).filter((word) => !CONNEC
 
 const letters = (text: string) => text.toLowerCase().replace(/^(an?|the) /, '').replace(/[^a-z0-9]/g, '');
 
-/** The entries that have nothing to do with the prompts of these sets, "final" or "dev". */
-export async function without<T extends Entry>(entries: readonly T[], sets: readonly ('final' | 'dev')[]): Promise<T[]> {
+/** The entries that have nothing to do with the prompts of these sets. */
+export async function without<T extends Pick<Entry, 'names'>>(entries: readonly T[], sets: readonly ('final' | 'dev' | 'wild')[]): Promise<T[]> {
   const prompts = sets.flatMap((set) => {
     const file = new URL(`../../eval/prompts/${set}.json`, import.meta.url);
     return (JSON.parse(readFileSync(file, 'utf8')) as { prompts: { text: string }[] }).prompts;

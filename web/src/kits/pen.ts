@@ -89,7 +89,7 @@ export function toward(from: Point, degrees: number, length: number, z = from[2]
 const PLANES = { x: 0, y: 1, z: 2 } as const;
 
 /** The same piece on the other side of the plane through 0, moving like the core moves mirrored parts. */
-function reflected(piece: Piece, plane: 'x' | 'y' | 'z'): Piece {
+export function reflected(piece: Piece, plane: 'x' | 'y' | 'z'): Piece {
   const k = PLANES[plane];
   const flip = (v: Vec3): Vec3 => v.map((n, i) => (i === k ? -n : n)) as unknown as Vec3;
   const back = (v: Vec3): Vec3 => v.map((n) => -n || 0) as unknown as Vec3;
@@ -137,17 +137,47 @@ export const placeModel = (m: Model, scale: number, dx = 0, dy = 0, dz = 0): Mod
 };
 
 /** Turns pieces around 0 by an angle in degrees, and moves them. */
-export function tilted(pieces: readonly Piece[], degrees: number, [dx, dy]: Point): Piece[] {
+export function tilted(all: readonly Piece[], degrees: number, [dx, dy]: Point): Piece[] {
   const a = (degrees * Math.PI) / 180;
-  const point = ([x, y, z]: Vec3): Vec3 => [x * Math.cos(a) - y * Math.sin(a) + dx, x * Math.sin(a) + y * Math.cos(a) + dy, z];
+  const turn = ([x, y, z]: Vec3): Vec3 => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a), z];
+  const point = (p: Vec3): Vec3 => {
+    const [x, y, z] = turn(p);
+    return [x + dx, y + dy, z];
+  };
+  // A mirror at 0 would stay where it is, so its image becomes a piece of its own.
+  const pieces = all.flatMap((piece) => {
+    if (!piece.mirror || piece.mirror === 'z') return [piece];
+    const { mirror, ...one } = piece;
+    return [one as Piece, reflected(one as Piece, mirror)];
+  });
   return pieces.map((piece) => {
     const moved: Record<string, unknown> = { ...piece };
     for (const key of ['at', 'from', 'to'] as const) if (key in piece) moved[key] = point((piece as unknown as Record<string, Vec3>)[key]!);
     for (const key of ['via', 'corners'] as const) if (key in piece) moved[key] = (piece as unknown as Record<string, Vec3[]>)[key]!.map(point);
     if ('size' in piece) moved.turn = [piece.turn?.[0] ?? 0, piece.turn?.[1] ?? 0, (piece.turn?.[2] ?? 0) + degrees];
-    if (piece.move && 'pivot' in piece.move && piece.move.pivot) moved.move = { ...piece.move, pivot: point(piece.move.pivot) };
+    if ('arc' in piece && piece.arc) moved.arc = piece.arc.map((end) => end + degrees - 360 * Math.floor((piece.arc![0] + degrees) / 360));
+    if (piece.copies) moved.copies = { ...piece.copies, center: point(piece.copies.center ?? [0, 0, 0]), ...(piece.copies.step && { step: turn(piece.copies.step) }) };
+    if (piece.move) moved.move = { ...piece.move, ...('axis' in piece.move && { axis: turn(piece.move.axis) }), ...('pivot' in piece.move && piece.move.pivot && { pivot: point(piece.move.pivot) }) };
     return moved as unknown as Piece;
   });
+}
+/** Turns pieces around a point. */
+export const turnAround = (pieces: readonly Piece[], degrees: number, [x, y]: Point): Piece[] => tilted(place(pieces, 1, -x, -y), degrees, [x, y]);
+/** The mirror image of pieces, on the other side of an upright line. */
+export const mirrored = (pieces: readonly Piece[], x = 0): Piece[] =>
+  place(
+    place(pieces, 1, -x).map((piece) => (piece.mirror === 'x' ? piece : reflected(piece, 'x'))),
+    1,
+    x,
+  );
+export function mirroredModel(m: Model): Model {
+  const flip = ([x, y, z]: Vec3): Vec3 => [-x, y, z];
+  return { ...m, pieces: mirrored(m.pieces), head: { ...m.head, at: flip(m.head.at) }, back: flip(m.back), hand: flip(m.hand) };
+}
+export function tiltedModel(m: Model, degrees: number): Model {
+  const a = (degrees * Math.PI) / 180;
+  const turn = ([x, y, z]: Vec3): Vec3 => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a), z];
+  return { ...m, pieces: tilted(m.pieces, degrees, [0, 0]), head: { ...m.head, at: turn(m.head.at) }, back: turn(m.back), hand: turn(m.hand) };
 }
 
 const LINE = 0.09; // a line of drones takes as much room as a strip of this width
@@ -195,5 +225,10 @@ const tidy = (value: Record<string, unknown>): Record<string, unknown> =>
 export function finish(name: string, pieces: readonly Piece[]): Shape {
   const wanted = pieces.map((piece) => piece.share * area(piece));
   const all = wanted.reduce((a, b) => a + b, 0);
-  return { name, parts: pieces.map((piece, i) => ({ ...tidy(piece as unknown as Record<string, unknown>), share: Math.max(0.2, Math.round((1000 * wanted[i]!) / all) / 10) }) as unknown as Part) };
+  return { name, parts: pieces.map((piece, i) => ({ ...tidy(solid(piece) as unknown as Record<string, unknown>), share: Math.max(0.2, Math.round((1000 * wanted[i]!) / all) / 10) }) as unknown as Part) };
 }
+/** What is tiny in a large scene would be rounded to nothing. */
+const solid = (piece: Piece): Piece =>
+  piece.kind === 'ball' || piece.kind === 'box' ? { ...piece, size: piece.size.map((side) => Math.max(0.01, side)) as unknown as typeof piece.size }
+  : piece.kind === 'ring' ? { ...piece, radius: Math.max(0.01, piece.radius) }
+  : piece;

@@ -1,22 +1,20 @@
-"""The small model that was trained on this Mac: 0.6 billion numbers that turn words into recipes.
+"""Asks the small trained model on this Mac, for the tests in eval/. On the page it runs in the browser.
 
-It can't see, and its first try isn't always its best. So it makes several, every one is photographed on the
-real page, and a small vision model picks the one that shows best what was asked for. It also knows little
-about the world. If it was trained with the recipes of the closest known shapes, it gets them here too.
+    uv run python -m skyprompt.apprentice work/site work/own --tries 4
 
-    uv run python -m skyprompt.apprentice work/closest-dev work/own
-
-designs a whole folder of questions, made by web/library/ask.ts. It can be stopped and continued at any time.
+designs a whole folder of questions, made by web/library/ask.ts. With --tries it makes several designs of
+everything, and a small vision model picks the one that shows best what was asked for. It can be stopped and
+continued at any time.
 """
 
 import argparse
 import json
 import time
-from collections.abc import Callable, Iterator
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+import mlx.core as mx
 from mlx_lm import batch_generate, load
 from mlx_lm.sample_utils import make_sampler
 
@@ -26,87 +24,57 @@ from skyprompt.settings import ROOT
 
 BASE = "Qwen/Qwen3-0.6B"
 TRAINED = ROOT / "work" / "training" / "adapter"
-LONGEST = 700  # tokens. The longest recipe in the training data has about 600
-TRIES = 4  # after the first one
+LONGEST = 260  # tokens, like on the page
+SPARE = 1 << 30  # bytes that MLX may keep for later. Without a limit it takes all memory of the Mac
 
 
 @dataclass
-class Try:
+class Design:
+    idea: str
     recipe: str
     photo: bytes
+    seconds: float
     clear: float = 0  # how sure the small eyes are that it shows the prompt
-
-
-def check_trained(adapter: Path = TRAINED) -> None:
-    if not (adapter / "adapters.safetensors").exists():
-        raise FileNotFoundError(f"There is no trained model in {adapter}. See training/README.md")
 
 
 class Apprentice:
     """`adapter` is what the training changed. None is the untrained model, to compare."""
 
-    def __init__(self, adapter: Path | None = TRAINED) -> None:
+    def __init__(self, adapter: Path | None = TRAINED, base: str = BASE) -> None:
         if adapter:
-            check_trained(adapter)
-        self._model, self._tokenizer = load(BASE, adapter_path=str(adapter) if adapter else None)[:2]
-        config = json.loads((adapter / "adapter_config.json").read_text()) if adapter else {}
-        self.wants_examples = bool(config.get("examples"))
+            if not (adapter / "adapters.safetensors").exists():
+                raise FileNotFoundError(f"There is no trained model in {adapter}. See training/README.md")
+            base = json.loads((adapter / "adapter_config.json").read_text())["model"]
+        mx.set_cache_limit(SPARE)
+        self._model, self._tokenizer = load(base, adapter_path=str(adapter) if adapter else None)[:2]
 
-    def write(self, question: str, count: int = 1, daring: float = 0) -> list[str]:
-        """Writes some recipes. With daring at 0 it is always the one that it finds likeliest."""
-        message = [{"role": "user", "content": question}]
-        tokens: Any = self._tokenizer.apply_chat_template(
-            message, add_generation_prompt=True, enable_thinking=False
-        )
-        answer = batch_generate(
-            self._model,
-            self._tokenizer,
-            [tokens] * count,
-            max_tokens=LONGEST,
-            sampler=make_sampler(temp=daring, top_p=0.95),
-        )
+    def write(self, questions: list[str], daring: float = 0) -> list[str]:
+        """One answer to every question. With daring at 0 it is always the likeliest one."""
+        tokens: list[Any] = [
+            self._tokenizer.apply_chat_template(
+                [{"role": "user", "content": question}], add_generation_prompt=True, enable_thinking=False
+            )
+            for question in questions
+        ]
+        sampler = make_sampler(temp=daring, top_p=0.95)
+        answer = batch_generate(self._model, self._tokenizer, tokens, max_tokens=LONGEST, sampler=sampler)
         return [text.strip() for text in answer.texts]
 
 
-def tries(
-    apprentice: Apprentice,
-    camera: Camera,
-    eyes: Eyes | None,
-    prompt: str,
-    question: str = "",
-    count: int = TRIES,
-    stopped: Callable[[], bool] = lambda: False,
-) -> Iterator[Try]:
-    """Yields the first recipe that works, and later a better one if the eyes find one."""
-
-    seen: set[str] = set()
-
-    def photograph(recipe: str) -> Try | None:
-        """None if it isn't a recipe, if the drones don't fit, or if it came before."""
-        try:
-            mended = camera.mend(recipe)
-            if mended in seen:
-                return None
-            seen.add(mended)
-            return Try(mended, camera.photo(mended, plain=True))
-        except ValueError:
-            return None
-
-    asked = question if question and apprentice.wants_examples else prompt
-    first = photograph(apprentice.write(asked)[0])
-    if first:
-        yield first
-    if eyes is None or stopped():
-        return
-    made = [first, *map(photograph, apprentice.write(asked, count, daring=0.8))]
-    good = [one for one in made if one]
-    for one in good:
-        if stopped():
-            return
-        one.clear = eyes.agrees(one.photo, prompt)
-    best = max(good, key=lambda one: one.clear, default=None)
-    if best and best is not first:
-        yield best
+def designs(apprentice: Apprentice, camera: Camera, question: str, tries: int) -> list[Design]:
+    """The first design, and `tries` more daring ones, without those that came before or can't be drawn."""
+    made: list[Design] = []
+    start = time.perf_counter()
+    for daring, count in ((0.0, 1), (0.8, tries)):
+        for answer in apprentice.write([question] * count, daring) if count else []:
+            try:
+                idea, recipe = camera.read(answer)
+                if all(recipe != other.recipe for other in made):
+                    photo = camera.photo(recipe, plain=True)
+                    made.append(Design(idea, recipe, photo, round(time.perf_counter() - start, 1)))
+            except ValueError:
+                continue
+    return made
 
 
 def main() -> None:
@@ -114,26 +82,30 @@ def main() -> None:
     options.add_argument("questions", type=Path)
     options.add_argument("folder", type=Path)
     options.add_argument("--adapter", type=Path, default=TRAINED)
+    options.add_argument("--tries", type=int, default=0)
     chosen = options.parse_args()
     chosen.folder.mkdir(parents=True, exist_ok=True)
-    apprentice, eyes = Apprentice(chosen.adapter), Eyes(SMALL)
+    apprentice = Apprentice(chosen.adapter)
+    eyes = Eyes(SMALL) if chosen.tries else None
     with Camera() as camera:
         for asked in sorted(chosen.questions.glob("[a-z][0-9]*.json")):
             wish, path = json.loads(asked.read_text()), chosen.folder / asked.name
             if path.exists():
                 continue
-            start, made, seconds = time.perf_counter(), [], []
-            for one in tries(apprentice, camera, eyes, wish["prompt"], wish["question"]):
-                made.append(one)
-                seconds.append(round(time.perf_counter() - start, 1))
-            versions = [
-                {"recipe": one.recipe, "seconds": took, "clear": round(one.clear, 3)}
-                for one, took in zip(made, seconds, strict=True)
+            made = designs(apprentice, camera, wish["question"], chosen.tries)
+            if eyes:
+                for one in made:
+                    one.clear = round(eyes.agrees(one.photo, wish["prompt"]), 3)
+            # The first one, and the best one if that is another.
+            best = max(made, key=lambda one: one.clear, default=None)
+            versions = made[:1] + ([best] if best and best is not made[0] else [])
+            written = [
+                {"idea": v.idea, "recipe": v.recipe, "seconds": v.seconds, "clear": v.clear} for v in versions
             ]
             path.write_text(
-                json.dumps({"id": wish["id"], "prompt": wish["prompt"], "versions": versions}, indent=1)
+                json.dumps({"id": wish["id"], "prompt": wish["prompt"], "versions": written}, indent=1)
             )
-            print(f"{wish['prompt']}: {len(versions)} versions", flush=True)
+            print(f"{wish['prompt']}: {written[0]['idea'] if written else 'nothing'}", flush=True)
 
 
 if __name__ == "__main__":

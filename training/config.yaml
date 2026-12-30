@@ -3,24 +3,24 @@
 model: Qwen/Qwen3-0.6B
 train: true
 data: work/training
-examples: true # not for mlx-lm. It is stored with the trained model, so that live mode asks the same way
 adapter_path: work/training/adapter
 # The recipes are a language that the model has never seen, so whole layers learn it, not just a small addition (LoRA).
 # The upper half of the 28 layers learned just as fast as all of them, in 60% of the time.
 fine_tune_type: full
 num_layers: 14
 optimizer: adamw
-mask_prompt: true # only the recipe counts, not the words that somebody typed
-batch_size: 8
-max_seq_length: 1024
-iters: 2600
-learning_rate: 1.0e-4
+mask_prompt: true # only the answer counts, not the words that somebody typed
+batch_size: 16
+max_seq_length: 256
+# Every example once. The second time the model only learns them by heart: it draws new wishes worse again.
+iters: 2500
+learning_rate: 1.4e-4
 lr_schedule:
   name: cosine_decay
   warmup: 100
-  arguments: [1.0e-4, 2600, 5.0e-6]
+  arguments: [1.4e-4, 2500, 1.0e-6]
 steps_per_report: 50
-steps_per_eval: 500
-val_batches: 20
-save_every: 500
+steps_per_eval: 250
+val_batches: -1
+save_every: 250
 seed: 7

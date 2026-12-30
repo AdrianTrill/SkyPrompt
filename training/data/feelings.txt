@@ -1,0 +1,543 @@
+# Feelings and states: people type how they feel, and the picture says it.
+
+love | being in love | i'm so in love
+> a man in blue and a woman in a red dress hold each other tight under a big red heart
+person, hugging loving, blue shirt
+close person, hugging loving, red dress, long yellow hair, facing left
+above object, red heart
+
+jealousy | green with envy | jealous of the happy couple
+> a green angry man on the left stares at a couple that hugs under a red heart
+person, hugging loving, sky shirt
+close person, hugging loving, pink dress, long brown hair, facing left
+above small object, red heart
+left person, angry, green shirt, green skin
+
+loneliness | so lonely | all alone in the world
+> a small sad person in a blue shirt sits all alone on a big grey planet
+person, sitting sad, blue shirt
+on object, grey ball, white dots
+
+joy | pure joy | jumping for joy
+> a laughing woman in a yellow dress jumps with both arms up under a bright sun
+person, jumping laughing, yellow dress, long brown hair
+above small object, yellow ball, rays
+
+anger | so angry right now | i'm furious
+> a red round face with angry eyes and bared teeth, three orange flames burn on its head
+face, red face, angry eyes, teeth mouth
+top object, orange flame, small orange flame left, small orange flame right
+
+fear | scared to death | i'm afraid of ghosts
+> a small child with an open mouth stands in front of a huge white ghost
+person, child surprised, yellow shirt
+right big the ghost
+
+hope | there is still hope | don't lose hope
+> a small green plant with two leaves grows out of a grey rock under a warm sun
+object, wide grey rock, long green stem, two big lime leaves top of stem
+above small object, yellow ball, orange rays
+
+boredom | so bored | i'm bored to death
+> a yellow face with half closed eyes and a flat mouth looks at nothing
+face, yellow face, sleepy eyes, flat mouth
+
+burnout | completely burned out | i work too much
+> a sad man in a grey suit stands there with a big orange flame on his head
+person, sad, grey suit
+top object, orange flame
+
+running late | in a hurry | i'm late for work
+> a man in a blue suit runs as fast as he can below a big round clock
+person, running surprised, blue suit
+above object, red ball, big white clock
+
+homesick | homesickness | i want to go home
+> a sad woman with a brown suitcase dreams of a little house in a round bubble above her
+person, sad, purple dress, long brown hair
+above big object, sky ring, big the house inside, tiny sky ball bottom left
+right small the suitcase
+
+courage | be brave | bravery
+> a small knight with a shield stands in front of a huge red dragon with orange wings
+the knight with a shield
+right huge the four-legged dragon, facing left
+
+curiosity | curious cat | what is that
+> a curious orange cat sits in front of a blue butterfly and a big question mark
+the cat, sitting
+right small flyer, thin white body, sky butterfly wings, feelers face, no tail
+above small object, lime text ?
+
+i am tired | so tired | dead tired
+> a man sleeps in a wide brown bed and big blue letters Z rise above him
+person, lying asleep, red shirt
+on object, wide low brown box, white pillow top left, tall brown block left, brown legs
+above cyan text ZZZ
+
+i miss you | missing you so much | i miss you every day
+> a sad brown teddy bear sits alone and thinks of a red heart in a round bubble
+cub, sitting, brown body, tan belly, sad face
+above object, sky ring, red heart inside, tiny sky ball bottom left
+
+so happy today | happiest day of my life | i'm so happy
+> a laughing girl in a pink dress throws up her arms in front of a wide rainbow
+person, child cheering laughing, pink dress, yellow ponytail hair
+behind huge object, rainbow
+
+monday morning | i hate mondays | mondays
+> a tired yellow face with half closed eyes next to a big red alarm clock
+face, yellow face, sleepy eyes, sad mouth
+right object, red ball, big white clock, two gold dome top, two red feet
+
+gratitude | i'm so grateful | thankful
+> a smiling woman folds her hands in front of her chest under a red heart
+person, praying smiling, white gown, long black hair
+above small object, red heart
+
+what a surprise | surprise | i did not expect that
+> a big clown head on a silver spring jumps out of a blue box with a yellow star
+object, blue block, gold star front, short silver spring top
+top the clown face
+
+eww | disgust | that's so gross
+> a green face with angry eyes sticks out its pink tongue
+face, green face, angry eyes, tongue mouth
+
+i'm confused | confusion | i don't get it
+> a man holds his chin and three blue question marks float around his head
+person, thinking, orange shirt
+around three small the question mark
+
+proud of myself | pride | look what i did
+> a smiling girl in a red shirt lifts a big golden trophy above her head
+person, cheering smiling, red shirt, yellow ponytail hair
+top object, gold bucket, gold handle sides, gold triangle bottom, white star front
+
+so embarrassing | embarrassed | i'm ashamed
+> a bright red face with wide open eyes, a wavy mouth and a big drop of sweat
+face, red face, wide eyes, zigzag mouth, sweat
+
+shy | too shy to say hello | shyness
+> a soft pink face with a small smile and glowing red cheeks
+face, peach face, happy eyes, smiling mouth, blush
+
+nervous | nervous before the exam | so nervous
+> a yellow face with wide eyes and clenched teeth, a big blue drop runs down its forehead
+face, yellow face, wide eyes, teeth mouth, sweat
+
+stress | stressed out | i'm so stressed
+> an angry man in a white shirt with five yellow lightning bolts around his head
+person, angry, white shirt, black trousers
+around five object, yellow bolt
+
+inner peace | so calm | feeling calm
+> a woman in white sits cross-legged on a big pink lotus flower
+person, meditating smiling, white shirt, white trousers, bun black hair
+on the lotus
+
+can't wait | so excited | excitement
+> a brown puppy jumps into the air with golden stars all around it
+the dog, jumping
+around five object, gold star
+
+heartbroken | heartbreak | she broke my heart
+> a crying man stands next to a big red heart that is broken in two
+person, crying, black shirt
+right the broken heart
+
+grief | in mourning | deep sorrow
+> a crying woman in a dark dress kneels with a white flower in front of a grey gravestone
+person, kneeling crying, black dress, long brown hair, holding white flower
+right object, tall grey block, grey dome top, white plus front
+
+nostalgia | the good old days | i miss the old times
+> an old man with a white beard dreams of his rocking horse in a round bubble
+person, thinking smiling, brown sweater, short white beard
+above big object, sky ring, big the rocking horse inside, tiny sky ball bottom left
+
+feeling blue | sadness | i'm so sad
+> a blue sad face with a big tear under a grey cloud with rain
+face, blue face, dot eyes, sad mouth, teardrop
+above object, wide grey cloud, cyan drops
+
+everything is grey | depression | feeling down
+> a sad person sits on the ground and a dark cloud rains only on this head
+person, sitting sad, grey shirt, black trousers
+above object, wide grey cloud, blue drops
+
+overthinking | anxiety | too many thoughts in my head
+> a worried woman stands there with a big purple scribble spinning over her head
+person, sad, teal shirt, long brown hair
+top object, violet spiral
+
+panic | total panic | don't panic
+> a screaming man with both arms in the air between two red exclamation marks
+person, cheering surprised, orange shirt
+left the exclamation mark
+right the exclamation mark
+
+best friends | friendship | me and my best friend
+> a smiling boy in a green shirt waves next to his brown dog under a red heart
+person, child waving smiling, green shirt
+right the dog, sitting, facing left
+above small object, red heart
+
+i'm starving | so hungry | hungry
+> a yellow face with its tongue out between a big fork and a big knife
+face, yellow face, big eyes, tongue mouth
+left object, silver fork
+right object, silver knife
+
+i'm so thirsty | thirsty | i need something to drink
+> a face with its tongue hanging out next to a tall glass of water
+face, orange face, sleepy eyes, tongue mouth
+right object, white cyan glass
+
+headache | my head hurts | migraine
+> a yellow face with crossed eyes and a wavy mouth, five red lightning bolts hit its head
+face, yellow face, crossed eyes, zigzag mouth
+around five object, red bolt
+
+i have the flu | feeling sick | i'm sick today
+> a green face with tired eyes and a wavy mouth next to a white thermometer with a red ball
+face, green face, sleepy eyes, zigzag mouth
+right object, thick white pole, big red ball bottom, thin red pole front
+
+i'm freezing | so cold | brrr
+> a light blue face with a red wool hat and chattering teeth, white snow falls around it
+face, sky face, wide eyes, teeth mouth, wearing red beanie
+around eight tiny object, white ball
+
+i'm melting | way too hot | this heat is killing me
+> a red sweating face lets its tongue hang out under a big yellow sun
+face, red face, sleepy eyes, tongue mouth, sweat
+above object, yellow ball, orange rays
+
+dizzy | my head is spinning | feeling dizzy
+> a yellow face with crossed eyes and an open mouth, five golden stars circle around its head
+face, yellow face, crossed eyes, open mouth
+around five object, gold star
+
+nap time | sleepy | just five more minutes
+> an orange cat sleeps on a soft blue pillow and white letters Z float above it
+the cat, sleeping
+on object, wide low blue pillow
+above white text ZZZ
+
+i can't sleep | insomnia | wide awake at 3 am
+> a man lies in his brown bed with wide open eyes and a golden moon shines above him
+person, lying surprised, green shirt
+on object, wide low brown box, white pillow top left, tall brown block left, brown legs
+above small object, gold moon
+
+i feel free | feeling free | free as a bird
+> a woman with open arms stands on a high mountain and three white birds fly above her
+person, cheering smiling, orange dress, long brown hair
+on object, indigo mountain
+above three the seagull
+
+greedy | greed | i want it all
+> a fat man with a top hat stands between two big bags full of money
+person, fat smiling, black suit, wearing black top hat
+left small the money bag
+right small the money bag
+
+feeling guilty | guilty | it was me, sorry
+> a sad brown dog with floppy ears sits next to a red shoe that it has chewed
+cub, sitting, tan body, cream belly, floppy ears, sad face
+right small the sneaker, facing left
+
+rofl | laughing my head off | that's so funny
+> a yellow face lies on its side and laughs with wide open mouth and tears
+face, yellow face, happy eyes, grinning mouth, tears, tilted right
+
+flirty | sending you kisses | wink wink
+> a winking yellow face with pink cheeks blows a kiss next to big red lips
+face, yellow face, winking eyes, kissing mouth, blush
+right small object, red lips
+
+i have a crush on her | secret crush | having a crush
+> a shy boy holds a red flower next to a girl in a pink dress, a pink heart floats above him
+person, child reaching smiling, sky shirt, holding red flower
+above small object, pink heart
+right person, child smiling, pink dress, yellow ponytail hair
+
+first kiss | kiss me | two faces kissing
+> a blue face and a pink face with closed eyes touch and kiss under a red heart
+face, sky face, happy eyes, kissing mouth
+close face, pink face, happy eyes, kissing mouth
+above small object, red heart
+
+long distance relationship | far away from you | love across the ocean
+> a man and a woman stand on two sides of the blue earth, a red heart above it
+person, reaching sad, green shirt
+right the earth
+right person, reaching sad, red dress, long black hair, facing left
+above small object, red heart
+
+mind blown | my mind is blown | blew my mind
+> a yellow face with huge eyes and an open mouth, a pink brain flies out of its head
+face, yellow face, wide eyes, open mouth
+above object, the brain, yellow rays
+
+my computer crashed again | frustrated | frustration
+> an angry man in a red shirt swings a hammer at his blue laptop
+person, reaching angry, red shirt, holding hammer
+right the laptop
+
+too much to do | overwhelmed | drowning in work
+> a desperate woman throws up her arms while big white sheets of paper fly all around her
+person, cheering surprised, purple shirt, bun brown hair
+around six object, white paper
+
+leave me alone | go away | i need my space
+> an angry woman in black holds a big red stop sign in front of her
+person, angry reaching, black shirt, long red hair, holding the stop sign
+
+this is fine | everything is fine | i'm fine, really
+> a smiling man with a cup of coffee sits calmly between high orange flames
+person, sitting smiling, blue shirt, holding cup
+left small object, orange flame, small orange flame left
+right small object, orange flame, small orange flame right
+
+my brain is fried | brain fog | i can't think anymore
+> a pink brain lies in a black frying pan with steam above and flames below
+object, big black disc, long brown pole right, big the brain front, steam
+below small object, orange flame, orange flame left, orange flame right
+
+butterflies in my stomach | nervous and in love
+> a smiling girl in a white dress with colorful butterflies all around her
+person, loving, white dress, long brown hair
+around six flyer, thin black body, magenta butterfly wings, feelers face, no tail
+
+on cloud nine | walking on air | i'm in seventh heaven
+> a happy woman in a yellow dress dances on a white cloud with small stars around
+person, dancing laughing, yellow dress, long red hair
+on cloud
+around five tiny object, gold star
+
+over the moon | i'm over the moon | over the moon with joy
+> a laughing man in a red shirt jumps high over a big golden moon
+person, jumping laughing, red shirt
+below object, big gold moon
+
+never give up | don't give up | keep going
+> a small green turtle walks slowly towards a tall checkered finish flag
+the walking turtle
+right the finish flag
+
+hurry up | impatient | how much longer
+> an angry woman stands with her hands on her hips next to a big golden hourglass
+person, heroic angry, teal shirt, bun brown hair
+right object, cyan hourglass
+
+a mother's love | motherly love | tenderness
+> a smiling mother in a red dress hugs her small child, a red heart floats above them
+person, hugging smiling, red dress, long brown hair
+close small person, child hugging smiling, yellow shirt, facing left
+above small object, red heart
+
+i need a hug | hug me | give me a hug
+> a brown teddy bear opens its arms wide under a big pink heart
+cub, cheering, tan body, cream belly, happy face
+above object, pink heart
+
+let's dance | in a party mood | party mood
+> two laughing people dance under a silver disco ball
+person, dancing laughing, magenta dress, long yellow hair
+right person, dancing laughing, lime shirt, facing left
+above the disco ball
+
+i need a vacation | dreaming of the beach | i need a break
+> a tired man in a suit dreams of a palm island in a round bubble over his head
+person, thinking sad, grey suit
+above big object, sky ring, big the palm island inside, tiny sky ball bottom left
+
+melancholy | autumn blues | melancholic
+> a sad woman in a violet coat stands alone next to a big brown tree without leaves
+tree, tall brown bare crown
+left person, sad, violet coat, long black hair
+
+what a pity | disappointed | disappointment
+> a crying child looks at a pink ice cream that fell upside down on the ground
+person, child crying, sky shirt
+right small object, wide pink dome, long amber cone top
+
+i feel so small | feeling small | tiny and unimportant
+> a tiny person stands in front of huge dark blue buildings with yellow windows
+person, sad, red shirt
+behind huge building, towering navy flat block, left tall indigo flat block, right towering blue flat block, yellow windows, no door
+
+i feel strong | unstoppable | full of power
+> a strong man in a red shirt lifts a heavy barbell with big colorful plates over his head
+person, strong lifting smiling, red shorts, skin shirt
+top big object, long silver bar, big red block left, big red block right
+
+i feel trapped | no way out | feeling stuck
+> a sad man in an orange shirt stands behind thick grey prison bars
+object, big silver frame, silver bars
+behind small person, sad, orange shirt, orange trousers
+
+i'm lost | lost | which way should i go
+> a puzzled man stands at a signpost with a green arrow and an orange arrow
+person, thinking, red shirt
+right object, thick brown pole, big lime arrow right upper, big orange arrow left lower
+
+i can't decide | yes or no | hard to decide
+> a woman holds her chin between a green check mark and a red cross
+person, thinking, yellow shirt, long black hair
+left small the check mark
+right small the red cross mark
+
+betrayed | betrayal | stabbed in the heart
+> a big red heart with a silver knife stuck in its middle
+object, red heart, silver knife front tilted left
+
+naughty | up to no good | feeling mischievous
+> a grinning violet kitten with pointed ears holds a golden devil's trident
+cub, sitting, violet body, pink belly, pointed ears, happy face, holding trident
+
+peace and quiet | serenity | so peaceful here
+> a sailboat with a white and a red sail rests on a calm blue sea under a golden moon
+ship, sail, brown hull, white sails, one mast
+below sea
+above object, gold moon
+
+mood swings | up and down | happy and sad at the same time
+> a blue crying face and a yellow laughing face side by side
+face, sky face, dot eyes, sad mouth, teardrop
+right face, yellow face, happy eyes, grinning mouth
+
+silly mood | feeling silly | goofy
+> a lime green face with a party hat winks and sticks out its pink tongue
+face, lime face, winking eyes, tongue mouth, wearing magenta party hat
+
+chilling | so chill | stay cool
+> a white polar bear with blue sunglasses relaxes on a cyan ice floe
+cub, sitting, white body, silver belly, round ears, happy face, wearing sunglasses
+on iceberg
+
+i need coffee | but first coffee | not awake yet
+> a sleepy yellow face with half open eyes next to a big red cup of steaming coffee
+face, yellow face, sleepy eyes, flat mouth
+right the coffee cup
+
+grumpy | in a bad mood | don't talk to me
+> the round face of a grey cat with whiskers, angry eyes and a mouth that points down
+face, grey face, cat ears, angry eyes, sad mouth, whiskers
+
+someone is watching me | paranoia | paranoid
+> a scared woman stands between six big staring eyes
+person, surprised, lime shirt, bun black hair
+around six object, sky eye
+
+stage fright | everyone is looking at me | scared to sing in front of people
+> a frightened man in a violet suit holds a microphone in a big yellow beam of light
+person, surprised reaching, violet suit, holding microphone
+behind big object, tall yellow lampshade, silver block top
+
+fear of heights | afraid of heights | don't look down
+> a scared man balances on top of a very tall grey tower
+person, surprised cheering, yellow shirt
+on big building, narrow towering grey flat block, yellow windows
+
+fear of spiders | arachnophobia | help, a spider
+> a screaming woman throws up her arms because a huge purple spider hangs over her
+person, cheering surprised, orange dress, long yellow hair
+above bug, plump violet body, eight long black legs
+
+afraid of the dark | fear of the dark | is there a monster under my bed
+> a frightened child lies in bed and a purple monster with white teeth lurks under it
+person, child lying surprised, yellow shirt
+on object, wide low brown box, white pillow top left, tall brown block left, brown legs
+below object, wide purple dome, white eyes, white teeth
+
+wanderlust | i want to see the world | travel bug
+> a hiker with a big red backpack walks towards a blue globe with a small plane above it
+person, walking smiling, orange shirt, holding staff
+right the earth
+above small the jet
+
+fake smile | hiding my tears | smiling on the outside
+> a crying woman holds a big yellow smiling face in her hand
+person, crying reaching, black shirt, long brown hair, holding the smiley
+
+no energy left | my battery is empty | low battery
+> a white battery with only one red block of charge left, above it a sad yellow face
+object, wide white frame, red block inside left, small white block right
+above object, yellow ball, eyes, frown
+
+so cozy | cozy evening | feeling cozy
+> an orange cat sleeps next to a steaming red cup and a burning candle
+the cat, sleeping
+right small the coffee cup
+left small object, tall cream block, orange flame top, gold plate bottom
+
+feeling safe | safe with you | you protect me
+> a yellow chick stands dry under a big red umbrella while blue drops fall on it
+the chick
+behind big object, wide red canopy, short silver pole bottom, blue drops top
+
+kindness | be kind | a kind heart
+> an open hand gives away a big red heart
+object, skin hand, big red heart top floating
+
+trust | i trust you | you can trust me
+> a small brown bird sits without fear on the back of a big orange cat
+the cat, sitting
+carrying small the robin
+
+puppy love | so much love for this dog | dog love
+> a tan puppy with floppy ears sits between six red hearts
+cub, sitting, tan body, cream belly, floppy ears, happy face
+around six object, red heart
+
+so relaxed | time to relax | relaxing evening
+> a smiling woman with a bun sits in a white bathtub full of blue bubbles
+person, sitting smiling, skin shirt, bun red hair
+in bathtub
+
+lazy day | too lazy to move | laziness
+> a man in a green shirt lies on a red sofa and holds a slice of pizza
+person, lying smiling, green shirt, grey trousers
+on object, wide low red box, wide red box back upper, small red block sides, four black legs
+above small object, pizza tilted left
+
+speechless | no words | i don't know what to say
+> a yellow face with huge round eyes and no mouth at all
+face, yellow face, wide eyes, no mouth
+
+i'm getting old | feeling old
+> an old man with a long white beard leans on a stick next to a cake full of candles
+person, sad, brown coat, long white beard, holding staff
+right object, wide cream box, pink icing, seven thin red pole top, seven tiny yellow flame top of pole
+
+good vibes only | in a good mood | good mood
+> a smiling yellow sun with orange rays wears blue sunglasses
+object, yellow ball, orange rays, wide blue sunglasses front upper, smile
+
+playful | feeling playful | in the mood to play
+> a grey kitten jumps after a red ball of wool
+the grey cat, jumping
+right tiny object, red ball, pink stripes
+
+falling in love | i'm falling for you | falling in love with you
+> a big red heart floats down on a pink parachute with white strings
+object, red heart
+above huge object, pink canopy, white strings bottom
+
+head over heels in love | head over heels
+> a smiling man hangs upside down in the air with red hearts around him
+person, loving cheering, blue shirt, green trousers, upside-down
+around six object, red heart
+
+i can't stop crying | crying my eyes out | ugly crying
+> a yellow face with streams of tears over a big blue puddle
+face, yellow face, sleepy eyes, sad mouth, tears
+below huge object, wide low blue oval
+
+seeing red | rage | blind with rage
+> a big dark bull with white horns runs towards a red cloth on a pole
+the bull, running
+right flag, red cloth

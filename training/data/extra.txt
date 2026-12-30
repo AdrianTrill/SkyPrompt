@@ -1,0 +1,202 @@
+# Things that the other files have not, or too few of.
+
+fireworks | firework | firework show | feuerwerk
+> three round fireworks in gold, red and blue burst in the night sky
+object, gold firework
+left small object, red firework
+right small object, cyan firework
+
+a red firework | red fireworks explosion
+> one big red firework with white sparks all around
+object, red white firework
+
+fireworks over the city | city fireworks | fireworks above the skyline
+> two bright fireworks burst over a row of tall blue and purple buildings with yellow windows
+building, tall blue block, left narrow towering indigo block, right narrow tall purple block, yellow windows
+above left object, gold firework
+above right object, pink firework
+
+fireworks over the sea | fireworks at the harbour
+> a gold and a red firework above a white sailing boat on blue waves
+ship, sail, white hull, white sails, one mast
+above left object, gold firework
+above right object, red firework
+below sea
+
+couple watching fireworks | watching the fireworks together | romantic fireworks
+> two people stand close together under a big gold firework
+person, hugging, blue shirt, navy trousers
+close person, hugging, pink dress, long brown hair, facing left
+above big object, gold firework
+
+new year fireworks with champagne | fireworks and champagne
+> a green champagne bottle pops, with gold fireworks on both sides
+object, green bottle, gold sparks top
+above left object, gold firework
+above right object, gold firework
+
+dog scared of fireworks | my dog hates new year
+> a small brown dog with a sad face sits under a big red firework
+cub, sitting, brown body, floppy ears, sad face
+above object, red white firework
+
+thumbs up | like | well done | good job | nice one
+> a big hand with the thumb pointing up
+object, skin thumb
+
+thumbs down | dislike | bad idea | boo
+> a big hand with the thumb pointing down
+object, skin thumb upside-down
+
+a like button | like icon | 1000 likes
+> a white thumbs up on a blue round button
+object, blue disc, big white thumb front
+
+raised fist | fist | power to the people | fight for your rights | solidarity
+> a strong fist is raised into the air
+object, skin fist, blue block bottom
+
+fist bump | brofist | high five bro
+> two fists in blue and red sleeves meet in the middle
+object, skin fist, blue block left
+right object, skin fist, red block right
+
+robot giving thumbs up | robot says ok
+> a silver robot with cyan eyes stands next to a big thumbs up
+object, silver block, big silver block top, cyan eyes front, antenna, silver arms, two silver legs
+right object, skin thumb
+
+good job team | great work everybody
+> the words GOOD JOB in gold over a big thumbs up
+gold text GOOD JOB
+below object, skin thumb
+
+rock paper scissors | rock scissors paper
+> a grey rock, a white sheet of paper and red scissors next to each other
+object, grey rock
+right object, white paper
+right object, red scissors
+
+knock out | ko punch | punch in the face
+> a big fist hits with yellow sparks, and the letters KO are above it
+red text KO
+below object, skin fist, yellow sparks top
+
+quadcopter | camera drone | a drone
+> a black drone with four round rotors at its corners and a red light
+object, wide low black pillow, big silver hoop left upper, big silver hoop right upper, small black block bottom, small red disc front
+
+happy new year fireworks | happy new year with fireworks | frohes neues jahr
+> the words HAPPY NEW YEAR in gold letters between colorful fireworks
+gold text HAPPY NEW YEAR
+above left small object, red firework
+above right small object, cyan firework
+above small object, gold firework
+
+dragon breathing fire at a knight | knight against fire dragon | dragon attacks knight with fire
+> a big green dragon breathes orange fire at a small silver knight with a shield
+person, reaching, silver armor, grey trousers, wearing silver helmet, holding sword
+right big animal, huge green body, short legs, long raised neck, long snout, spikes, green wings, long tail, breathing fire, facing left
+
+fire breathing dragon | dragon breathing fire | dragon spitting fire
+> a green dragon with raised neck and wings breathes a long orange flame
+animal, huge green body, short legs, long raised neck, long snout, spikes, green wings, long tail, breathing fire
+
+ice dragon | dragon breathing ice | frost dragon
+> a pale blue dragon with white wings breathes a cold cyan flame
+animal, huge sky body, short legs, long raised neck, long snout, white spikes, white wings, long tail, breathing cyan fire
+
+walking the dog | man walking a poodle | going for a walk with my dog
+> a man in a red jacket walks over the grass with a small white dog on a leash
+person, walking, red jacket, navy trousers, short brown hair
+leash small animal, walking, short white body, thin legs, short snout, floppy ears, curly tail
+below grass
+
+woman walking three dogs | dog walker with many dogs
+> a woman in a yellow coat walks with three brown dogs
+person, walking, yellow coat, blue trousers, ponytail brown hair
+leash three small the dog, walking
+
+girl walking a cat on a leash | cat on a leash
+> a girl in a pink dress walks an orange cat on a red leash
+person, child walking, pink dress, long yellow hair
+leash the cat, walking
+
+man walking a crocodile | crocodile as a pet
+> a man in a hat walks a long green crocodile on a leash
+person, walking, tan coat, brown trousers, wearing cowboy hat
+leash big animal, walking, long slim green body, tiny legs, no neck, endless snout, spikes, long tail
+
+grandma hugging her grandson | hug from grandma
+> an old woman with white hair in a purple dress hugs a small boy in green
+person, hugging smiling, purple dress, bun white hair
+close small person, child hugging, green shirt, blue trousers, short brown hair, facing left
+
+two bears hugging | bear hug
+> two brown bears stand close together with a red heart above them
+cub, hugging, brown body, tan belly
+close cub, hugging, brown body, tan belly, facing left
+above small object, red heart
+
+two friends hugging | best friends hug | bff
+> two laughing girls in a yellow and a blue dress hug each other
+person, hugging laughing, yellow dress, long brown hair
+close person, hugging laughing, blue dress, curly black hair, facing left
+
+an angel | guardian angel | angel with wings
+> a smiling angel in a long white dress with big white wings and a golden halo
+person, smiling, white gown, long yellow hair, white angel wings, wearing halo
+
+a fallen angel | dark angel | black winged angel
+> a sad man in black clothes with big dark wings kneels on the ground
+person, kneeling sad, black shirt, black trousers, long black hair, purple angel wings
+
+cupid | cupid with his bow | amor
+> a small child with curly hair and white wings holds a bow and arrow
+person, child reaching, white shorts, curly yellow hair, white angel wings, holding bow
+
+a fairy with a magic wand | fairy | little fairy
+> a girl in a green dress with pink butterfly wings holds a wand with a star
+person, waving smiling, green dress, long yellow hair, pink butterfly wings, holding wand
+
+a devil with bat wings | devil | satan | little devil
+> a red devil with bat wings grins and holds a golden trident
+person, angry, red shirt, red trousers, red skin, bald, crimson bat wings, holding trident
+
+superhero with dragon wings | dragon girl | girl with dragon wings
+> a girl in a purple suit spreads two large red dragon wings
+person, heroic, purple shirt, purple trousers, long black hair, red dragon wings
+
+my cat has wings | flying cat | cat angel
+> an orange cat with two white wings and a golden halo floats over a cloud
+cub, orange body, cream belly, pointed ears, thin tail, wearing halo
+behind small object, thin white block, big white wings
+below object, wide white cloud
+
+viking with an axe | angry viking | viking warrior
+> a viking with a long orange beard, a horned helmet and a big axe
+person, angry strong, brown coat, brown trousers, long orange beard, wearing viking helmet, holding axe
+
+french painter | artist with a beret | painter in paris
+> a painter with a red beret and a striped shirt holds a brush in front of a picture
+person, reaching smiling, white shirt, navy trousers, black hair, wearing beret, holding brush
+right object, brown frame, big sky block inside, yellow disc inside upper, three brown legs
+
+sultan | man with a turban | maharaja
+> a smiling man in a purple robe with a gold turban
+person, smiling, purple robe, short black beard, brown skin, wearing gold turban
+
+russian grandma | babushka | old woman with a headscarf
+> a round old woman in a red dress and a red headscarf holds a loaf of bread
+person, fat smiling, red gown, white hair, wearing headscarf, holding amber loaf
+
+arctic explorer | eskimo | polar explorer in the snow
+> a person in a blue coat and a brown fur hat waves in the snow, next to a white igloo
+person, waving, sky coat, navy trousers, wearing fur hat
+right object, white dome, black arch front lower
+below snow
+
+santa stuck in the chimney | santa in a chimney | santa claus is coming down the chimney
+> santa with his white beard looks out of a brick chimney with snow on top
+person, sitting laughing, red coat, red trousers, long white beard, wearing santa hat
+in small building, tall rust flat block, no door, no windows

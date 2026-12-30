@@ -1,0 +1,370 @@
+# Insects, spiders, snails and worms, with their webs, hives and hills
+
+a ladybug | lady bug | red bug with black dots
+> a round red ladybug from above with six black spots, a line down its back and six legs
+bug, round red body, six black legs, black spots
+
+a ladybug sitting on a green leaf | red bug on a leaf
+> a small red ladybug with black spots sits on a big pointed green leaf
+bug, round red body, six black legs, black spots
+behind big object, wide green leaf
+
+two ladybugs in love | ladybug couple | love bugs
+> two round red ladybugs with black spots sit side by side under a red heart
+bug, round red body, six black legs, black spots
+right bug, round red body, six black legs, black spots
+above small object, red heart
+
+a bee | honey bee | cute bee
+> a fat round yellow bee with black stripes, two feelers and short light white wings
+flyer, fat yellow body, short white bee wings, black stripes, big head, feelers face, no tail
+
+a bumblebee | fat bee | bumble bee
+> a very fat short orange bumblebee with black stripes and tiny white wings
+flyer, fat short amber body, short white bee wings, black stripes, feelers face, no tail
+
+a wasp | hornet | angry wasp
+> a long thin yellow wasp with black stripes, long feelers and narrow silver wings
+flyer, slim long yellow body, short silver bee wings, black stripes, feelers face, no tail
+
+the queen bee | queen of the bees | bee with a crown
+> a long yellow bee with black stripes and white wings wears a golden crown
+flyer, stout long yellow body, white bee wings, black stripes, big head, feelers face, no tail, wearing gold crown
+
+a bee on a flower | bee collecting pollen | bee and flower
+> a yellow bee with black stripes flies above a big white flower with a yellow center
+flower, twelve white petals, big yellow center
+above small flyer, stout yellow body, white bee wings, black stripes, big head, feelers face, no tail
+
+a bee with a honey pot | honey bee with honey | bee making honey
+> a yellow bee with black stripes and white wings hovers above a round amber honey pot
+flyer, stout yellow body, white bee wings, black stripes, big head, feelers face, no tail
+below object, amber pot, cream label, gold icing
+
+a beehive | bee hive with bees | home of the bees
+> a round golden beehive with brown stripes and a dark door, and five little bees fly around it
+object, gold egg, four brown stripes, small black disc front lower
+around five big flyer, fat yellow body, short white bee wings, black stripes, no tail
+
+a honeycomb | honeycomb with a bee | honey comb
+> seven golden hexagons form a honeycomb, and one small yellow bee with white wings sits on the lowest one
+object, gold hexagon, six amber hexagon around
+front small flyer, stout yellow body, white bee wings, black stripes, feelers face, no tail
+
+a wasp nest | hornets nest hanging on a tree
+> a grey nest like a big drop with darker stripes and a black hole hangs from a brown branch
+object, silver egg, four grey stripes, small black disc front lower, long brown pole top lying
+
+a swarm of bees | many bees flying | bees everywhere
+> seven small yellow bees with black stripes and white wings fly close together
+seven flyer, stout yellow body, white bee wings, black stripes, big head, feelers face, no tail
+
+save the bees | bee protection | please save the bees
+> the yellow words SAVE THE BEES above a round yellow bee with black stripes and white wings
+flyer, stout yellow body, white bee wings, black stripes, big head, feelers face, no tail
+above big yellow text SAVE THE BEES
+
+a butterfly | orange butterfly | monarch butterfly | buterfly
+> an orange butterfly with four big round wings, white spots, a thin dark body and two feelers
+flyer, thin black body, orange butterfly wings, feelers face, no tail, white markings
+
+a blue butterfly | big blue butterfly | morpho
+> a bright blue butterfly with four wide wings, cyan spots and a thin navy body
+flyer, thin navy body, wide blue butterfly wings, feelers face, no tail, cyan markings
+
+a pink butterfly | girly butterfly | butterfly for my daughter
+> a pink butterfly with four big wings, yellow spots, a slim violet body and long feelers
+flyer, slim violet body, pink butterfly wings, feelers face, no tail, yellow markings
+
+a butterfly on a flower | butterfly landing on a flower
+> an orange butterfly with white spots lands on a big violet flower with a green stem
+flower, violet petals, yellow center
+top small flyer, thin black body, orange butterfly wings, feelers face, no tail, white markings
+
+three butterflies | colorful butterflies | many butterflies in spring
+> an orange, a blue and a pink butterfly fly side by side
+flyer, thin black body, orange butterfly wings, feelers face, no tail, yellow markings
+left small flyer, thin navy body, blue butterfly wings, feelers face, no tail, cyan markings
+right small flyer, thin purple body, pink butterfly wings, feelers face, no tail, white markings
+
+a moth | night moth | brown moth
+> a brown moth with wide dusty wings, dark eye spots, a thick body and short feelers
+flyer, long tan body, brown moth wings, feelers face, no tail, cream markings
+
+a luna moth | green moth with long tails
+> a pale green moth with four wide wings, yellow eye spots and a long wavy tail
+flyer, slim white body, lime moth wings, feelers face, long tail, yellow markings
+
+a moth flying to the light | moth and a candle | moth to a flame
+> a brown moth with wide wings flies right above the orange flame of a tall white candle
+flyer, slim tan body, brown moth wings, feelers face, no tail, cream markings
+below object, tall cream box, orange flame top
+
+a caterpillar | green caterpillar | cute caterpillar
+> a green caterpillar made of round balls with a big smiling head, two feelers and small orange feet
+object, lime ball, two white eyes, smile, two green antenna, orange feet
+left four small object, green ball, orange feet
+
+a caterpillar on a leaf | caterpillar eating a leaf | very hungry caterpillar
+> a small green caterpillar with a red head sits on a long green leaf
+object, red ball, two white eyes, smile, two antenna
+left four small object, lime ball, green feet
+on object, long green leaf lying
+
+a cocoon | chrysalis | butterfly cocoon on a branch
+> a green cocoon with lighter rings hangs from a long brown branch with a leaf
+object, tall narrow green egg, five lime stripes, huge brown pole top lying, green leaf right upper
+
+an ant | small ant | red ant
+> a rust red ant from above with three round body parts, six long legs and two feelers
+bug, jointed rust body, six long brown legs
+
+a leaf cutter ant | ant with a big green leaf | hard working ant
+> a brown ant with six long legs carries a green leaf that is bigger than its head
+bug, jointed rust body, six long brown legs, holding green leaf
+
+an ant lifting weights | ant at the gym | super strong ant
+> a red ant with six legs lifts a heavy barbell high above its head
+bug, jointed red body, six long rust legs, holding barbell
+
+ants marching | three ants in a row | ant trail
+> three rust red ants with long legs walk one behind the other
+three bug, jointed rust body, six long brown legs
+
+an anthill | ant hill | home of the ants
+> a brown hill of earth with a dark hole, and six small red ants run around it
+object, tall brown dome, small black disc front lower
+around tiny bug, jointed red body, six long rust legs
+
+a spider | black spider | show me a big scary spider
+> a dark spider from above with a fat round body, a small head and eight long bent legs
+bug, plump black body, eight long black legs, no feelers
+
+a black widow | poisonous spider with red marks
+> a black spider with a big round body, red marks on its back and eight very long legs
+bug, round black body, eight long black legs, no feelers, red spots
+
+a tarantula | hairy spider | big brown spider
+> a big brown spider with a thick round body, a rust head and eight rust legs
+bug, plump brown body, eight rust legs, no feelers
+
+a spider web | cobweb | spiderweb
+> a white spider web with a thread that winds around the middle and straight threads across it
+object, white spiral, huge white rope front, huge white rope front lying, huge white rope front tilted left, huge white rope front tilted right
+
+a spider in its web | spider on a web | spider waiting for flies
+> a purple spider with eight long legs waits at the edge of a big round white web
+object, white spiral, huge white rope front, huge white rope front lying, huge white rope front tilted left, huge white rope front tilted right
+front bug, plump purple body, eight long violet legs, no feelers
+
+a spider hanging from a thread | itsy bitsy spider | spider coming down
+> a dark spider with eight long legs hangs on a long thin white thread
+bug, plump black body, eight long black legs, no feelers
+above big object, thin white rope
+
+a cute spider | friendly spider | baby spider
+> a round purple spider with big white eyes, a smile and four wavy legs on each side
+object, purple ball, two big white eyes, white smile, four small violet curve left, four small violet curve right
+
+a scorpion | dangerous scorpion | scorpion with a sting
+> an orange scorpion from above with two claws, eight legs and a long curved tail with a red sting
+bug, slim amber body, eight short orange legs, small claws, no feelers, sting
+
+a stag beetle | beetle with big jaws | beetle with horns
+> a shiny brown beetle with two big jaws like antlers, six legs and a line down its back
+bug, oval brown body, six rust legs, small claws, gold split wings
+
+a scarab | egyptian beetle | scarab with the sun
+> a teal beetle with golden legs carries the golden sun above its head
+bug, oval teal body, six gold legs, gold split wings
+above tiny object, gold ball
+
+a dung beetle | beetle rolling a ball
+> a small dark blue beetle with six legs pushes a huge round brown ball
+bug, oval navy body, six black legs, cyan split wings
+above big object, brown ball
+
+a fly | house fly | annoying fly
+> a fat grey fly from above with a round head, white eyes, two clear wings and six short legs
+bug, plump grey body, six short grey legs, no feelers
+behind small flyer, thin silver body, short silver bee wings, no face, no tail
+
+a mosquito | gnat | mosquito that wants my blood
+> a thin grey mosquito from above with a long red needle as its mouth, narrow cyan wings and six long legs
+bug, slim grey body, six long silver legs, no feelers, holding thin red pole
+behind small flyer, thin silver body, cyan dragonfly wings, no face, no tail
+
+a dragonfly | dragon fly | a blue dragonfly please
+> a dragonfly with a very long thin teal body and four narrow cyan wings
+flyer, thin endless teal body, cyan dragonfly wings, no face, no tail
+
+a red dragonfly | dragonfly over a pond
+> a red dragonfly with four long orange wings and a big head flies above blue waves
+flyer, thin endless red body, orange dragonfly wings, big head, no face, no tail
+below sea
+
+a grasshopper | green grasshopper | locust
+> a long green grasshopper from the side with a round lime head, two feelers and a huge bent back leg
+object, long flat green oval, lime ball right, two lime antenna of ball, small white ball front of ball, lime pole back left tilted right, lime pole back tilted left, small thin lime pole bottom right
+
+a praying mantis | mantis | green mantis
+> a green mantis stands upright, with a pointed triangle head, big eyes, two folded arms like hooks and thin legs
+object, green leaf, big lime triangle upside-down top, two huge white eyes of triangle, two lime antenna of triangle, big lime hook sides upper of leaf, two thin green legs of leaf
+
+a centipede | hundred legs | bug with many legs
+> a very long low orange centipede with many short red legs, a round red head and two feelers
+object, long flat orange pillow, red bars, eight short thin red legs, red ball right, two red antenna of ball
+
+a millipede | thousand legs | long black worm with many legs
+> a very long dark blue millipede with light rings, many tiny orange legs and a round head
+object, long flat navy pillow, five sky bars, nine short thin orange legs, navy ball right, small white ball front of ball
+
+an earthworm | worm | pink worm
+> a long pink earthworm with two big eyes and a smile looks out of a brown hill of earth
+object, tall narrow pink pillow, two white eyes, smile, brown hill bottom
+
+a worm in an apple | apple with a worm | wormy apple
+> a big red apple with a green leaf and a brown stem, and a green worm crawls out of its side
+object, red ball, short brown pole top, green leaf top right, green curve right
+
+a snail | slow snail | can you make a snail
+> a snail with a round orange shell with a brown spiral, a long lime body and two eye stalks
+object, amber disc, brown spiral front, long flat lime pillow bottom, lime egg right lower of disc, two lime white antenna of egg
+
+a slug | slimy slug | snail without a shell
+> a long low orange slug with a lighter belly and two eye stalks on its head
+object, long low orange dome, amber bar bottom, orange egg right, two orange white antenna of egg
+
+a snail with a house on its back | snail carrying a real house | mobile home
+> a green snail with two eye stalks carries a small white house with a red roof on its back
+object, long flat lime pillow, white block top, red roof top of block, brown door of block, tall lime egg right of pillow, two lime white antenna of egg
+
+a snail on a mushroom | snail sitting on a toadstool
+> a small snail with an orange spiral shell sits on a huge red mushroom with white dots
+object, amber disc, brown spiral front, long flat lime pillow bottom, lime egg right lower of disc, two lime white antenna of egg
+on big object, red mushroom
+
+a snail in love | snail with a heart
+> a pink snail with a violet spiral shell and two eye stalks under a red heart
+object, violet disc, purple spiral front, long flat pink pillow bottom, pink egg right lower of disc, two pink white antenna of egg
+above small object, red heart
+
+a cockroach | roach | disgusting cockroach
+> a flat oval brown cockroach with very long feelers, six legs and closed shiny wings
+bug, oval brown body, six long rust legs, long feelers, tan split wings
+
+a potato beetle | striped beetle | colorado beetle
+> a round yellow beetle with dark stripes across its back, an orange head and six legs
+bug, round yellow body, six orange legs, black stripes
+
+a tick | bloodsucking tick | tick from the woods
+> a flat round dark red tick with eight short legs and a tiny head
+bug, round crimson body, eight short rust legs, no feelers
+
+a cicada | singing cicada | insect that sings in summer
+> a thick green cicada with a wide head and long clear wings
+flyer, stout green body, wide silver bee wings, big head, no face, no tail
+
+a firefly | glow worm | lightning bug
+> a dark firefly with silver wings and a glowing yellow light below its body
+flyer, slim black body, silver bee wings, feelers face, no tail
+below tiny object, yellow ball, rays
+
+fireflies in a jar | jar full of fireflies | glowing jar
+> a clear blue glass jar with a golden lid, full of small glowing yellow lights
+object, sky jar, twelve yellow dots, yellow sparks
+
+a green beetle | shiny beetle | june bug
+> a shiny green beetle with golden lines on its back, six dark legs and short feelers
+bug, oval green body, six teal legs, gold split wings
+
+a bug with a funny face | cute bug | cartoon insect
+> a round green bug with huge white eyes, a wide smile, two feelers and six short legs
+object, green ball, two huge white eyes, smile, two lime antenna, six short green legs
+
+metamorphosis | from caterpillar to butterfly | caterpillar turns into a butterfly
+> a small green caterpillar on the left, a white arrow in the middle and an orange butterfly on the right
+object, white arrow
+right huge flyer, thin black body, orange butterfly wings, feelers face, no tail, white markings
+left object, lime ball, two white eyes, smile, two green antenna
+left three small object, green ball
+
+a butterfly on a hand | butterfly sitting on my finger
+> a blue butterfly with cyan spots sits on the fingers of a big open hand
+object, skin hand
+top flyer, thin navy body, blue butterfly wings, feelers face, no tail, cyan markings
+
+butterflies around a flower | flower with butterflies | spring garden
+> a big pink flower with a yellow center, and five small blue butterflies fly above it
+flower, twelve pink petals, big yellow center
+around five big flyer, thin navy body, blue butterfly wings, no face, no tail, white markings
+
+a person surrounded by butterflies | butterflies all around me | in love with butterflies
+> a person in love with heart eyes stands in the middle of six small pink butterflies
+person, loving, red shirt
+around six big flyer, thin purple body, pink butterfly wings, no face, no tail, white markings
+
+waiter there is a fly in my soup | fly in a soup bowl | fly swimming in soup
+> a small grey fly with silver wings sits on the orange soup in a big white bowl
+object, white bowl, wide orange oval top
+above small flyer, short stout grey body, silver bee wings, big head, no tail
+
+a worm in a book | reading worm | clever worm with a book
+> a green worm with big eyes looks out of the top of a thick red book
+object, red book, tall narrow lime pillow top, two white eyes of pillow, smile of pillow
+
+a spider with a top hat | elegant spider | spider wearing a hat
+> a purple spider with eight long legs wears a tall black top hat with a red band
+bug, plump purple body, eight long violet legs, no feelers, wearing top hat
+
+a halloween spider | spider and pumpkin | creepy spider
+> a black spider with eight long legs hangs above an orange pumpkin with a face
+bug, plump black body, eight long black legs, no feelers
+below object, wide orange ball, green stem, two yellow eyes, yellow teeth
+
+a lucky ladybug | ladybug with a four leaf clover | lucky bug
+> a round red ladybug with black spots sits next to a green four leaf clover
+bug, round red body, six black legs, black spots
+right the clover
+
+a scorpion in the desert | scorpion and cactus
+> an orange scorpion with claws and a curved tail with a sting sits next to a green cactus on yellow sand
+bug, slim amber body, eight short orange legs, small claws, no feelers, sting
+right object, green cactus
+below sand
+
+a rocket snail | fast snail | snail with a rocket on its back
+> a snail with a round orange shell and two eye stalks has a red rocket on its back
+object, amber disc, brown spiral front, long flat lime pillow bottom, lime egg right lower of disc, two lime white antenna of egg
+top small rocket, white body, red nose
+
+a grasshopper with a violin | cricket playing the violin | cricket concert
+> a green cricket with a huge bent back leg stands next to a brown violin, and a music note floats above it
+object, long flat green oval, lime ball right, two lime antenna of ball, small white ball front of ball, lime pole back left tilted right, lime pole back tilted left, small thin lime pole bottom right
+right object, violin
+above small the music note
+
+a giant spider attacks the city | giant spider on a skyscraper | monster spider
+> a huge black spider with eight long legs sits on top of tall blue and purple buildings with yellow windows
+bug, plump black body, eight long black legs, no feelers
+on building, tall sky block, left purple block, right indigo block, yellow windows
+
+a wasp on an ice cream | wasp eats my ice cream | summer with wasps
+> a thin yellow wasp with black stripes sits on a big pink ice cream in a waffle cone
+object, tall orange cone upside-down, pink ball top, rose ball top of ball
+above small flyer, slim long yellow body, short silver bee wings, black stripes, feelers face, no tail
+
+catching butterflies | butterfly net | butterfly hunter
+> a round white net on a long brown pole, and an orange butterfly that flies away from it
+object, silver ring, white grid, long brown pole bottom, tilted left
+right flyer, thin black body, orange butterfly wings, feelers face, no tail, yellow markings
+
+a bee with flowers for you | bee with a bouquet | bee bringing flowers
+> a fat yellow bee with black stripes and short white wings brings a colorful bouquet of flowers
+flyer, fat yellow body, short white bee wings, black stripes, big head, feelers face, no tail
+below big object, bouquet
+
+an ant carrying an apple | tiny ant with a big apple | ant brings food home
+> a small red ant with six legs carries a huge red apple with a green leaf above its head
+bug, jointed red body, six long rust legs
+top big object, red ball, short brown pole top, green leaf top right

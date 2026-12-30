@@ -1,0 +1,602 @@
+# People by age, family, culture, history and fantasy.
+
+a baby with a teddy bear | baby and his teddy | newborn with a toy bear
+> a small baby in light blue with one brown curl sits next to a brown teddy bear
+the baby
+right the teddy bear
+
+a baby taking a bath | baby bath time | bathing the baby
+> a small smiling baby sits in a white bathtub with cyan bubbles
+the baby
+in bathtub
+
+a toddler playing with blocks | little kid with building blocks | toddler with toys
+> a small child in a yellow shirt and red trousers sits next to a tower of colorful letter blocks
+person, child sitting smiling, yellow shirt, red trousers, white shoes, short yellow hair
+right small the building blocks
+
+a teenager with headphones | teenage boy on his phone | bored teen
+> a slim teenager with a purple sweater and cyan headphones looks at his phone
+person, slim reaching, purple sweater, blue trousers, short black hair, brown skin, wearing cyan headphones, holding the smartphone
+
+my grandpa with his cane | old man with a walking stick | grandfather
+> an old man with a long white beard, a brown coat and a brown hat stands next to his cane
+person, smiling, brown coat, navy trousers, long white beard, wearing brown cowboy hat
+right tiny object, amber hook upside-down
+
+grandma with a walking stick | old lady with a cane | my grandmother
+> an old woman with a grey bun and a purple dress smiles, a brown cane stands next to her
+person, smiling, purple dress, brown shoes, grey bun hair
+right tiny object, brown hook upside-down
+
+a pregnant woman | mom expecting a baby | she is having a baby
+> a smiling woman with long brown hair and a pink dress has a big round belly, a red heart floats above her
+person, heroic smiling, pink dress, long brown hair, holding pink ball
+above tiny object, red heart
+
+twins | two girls who look the same
+> two girls with the same red dress and the same blond ponytail wave at us
+two person, child waving smiling, red dress, white shoes, yellow ponytail hair
+
+triplets | three little brothers | three boys who look the same
+> three small boys with the same green shirt and orange hair raise their arms
+three person, child cheering smiling, green shirt, blue trousers, short orange hair
+
+a family of three | mom dad and child | parents with their kid
+> a father in blue and a mother in a red dress stand on both sides of a small child in yellow
+person, smiling, blue shirt, navy trousers, short black hair
+right small person, child cheering smiling, yellow shirt, green trousers
+right person, smiling, red dress, long brown hair
+
+a family of four | parents with two kids
+> a father, a mother in green and two waving children stand next to each other
+person, smiling, purple shirt, navy trousers, short brown beard
+right person, smiling, green dress, long yellow hair
+right small person, child waving smiling, red dress, yellow ponytail hair
+right small person, child waving smiling, orange shirt, blue trousers
+
+dad carrying his son on his shoulders | piggyback ride with daddy | father and son
+> a smiling father in a green shirt carries his small smiling son in a red shirt on his shoulders
+person, smiling, green shirt, navy trousers, short brown beard
+carrying person, child sitting smiling, red shirt, blue trousers
+
+a mother with her baby | mom holding a baby
+> a mother with long black hair and a yellow dress holds her little baby up next to her face
+person, reaching smiling, yellow dress, long black hair, brown skin, holding the baby
+
+grandparents | old couple | grandma and grandpa
+> an old man with a white beard hugs an old woman with a white bun and a violet dress
+person, hugging smiling, brown suit, short white beard
+close person, hugging smiling, violet dress, white bun hair, facing left
+
+an old couple on a bench | two old people sitting in the park | growing old together
+> an old man and an old woman with white hair sit next to each other on a long brown bench
+person, sitting smiling, green shirt, brown trousers, short white hair
+right person, sitting smiling, pink dress, white bun hair
+on object, long brown bar, two short brown legs
+
+a bride and groom under a heart | just married
+> a bride in a white gown with a bouquet stands next to a groom in a black suit, a red heart floats above
+person, smiling, white gown, long yellow hair, wearing flower crown, holding bouquet
+right person, smiling, black suit, black trousers, short brown hair
+above small object, red heart
+
+two grooms getting married | mr and mr
+> two smiling men in a white and a blue suit hug each other under a red heart
+person, hugging smiling, white suit, white trousers, short black hair, brown skin
+close person, hugging smiling, blue suit, blue trousers, short yellow hair, facing left
+above small object, red heart
+
+two brides | lesbian wedding | mrs and mrs
+> two smiling brides in long white gowns with flowers in their hair hug under a pink heart
+person, hugging smiling, white gown, gold belt, long red hair, wearing flower crown
+close person, hugging smiling, white gown, gold belt, long black hair, brown skin, wearing flower crown, facing left
+above small object, pink heart
+
+a king in front of his throne | king on the throne | his majesty the king
+> a king with a grey beard, a red robe and a golden crown holds a golden staff in front of a high blue throne
+person, reaching, red robe, gold belt, long grey beard, wearing gold crown, holding gold staff
+behind small object, tall blue block, gold band top
+
+an african queen | black queen | queen of africa
+> a proud queen with brown skin and a big black afro wears a golden gown and a high golden crown
+person, heroic smiling, gold gown, red belt, black afro hair, brown skin, wearing gold crown
+
+a princess and a frog | princess kissing a frog
+> a princess in a pink gown with a golden crown reaches out to a green frog that wears a crown too
+person, reaching smiling, pink gown, long yellow hair, wearing gold crown
+right small the frog, wearing gold crown
+
+a prince on a white horse | prince charming | my prince is coming
+> a prince with a golden crown, a blue shirt and a red cape rides on a white horse
+person, riding smiling, blue shirt, white trousers, red cape, short brown hair, wearing gold crown
+on the white horse
+
+a pharaoh in front of a pyramid | pharaoh of egypt | egyptian king
+> a pharaoh with a golden robe, a blue headdress and a golden staff stands next to a golden pyramid
+person, reaching, gold robe, blue belt, long blue hair, tan skin, wearing gold crown, holding gold staff
+right the pyramid
+
+an egyptian queen with a cat | queen of the nile | egyptian goddess
+> an egyptian queen with black hair, a white gown and a golden crown stands next to a sitting black cat
+person, standing, white gown, gold belt, long black hair, tan skin, wearing gold crown
+right small the black cat, sitting
+
+a gladiator fighting a lion | gladiator vs lion | roman arena fight
+> an angry gladiator with golden armor and a golden helmet lifts his sword against a lion
+person, reaching angry, gold armor, red trousers, brown shoes, wearing gold helmet, holding sword
+right the lion, facing left
+
+roman soldiers | roman legion | two legionaries with spears
+> two roman soldiers in red with golden helmets and silver shoulders hold long spears
+two person, red armor, brown trousers, gold shoes, wearing gold helmet, holding spear
+
+a greek philosopher | wise man thinking | ancient thinker
+> an old philosopher with a long white robe and a white beard thinks, a cloud of thoughts floats above him
+person, thinking, white robe, gold belt, long white beard
+above small the thought bubble
+
+a viking with an axe | angry viking | viking warrior
+> a strong angry viking with a long orange beard and a helmet with two white horns holds a big axe
+person, strong reaching angry, brown shirt, navy trousers, long orange beard, wearing viking helmet, holding axe
+
+a viking and his ship | viking sailing away | norse sailor
+> a viking with a yellow beard and a silver helmet waves next to a long brown ship with a striped sail
+person, waving smiling, crimson shirt, brown trousers, long yellow beard, wearing silver helmet
+right big the viking ship
+
+a samurai | samurai warrior with a sword | japanese warrior
+> a samurai in red armor wears a dark helmet with two golden horns and holds a long sword
+person, reaching, red armor, navy trousers, black details, short black hair, holding sword
+carrying small object, navy dome, gold horns
+
+a ninja in front of the moon | ninja at night | ninja jumping over the roofs
+> a ninja in black with a red mask kicks in front of a huge yellow moon
+person, kicking masked, black shirt, black trousers, black hair, red details
+behind small object, yellow disc
+
+a japanese woman in a kimono | geisha under the cherry blossoms | lady with a fan
+> a woman in a pink kimono with a black bun holds a red fan next to a pink cherry tree
+person, reaching smiling, magenta kimono, gold belt, black bun hair, holding red fan
+right the cherry blossom
+
+a chinese lady with a lantern | chinese new year girl | lunar new year
+> a woman in a long red dress with a black bun holds up a round red chinese lantern
+person, reaching smiling, red gown, gold belt, black bun hair, holding the chinese lantern
+
+a mongolian warrior | horse archer | mongol on a horse
+> a mongolian warrior with a brown coat and a fur hat rides a galloping horse and aims with his bow
+person, riding, crimson shirt, brown trousers, short black beard, tan skin, wearing brown fur hat, holding bow
+on the running horse
+
+a medieval peasant | poor farmer in the middle ages | peasant with a pitchfork
+> a poor peasant in brown clothes with a brown cap holds a golden pitchfork next to a red wheelbarrow
+person, reaching sad, brown shirt, tan trousers, brown shoes, wearing brown beanie, holding trident
+right small the wheelbarrow
+
+a knight kneeling before his queen | becoming a knight | the queen knights a hero
+> a knight in silver armor kneels in front of a queen with a purple gown and a golden crown
+person, kneeling, blue armor, grey trousers, short brown hair
+right person, reaching smiling, purple gown, gold belt, long yellow hair, wearing gold crown, holding sword, facing left
+
+a monk | monk with a beer | monastery brewery
+> a fat bald monk with a brown robe and a white belt laughs and holds a big glass of beer
+person, fat reaching laughing, brown robe, white belt, bald, holding the beer
+
+a buddhist monk | praying monk in orange | monk at the temple
+> a bald monk in an orange robe folds his hands next to a high red pagoda
+person, praying smiling, orange robe, gold belt, bald, tan skin
+right the pagoda
+
+a shaolin monk | kung fu monk | monk doing a kick
+> a bald monk with orange clothes and white shoes kicks high to the side
+person, kicking, orange shirt, orange trousers, white shoes, bald, tan skin
+
+a caveman with a club | stone age man | neanderthal
+> a strong caveman with long brown hair and a fur swings a big wooden club next to a burning campfire
+person, strong waving angry, tan shirt, brown skirt, brown shoes, long rust beard, holding brown drop upside-down
+right small the campfire
+
+a caveman and a mammoth | mammoth hunt | ice age hunter
+> a caveman with a long spear stands in front of a huge brown mammoth
+person, reaching, brown dress, long brown hair, tan skin, holding spear
+right big the mammoth, facing left
+
+inventing the wheel | first wheel ever | caveman with a stone wheel
+> a cheering caveman with a brown fur and wild hair stands next to a big round grey wheel
+person, cheering laughing, brown dress, brown shoes, brown skin, long black hair
+right small object, big grey disc, silver ring front, tiny black disc front
+
+a pirate captain with a parrot | pirate and his parrot | captain with a parrot on his hand
+> a pirate captain with a black hat, a red coat and a long black beard holds a colorful parrot
+person, reaching, red coat, navy trousers, black shoes, long black beard, wearing pirate hat, holding the parrot
+
+a pirate woman | female pirate with a ship | pirate queen
+> a pirate woman with long red hair, a black hat and a sword stands next to her pirate ship
+person, reaching smiling, white shirt, crimson trousers, brown shoes, long red hair, wearing pirate hat, holding sword
+right big the pirate ship
+
+a witch with a cauldron | witch brewing a potion | witch cooking
+> a laughing witch with a pointed hat and orange hair holds a broom next to a black pot with green bubbles
+person, reaching laughing, purple robe, green belt, long orange hair, wearing witch hat, holding broom
+right small object, big black pot, lime band top, big lime bubbles
+
+a witch with her black cat | witch and her cat | halloween witch
+> a witch with a pointed hat and a purple dress holds a pumpkin lantern next to a black cat
+person, reaching smiling, purple dress, orange shoes, long lime hair, wearing witch hat, holding the jack-o'-lantern
+right small the black cat
+
+a wizard with an owl | old wizard with a spell book | sorcerer
+> an old wizard with a blue robe, a blue pointed hat and a long white beard holds a book next to an owl
+person, reaching, blue robe, gold belt, long white beard, wearing blue wizard hat, holding purple book
+right small the owl
+
+two christmas elves with presents | santas little helpers | elves packing gifts
+> two small elves in green with red pointed hats stand next to a big red gift with a golden ribbon
+two person, dwarf cheering smiling, green shirt, red trousers, gold shoes, wearing red party hat
+right small the gift
+
+a dwarf with an axe | dwarf warrior | dwarf from the mountains
+> a small wide dwarf with a very long orange beard and a silver helmet holds a big axe next to a treasure chest
+person, dwarf reaching angry, brown shirt, navy trousers, long orange beard, wearing silver helmet, holding axe
+right small the treasure chest
+
+a vampire with bats | count vampire at night | scary vampire
+> a pale vampire with black hair and a red cape spreads his arms, two bats fly above him
+person, bowing smiling, black shirt, black trousers, crimson cape, short black hair, white skin
+above two small the bat
+
+a mermaid on a rock | mermaid sitting by the sea | mermaid waving from the sea
+> a mermaid with long red hair and a green fish tail waves from a grey rock in the blue sea
+person, waving smiling, violet shirt, green fish tail, lime details, long red hair
+on small object, wide grey rock
+below sea
+
+an angel | guardian angel with big wings | angel from heaven
+> an angel in a long white gown with blond hair and a golden halo has two huge white wings
+person, praying smiling, white gown, gold belt, long yellow hair, white angel wings, wearing halo
+
+a cupid | god of love
+> a small cupid with yellow curls and white wings aims his bow at a red heart
+person, child reaching smiling, skin shirt, white shorts, curly yellow hair, white angel wings, holding bow
+right small object, red heart
+
+the tooth fairy | tooth fairy with a tooth | fairy collecting teeth
+> a fairy in a pink dress with big cyan wings holds a magic wand next to a large white tooth
+person, reaching smiling, pink dress, white shoes, long yellow hair, cyan butterfly wings, wearing flower crown, holding wand
+right small object, white tooth
+
+a superhero | hero saving the day
+> a strong superhero in blue with a red cape and a red mask puts his hands on his hips
+person, strong heroic masked, blue shirt, blue trousers, red cape, short black hair
+
+a superheroine flying over the city | female superhero | flying hero woman
+> a superheroine in purple with a golden cape flies over a city with high buildings
+person, flying smiling, purple shirt, purple trousers, gold cape, long black hair, brown skin
+below the city skyline
+
+a boy dressed as a superhero | superhero kid | my son is a hero
+> a small boy with a green shirt and a yellow cape stretches one arm up like a hero
+person, child waving smiling, green shirt, green trousers, yellow cape, short brown hair
+
+two cowboys in a duel | high noon | western shootout
+> two cowboys with brown hats stand opposite each other and point at each other under a hot yellow sun
+person, pointing angry, brown coat, blue trousers, short brown beard, wearing brown cowboy hat
+right person, pointing angry, red shirt, navy trousers, black shoes, wearing black cowboy hat, facing left
+above small object, yellow ball, rays
+
+a native american chief | chief with a feather crown | chief of the tribe
+> a proud chief with long black hair and a big white and red feather headdress stands next to a tan tipi
+person, heroic, brown shirt, tan trousers, brown shoes, long black hair, tan skin
+carrying object, big white red fan
+right the tipi
+
+a maasai warrior | african warrior with a spear | maasai in the savanna
+> a tall african warrior with a long red robe holds a long spear next to a flat green tree
+person, tall reaching, red robe, gold belt, bald, brown skin, holding spear
+right the acacia
+
+an african woman carrying a pot | woman carrying water on her head | water carrier
+> a woman with brown skin and a long orange dress carries a big round teal pot on her head
+person, bowing smiling, orange gown, lime belt, black bun hair, brown skin
+carrying small object, teal pot, gold band top
+
+an inuit on a dog sled | inuit with his husky | dog sledding
+> an inuit with a light blue coat and a fur hat sits on a red sled, a grey husky runs in front of him
+person, sitting smiling, sky sweater, brown trousers, black hair, tan skin, wearing brown fur hat
+on sled
+right big the husky, running
+below snow
+
+two mariachi musicians | mexican band | mariachi playing guitar
+> two mexican musicians in black suits with huge golden sombreros play red guitars
+two person, reaching smiling, black suit, black trousers, gold details, short black beard, tan skin, wearing sombrero, holding guitar
+
+a sultan on a flying carpet | sultan from the orient | sultan on his magic carpet
+> a sultan with a black beard, a big violet turban with a red stone and a golden shirt flies on a purple carpet
+person, sitting smiling, gold shirt, crimson trousers, gold shoes, short black beard, tan skin, wearing violet turban
+on magic carpet
+
+a genie coming out of a lamp | genie in a bottle | three wishes
+> a laughing blue genie with a tail of smoke spreads his arms and rises out of a golden oil lamp
+person, strong bowing laughing, sky shirt, sky fish tail, sky details, bald, sky skin
+below small object, gold oval, gold spout right, gold handle left, gold lid
+
+an indian woman in a sari | indian lady at the taj mahal
+> an indian woman with an orange sari and long black hair folds her hands next to the white taj mahal
+person, praying smiling, orange gown, gold belt, long black hair, brown skin
+right the taj mahal
+
+a woman with a hijab | muslim woman | girl with a headscarf
+> a smiling woman wears a teal headscarf and a long teal dress and holds a red book
+person, reaching smiling, teal gown, white belt, wearing teal headscarf, holding red book
+
+an imam in front of a mosque | man praying at the mosque | ramadan prayer
+> a man with a white robe, a white turban and a black beard prays in front of a mosque with a green dome
+person, praying, white robe, short black beard, tan skin, wearing white turban
+right the mosque
+
+a rabbi with a menorah | rabbi | hanukkah celebration
+> a rabbi with a black hat, a black coat and a long grey beard stands next to a golden menorah
+person, reaching smiling, black coat, black trousers, black shoes, long grey beard, wearing black cowboy hat
+right small the menorah
+
+a druid at stonehenge | old druid with a staff | celtic priest
+> an old druid with a white robe and a very long white beard holds a green staff next to huge grey stones
+person, reaching, white robe, green belt, long white beard, holding green staff
+right big the stonehenge
+
+the norse god of thunder | god of thunder with a hammer | viking god
+> a strong man with long blond hair and a red cape lifts a hammer, a yellow lightning bolt flashes next to him
+person, strong waving angry, grey shirt, navy trousers, red cape, long yellow hair, holding hammer
+right small object, yellow bolt
+
+zeus on a cloud | greek god with a lightning bolt | god of the sky
+> an angry old god with a white robe and a white beard stands on a small cloud and lifts a yellow lightning bolt
+person, waving angry, white robe, gold belt, long white beard, holding yellow bolt
+on small cloud
+
+an aztec warrior | aztec with feathers | mayan warrior at the temple
+> a warrior with a huge green feather headdress holds a spear next to a yellow step temple
+person, reaching, tan shirt, crimson skirt, gold shoes, long black hair, tan skin, holding spear
+carrying object, big green gold fan
+right the mayan temple
+
+napoleon on his horse | french emperor on a white horse | general on horseback
+> a general with a wide dark hat, a navy jacket and white trousers sits on a white horse
+person, sitting, navy shirt, white trousers, black details, short brown hair
+carrying object, wide indigo dome, small red disc front
+on the white horse
+
+a victorian lady | lady with a white parasol | woman from the 19th century
+> a lady with a violet gown, a brown bun and a purple hat holds a white umbrella
+person, reaching smiling, violet gown, white belt, brown bun hair, wearing purple top hat, holding white umbrella
+
+a gentleman with a top hat | english gentleman | rich man with a cane
+> a gentleman with a black top hat, a black suit and a red tie stands next to his golden cane
+person, smiling, black suit, black trousers, red tie, short grey beard, wearing black top hat
+right tiny object, gold hook upside-down
+
+a frenchman with a baguette | french man with a beret | bonjour from paris
+> a frenchman with a red beret, a white shirt and a black beard holds a long golden baguette
+person, reaching smiling, white shirt, navy trousers, red shoes, short black beard, wearing red beret, holding the baguette
+
+a man at the oktoberfest | bavarian with a beer | german in lederhosen
+> a laughing bavarian man with brown leather shorts, a green hat and a beard holds a huge glass of beer
+person, strong reaching laughing, white shirt, brown shorts, brown shoes, short brown beard, wearing green cowboy hat, holding the beer
+
+a dutch girl with tulips | girl from holland | woman picking tulips
+> a dutch girl with blond hair, a blue dress and a white cap stands next to three big tulips
+person, waving smiling, blue dress, amber shoes, yellow ponytail hair, wearing white beanie
+right three small the red tulip
+
+a scotsman in a kilt | scottish man | highlander
+> a scottish man with a red beard, a red kilt and a green beanie lifts his arms next to a white sheep
+person, cheering laughing, navy shirt, red skirt, black shoes, long orange beard, wearing green beanie
+right small the sheep
+
+folk dancers | traditional dance | couple in folk costumes
+> a woman with a red skirt and flowers in her hair and a man with a red shirt dance with each other
+person, dancing smiling, white shirt, red skirt, red shoes, brown ponytail hair, wearing flower crown
+right person, dancing smiling, red shirt, black trousers, black shoes, short black hair, facing left
+
+a cossack dancer | russian dancer | man doing the squat dance
+> a laughing dancer with a fur hat, a red shirt and blue trousers dances low above the ground
+person, sitting laughing, red shirt, blue trousers, red shoes, short brown beard, wearing brown fur hat
+below floor
+
+a day of the dead skeleton | mexican skeleton with a guitar | dia de los muertos
+> a white skeleton with a huge golden sombrero plays a red guitar
+person, reaching, bones, wearing sombrero, holding guitar
+
+a zombie bride | dead bride | halloween bride
+> a green zombie woman with a torn white gown and black hair stretches out her arms and holds flowers
+person, zombie bowing, white gown, purple belt, long black hair, lime skin, wearing flower crown
+
+a kid dressed as a ghost | halloween costume
+> a small child in a white ghost costume waves next to a glowing halloween pumpkin
+person, child ghost waving, white robe, white belt
+right small the jack-o'-lantern
+
+a mummy in front of a pyramid | mummy from the tomb | curse of the pharaoh
+> a white mummy stretches out its arms next to a golden pyramid
+the mummy
+right small the pyramid
+
+mrs claus with cookies | santas wife | christmas grandma
+> a woman with a white bun, a red dress and a red christmas hat holds a brown gingerbread man
+person, reaching smiling, red dress, white details, white bun hair, wearing santa hat, holding the gingerbread man
+
+santa in the chimney | santa stuck in a chimney | santa claus is coming down
+> santa claus with a white beard and a red hat waves out of a red brick chimney with snow on it
+person, waving laughing, red shirt, red trousers, long white beard, wearing santa hat
+in object, big rust block, white grid, wide white bar top
+
+the snow queen | ice queen | queen of winter
+> a queen with a light blue gown, long white hair and a cyan crown holds a big snowflake
+person, reaching, sky gown, white belt, long white hair, white skin, wearing cyan crown, holding snowflake
+around eight tiny object, white ball
+
+a giant in the village | giant and small houses | huge man walking through a town
+> a huge man with a green shirt and a brown beard walks next to two very small houses
+person, giant walking smiling, green shirt, brown trousers, long brown beard
+right two tiny the house
+below grass
+
+an ogre with a club | angry ogre | big green monster man
+> a fat green ogre with an angry face and brown clothes holds a big wooden club
+person, giant waving angry, brown shirt, brown shorts, lime shoes, bald, lime skin, holding brown drop upside-down
+
+a leprechaun with a pot of gold | irish leprechaun | saint patricks day
+> a small leprechaun with an orange beard and a green top hat stands next to a black pot full of gold
+person, dwarf cheering laughing, green coat, green trousers, black shoes, short orange beard, wearing green top hat
+right small object, big black pot, three gold ball top
+above object, rainbow
+
+a punk | punk with a mohawk | punk rocker
+> an angry punk with a high pink mohawk and a black jacket holds a red guitar
+person, reaching angry, black coat, sky trousers, black shoes, bald, holding guitar
+carrying small object, magenta fan
+
+a hippie | hippie with flowers | love and peace
+> a hippie with long brown hair, a flower crown and orange clothes stands next to a big peace sign
+person, reaching smiling, orange shirt, sky trousers, long brown hair, wearing flower crown, wearing sunglasses, holding flower
+right small the peace sign
+
+a goth girl | gothic girl with an umbrella | girl dressed in black
+> a pale girl with long black hair and a black dress holds a purple umbrella
+person, reaching sad, black dress, black shoes, long black hair, white skin, holding purple umbrella
+
+an 80s kid with a boombox | hip hop kid | breakdancer with a radio
+> a kid with a yellow cap, sunglasses and a pink jacket holds a big red radio next to his head
+person, waving smiling, magenta sweater, cyan trousers, black hair, brown skin, wearing yellow baseball cap, wearing sunglasses, holding the boombox
+
+a businessman in a hurry | man running late for work | busy manager
+> a businessman in a navy suit with a red tie runs fast with a brown suitcase
+person, running surprised, navy suit, navy trousers, red tie, short black hair, holding the suitcase
+
+a businesswoman | woman on the phone at work | female boss
+> a businesswoman with a grey suit and a brown bun looks at her phone, a rising chart stands next to her
+person, reaching smiling, grey suit, grey trousers, magenta tie, brown bun hair, holding the smartphone
+right small the growth chart
+
+a tourist in pisa | tourist taking a photo | tourist with a camera
+> a tourist with a white hat, a pink shirt and tan shorts holds a camera next to the white leaning tower
+person, reaching smiling, magenta shirt, tan shorts, wearing white cowboy hat, wearing sunglasses, holding camera
+right big the leaning tower
+
+a boy scout at the campfire | boy scout | scouts camping
+> a boy scout with an olive shirt, brown shorts and a brown hat salutes next to a burning campfire
+person, child saluting smiling, olive shirt, brown shorts, brown shoes, wearing brown cowboy hat
+right small the campfire
+
+a hipster | hipster with a beard and coffee | guy with a beanie
+> a hipster with a long brown beard, an orange beanie and glasses holds a coffee next to a record player
+person, slim reaching, red shirt, blue trousers, long brown beard, wearing orange beanie, wearing sunglasses, holding cup
+right small the record player
+
+a nerd | nerd with glasses | smart kid
+> a boy with glasses, a green shirt and a yellow tie holds a blue book next to a colorful atom
+person, reaching smiling, green suit, brown trousers, yellow tie, short red hair, wearing sunglasses, holding blue book
+right small the atom
+
+a crazy cat lady | old woman with many cats | grandma and her cats
+> an old woman with a grey bun and a violet dress holds a cat, two more cats sit next to her
+person, reaching smiling, violet dress, grey bun hair, holding the grey cat
+right two tiny the sitting cat
+
+a man feeding pigeons | old man in the park with birds | feeding the doves
+> an old man with a grey beard and a brown hat sits next to two grey pigeons
+person, sitting smiling, brown coat, navy trousers, short grey beard, wearing brown cowboy hat
+right two small the pigeon
+
+an elegant lady with a poodle | rich lady walking her dog | woman with a little dog
+> an elegant lady with a red hat and a red dress walks next to a small white poodle
+person, walking smiling, crimson dress, red shoes, long yellow hair, wearing crimson top hat, wearing sunglasses
+leash small the poodle
+
+a man in a wheelchair | wheelchair user | guy in a wheelchair
+> a smiling man with an orange shirt sits in a blue wheelchair with a big silver wheel
+person, riding smiling, orange shirt, navy trousers, short black hair, brown skin
+behind small object, blue chair
+front object, silver wheel
+
+a blind man with his guide dog | blind person | man with a white cane
+> a man with dark glasses and a white stick walks next to his yellow dog
+person, reaching, grey sweater, navy trousers, short brown hair, wearing sunglasses, holding long white pole tilted left
+leash the golden retriever, walking
+
+graduates celebrating | students with their hats
+> two happy students in purple and blue robes with black hats lift their arms
+person, cheering laughing, purple robe, gold belt, long red hair, wearing graduation cap
+right person, cheering laughing, blue robe, gold belt, short black hair, brown skin, wearing graduation cap
+
+a flower girl | little girl at a wedding | girl with a bunch of flowers
+> a little girl with a white dress and a flower crown holds a bouquet with colorful flowers
+person, child reaching smiling, white dress, pink shoes, curly brown hair, wearing flower crown, holding bouquet
+
+a mafia boss | mafia boss with his cat | gangster boss
+> a mafia boss in a black suit with a black hat holds a grey cat in his arm
+person, fat reaching, black suit, black trousers, red tie, short black hair, wearing black cowboy hat, holding the grey cat
+
+a chinese dragon dance | dragon dance at new year | men carrying a dragon
+> three dancers in yellow with red trousers lift a long colorful chinese dragon over their heads
+three person, lifting smiling, yellow shirt, red trousers, short black hair
+top huge the chinese dragon
+
+two sumo wrestlers | sumo fight | sumo ringers
+> two very fat wrestlers with black buns and red and blue belts push against each other
+person, fat pushing angry, skin shirt, red shorts, skin shoes, black bun hair
+right person, fat pushing angry, skin shirt, blue shorts, skin shoes, black bun hair, facing left
+
+a guru on a mountain | wise old man meditating | yogi with a long beard
+> an old wise man with a long white beard and orange trousers meditates on top of a mountain
+person, meditating, skin shirt, orange trousers, long white beard, tan skin
+on the mountain
+
+a damsel in the tower | princess in the tower | medieval lady waiting for her knight
+> a medieval lady with a pink gown and a high pointed hat waves next to a tall grey tower
+person, waving sad, pink gown, white belt, long yellow hair
+carrying small object, tall magenta cone
+right big the tower
+
+the three wise men | three kings with gifts | three kings following the star
+> three kings with golden crowns and purple robes carry red gifts under a huge yellow star
+three person, reaching, purple robe, gold belt, long brown beard, wearing gold crown, holding gift
+above object, yellow star
+
+a nativity scene | mary joseph and the baby | birth of jesus
+> a woman in a blue robe and a man in a brown robe stand around a small baby under a yellow star
+person, praying smiling, blue robe, white belt, wearing blue headscarf
+right small the baby
+right person, praying smiling, brown robe, gold belt, short brown beard
+above small object, yellow star
+
+a venetian carnival lady | masked ball | woman at the carnival of venice
+> a lady with a red gown and a purple hat holds a purple and golden carnival mask
+person, reaching masked, crimson gown, gold belt, curly white hair, wearing purple top hat, holding the carnival mask
+
+a woman with a huge afro | woman with curly hair | lady with an afro
+> a laughing woman with a gigantic black afro and a yellow dress puts her hands on her hips
+person, heroic laughing, yellow dress, red shoes, black afro hair, brown skin
+
+a king and a queen | royal couple | king and queen of hearts
+> a king in a red robe and a queen in a red gown with golden crowns stand next to each other, a heart above
+person, smiling, crimson robe, gold belt, short brown beard, wearing gold crown
+right person, smiling, crimson gown, gold belt, long yellow hair, wearing gold crown
+above tiny object, red heart
+
+a merman with a trident | king of the ocean
+> a merman with a long green beard and a blue fish tail holds a golden trident, a red fish swims next to him
+person, reaching, skin shirt, blue fish tail, cyan details, long green beard, wearing gold crown, holding trident
+right small the red fish, facing left
+
+a crusader | templar knight | knight with a red cross
+> a knight in a white robe with a grey helmet holds a long sword next to a white shield with a red cross
+person, reaching, white robe, red belt, wearing grey helmet, holding sword
+left small object, white shield, red plus front
+
+a tall man and a short man | big and small friend | two friends of different size
+> a very tall thin man in blue stands next to a very short man in yellow
+person, tall smiling, blue shirt, navy trousers, short black hair
+right small person, dwarf waving smiling, yellow shirt, red trousers, bald

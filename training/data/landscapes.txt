@@ -1,0 +1,342 @@
+a cabin in the snowy woods | winter cabin | log cabin in the snow
+> a brown cabin with a white snow roof and yellow windows stands in the snow between two snowy pine trees
+object, wide brown box, white roof top, two yellow windows, red door
+left tree, tall green pine crown, snow
+right tree, tall green pine crown, snow
+below snow
+
+a lighthouse on a rock in the sea | lighthouse by the ocean | lighthouse on a cliff
+> a white lighthouse with red stripes and a yellow light stands on a wide grey rock in the blue sea
+object, tall narrow white lampshade, three red stripes, small yellow block top, red roof top of block
+on object, wide grey rock
+below sea
+
+palm trees at sunset | tropical sunset | sunset on the beach
+> two dark green palm trees stand on the sand in front of a huge orange sun
+two tree, green palm crown, tall trunk
+behind object, orange disc
+below sand
+
+a city at night with a full moon | night skyline | the city never sleeps
+> tall blue and purple skyscrapers with yellow windows stand under a big round cream moon
+building, narrow towering sky flat block, left tall indigo flat block, right tall purple flat block, yellow windows, no door
+above small object, cream ball, tan dots
+
+mountain lake | lake in the mountains | quiet lake with pine trees
+> an indigo mountain with a white peak stands between two green pine trees behind a wide blue lake
+object, big indigo mountain, blue plate bottom
+left small tree, green pine crown
+right small tree, green pine crown
+
+sailing in front of the mountains | sailboat on a fjord | boat trip in norway
+> a small boat with a red hull and white sails glides on blue water in front of huge snowy mountains
+ship, sail, red hull, white sails, one mast, white flags
+behind object, wide indigo mountain
+below sea
+
+a farm with a cow | farm life | cow in front of a red barn
+> a white cow with black spots stands on green grass next to a big red barn with a white door
+building, wide red gable block, grey roof, no windows, wide white door
+left small animal, stout white body, black patches, cow horns, short neck, broad snout, tufted tail
+below grass
+
+camping under the stars | tent and campfire | a night in the wild
+> an orange tent glows next to a small campfire and a dark pine tree, a golden moon shines above
+object, big orange yellow tent
+right small object, orange flame, two brown pole lying bottom
+left tree, forest pine crown
+above tiny object, gold moon
+
+pyramid with a camel | egypt | camel in the desert in front of a pyramid
+> a cream camel with two humps walks over yellow sand in front of a huge golden pyramid
+animal, walking, cream body, long legs, long neck, two humps, tufted tail
+behind object, gold triangle, amber stripes
+below sand
+
+penguin in front of his igloo | igloo with a penguin | life at the south pole
+> a small penguin with a white belly stands in the snow next to a big white igloo with blue lines
+object, big white dome, blue grid, sky dome front lower, small navy dome front lower of dome
+right small bird, short stout upright navy body, white belly, navy wings, no neck, big head, short orange beak, no tail, short legs
+below snow
+
+treasure island | buried treasure under a palm tree | pirate island
+> a treasure chest full of gold stands on the yellow sand next to a tall palm tree with coconuts
+tree, green palm crown, tall trunk, brown fruit
+right small object, wide brown box, gold hill top, brown wedge back upper, gold band front, small gold block front
+below sand
+
+castle on a hill | castle on the mountain at night | king's castle high above
+> a grey castle with two towers and red roofs stands on a high green hill under a small golden moon
+building, wide silver crenel block, left narrow tall silver cone block, right narrow tall silver cone block, red roof, yellow windows, brown door
+on object, wide tall green hill
+above tiny object, gold moon
+
+windmill and tulips | holland | the netherlands in spring
+> a tan windmill with four white blades stands on green grass between a red and a yellow tulip
+building, tall tan gable block, brown roof, yellow windows, white door, rotor
+left small flower, cup, red petals, long leaves
+right small flower, cup, yellow petals, long leaves
+below grass
+
+igloo under the northern lights | polar night | aurora over the ice
+> long green, mint and violet waves of light shine above a white igloo that stands in the snow
+object, big white dome, blue grid, sky dome front lower
+above big object, long green curve, long mint curve top, long violet curve top of curve
+below snow
+
+a huge whale under a small boat | whale and boat | the whale below us
+> a gigantic blue whale with a white belly swims under a tiny red rowing boat on the waves
+ship, row, red hull
+below huge fish, long tall blue body, white belly, whale tail, small fins
+
+snowy village at night | christmas village | winter village with a church
+> small houses with white snow roofs and yellow windows stand next to a church tower under white stars
+building, rust gable block, left low sky gable block, left narrow tall brown gable block, right narrow tall orange spire block, right low red gable block, white roof, yellow windows, brown door
+above three tiny object, white star
+below snow
+
+spooky graveyard | cemetery at night | halloween graveyard
+> two silver tombstones with dark crosses stand next to a bare brown tree, a purple bat flies above
+object, silver block, big silver dome top, big navy plus front
+left small object, silver block, big silver dome top, big navy plus front
+right tree, bare crown, thick trunk
+above small flyer, purple body, violet bat wings, ears face
+
+volcano island | volcano in the ocean | island with a volcano
+> a brown volcano with red flames rises out of the blue sea, a small palm tree grows next to it
+object, big wide brown lampshade, orange icing, red flames top
+right small tree, green palm crown
+below sea
+
+safari | giraffe in the savanna | africa at sunset
+> a yellow giraffe with brown spots and a very long neck stands next to a flat green tree in front of an orange sun
+animal, standing, amber body, brown spots, long legs, endless neck, small head, tufted tail
+right tree, wide olive umbrella crown, tall trunk
+behind object, orange disc
+
+japan in spring | mount fuji with cherry blossom | japanese landscape
+> a blue mountain with a white cap stands between a red gate and a pink cherry tree
+object, wide blue lampshade, big white icing
+left small object, long thick red bar, two thick red pole bottom, red bar bottom floating
+right small tree, pink round crown, rose blossom
+below grass
+
+paris the city of love | eiffel tower with hearts | romantic weekend in paris
+> a tall golden iron tower with an arch at the bottom and a thin top stands between two red hearts
+object, tall narrow gold lampshade, small gold arch bottom, small amber bar bottom, tall narrow gold triangle top, tiny amber bar top
+left tiny object, red heart
+right tiny object, red heart
+
+new york | statue of liberty in front of the skyline | welcome to new york
+> a mint green statue with a crown and a burning torch stands in front of tall blue skyscrapers with yellow windows
+person, waving, mint gown, mint skin, mint hair, wearing gold crown, holding torch
+behind building, narrow towering indigo flat block, left tall blue flat block, right tall purple flat block, yellow windows, no door
+
+venice | venice with a gondola | canal with colorful houses
+> a row of colorful houses with orange roofs stands above the water, a long black gondola with a gold seat floats below
+building, tall rose hip block, left amber hip block, right narrow tall yellow hip block, right sky hip block, orange roof, white windows, no door
+below big ship, gondola, long black hull, gold flags
+
+hot air balloon over the mountains | balloon ride in the alps
+> a red balloon with yellow stripes and a small basket floats high above a snowy mountain
+object, red ball, yellow bars, small brown block bottom floating
+below huge object, wide indigo mountain
+
+moonrise over the sea | full moon at the sea | moonlight on the water
+> a small boat with white sails glides over the blue sea in front of a huge cream full moon
+ship, sail, navy hull, white sails, one mast, red flags
+behind object, cream disc
+below sea
+
+road to the mountains | long road ahead | road trip
+> a grey road with a white line gets narrower and leads over green land to a high indigo mountain
+object, wide green box, huge grey triangle front, white pole front, small indigo mountain top
+
+alien landscape | life on another planet | strange planet
+> lime green alien plants grow on a purple hill, a big orange planet with a ring floats above
+object, long purple hill, big lime cactus top left, small magenta mushroom top right
+above object, orange ball, gold hoop, rust stripes
+
+sunken treasure | treasure at the bottom of the sea | underwater scene
+> an open treasure chest full of gold lies on the sand next to green seaweed, two orange fish swim above
+object, wide brown box, gold hill top, gold band front, small gold block front
+right small object, small amber hill, four huge green steam
+above two tiny fish, orange body, bubbles
+below sand
+
+winter wonderland | snowman in the snow | snowman next to a tree
+> a snowman with a black hat and a carrot nose stands in the snow next to a snowy pine tree
+object, big white ball, white ball top, black hat top of ball, orange cone front of ball, brown arms, black buttons
+right tree, green pine crown, snow
+around eight tiny object, white disc
+below snow
+
+autumn forest | fox in the autumn forest | golden october
+> an orange fox with a white face and a bushy tail walks between a red and a golden autumn tree
+animal, walking, slim orange body, short legs, white muzzle, pointed ears, bushy tail
+left tree, red round crown
+right tree, gold round crown
+below grass
+
+spring meadow with a lamb | little lamb | easter meadow
+> a white woolly lamb stands on green grass between a yellow and a pink flower under the sun
+animal, standing, short stout white body, short legs, short neck, tan muzzle, floppy ears, stubby tail
+left small flower, yellow petals, orange center
+right small flower, pink petals
+above tiny object, yellow ball, orange rays
+below grass
+
+lonely tree on a hill | tree at sunset | the old tree on the hill
+> one round green tree stands on top of a wide green hill in front of a huge orange sun
+tree, forest round crown, thick trunk
+on object, wide green hill
+behind object, orange disc
+
+picnic under a tree | picnic in the park | picnic blanket and basket
+> a brown picnic basket and a loaf of bread lie on a red and white blanket under a big green tree
+tree, wide green round crown, thick trunk
+right object, wide flat red box, white grid, small brown bucket top left, small amber loaf top right
+below grass
+
+waterfall in the jungle | hidden waterfall | tropical waterfall
+> a white and cyan waterfall falls between two grey rocks, a green palm tree stands on each side
+object, tall cyan block, five white bars, big narrow tall grey block left, big narrow tall grey block right, big wide white cloud bottom
+left tree, green palm crown, tall trunk
+right tree, green palm crown, tall trunk
+
+sheep on a green hill | flock of sheep | counting sheep
+> three white sheep with grey faces stand on a long green hill under a yellow sun
+three animal, standing, short stout white body, short legs, short neck, grey muzzle, floppy ears, stubby tail
+on object, long green hill
+above object, yellow ball, orange rays
+
+oasis | oasis in the desert | water in the desert
+> two green palm trees stand at a blue pond in the middle of golden sand hills
+two tree, green palm crown, tall trunk
+on object, long flat blue oval, long gold hill back left, long amber hill back right
+
+horse behind the fence | horse in the field | ranch
+> a brown horse with a rust red mane stands on green grass behind a long white fence
+animal, standing, brown body, long legs, long neck, rust horse mane, long snout, flowing tail
+front huge object, long tall white comb upside-down
+below grass
+
+fishing on the pier | man fishing at the lake | relaxed day by the water
+> a man with a tan hat sits on a brown wooden pier and holds his fishing rod over the blue water
+person, sitting, green shirt, wearing tan cowboy hat, holding fishing rod
+on small object, long brown bar, four short brown legs
+below sea
+
+harbor with a lighthouse | ship coming home to the harbor | port
+> a white lighthouse with red stripes shines for a small red ship with white smoke on the blue sea
+object, tall narrow white lampshade, three red stripes, small yellow block top, red roof top of block, huge long yellow wedge right of block
+right ship, tug, red hull, white cabin, amber flags
+below sea
+
+village church in the mountains | church in the alps | alpine village
+> a small white church with a pointed red tower and a gold cross stands in front of a huge blue mountain
+building, wide white gable block, left narrow tall white spire block, red roof, yellow windows, brown door, cross
+behind object, wide indigo mountain
+below grass
+
+campfire in the woods | night around the campfire | camp fire
+> a big orange campfire burns on brown logs between two dark green pine trees under a silver moon
+object, big orange flame, two brown pole lying bottom, yellow sparks top
+left tree, tall forest pine crown, short trunk
+right tree, tall forest pine crown, short trunk
+above tiny object, silver moon
+
+lighthouse in a storm | stormy sea | bad weather at the coast
+> a white lighthouse with red stripes stands on a grey rock in the sea, a dark cloud throws a yellow bolt
+object, tall narrow white lampshade, three red stripes, small yellow block top, red roof top of block
+on object, wide grey rock
+above object, wide grey cloud, big yellow bolt bottom, drops
+below sea
+
+polar bear on the ice | polar bear on a melting ice floe | climate change
+> a big white polar bear stands on a small cyan block of ice that swims in the sea
+animal, standing, stout white body, thick legs, short neck, broad snout, small round ears, stubby tail
+on iceberg
+
+rainbow over a small house | after the rain | home under the rainbow
+> a small cream house with a red roof stands on green grass under a huge colorful rainbow
+building, cream gable block, red roof, cyan windows, brown door
+above huge object, rainbow
+below grass
+
+sunflowers at the farmhouse | country house in summer | farmhouse with sunflowers
+> two tall yellow sunflowers stand on green grass next to a white farmhouse with a red roof
+building, wide white gable block, red roof, sky windows, green door
+left flower, twelve yellow petals, big brown center, long stem
+right flower, twelve yellow petals, big brown center, long stem
+below grass
+
+sun between two mountains | sunrise in the valley | morning in the mountains
+> a yellow sun with orange rays rises behind an indigo and a blue mountain
+object, indigo mountain
+right object, blue mountain
+behind object, big yellow disc, orange rays
+
+flamingos at the lake | two flamingos | pink birds in the water
+> two pink flamingos with long legs and long necks stand in the blue water next to a palm tree
+two bird, short pink body, rose wings, endless thin neck, small head, curved beak, long legs
+right tree, green palm crown, tall trunk
+below sea
+
+road trip through the desert | route 66 | car in the desert
+> a red open car drives on a grey road past a green cactus and a high rust red rock
+car, convertible, red body
+left small object, green cactus
+right object, tall rust block, three orange stripes, big wide rust lampshade bottom
+below road
+
+stonehenge at sunrise | sun behind the old stones | summer solstice
+> a gate of heavy grey stones stands on green grass in front of a huge orange sun
+object, thick grey bar, two small tall narrow grey block bottom
+behind object, orange disc
+below grass
+
+rocket on the moon | landed on the moon | first people on the moon
+> a white rocket with red fins stands on the grey moon next to an astronaut, the blue earth shines above
+rocket, white body, red nose, no flame
+right small person, waving, white spacesuit
+on object, long grey hill
+above small object, blue ball, green cloud front
+
+wolf howling at the moon | lone wolf | wolf on a rock at night
+> a grey wolf on a dark rock howls in front of a huge yellow full moon
+animal, howling, grey body, white muzzle, pointed ears, bushy tail
+on object, wide grey rock
+behind object, yellow disc
+
+tropical night | palm beach at night | moon over the palm beach
+> a tall palm tree and a red beach umbrella stand on the sand under a big cream moon
+tree, green palm crown, tall trunk
+right small object, big red canopy, thin white pole bottom
+above small object, cream ball, tan dots
+below sand
+
+duck pond | ducks on the pond | mother duck with her ducklings
+> a big brown duck with an orange beak swims in front of two small yellow ducklings on blue water
+bird, swimming, brown body, white belly, amber wings, flat orange beak
+left two tiny bird, swimming, short yellow body, amber wings, short neck, big head, short orange beak
+below sea
+
+deer in the forest | stag in the woods at night | stag with big antlers
+> a brown deer with big tan antlers stands on the grass between two dark pine trees under the moon
+animal, standing, slim brown body, long thin legs, long upright neck, tan antlers, small head, stubby tail
+left tree, tall forest pine crown, short trunk
+right tree, tall forest pine crown, short trunk
+above tiny object, white moon
+below grass
+
+dolphins at sunset | jumping dolphin | dolphin in front of the sun
+> a sky blue dolphin with a white belly jumps out of the water in front of an orange sun
+fish, jumping, slim sky body, white belly, whale tail, shark fins, bottle nose
+behind small object, orange disc
+
+red house at the fjord | fisherman's house in norway | cabin by the water
+> a red wooden house with a white roof stands on brown legs in the water in front of snowy mountains
+object, wide red box, white roof top, two yellow windows, white door, four short brown legs
+behind object, wide indigo mountain
+below sea

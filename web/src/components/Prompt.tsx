@@ -4,18 +4,21 @@ import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react';
 import type { Entry } from '../match/library';
 import { Icon } from './Icon';
-import { withTheater } from './useShow';
+import { useShow, withTheater } from './useShow';
 
-const EXAMPLES = ['a dragon', 'a cat with a crown on a skateboard', '"hello"', 'a pirate ship', 'two red hearts', 'a bear eating pizza', 'an astronaut riding a horse', 'a surfing lion', '"marry me"', 'a blue rose'];
+const EXAMPLES = ['a wizard fighting a dragon', 'a phone crying because its battery is empty', '"marry me"', 'a cat with a crown on a skateboard', 'storm in a teacup', 'happy birthday anna', 'when pigs fly', 'an astronaut riding a horse', 'a trash can monster', 'a man proposing to his girlfriend'];
+
+/** What one can say to a shape that is there. */
+const CHANGES = ['make it blue', 'add a moon above it', 'give it a crown', 'put it on a skateboard', 'write hello above it', 'make it rain', 'turn it around', 'undo'];
 
 /** Writes examples into the empty text box, letter by letter. */
-function useExample(active: boolean): string {
+function useExample(active: boolean, examples: readonly string[]): string {
   const [text, setText] = useState('');
   useEffect(() => {
     if (!active) return;
     let [example, letters, timer] = [0, 0, 0];
     const type = () => {
-      const all = EXAMPLES[example % EXAMPLES.length]!;
+      const all = examples[example % examples.length]!;
       setText(all.slice(0, letters));
       const done = letters++ >= all.length;
       if (done) [example, letters] = [example + 1, 0];
@@ -23,7 +26,7 @@ function useExample(active: boolean): string {
     };
     type();
     return () => clearTimeout(timer);
-  }, [active]);
+  }, [active, examples]);
   return active ? text : '';
 }
 
@@ -34,7 +37,10 @@ export function Prompt() {
   const [focused, setFocused] = useState(false);
   const [suggestions, setSuggestions] = useState<readonly Entry[]>([]);
   const [chosen, setChosen] = useState(-1);
-  const example = useExample(!text && !focused);
+  const last = useRef('');
+  const { changeable, ai } = useShow();
+  const canChange = changeable && ai === 'ready';
+  const example = useExample(!text && !focused, canChange ? CHANGES : EXAMPLES);
   const router = useRouter();
   const home = usePathname() === '/';
 
@@ -65,15 +71,19 @@ export function Prompt() {
     const wish = suggestions[chosen];
     if (wish) return pick(wish);
     withTheater((theater) => void theater.ask(text));
-    if (text.trim()) leave();
+    if (!text.trim()) return;
+    last.current = text;
+    setText(''); // for the next wish, or for what should be different
+    leave();
   };
   const pick = (entry: Entry) => {
-    setText(entry.names[0]!);
+    setText('');
     withTheater((theater) => theater.pick(entry));
     leave();
   };
   const move = (event: KeyboardEvent) => {
     if (event.key === 'Escape') return leave();
+    if (event.key === 'ArrowUp' && !text) return change(last.current); // as in a terminal
     const step = { ArrowDown: 1, ArrowUp: -1 }[event.key];
     if (!step || suggestions.length === 0) return;
     event.preventDefault();
@@ -96,7 +106,7 @@ export function Prompt() {
       <input
         ref={input} type="text" value={text} maxLength={200} autoComplete="off" autoCapitalize="none" spellCheck={false} enterKeyHint="go"
         role="combobox" aria-expanded={focused && suggestions.length > 0} aria-controls="suggestions" aria-activedescendant={chosen >= 0 ? `suggestion-${chosen}` : undefined}
-        aria-label="What should the drones form?" placeholder={focused ? 'Type anything, or "text in quotes"' : example}
+        aria-label="What should the drones form?" placeholder={!focused ? example : canChange ? 'Type anything, or “make it blue”' : 'Type anything, or "text in quotes"'}
         onChange={(event) => change(event.target.value)} onKeyDown={move}
         onFocus={(event) => (setFocused(true), event.target.select(), withTheater((theater) => theater.expectWords()))} onBlur={() => setFocused(false)}
       />

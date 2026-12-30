@@ -1,0 +1,1684 @@
+1 | iguanas love the sun, can we give him a warm rock and some sunshine | cool lizard! now put him on a rock in the sun | he looks cold to me. a big stone and a bit of sun please
+> now he warms up on a grey rock under the sun
+animal, stout green body, short thick legs, raised thick neck, short broad snout, no ears, lime plates, long tail, orange eyes
+on object, wide grey rock
+above small the sun
+
+2 | only leaves in there? a little red mushroom would be cute | i think there's a mushroom missing in that jar | needs a mushroom. red one
+> now a small red mushroom grows between the leaves
+object, sky jar, huge brown band bottom, big green leaf front, green leaf front left, green leaf front right, small red mushroom front lower
+
+3 | red looks like an error message, i'd go for a green arrow | can the arrow be green pls | the red stresses me out, isn't green the color for going back
+> now the arrow below the clock is green
+object, gold ring, clock
+below object, green arrow, facing left
+
+3 | time flies, so give that clock some wings | what if the clock could fly away? with wings on both sides | tempus fugit! wings please
+> now the clock has white wings
+object, gold ring, clock, white wings
+below object, red arrow, facing left
+
+4 | what is he so afraid of? let's see a ghost next to him | there should be a ghost on the right, that's why he's screaming | show us the reason for his fear, a ghost or something
+> now a ghost next to him is the reason for his fear
+face, narrow tall sky face, wide eyes, open mouth, sweat
+right the ghost, facing left
+
+4 | ok he can relax, the danger is over | poor guy. calm him down and let him smile again | enough panic for today, i want to see him relieved
+> now he smiles and isn't afraid anymore
+face, narrow tall sky face, happy eyes, smiling mouth
+
+5 | the boat hangs in the air, where's the water | nobody needs rescue on dry land, put the sea under the boat | boat needs water lol
+> now the boat floats on the sea
+red text SOS
+below the rowing boat
+below sea
+
+5 | not everybody knows what sos means, so write help | better spell it out: help | kids don't get sos, can it say help instead
+> now it says help above the boat
+red text HELP
+below the rowing boat
+
+6 | blue fire would look so much cooler | our club colour is blue, could the flame burn blue too | the orange fire is a bit boring, what about a blue one
+> now the torch burns with a blue flame
+object, narrow gold bucket, white band, huge blue flame top
+
+6 | write let the games begin underneath | it's for our opening ceremony, so let the games begin should stand below it | i need the words let the games begin under the torch
+> now let the games begin is written below the torch
+object, narrow gold bucket, white band, huge orange flame top
+below gold text LET THE GAMES BEGIN
+
+7 | popcorn makes me thirsty! any chance for a cola next to it | and something to drink? i'd like a soda on the left side | love it!! only thing missing is a cola
+> now a cola with a straw stands next to the popcorn
+object, white bucket, four red bars, yellow cloud top
+right the film clapper
+left small the cola with a straw
+
+8 | it's a comedy not a tragedy, so he should laugh | way too gloomy, let the actor laugh | why the long face? i'd rather see him laughing
+> now the actor laughs
+person, reaching laughing, purple cape, black shirt, brown hair, holding skull
+on small object, wide low brown box, tall narrow red block top left, tall narrow red block top right
+
+8 | can we lose the creepy skull and give him a rose | it's a love story, so a red rose in his hand instead of the skull | the skull scares my kids, maybe a red flower in his hand
+> now he holds a red flower instead of the skull
+person, reaching sad, purple cape, black shirt, brown hair, holding red flower
+on small object, wide low brown box, tall narrow red block top left, tall narrow red block top right
+
+9 | a rockstar never sings without his shades | omg yes. now with sunglasses | the wolf would look way cooler with sunglasses on
+> now the singing wolf wears sunglasses
+the howling wolf, wearing sunglasses, holding microphone
+above small the music notes
+
+10 | can i see the whole flower, with stem and leaves | a flower without a stem looks like it fell off, i'm missing a long stem and leaves | where's the rest of the plant
+> now the hibiscus has a long stem with leaves
+flower, five long wide red petals, small yellow center, long stem, long leaves
+
+10 | it's for my grandma's birthday | grandma turns 80 and she loves flowers, can you write something nice for her under it | this is going to be a birthday surprise for my granny
+> now happy birthday grandma is written below the flower
+flower, five long wide red petals, small yellow center, no stem
+below pink text HAPPY BIRTHDAY GRANDMA
+
+11 | that looks way too easy, he should be fighting with the weight | 200 kilos and no expression? give him an angry face | more effort in his face please
+> now he fights with the weight and looks angry
+person, lifting strong angry, red shirt, black shorts, holding barbell
+
+11 | my sister does this, so can it be a woman with a ponytail | women lift too! let's see a strong lady with a brown ponytail | i'd prefer a girl with a ponytail
+> now a strong woman with a ponytail lifts the barbell
+person, lifting strong, red shirt, black shorts, brown ponytail hair, holding barbell
+
+12 | it belongs to pirates, so where's the skull | nice map but it needs a skull above it, pirate style | could a skull float over it? it's a pirate map after all
+> now a white skull floats above the pirate map
+object, wide tan box, brown zigzag, red text X front right, small green cloud front left
+above small object, white skull
+
+13 | the sale is over, just write thanks on the bag | i don't want to sell anything, it should say thanks | thanks instead of sale
+> now the bag says thanks
+object, magenta block, magenta strap top, white text THANKS front
+
+14 | did he catch something? i imagine a little blue fish in his beak | a pelican without a fish is a sad pelican | hes hungry, give him a fish
+> now the pelican has a blue fish in its beak
+bird, stout white body, silver wings, long neck, endless orange pouch beak, short tail, short legs, holding blue fish
+
+14 | he's a water bird, so why isn't he swimming | can the pelican swim on the sea | i'd rather see him floating on the water
+> now the pelican swims on the sea
+bird, swimming, stout white body, silver wings, long neck, endless orange pouch beak, short tail
+below sea
+
+15 | three chips for all of us? more please | the bowl looks almost empty, fill it up | i'm starving, i need way more nachos than that
+> now five big nachos stick out of the bowl
+object, big brown bowl, five big yellow triangle top, small green cloud top
+
+16 | who walks a cat lol, it should be a dog | a cat on a leash? no way, let her walk a dog | we have a dog not a cat
+> now the girl walks a dog on the leash
+person, child walking, pink dress, long yellow hair
+leash the dog, walking
+
+17 | where are they going? let's see the school behind them | there's no school yet, it should be in the background | you could put their school in the back
+> now a school building stands behind the kids
+person, child walking smiling, red shirt, brown hair
+right person, child walking smiling, yellow dress, ponytail yellow hair
+right object, red hexagon, white text STOP front, silver pole bottom
+behind big the school building
+below road
+
+17 | the stop sign is in the way, can it go | do we really need the sign? i'd leave it out | just the two kids, no sign
+> now the two kids cross the street without a sign
+person, child walking smiling, red shirt, brown hair
+right person, child walking smiling, yellow dress, ponytail yellow hair
+below road
+
+18 | i love music so much, his eyes should be hearts | wait, heart eyes!! | he's in love with that song, so hearts for eyes
+> now he has red hearts for eyes
+face, yellow face, heart eyes, smiling mouth, wearing cyan headphones
+around five the music note
+
+19 | just for fun: the mammoth on a skateboard | my son wants to see him skateboarding lol | what about a skateboard under those big feet
+> now the mammoth rides on a skateboard
+animal, huge rust body, massive legs, short thick neck, huge head, small ears, trunk, tufted tail
+on skateboard
+
+20 | he's turning five, can a 5 go under his name | it's for leo's 5th birthday | write a 5 below it, that's how old he gets
+> now a golden 5 shines below the name leo
+orange text LEO
+top object, gold crown
+below gold text 5
+
+20 | leo means lion! so a lion instead of the crown | the crown is nice, but a lion would fit the name better | no crown, he wants a lion on top
+> now a lion stands on top of the name
+orange text LEO
+top the lion
+
+21 | it's autumn, let the wind carry some leaves | with orange leaves flying around maybe? | you can't really see the wind, maybe with a few leaves blowing away
+> now the wind blows three orange leaves away
+object, big white cloud, three big long sky curve right
+right three small object, orange leaf, tilted right
+
+22 | he's out of gas and sad about it | the car had a bad day, that smile has to go | can the car look sad for once
+> now the car looks sad
+object, wide yellow box, sky dome top, eyes, frown, black wheels
+
+22 | oh no, it had an accident and landed on its roof | my son just crashed his toy car, so wheels up please | flip the car over, it rolled down a hill
+> now the car lies upside-down on its roof
+object, wide yellow box, sky dome top, eyes, smile, black wheels, upside-down
+
+23 | one bird is boring, i want three of them up there | the little bird needs company, what about two more | haha great. 3 birds would be even funnier
+> now three little yellow birds sit on the hippo
+animal, long huge violet body, tiny massive legs, short level massive neck, huge head, massive straight snout, pink muzzle, small ears, stubby tail
+top three small bird, yellow body, orange beak, short tail
+
+23 | hippos are always in the water, so how about a river | let him stand in the water, it's so hot | shouldn't a hippo be in a lake or something
+> now the hippo stands in the water
+animal, long huge violet body, tiny massive legs, short level massive neck, huge head, massive straight snout, pink muzzle, small ears, stubby tail
+top small bird, yellow body, orange beak, short tail
+below sea
+
+24 | more tulips! a purple one as well | two flowers aren't enough for holland, plant another one in purple | 1 more tulip, purple
+> now a purple tulip grows next to the others
+object, tall brown lampshade, big white propeller top, orange door
+right small flower, cup, red petals, long leaves
+right small flower, cup, yellow petals, long leaves
+right small flower, cup, purple petals, long leaves
+below grass
+
+25 | a farm without animals? put a cow in front | somebody should live there, maybe a cow | where's the cow
+> now a cow stands in front of the barn
+building, wide red gable block, right narrow tall silver dome block, grey roof, no windows, wide white door
+front the cow
+
+26 | only three pins? real bowling has more | that's an easy strike, put up six of them | 6 pins pls
+> now six pins stand next to the ball
+object, purple ball, two tiny white disc front upper, tiny white disc front
+right six object, tall white gourd, two red stripes
+
+27 | wrong way! the hospital is on the left | turn the ambulance around, it has to drive to the left | it should be heading left
+> now the ambulance drives to the left
+the ambulance, facing left
+above object, red plus
+
+27 | where is it taking the patient? a hospital on the right would be good | it needs somewhere to go, like a hospital next to it | show me the hospital too
+> now the ambulance arrives at a hospital
+the ambulance
+above object, red plus
+right the hospital
+
+28 | our keeper wears green not yellow | in our team the goalie is the one in green | green shirt!! yellow is the other team
+> now the goalkeeper wears a green shirt
+person, flying, green shirt, black trousers
+right tiny object, white ball, black dots
+behind object, big wide white frame, white grid inside
+
+29 | not enough boom, set that brain on fire | rays are boring, his brain should be in flames | my head is literally burning after this meeting, flames would fit better than rays
+> now orange flames shoot out of the brain
+face, yellow face, wide eyes, open mouth
+above object, the brain, orange flames top
+
+30 | i need it pointing the other way | to the left pls, not rigth | wrong direction, aim the light left pls
+> now the flashlight shines to the left
+object, thick black pole, huge silver bucket top, huge yellow bucket top of bucket, tilted left
+
+31 | one ghost is nothing, i want a whole crew of them | more ghosts! at least three | who's sailing this thing? let three ghosts fly over it
+> now three ghosts float above the ship
+ship, silver hull, white sails, three masts, skull
+above three small the ghost
+below sea
+
+31 | sickly green sails would be way creepier than white ones | the sails are too clean for a ghost ship, some poisonous green maybe | the sails should look cursed, like toxic green
+> now the ghost ship has eerie green sails
+ship, silver hull, lime sails, three masts, skull
+above small the ghost
+below sea
+
+32 | its his first time on skis, he should be scared | no way he's that relaxed up there, let him look shocked | he's about to go down the steepest slope, so panic instead of a smile
+> now the skier looks shocked
+person, standing surprised, red shirt, navy trousers, wearing yellow helmet
+on skis
+behind big object, indigo mountain
+
+33 | that's too easy for him! a green dragon should guard the tower | where's the dragon? there's always one, put it on the right | he has to be brave first, so a dragon on the other side of the tower
+> now a green dragon guards the tower on the right
+building, narrow tall silver crenel block, cyan windows
+top small person, waving smiling, pink gown, long yellow hair, wearing gold crown
+left small person, kneeling smiling, blue shirt, red cape, white trousers, holding red flower
+right the four-legged dragon, green, facing left
+
+34 | you know those little birds that clean crocodiles? he needs one on his back | a tiny bird friend on his back? | a brave little bird on top would be funny
+> now a small yellow bird sits on the crocodile's back
+animal, stout green body, tiny thick legs, no neck, big head, endless broad straight snout, no ears, lime spikes, long tail, yellow eyes
+carrying small bird, yellow body, orange beak
+
+34 | too scary for a kids party, we need a sweet one | my daughter is afraid of him, can he be cute and girly | cuter please, maybe pink with flowers on his head
+> now the crocodile is pink and wears a flower crown
+animal, stout pink body, tiny thick legs, no neck, big head, endless broad straight snout, no ears, lime spikes, long tail, yellow eyes, wearing flower crown
+
+35 | it's halloween, so kitty needs a witch hat | a little witch hat for the cat would be perfect | what about a hat for her, like a witch
+> now the black cat wears a witch hat
+the black cat, sitting, wearing witch hat
+on small the jack-o'-lantern
+
+35 | nice, but it could be a lot spookier | not scary enough, bring bats | creepier please! bats and stuff
+> now bats fly around the cat on the pumpkin
+the black cat, sitting
+on small the jack-o'-lantern
+around four the bat
+
+36 | cherry blossoms next to it would be beautiful | beautiful. can u put one of those pink trees beside it | it's spring in tokyo, so a cherry tree on the right
+> now a pink cherry tree blooms next to the flag
+flag, white cloth, red disc
+right tree, pink round crown, rose blossom
+
+37 | i rolled doubles, so the red one has to show three as well | both dice should show a three | the red one only has two dots, there's one missing in the middle
+> now both dice show a three
+object, white block, small black disc front, small black disc front upper left, small black disc front lower right, tilted left
+right object, red block, small white disc front, small white disc front upper left, small white disc front lower right, tilted right
+
+38 | why is it always an old man? try it with a young woman | i'd like to see a woman voting, in a red dress maybe | women vote too, swap him for a lady in red
+> now a woman in a red dress casts her vote
+person, reaching smiling, red dress, long brown hair, holding envelope
+right small object, black block, big white text VOTE front, silver bar top
+
+39 | it's a desert animal, where's the sand? and a cactus | he looks lost without the desert around him | more wild west! cactus, sand, all of it
+> now the coyote howls in the desert next to a cactus
+animal, howling, slim tan body, long snout, cream muzzle, pointed ears, bushy tail
+right object, green cactus
+below sand
+
+40 | it's a boy! everything pink should be blue | we just found out it's a boy, so blue instead of pink | can she wear blue? and the belly too, it's going to be a boy
+> now her dress and her round belly are blue
+person, heroic smiling, blue dress, long brown hair, holding blue ball
+above tiny object, red heart
+
+41 | he's too peaceful, i want him charging | boars are fast, let him run | get him moving, full speed
+> now the wild boar runs
+animal, running, huge rust body, short thin legs, no neck, big head, long massive straight snout, pointed ears, brown spikes, thin tail
+
+42 | we can't drink from the bottle, two glasses please | and 2 glasses pls | it's our anniversary, so two full glasses beside the bucket
+> now two champagne glasses stand next to the bucket
+object, silver bucket, silver handle sides, small white block top left, small white block top right, huge green gold bottle tilted right top
+right the two champagne glasses
+
+43 | no party without a disco ball above his head | more party!! | dude needs a disco ball
+> now a disco ball shines above the dancing robot
+person, dancing, silver shirt, silver trousers, cyan shoes, wearing silver helmet, wearing sunglasses
+above small the disco ball
+
+44 | he looks lost, where's his mom | can his big mother walk beside him | a baby shouldn't be alone in the snow, give him his mama
+> now a big mammoth walks next to the baby
+animal, walking, short huge brown body, short thick legs, no neck, huge head, small ears, trunk, thin tail
+right big the mammoth, walking
+below snow
+
+45 | its legs are too short, they should be long and creepy | way longer legs. eww | i want it really disgusting, with much longer legs
+> now the tick has long legs
+bug, round crimson body, eight long rust legs, no feelers
+
+46 | the dog can't breathe up there! he needs a helmet | how does the dog survive without a helmet | doggo needs a space helmet too
+> now the dog wears a white space helmet too
+person, waving, white spacesuit, orange details
+right small the dog, wearing white helmet
+on object, wide grey dome, silver dots
+
+46 | from the moon you can see the earth, put it in the sky | i miss the earth in the sky | can our blue planet hang above them
+> now the earth hangs in the sky above them
+person, waving, white spacesuit, orange details
+right small the dog
+on object, wide grey dome, silver dots
+above small the earth
+
+47 | one flower looks stingy, i'd say three | three tulips would say thank you better than one | 3 flowers not 1
+> now three yellow tulips stand below the word
+gold text MULTUMESC
+below three flower, cup, yellow petals, long leaves
+
+48 | looks just like my dog, all he needs is brown dog ears | can he have floppy dog ears | that's my dog when he sees food. ears please, brown ones
+> now the face has brown dog ears
+face, yellow face, brown dog ears, winking eyes, tongue mouth
+
+49 | heart on the seal instead of the star? it's a love letter | i wrote this for my boyfriend, the star should be a heart | a tiny heart would suit the seal better than a star
+> now a small golden heart is on the red seal
+object, cream envelope, red disc front, small gold heart front of disc
+
+50 | a whole house on those tiny wheels? bigger ones please | lol that will never hold. huge wheels pls | monster truck wheels for that load!
+> now the truck has huge wheels
+car, pickup, blue body, huge wheels
+top the house
+
+50 | we're moving to the big city, can you see it in the back | i'd love some skyscrapers behind the truck | almost there! can we see the skyline already
+> now a city skyline rises behind the truck
+car, pickup, blue body
+top the house
+behind the city skyline
+
+51 | great hiker! but nobody should go alone, give him a dog | he needs company, maybe his dog walking behind him | where's his four-legged friend
+> now a dog walks behind him
+person, walking smiling, green shirt, brown trousers, brown shoes, wearing tan cowboy hat, holding staff
+right big object, mountain
+left small the dog, walking
+
+52 | a newspaper doesn't help, he needs a red umbrella | poor guy, give him an umbrela instead of the newspaper | he'd be better off with an umbrella than with that paper on his head
+> now he holds a red umbrella instead of the newspaper
+person, running surprised, navy suit, brown hair, holding red umbrella
+above object, wide grey cloud, big yellow bolt bottom, drops
+
+52 | the lightning scares me, only rain please | can it just rain without the lightning | a normal rainy day is bad enough, no bolt
+> now it only rains, the lightning is gone
+person, running surprised, navy suit, brown hair
+top small object, wide white box, black stripes
+above object, wide grey cloud, drops
+
+53 | that's a tiny bit of cheese, i want a real chunk | more cheese!! | the piece of cheese could be twice as big
+> now a big piece of cheese lies next to the grater
+object, tall silver lampshade, black dots, silver handle top, big yellow wedge bottom right
+
+54 | a red moon would be even scarier | the moon looks way too friendly, i'd go for red | same thing but the moon red
+> now a red moon hangs above the vampire
+the vampire
+left small the bat
+right small the bat
+above the full moon, red
+
+54 | my girlfriend hates bats, take them out | without the bats pls | can we get rid of those two bats
+> now the vampire stands alone under the full moon
+the vampire
+above the full moon
+
+55 | he's turning one today! party hat, balloon, the whole thing | first bday! hat + red balloon | the little tiger is having a birthday party
+> now the tiger cub wears a party hat and holds a balloon
+cub, waving, orange body, black stripes, round ears, thin tail, wearing party hat, holding red balloon
+
+56 | my birthstone is the emerald, so green crystals | all green pls | purple isn't my thing, greens would be nicer
+> now all three crystals shine in shades of green
+object, tall narrow green hexagon, tall narrow lime hexagon left lower tilted left, tall narrow mint hexagon right lower tilted right, wide grey rock bottom
+
+56 | they don't look magic yet, can they glow a little | let the crystals glow | i want them glowing, as if there was some power inside
+> now the three crystals glow like magic
+object, tall narrow violet hexagon glowing, tall narrow magenta hexagon left lower tilted left glowing, tall narrow cyan hexagon right lower tilted right glowing, wide grey rock bottom
+
+57 | the stars are missing on the blue part | stars and stripes, remember? three white stars on the band please | stars!! on the blue band
+> now three white stars shine on the blue band
+object, white block, thin red bars, huge blue band bottom, wide blue plate bottom, three small white star front lower
+
+58 | where are the gossiping coworkers | it's all about the small talk! i want two colleagues next to it | put a man and a woman there, chatting during their break
+> now two coworkers chat next to the water cooler
+object, narrow tall white block, cyan bucket upside-down top, tiny red disc front left upper, tiny blue disc front right upper
+left person, smiling, blue shirt, navy trousers, short brown hair, holding cup
+right person, laughing, red dress, long yellow hair, facing left
+
+59 | our dog is the one who's waiting at home, so him instead of the house | a dog would be a warmer welcome than a house | forget the house, the dog should say hello
+> now a sitting dog waits below the words
+green text WELCOME HOME
+below the dog, sitting
+
+59 | mom comes home from hospital, can it be more festive | it's a surprise party for dad, so some party feeling please | this needs more celebration
+> now two fireworks light up the sky above the words
+green text WELCOME HOME
+below the house
+above left object, gold firework
+above right object, red firework
+
+60 | sorry, it's for my dad | dad gets jealous, can he have the same one | wrong parent lol, dad not mom
+> now it says i love you dad
+red text I LOVE YOU DAD
+below object, pink heart
+
+61 | how would anyone know she's a princess? crown please | princesses don't take off their crown, not even at night | wheres her crown
+> now the sleeping princess wears a golden crown
+person, lying asleep, pink dress, long yellow hair, wearing gold crown
+on the bed
+above small object, gold moon
+
+62 | this is too sad, can they make up again and hug | no breakup!! he puts the suitcase down and hugs her | he changed his mind and they fall into each other's arms
+> now they hug each other and are happy again
+person, hugging smiling, red dress, long brown hair
+close person, hugging smiling, grey coat, black trousers, facing left
+
+63 | it's for a cowboy, so a star on the buckle | howdy! i'd like a sheriff star on that buckle | nice belt. bit plain tho, can the buckle have a star
+> now a white star decorates the golden buckle
+object, gold frame, huge wide low brown box sides, brown block inside, thin gold bar front, white star front
+
+64 | the winter tree needs some snow | the last one is winter, right? then it should have snow | the bare tree looks so sad, cover it in snow
+> now snow lies on the winter tree
+tree, pink round crown, rose blossom
+right tree, green round crown
+right tree, orange round crown
+right tree, bare crown, snow
+
+65 | my friend is from spain, so hola | how would that look in spanish | in spanish?
+> now it says hola
+cyan text HOLA
+right object, yellow hand, tilted right
+
+65 | the hand should really wave | can that hand move, like waving | it's a wave not a high five, let the hand swing
+> now the yellow hand waves
+cyan text HELLO
+right object, yellow hand swinging, tilted right
+
+66 | cool! but way bigger flames | more fire from the exhaust! | it's doing 300, so huge flames behind it
+> now big flames shoot out behind the race car
+car, race, red body
+left big object, orange flame, lying, facing left
+
+67 | he lives by the sea, so let him surf | surfer dude! a board under his feet please | i wonder how he'd look on a surfboard
+> now the puffin rides on a surfboard
+bird, short stout upright black body, white belly, navy wings, no neck, big head, orange huge beak, short tail, short legs
+on surfboard
+
+68 | an unarmed ninja? he needs his sword | where's his katana | he'd be more dangerous with a sword in his hand
+> now the ninja holds a sword
+person, kicking masked, black shirt, black trousers, black hair, red details, holding sword
+behind small object, yellow disc
+
+68 | the moon is too small, it should fill the sky behind him | i'd love a giant moon | moon too small
+> now a giant moon shines behind the ninja
+person, kicking masked, black shirt, black trousers, black hair, red details
+behind big object, yellow disc
+
+69 | he dug up something, a big old bone maybe | did he find anything? let him show us a bone | nobody digs for nothing, put a dinosaur bone in his hand
+> now the archaeologist holds an old bone
+person, heroic, tan shirt, brown trousers, short brown beard, wearing brown cowboy hat, holding bone
+left small the shovel
+right the pyramid
+
+70 | my beagle never stands still, he runs after his ball all day | let him chase a red ball | he's bored, throw him a ball so he can run
+> now the beagle runs after a red ball
+animal, running, white body, brown patches, short legs, floppy ears, raised tail
+right tiny object, red ball
+
+71 | flowers are nice, but he should be down on one knee with a ring | i want to ask her to marry me, so kneeling and with a ring please | can it be a proposal? on his knee, ring in his hand
+> now he kneels and holds up a golden ring
+person, kneeling smiling, navy suit, holding gold ring
+right person, surprised, violet dress, long black hair, facing left
+above tiny object, red heart
+
+71 | that heart is tiny, they're madly in love | more romantic please, one little heart isn't enough | hearts everywhere!
+> now red hearts float all around the couple
+person, reaching smiling, navy suit, holding bouquet
+right person, surprised, violet dress, long black hair, facing left
+around six tiny object, red heart
+
+72 | he's been working all day, the wall should be higher than him | such a small wall? he's faster than that | taller wall
+> now a tall brick wall stands next to him
+person, reaching, sky shirt, navy trousers, short black hair, brown skin, wearing yellow helmet, holding orange box
+right big object, tall orange block, white grid
+
+73 | hold on, don't light it yet | no spark pls, thats dangerous | the fuse shouldn't be burning
+> now the fuse isn't burning anymore
+object, red block, white text TNT front, small tan rope top
+
+74 | he should spit fire like a dragon | my son says t-rexes can breathe fire, who am i to argue | where's the fire
+> now the red t-rex breathes fire
+biped, stout red body, orange belly, thick legs, tiny arms, big head, long broad snout, open mouth, raised tail, spikes, breathing fire
+
+74 | hes too dangerous for my little one, can he wear something funny | my kid is scared of him. maybe with something silly on his head? | less evil and more birthday party
+> now the red t-rex wears a yellow party hat
+biped, stout red body, orange belly, thick legs, tiny arms, big head, long broad snout, open mouth, raised tail, spikes, wearing yellow party hat
+
+75 | a heart-shaped one would be sweeter | my grandma's pin cushion is a red heart | how about a heart instead of that egg shape
+> now the pin cushion is a red heart
+object, red heart, five silver yellow antenna
+
+76 | i don't get what the stick is for, leave it out | only the bell please | lose the stick, nobody plays it
+> now only the golden cowbell is left
+object, gold bucket upside-down, small gold arch top, thin amber band bottom
+
+77 | it's for a christmas card, so write merry christmas under it | merry chrismas under it please | can we have some words too? merry christmas in red
+> now merry christmas is written below the candy canes
+the candy cane, tilted left
+right the candy cane, facing left, tilted right
+below red text MERRY CHRISTMAS
+
+78 | he turned out to be really nice, so green flag | my new boyfriend is the opposite, can it be green | actually it's a green flag lol
+> now the flag is green
+flag, green cloth
+
+79 | put her on the beach in rio, with a palm tree | copacabana! all i need is sand and a palm | more rio vibes! beach, palm tree, you know
+> now she cheers on the beach next to a palm tree
+person, cheering smiling, yellow shirt, blue trousers, black long hair, holding green flag
+right tree, green palm crown, tall trunk
+below sand
+
+80 | rest in peace little dodo, he needs a halo | they're extinct, so give him a halo :( | he's in bird heaven now
+> now the dodo has a golden halo
+bird, stout grey body, silver wings, short thick neck, big head, long amber hooked beak, short tail, short legs, wearing halo
+
+80 | he could be a bit cooler | dodo but cool | he looks kinda dumb, give him some style
+> now the dodo wears cool sunglasses
+bird, stout grey body, silver wings, short thick neck, big head, long amber hooked beak, short tail, short legs, wearing sunglasses
+
+81 | it's summer, nobody heats now. no fire no smoke | the fire went out | turn it off please, it's 30 degrees
+> now the stove is cold, without fire and smoke
+object, black block, thick black pole top, black legs
+
+82 | wait, they're triplets | 3 girls not 2 | we're actually three girls
+> now three sisters in red dresses wave
+three person, child waving smiling, red dress, white shoes, yellow ponytail hair
+
+82 | nobody can tell them apart, one should wear blue | the right one in a blue dress please | same girls but one in red and one in blue
+> now one twin wears red and the other one blue
+person, child waving smiling, red dress, white shoes, yellow ponytail hair
+right person, child waving smiling, blue dress, white shoes, yellow ponytail hair
+
+83 | my cat is grey | mine does exactly that, but she's grey | could it be a grey cat like our minka
+> now the stretching cat is grey
+object, grey arch, big grey ball right upper, grey ears of ball, green eyes of ball, grey tail left
+
+84 | our cat sleeps on it all day, can you put her there | a sofa without a cat is just furniture | somebody should nap on it, a cat for example
+> now a cat sleeps on top of the sofa
+object, wide low blue box, huge low sky box top, tall blue pillow sides upper, two short brown legs
+top small the cat, sleeping
+
+84 | i'd buy it in pink | blue is so boring, how would it look in pink | in pink pls, my wife hates blue
+> now the sofa is pink
+object, wide low magenta box, huge low pink box top, tall magenta pillow sides upper, two short brown legs
+
+85 | it's for my yoga studio, write namaste under it | the word namaste should stand below the flower | so pretty! can you write namaste under it
+> now namaste is written below the lotus
+flower, twelve pink petals, three layers, yellow center, no stem, pad leaves
+below cyan text NAMASTE
+
+86 | two crossed swords behind it would look epic | i was thinking more of a coat of arms, with swords behind the shield | it needs swords, this is war
+> now two crossed swords are behind the shield
+object, silver shield, huge blue shield front, big gold crown front of shield
+behind the two swords
+
+87 | where's everybody? two friends should sit there | it's lonely, put people around the fire | my best friend and i sit there every summer
+> now two friends sit by the campfire
+object, big orange flame, thick brown pole lying tilted left bottom, thick brown pole lying tilted right bottom
+left person, sitting smiling, blue shirt, navy trousers
+right person, sitting smiling, magenta shirt, navy trousers, long yellow hair, facing left
+
+88 | oops, she's turning 60 | 60 not 50!! | sorry my mistake, sixty not fifty
+> now it's a golden 60 with leaves around it
+object, gold text 60, twelve small green leaf around
+
+89 | the lips next to it are kinda creepy | just the face is enough | no extra lips
+> now the flirty face is alone
+face, yellow face, winking eyes, kissing mouth, blush
+
+90 | a gladiator should be standing in front of it | it's empty! send in a gladiator with a sword | where are the gladiators, i want to see one
+> now a gladiator with a sword stands in front of it
+object, long tan pillow, six tall black dome front lower, six tall black dome front upper, huge flat amber wedge top
+front person, heroic strong, gold armor, wearing gold helmet, holding sword
+
+90 | at night all the arches are lit up, i love that | can you turn the lights on inside | the arches should glow in a warm orange
+> now the arches glow in warm orange
+object, long tan pillow, six tall orange dome front lower, six tall orange dome front upper, huge flat amber wedge top
+
+91 | and where's the rice | dinner is ready, so serve a bowl of rice | with a bowl of rice next to it
+> now a bowl of rice stands next to the cooker
+object, wide white pillow, silver lid, small red disc front, steam, black feet
+right small the bowl of rice
+
+92 | one tear isn't enough, he's crying his eyes out | he's really heartbroken, let the tears flow | much more tears
+> now tears stream down his face
+face, yellow face, big eyes, sad mouth, tears
+
+92 | cheer him up | don't cry little one, i want to see him happy | he got good news, no more tears
+> now he smiles and the tear is gone
+face, yellow face, big eyes, smiling mouth
+
+93 | i want to see somebody wearing it | the dress looks empty, put a woman in it | how would it look on a real person
+> now a woman with long brown hair wears the red dress
+person, heroic smiling, red gown, gold belt, long brown hair
+
+94 | that wall is tiny, real climbers laugh about it | i want to get dizzy! much higher wall | the rock should be way bigger than him
+> now the climber hangs on a huge wall
+person, climbing, magenta shirt, navy trousers, brown hair, wearing yellow helmet
+behind big object, tall grey block, six orange dots
+
+95 | a drummer alone is no band, he needs a guitarist | can my brother be in it too? he plays the guitar | a guitar player next to him would be great
+> now a guitarist plays next to the drummer
+person, cheering laughing, purple shirt, black trousers, long black hair, holding brown pole
+front huge the drum kit
+right person, dancing laughing, red shirt, black trousers, holding guitar
+
+96 | a swing on one of the branches would be so romantic | my kids would love a swing in that tree | a red swing hanging from it, would that work
+> now a red swing hangs from the willow
+tree, wide green willow crown, tall trunk, red swing
+below sea
+
+97 | he shouldn't get away! a police officer is right behind him | where's the police? they should be chasing him | crime doesn't pay, let a cop run after him
+> now an angry police officer runs after him
+person, running masked, grey sweater, navy trousers, black shoes, wearing black beanie, holding the money bag
+left person, running angry, blue shirt, navy trousers, wearing navy baseball cap
+
+97 | burglars come at night, so a moon please | it's the middle of the night when he does it | at night, with a moon
+> now the moon shines while he runs away
+person, running masked, grey sweater, navy trousers, black shoes, wearing black beanie, holding the money bag
+above small object, gold moon
+
+98 | somebody has to guard all that gold, a red dragon maybe | i bet there's a dragon sitting on top of it | dragons love gold, so where is he
+> now a red dragon guards the pile of gold
+object, wide gold dome, amber dots, small red gem front, small cyan gem front left lower, small lime gem front right lower
+top the four-legged dragon, red
+
+99 | the most canadian thing ever would be a moose next to it | a moose beside the flag please, eh | needs a moose
+> now a moose stands next to the flag
+flag, red white white red stripes down, red leaf
+right the moose
+
+100 | he'd rather have a bone than a stick | a stick? what a cheap toy, give the poor dog a bone | my dog only runs for bones
+> now the dog runs with a bone in its mouth
+animal, running, tan body, cream muzzle, floppy ears, raised tail, holding bone
+
+101 | the finale is missing, a really big green one in the middle | only two rockets? one more, much bigger and in green | i want one huge green firework right above the ship
+> now a big green firework lights up the sky above the ship
+ship, sail, white hull, white sails, one mast
+above left object, gold firework
+above right object, red firework
+above big object, green firework
+below sea
+
+102 | nobody laughs on a wild bull, he should be terrified | that would scare me to death, can we see it in his face | why is he laughing? he's about to fall off
+> now the cowboy looks shocked
+person, riding surprised, red shirt, navy trousers, wearing cowboy hat
+on the bull, running
+below sand
+
+103 | the arrow should be on fire | a burning arrow like in the old battles | set the tip on fire!
+> now the tip of the arrow burns
+object, brown arch, thin white bar bottom, tall gold pole front, small orange flame top, lying
+
+103 | what is it aiming at? i'd expect a target on the right | there's nothing to hit, we need a target | put up one of those round targets next to it
+> now an archery target stands on the right
+object, brown arch, thin white bar bottom, tall gold pole front, small silver triangle top, lying
+right the archery target
+
+104 | he's got wings, why isn't he flying | let the little guy fly | he should be up in the air, not standing around
+> now cupid flies with his white wings
+person, child flying smiling, sky robe, white angel wings, curly yellow hair, holding bow
+right object, red heart
+
+105 | my daughter says dinosaurs are purple | a purple one pretty please, it's for my nephew | nobody knows what color they really had, so i say purple
+> now the dinosaur has a purple body
+animal, long huge purple body, short thick legs, no neck, orange lion mane, huge head, no ears, white rhino horns, long tail
+
+105 | where's her baby? there should be a little one next to her | mom and baby please | a small copy of him on the right would be so cute
+> now a small baby dinosaur stands next to it
+animal, long huge amber body, short thick legs, no neck, orange lion mane, huge head, no ears, white rhino horns, long tail
+right small animal, long huge amber body, short thick legs, no neck, orange lion mane, huge head, no ears, white rhino horns, long tail
+
+106 | the forecast says showers, let it rain a little | some rain from that cloud please | it's april, so sun and rain at the same time
+> now rain falls from the cloud in front of the sun
+object, big yellow ball, orange rays, big white cloud front lower, cyan drops of cloud
+
+106 | a sun this strong needs sunglases | the sun could look a bit cooler, with shades | haha give the sun some sunglasses
+> now the sun wears sunglasses
+object, big yellow ball, orange rays, big white cloud front lower, wearing sunglasses
+
+107 | we camp in the woods, can you put pine trees behind it | it looks lonely out there, i'd like a forest behind the tent | the tent should be at the edge of a forest
+> now the tent stands in front of three pine trees
+object, orange tent
+above right small object, gold moon
+behind three tree, green pine crown
+
+108 | it's evening, so the sun should be deep orange | more like a sunset please | i love sunsets, can the sun be all orange and red
+> now an orange evening sun sets between the mountains
+object, indigo mountain
+right object, blue mountain
+behind object, big orange disc, red rays
+
+109 | space is full of stars, where are they | stars around him! | it's so empty out there, some stars would help
+> now white stars twinkle around the astronaut
+person, dancing, white spacesuit, white trousers
+on the comet
+around six tiny object, white star
+
+110 | hard to starboard! tilt it to the right | a storm is coming, turn it a bit to the right | it looks too static, can it lean right
+> now the ship's wheel is tilted to the right
+object, brown tan wheel, eight brown spikes, small gold disc front, tilted right
+
+110 | and who's steering? there should be a captain behind it | aye aye! where is the captain | my grandpa was a captain with a white beard, put him behind the wheel
+> now a captain with a white beard stands behind the wheel
+object, brown tan wheel, eight brown spikes, small gold disc front
+behind person, reaching smiling, navy coat, short white beard, wearing white baseball cap
+
+111 | a stag with big antlers would look more majestic | i saw one with antlers last week, can he have some too | where are his antlers
+> now the deer has big antlers
+animal, grazing, slim rust body, long thin legs, long neck, small head, white muzzle, pointed ears, tan antlers, stubby tail
+below sea
+
+111 | it heard something, so head up | it should look up instead of drinking | let it stand and watch out for wolves
+> now the deer stands with its head up
+animal, standing, slim rust body, long thin legs, long neck, small head, white muzzle, pointed ears, stubby tail
+below sea
+
+112 | take the lid off, i want to see the fire | open it! let the flames out | where's the fire? the lid hides everything
+> now the barbecue is open and flames come out
+object, black bowl, orange flames top, silver band top, three long silver legs, silver smoke top
+
+113 | orange is nice but my mom loves purple dahlias | gorgeous! i'd love it in purple though | i planted purple ones this year, can it look like those
+> now the dahlia has purple petals
+flower, eighteen narrow purple petals, three layers, red center
+
+114 | the rain can stop now, let the sun come out | sun instead of rain pls | they've waited long enough, where's the sun
+> now the sun shines above the couple instead of the rain
+person, smiling, navy coat, brown hair
+right person, smiling, yellow dress, long brown hair, facing left
+behind big object, wide red canopy, short silver pole bottom
+above small the sun
+
+114 | they're a couple, they can stand closer | there's too much space between those two | they'll get wet like that, move them together
+> now the two stand close together under the umbrella
+person, smiling, navy coat, brown hair
+close person, smiling, yellow dress, long brown hair, facing left
+behind big object, wide red canopy, short silver pole bottom
+above object, grey cloud, drops
+
+115 | our ladder is on the left side | the ladder would be in front of our window there, how about the other side | can the ladder go left
+> now the ladder is on the left side of the bed
+object, brown frame, wide low red box inside upper, wide low blue box inside lower, tan ladder left
+
+116 | my savings are growing, so three coins | only one coin? i saved the whole year | more coins, i want to be rich
+> now three golden coins fall into the piggy bank
+animal, standing, short stout pink body, tiny legs, no neck, big head, short broad snout, curly tail
+top three small object, gold disc
+
+116 | my money always flies away, so the pig needs wings | when pigs fly! | give him white wings, that's what my savings do every month
+> now the piggy bank has white wings
+animal, standing, short stout pink body, tiny legs, no neck, big head, short broad snout, white wings, curly tail
+top small object, gold disc
+
+117 | it's almost christmas, hang some stockings on it | can i get the christmas version | how about three green socks up there on the chimney
+> now three green stockings hang on the fireplace
+object, wide red block, white grid, big black box front lower, orange flame front of box, brown bar top, three green sock front upper
+
+118 | the red one should be the black eight ball | it's the last shot, so it has to be the 8 | put an 8 on the other ball and paint it black
+> now the other ball is the black 8
+object, white ball, huge long brown pole left, huge black ball right floating, small white text 8 front of ball
+
+119 | ours is an old man with a grey beard | my grandpa runs the pharmacy, can it be him | i was hoping for an older guy with a grey beard, like in our village
+> now the pharmacist is a man with a grey beard
+person, reaching smiling, white coat, navy trousers, short grey beard, holding the pill
+right small object, green plus
+
+120 | the dog wants to come too | our dog would be faster than both of them, put him on the left | where's the family dog
+> now their dog runs with them to the sea
+person, child running laughing, skin shirt, red shorts, brown hair
+right person, child jumping laughing, skin shirt, lime shorts, yellow hair
+right big the wave, facing left
+above small the sun
+left small the dog, running
+below sand
+
+121 | it's magic, so it should sparkle | a bit more magic please | where's the magic? some golden stars around it
+> now golden stars sparkle around the sword
+object, big grey rock, big silver blade top upside-down, gold bar top of blade, brown block top of bar
+around six tiny object, gold star
+
+122 | fairies without wings? they're just girls then | you forgot the wings, pink ones please | how are they supposed to fly without wings
+> now the three fairies have pink butterfly wings
+three person, child dancing smiling, green dress, long yellow hair, pink butterfly wings, wearing flower crown
+below grass
+
+123 | my dad's saw has a red handle | the handle is hard to see, red would be better | can the handle be red like the one in our shed
+> now the saw has a red handle
+object, long low brown box, small tan disc right
+above object, low silver wedge, eight silver spikes bottom, red pillow right
+
+124 | it looks dead, maybe an owl in the branches | an owl should sit up there and watch the night | somebody has to be awake at night, an owl for example
+> now an owl sits on top of the bare tree
+tree, bare crown, thick trunk
+top small the owl
+above tiny object, white moon
+
+124 | winter? i don't see any snow | needs snow, its january | everything should be covered in snow
+> now snow lies on the tree and on the ground
+tree, bare crown, thick trunk, snow
+above tiny object, white moon
+below snow
+
+125 | she should be a skeleton too, it's the day of the dead | two skeletons would be funnier | why is she alive lol, bones for her as well
+> now two skeletons dance together
+person, dancing, bones, wearing sombrero, holding guitar
+right person, dancing, bones, wearing flower crown, facing left
+
+126 | less sparkle, the shoe is enough | the stars distract from the shoe, can they go | no stars pls
+> now the glass slipper lies on its pillow without stars
+the high heel, cyan
+on small object, purple pillow
+
+127 | people might not get it, write danger under it | dont forget to write danger under it | it's for the door of our power room, with danger written below
+> now danger is written below the sign
+object, yellow triangle, red bolt front
+below red text DANGER
+
+128 | what is he standing on? he needs a branch | toucans live in trees, so put him on a branch | he should be sitting on a branch with some green leaves
+> now the toucan sits on a branch with green leaves
+bird, upright black body, white belly, navy wings, short neck, endless orange huge beak, short tail, short legs
+on object, long thick brown pole lying, green leaf top left, green leaf top right
+
+129 | in pink he'd be a flamingo | could it be a flamingo instead? same pose, only pink | my girlfriend loves flamingos, so all pink please
+> now the bird is pink like a flamingo
+bird, short slim pink body, rose wings, endless thin neck, small head, long amber straight beak, short tail, long legs
+below sea
+
+130 | ours are blue here | in the us they're all blue | red mailboxes are so british, i need a blue one
+> now the mailbox is blue
+object, blue dome, blue box bottom, big white envelope front of box, brown pole bottom of box
+
+131 | somebody should be waiting there, a little green alien | who's greeting them? a small green man maybe | no life on mars? i think there's a green alien waving
+> now a little green alien waves at the rocket
+rocket, white body, red nose, long flame
+below big object, wide rust hill
+right small person, child waving smiling, lime skin, lime shirt, lime trousers, bald
+
+132 | too many jingles, six are enough | ours only has six of those little things around it | fewer jingles pls
+> now six golden jingles are around the tambourine
+object, white disc, huge red ring front, six small gold disc around
+
+133 | they'd look cute on a big green leaf | where are they sitting? a leaf would be nice | ladybugs live on leaves, so give them one
+> now the two ladybugs sit on a big green leaf
+bug, round red body, six black legs, black spots
+right bug, round red body, six black legs, black spots
+behind huge object, green leaf lying
+above small object, red heart
+
+134 | he's the king, so where's his crown | king of the animals without a crown? come on | what a lion! crown him
+> now the lion wears a golden crown
+animal, sitting, long amber body, thick legs, short thick neck, rust lion mane, big head, short broad snout, round ears, tufted tail, wearing gold crown
+on object, wide grey rock
+
+135 | his nose could be even longer | the snout is way too short, they look like little anteaters | longer nose please, that's what makes a coati
+> now the coati has a very long snout
+animal, walking, rust body, short legs, short neck, small head, endless thin straight snout, black muzzle, round ears, raised tail
+
+136 | the message should be clear: peace, right under the earth | write peace below it in big letters | can it say peace too
+> now peace is written below the earth
+the earth
+above big the flying dove
+below white text PEACE
+
+137 | let her spread her wings | it looks like an egg lol, wings would help | where are the wings? i want big white ones
+> now the owl spreads its big white wings
+object, white egg, grey dots, two huge yellow eyes, small black triangle upside-down front, two orange feet, big white wings
+
+137 | the owl is too sweet, a bit scarier please | it should look evil, like it's watching me at night | red eyes would be so creepy
+> now the owl stares with creepy red eyes
+object, white egg, grey dots, two huge red eyes, small black triangle upside-down front, two orange feet
+
+138 | vikings don't wave, they attack. angry face and an axe | he looks like a tourist, i want him fierce and with an axe | less friendly please, and put an axe in his hand
+> now the viking looks angry and holds an axe
+person, reaching angry, crimson shirt, brown trousers, long yellow beard, wearing silver helmet, holding axe
+right big the viking ship
+
+139 | how can he dance without arms | so cute! but he has no arms?? | i want to see him throw his arms in the air
+> now the dancing star has arms
+object, yellow star, eyes, smile, two orange feet, magenta party hat top, orange arms
+
+140 | it's not a wedding, it's my birthday! the cake needs candles | a birthday cake with three candles would be better | swap the wedding cake for a pink one with candles
+> now a birthday cake with three candles stands next to the pig
+cub, waving, pink body, magenta belly, pig nose, small ears, curled tail, wearing chef hat, holding spoon
+right small object, wide pink box, white icing, cream box top, three thick red pole top of box, three small flame top of pole
+
+141 | poets suffer, he can't just look neutral | heartbreak is his favorite topic, so he should look sad | more melancholy please
+> now the poet looks sad
+person, reaching sad, forest coat, brown trousers, short brown beard, holding brown book
+right small the quill and ink
+
+142 | my grandma is a superhero, she needs a cape | grandma deserves a red cape like a superhero | super grandma please!
+> now grandma wears a red superhero cape
+person, sitting smiling, violet shirt, red cape, silver bun hair, holding red book
+right small person, child sitting smiling, green shirt, facing left
+
+142 | i've got two kids, both should listen | my little sister is missing, she wants to hear the story too | two grandchildren please, a boy and a girl
+> now two grandchildren listen to grandma's story
+person, sitting smiling, violet dress, silver bun hair, holding red book
+right small person, child sitting smiling, green shirt, facing left
+right small person, child sitting smiling, yellow dress, long brown hair, facing left
+
+143 | he should be driving it, not standing next to it | no time for waving, he has to work. let him ride it | put him on the forklift
+> now the driver sits on the forklift
+person, riding smiling, orange shirt, navy trousers, brown skin, wearing yellow helmet
+on the forklift
+
+144 | champions should be written under him in big letters | we won the league with our village team, so write champions below | yesss! now write champions under it
+> now champions is written below the winner
+person, lifting laughing, red shirt, white shorts
+top object, gold amber goblet
+below gold text CHAMPIONS
+
+145 | the teddy should be huge, way bigger than the baby | my daughter's teddy is twice her size lol | bigger bear!!
+> now a huge teddy bear sits next to the baby
+the baby
+right huge the teddy bear
+
+146 | he's a farmer not a cowboy, a straw hat please | a straw hat would suit him better | my grandpa always wore a straw hat in the field
+> now the farmer wears a straw hat
+person, reaching smiling, red shirt, blue trousers, wearing straw hat, holding silver bucket
+right huge the cow, facing left
+below grass
+
+146 | haha put the hat on the cow | the cow stole his hat! | it would be funnier if the cow had the hat on, not him
+> now the cow wears the farmer's cowboy hat
+person, reaching smiling, red shirt, blue trousers, holding silver bucket
+right huge the cow, wearing cowboy hat, facing left
+below grass
+
+147 | the whole family needs shelter, all three chicks | there's enough room for his brothers and sisters | it's a big umbrella, two more chicks fit under there
+> now three chicks are safe under the umbrella
+three the chick
+behind big object, wide red canopy, short silver pole bottom, blue drops top
+
+148 | the pot of gold is at the end of a rainbow | where's the rainbow?? | a rainbow behind him would bring even more luck
+> now a rainbow shines behind the leprechaun and his gold
+person, dwarf smiling, green suit, green trousers, short orange beard, wearing green top hat
+right small object, black pot, wide gold dome top
+behind big object, rainbow
+
+148 | we're having a party on st patrick's day, can it say happy st patrick's day | happy st patrick's day should be written below | it's for the pub, with happy st patrick's day under it
+> now happy st patrick's day is written below him
+person, dwarf smiling, green suit, green trousers, short orange beard, wearing green top hat
+right small object, black pot, wide gold dome top
+below green text HAPPY ST PATRICK'S DAY
+
+149 | our cat is black with green eyes | the cat should be black, then it's exactly our two | can the silver one be a black cat
+> now the cat is black with green eyes
+animal, sitting, tan body, brown muzzle, floppy ears, thin tail
+right small animal, sitting, black body, flat snout, white muzzle, pointed ears, raised tail, lime eyes, facing left
+
+149 | the cat should be bigger, she's the boss at home | our cat is a fat one, as big as the dog | why is the cat so small? they're the same size in real life
+> now the cat is as big as the dog
+animal, sitting, tan body, brown muzzle, floppy ears, thin tail
+right animal, sitting, silver body, flat snout, white muzzle, pointed ears, raised tail, lime eyes, facing left
+
+150 | she teaches maths, put 2+2 on the board | our teacher does numbers, not letters. 2+2 for example | 2+2 instead of abc please, it's a maths class
+> now 2+2 is written on the board
+person, pointing smiling, purple dress, black bun hair, brown skin
+right object, wide forest box, white text 2+2 front, two long brown legs
+
+151 | it stinks! there should be flies around it | after a week in the sun, imagine the flies | eww, some flies would make it more real
+> now flies buzz around the garbage bag
+object, blue drop, yellow ribbon front upper
+around five the house fly
+
+152 | he's hungry, so put some fruit in that tree | what does he eat? apples in the tree would be good | the tree looks so boring, red fruit would help
+> now red fruit hangs in the tree
+animal, rearing, stout brown body, thick legs, tan muzzle, no ears, stubby tail
+right big tree, green crown, red fruit
+
+153 | my teacher has a golden flute | gold sounds better than silver lol | gold flute pls
+> now the flute is golden
+object, wide flat thin gold box, five black disc front, small gold bar left
+above small object, cyan oval, huge long cyan pole top right, big cyan leaf tilted left right upper of pole
+
+154 | i want mint chocolate chip! | my favorite is mint with chocolate chips | strawberry isn't my thing, do you have mint with little brown chips
+> now the scoop is mint green with chocolate chips
+object, silver bowl, big mint ball top, brown dots of ball, long thick silver pole right upper
+
+154 | it needs sprinkles, lots of them | more colorful please, it's for the kids | rainbow sprinkles on the ice cream!
+> now colorful sprinkles cover the ice cream
+object, silver bowl, big pink ball top, sprinkles of ball, long thick silver pole right upper
+
+155 | her partner has four legs! where's the police dog | k9 unit! put a german shepherd on the left | i'd like to see her with her dog
+> now a police dog stands next to her
+person, heroic smiling, blue shirt, navy trousers, yellow ponytail hair, wearing navy baseball cap
+right big the police car
+left small the german shepherd
+
+155 | can she salute | she should stand there saluting like a real officer | saluting would look more official than hands on hips
+> now the police officer salutes
+person, saluting smiling, blue shirt, navy trousers, yellow ponytail hair, wearing navy baseball cap
+right big the police car
+
+156 | huskies never shut up, let him howl | he should howl, mine does that all night | can he sing like huskies do, head up high
+> now the husky howls
+animal, howling, silver body, white muzzle, pointed ears, plumed tail, cyan eyes
+
+157 | my kid drew a heart, not a sun | the drawing should be a red heart for mommy | can there be a little heart on the paper instead
+> now a red heart is on the drawing
+object, tall mint block, white bar front upper, silver pole front lower left, small white block front lower right, small red heart front of block
+
+158 | it's only a cold lol, less evil please | can it look friendly? it's for a kids' book | it shouldn't scare the children, let it smile
+> now the virus smiles
+object, green ball, green spikes, red dots, red smile
+
+159 | careful! blow it out | i don't like fire, can it be out already | the flame should be gone, only smoke is left
+> now the match is out and only smokes
+object, long tan pole, silver smoke top
+
+160 | he brought his whole family | i think there were three of them | one alien is cute, but three would be an invasion
+> now three aliens wave next to their ufo
+three person, child waving, lime skin, silver shirt, silver trousers, bald
+right rocket, saucer, silver body, magenta nose
+
+160 | where did he land? i'd say in a big city | he comes down in the middle of new york, so skyscrapers behind him | put a city in the background, he's on earth now
+> now the alien waves in front of a big city
+person, child waving, lime skin, silver shirt, silver trousers, bald
+right rocket, saucer, silver body, magenta nose
+behind huge the city skyline
+
+161 | the cows in our village are brown and white | brown spots instead of the black ones please | with brown patches she'd look like my uncle's cow
+> now the cow has brown patches
+animal, long stout white body, brown patches, short level neck, broad drooping snout, small ears, cow horns, tufted tail
+
+161 | she should be eating grass | cows eat all day, so head down on a green meadow | put her on a meadow, grazing
+> now the cow grazes on a green meadow
+animal, grazing, long stout white body, black patches, short level neck, broad drooping snout, small ears, cow horns, tufted tail
+below grass
+
+162 | turn the stove off, quick! | no more fire under it please | i turned off the gas, so the flames have to go
+> now the flames under the pot are gone
+object, wide silver pot, black handle sides, huge flat white cloud top
+
+163 | he won! where's his trophy | give him a golden cup to hold up | the winner needs something to lift in the air
+> now the driver holds up a golden cup
+person, cheering, red shirt, red trousers, black hair, tan skin, wearing white helmet, holding gold cup
+right big the race car
+
+164 | where are the little stars circling his head | he got hit on the head, i want to see stars | even dizzier, like in a cartoon
+> now yellow stars circle around his head
+face, yellow face, crossed eyes, flat mouth
+around five tiny object, yellow star
+
+165 | his hair should be much wilder, like after an explosion | crazier hair! | he could look a lot madder
+> now the mad scientist has huge wild hair
+person, reaching laughing, white coat, blue trousers, white afro hair, holding the test tube
+
+166 | boring! send in a giant dinosaur | a huge dinosour should stomp through the city | needs more action, what about a dino attack
+> now a giant dinosaur stomps through the city
+building, narrow towering sky spire block, left wide tall indigo flat block, left narrow purple flat block, right tall violet flat block, right narrow tall silver flat block, blue roof, yellow windows, no door
+front huge the dinosaur
+
+167 | there's one mood missing, the angry one | you haven't seen me angry yet! there should be a red face at the end | sad, happy and then furious, that's me
+> now an angry red face joins the other two
+face, sky face, dot eyes, sad mouth, teardrop
+right face, yellow face, happy eyes, grinning mouth
+right face, red face, angry eyes, zigzag mouth
+
+168 | why sunglasses? she's working inside | take off those sunglasses, i want to see her eyes | no shades for her
+> now the engineer works without sunglasses
+person, reaching smiling, white coat, blue trousers, short red hair, holding the screwdriver
+right small the robot
+
+168 | her robot is way too small, i want a giant | the robot should be twice as tall as she is | bigger robot, like really big
+> now a huge robot stands next to her
+person, reaching smiling, white coat, blue trousers, short red hair, wearing sunglasses, holding the screwdriver
+right huge the robot
+
+169 | welding sparks are white not yellow | the light is so bright that it should be white | white hot sparks would look more real
+> now white sparks fly from the metal
+person, kneeling, navy shirt, navy trousers, wearing grey helmet, wearing sunglasses
+right small object, silver block, orange band top, huge white sparks
+
+170 | one lonely snowdrop, i'd like a little group | they never grow alone, three or so please | more snowdrops! three maybe
+> now three snowdrops grow in the snow
+three flower, bell, white petals, long leaves
+below snow
+
+171 | he's read the whole library, so he deserves a graduation cap | he's a clever little worm, give him a graduate's hat | can the worm wear a graduation cap
+> now the worm wears a graduation cap
+object, red book, tall narrow lime pillow top, two white eyes of pillow, smile of pillow, graduation cap top of pillow
+
+172 | the fish got away | let the poor fish live, take it out | i'm vegetarian lol, could he not catch anything
+> now the eagle flies without a fish
+flyer, brown body, huge rust feather wings, bird face, no tail, white markings
+
+173 | the arrow already hit, so the heart should be pierced | a heart with an arrow through it please | he never misses! show the arrow in the heart
+> now an arrow sticks in the heart
+person, child reaching smiling, skin shirt, white shorts, curly yellow hair, white angel wings, holding bow
+right small the heart with an arrow
+
+174 | our club is blue and white, so everything red in blue | wrong team! we are the blues | the red stuff should be blue, that's our color
+> now the fans wear blue and wave blue flags
+person, cheering laughing, blue shirt, white trousers, wearing blue party hat, holding blue flag
+right person, cheering laughing, blue shirt, white trousers, wearing yellow party hat
+right person, cheering laughing, blue shirt, white trousers, wearing blue beanie, holding blue flag
+
+175 | black disappears in the night sky, what about mint green | my mom has an old one in mint | can the machine be mint instead of black
+> now the sewing machine is mint green
+object, wide thick brown bar, mint block top right, huge wide low mint box top left of block, short thin silver pole bottom left of box, small red wheel right of box
+
+176 | a volcano in the background would be awesome | it's missing an erupting volcano | jurassic vibes please, with a volcano behind them
+> now a volcano erupts behind the two dinosaurs
+the dinosaur
+right the triceratops, facing left
+behind huge object, big brown lampshade, red flames top
+
+176 | can't they be friends? i'd love to see a heart above them | no fighting! they're in love | my little girl doesn't want them to fight, put a heart over them
+> now a red heart floats above the two dinosaurs
+the dinosaur
+right the triceratops, facing left
+above small object, red heart
+
+177 | he needs a weapon, a big hammer or so | what does he fight with, his bare hands? give him a hammer | put a hammer in his fist
+> now the ogre holds a hammer
+object, olive egg, two small white eyes, two white teeth, small olive leaf sides upper lying, big olive arms, brown band bottom, two short thick olive legs, holding hammer
+
+178 | ho ho ho, can he wear a santa hat | christmas version? | santa hat!!!
+> now the smiley wears a santa hat
+face, yellow face, happy eyes, grinning mouth, wearing santa hat
+
+178 | my uncle has the same grin but with a mustache | a mustache would be hilarious | can he have a big black mustache
+> now the grinning face has a mustache
+face, yellow face, happy eyes, grinning mouth, mustache
+
+179 | she wants the whole set, a lipstick next to it | it looks lonely, maybe a lipstick beside it | and a lipstick please
+> now a lipstick stands next to the brush
+object, tall pink dome, small silver block bottom, huge long thick black pole bottom of block
+right the lipstick
+
+180 | i lost the red one | the red key is for my ex's flat, take it off | only two keys please, the red one can go
+> now only the golden and the cyan key hang on the ring
+object, silver ring, big gold key bottom left, big cyan key bottom
+
+181 | nobody smiles when they carry boxes all day | moving is hell, let him look angry | zero smile! he hates moving
+> now he looks angry while he carries the boxes
+person, lifting angry, green shirt, brown hair
+top object, tan box, brown box top, small tan box top of box
+right huge the truck, facing left
+
+182 | a llama next to it would be so bolivian | i rode a llama there last summer, can i have one beside the flag | put a cute llama on the right
+> now a llama stands next to the flag
+flag, red yellow green stripes
+right the llama
+
+183 | the animals are missing, at least a donkey and a sheep | there should be animals in that stable | a donkey on the left, a sheep on the right, then it's perfect
+> now a donkey and a sheep stand next to them
+person, praying, blue robe, long blue hair
+right tiny object, wide brown bowl, cream oval top
+right person, praying, brown robe, short brown beard, facing left
+left small the donkey
+right small the sheep, facing left
+above huge object, wide brown roof, big gold star top
+
+184 | they finally live together! let them hug, no globe in between | no more distance, they should hug now | she moved to his country, so take out the earth and let them hug
+> now they hug each other and nothing is between them
+person, hugging loving, orange shirt
+close person, hugging loving, purple dress, long black hair, facing left
+above small object, red heart
+
+185 | i'd rather have a few stars than that white stripe | the white band is boring, stars would be nicer | can it have white stars instead of the band
+> now three white stars decorate the spinning top
+object, red bowl, wide low yellow dome top, blue pole top of dome, small gold cone bottom upside-down, three white star front
+
+186 | more drama!! | two drops? he can do better than that | let him cry a river
+> now five blue tears float above the crocodile
+the crocodile
+above small object, five blue drop
+
+187 | one of them should look the other way, that's more like my life | the last duck is a rebel, turn it around | not so perfect please, there's always one duck that goes the wrong way
+> now the last duck looks the other way
+three the rubber duck
+right the rubber duck, facing left
+
+187 | rubber ducks belong in a bathtub | put them in the tub | bath time!
+> now the four ducks swim in a bathtub
+four the rubber duck
+in bathtub
+
+188 | he's not alone, there's a second wolf | a lone wolf is so sad, give him a friend to howl with | let a smaller wolf howl along
+> now a second, smaller wolf howls with him
+animal, howling, grey body, white muzzle, pointed ears, bushy tail
+right small animal, howling, white body, pointed ears, bushy tail
+on object, wide grey rock
+behind object, yellow disc
+
+189 | my brother marries his boyfriend, so two grooms please | two men would be right for our wedding | there's no bride at this wedding, only two grooms
+> now two grooms stand on the wedding cake
+person, smiling, white suit, short yellow hair
+right person, smiling, indigo suit
+on object, low white block, pink icing, huge wide low cream block bottom, huge wide low rose block bottom of block
+
+190 | my wife always puts plants on it | a flower pot on the top would make it cozier | it looks so bare up there, maybe a plant
+> now a flower pot stands on top of the bookshelf
+object, tall brown block, big wide low red box front upper, big wide low green box front, big wide low blue box front lower, six thin brown bars
+top small the flower pot
+
+191 | it looks stiff, can it lean to the side a little | tilt it to the right, like in the science logos | a bit more dynamic please, not so straight
+> now the dna strand is tilted to the right
+object, long white rope, huge long cyan spring left, huge long magenta spring right, tilted right
+
+192 | it's our christmas card, so santa hats for both | aww. now both with santa hats | christmas edition please
+> now the dog and the cat wear santa hats
+cub, hugging, tan body, brown belly, floppy ears, wearing santa hat
+close cub, hugging, orange body, white belly, pointed ears, wearing santa hat
+above small object, red heart
+
+193 | it should look like it's about to fall | that's too tidy, let the tower lean | the waiter is drunk, so the plates should be crooked
+> now the stack of plates leans to the right
+object, white plate, sky plate top, small white plate top of plate, sky plate top of plate, small white plate top of plate, small red mug top of plate, tilted right
+
+193 | too many plates, three are enough | we're only three people | a smaller stack please, three plates and the mug
+> now the red mug stands on only three plates
+object, white plate, sky plate top, small white plate top of plate, small red mug top of plate
+
+194 | golden antlers would make him look magical | a bit more fairy tale please, with the antlers in gold | can his antlers shine like gold
+> now the elk has golden antlers
+animal, walking, stout tan body, long legs, long thick neck, long drooping snout, brown muzzle, small ears, gold antlers, stubby tail
+
+195 | we built a snowman that day, it should stand next to him | what's snow without a snowman | can you put a snowman on the right
+> now a snowman with a black hat stands next to the child
+person, sitting laughing child, green jacket, wearing red beanie
+on sled
+right object, big white ball, white ball top, black hat top of ball, black eyes of ball, smile of ball, brown arms
+below snow
+
+196 | she sleeps 20 hours a day, so let her sleep | cats don't walk, they nap | shhh, she should be asleep
+> now the calico cat sleeps
+animal, sleeping, white body, orange patches, flat snout, pointed ears, raised tail, green eyes
+
+196 | she's after a mouse, that's why she's sneaking around | a cat without a mouse? put one in front of her | there should be a little mouse running away from her
+> now a little mouse runs away from the cat
+animal, walking, white body, orange patches, flat snout, pointed ears, raised tail, green eyes
+right tiny the mouse, running
+
+197 | the eiffel tower would be more french than a croissant | not food! the eiffel tower | i'm flying to paris tomorrow, so the eiffel tower instead of the croissant
+> now the eiffel tower stands below the word
+blue text BONJOUR
+below object, thick amber bar, long thick amber pole bottom left tilted right, long thick amber pole bottom right tilted left, small amber arch bottom, huge tall narrow amber triangle top
+
+197 | it's evening already, so bonsoir | bonsoir instead, we're going out tonight | i need the evening version of it, bonsoir
+> now it says bonsoir
+blue text BONSOIR
+below the croissant
+
+198 | now thats a beach! just needs a palm tree | where's the palm? every beach has one | put a palm tree next to the girl in pink
+> now a palm tree stands next to the players
+person, jumping laughing, yellow shirt, yellow shorts, ponytail yellow hair
+right object, long brown pole, wide white grid right
+right person, jumping laughing, pink shirt, pink shorts, brown bun hair
+above small object, white ball, blue stripes
+right tree, green palm crown, tall trunk
+below sand
+
+199 | the horns should be bigger, like the curly ones of a ram | ram horns would be cooler tbh | those little horns aren't impressive, give him curly ones
+> now the mountain goat has big curled horns
+animal, stout white body, thick neck, long drooping snout, silver muzzle, small ears, black ram horns, stubby tail
+on object, wide blue mountain
+
+200 | so clean that it sparkles! | the tooth should shine after all that brushing | a bit of bling on the tooth, it's brand new
+> now the clean tooth sparkles
+person, child reaching laughing, sky shirt, sky trousers, brown hair, holding the toothbrush
+right object, white tooth, smile, black eyes, yellow sparks
+
+200 | he never brushes, so the tooth should be sad | the tooth isn't happy at all, it has a cavity | sad tooth please, he ate too much candy
+> now the tooth looks sad
+person, child reaching laughing, sky shirt, sky trousers, brown hair, holding the toothbrush
+right object, white tooth, frown, black eyes
+
+201 | he doesn't have to be lonely, plant a small one next to him | the tree needs a little friend | two trees would be less sad
+> now a small tree keeps the lonely tree company
+tree, forest round crown, thick trunk
+right small tree, forest round crown, thick trunk
+on object, wide green hill
+behind object, orange disc
+
+201 | it's autumn now, so the leaves should be red | red leaves would look great with the evening sun | indian summer please
+> now the tree on the hill has red leaves
+tree, red round crown, thick trunk
+on object, wide green hill
+behind object, orange disc
+
+202 | he could play the guitar for her | more romantic please, maybe with some music | a love song on the guitar is missing
+> now he plays the guitar for her
+person, sitting smiling, white shirt, holding guitar
+right person, sitting smiling, violet dress, long brown hair, facing left
+in boat
+above object, gold moon
+
+202 | plot twist: a shark under the boat | too romantic for me, send a shark | i want to see a shark swimming below them
+> now a shark swims below the boat
+person, sitting smiling, white shirt
+right person, sitting smiling, violet dress, long brown hair, facing left
+in boat
+above object, gold moon
+below fish, sky body, white belly, sky shark fins
+
+203 | one of them should be the black sheep, that's me | there's a black sheep in every family | can one of the three be black
+> now one of the three sheep is black
+person, reaching smiling, brown robe, long silver beard, holding brown pole
+right two small the sheep
+right small the sheep, black
+below grass
+
+203 | how does he keep them together without a dog | a sheepdog on the left would help him | he needs his border collie
+> now a border collie helps the shepherd
+person, reaching smiling, brown robe, long silver beard, holding brown pole
+right three small the sheep
+left small the border collie
+below grass
+
+204 | beware of the cat! so a cat instead of the exclamation mark | it's for our garden gate, to warn people about our cat | the sign should warn of a black cat
+> now the sign warns of a black cat
+object, yellow triangle, the black cat front, silver pole bottom
+
+205 | somebody isn't resting in peace, put a ghost over the grave | a ghost on the top right please, it's halloween | not creepy enough yet
+> now a ghost floats above the grave
+person, heroic sad, black coat, navy trousers, short grey hair
+left small the shovel
+right small object, black block, black dome top, big white plus front
+above right small the ghost
+
+206 | that's too few bubbles, the sink should be full of foam | i always use too much soap, so way more foam | bigger bubbles please
+> now huge soap bubbles rise from the sink
+object, wide silver hull, white disc top left, white disc top right, big silver hook upside-down top, huge cyan bubbles
+
+207 | i'd rather have a night picture with a moon | can the painting show the same hill at night | my bedroom needs something calmer, the hill in the moonlight maybe
+> now the picture shows the hill at night under a white moon
+object, gold frame, big navy box back, green hill front lower, small white moon front upper right
+
+208 | he can fly, so put him on a cloud | in the sky please, on a soft white cloud | a cloud under his hooves would be dreamy
+> now the pegasus rears up on a cloud
+animal, rearing, white body, long legs, long neck, small head, long drooping snout, small ears, sky wings, flowing tail
+on cloud
+
+208 | can he be half unicorn? i want a horn too | wings and a horn, that's what my daughter ordered | there's a golden horn missing on his head
+> now the pegasus has a golden horn
+animal, rearing, white body, long legs, long neck, small head, long drooping snout, small ears, gold unicorn horn, sky wings, flowing tail
+
+209 | so sour! it should pull a grumpy face | the lemon needs a face, a grumpy one | sour mood: eyes and a frown on it please
+> now the lemon has a grumpy face
+object, yellow oval, tiny yellow oval sides, green leaf tilted right top right, eyes, frown
+
+209 | for my mojito i need a lime | green please, then it's a lime | limes are better than lemons
+> now it's a green lime
+object, lime oval, tiny lime oval sides, green leaf tilted right top right
+
+210 | in germany we eat the white one | white asparagus please, it's so much better | green? no no, the real one is white
+> now the asparagus is white
+object, tall narrow cream block, three white strings, four white drop top, big purple band
+
+211 | that's not how i feel on a monday morning | i'm so tired today, show that | he only slept three hours
+> now the smiley looks tired
+face, yellow face, sleepy eyes, flat mouth
+
+211 | my boss looks different when i'm late | the opposite please, really angry | he should be furious, red with anger
+> now the face is red with anger
+face, red face, angry eyes, zigzag mouth
+
+212 | he's lonely in there, a second fish and a bigger tank please | one fish in such a small tank? give him a blue friend and more room | two fish need a bigger aquarium, the second one in blue
+> now a blue fish swims with him in a bigger aquarium
+fish, short orange body, fan tail, long amber fins, bubbles
+right small fish, short blue body, fan tail, yellow fins
+behind big object, wide cyan box, amber band bottom, white bar top
+
+213 | she hates apples, a banana would be better | can we swap the apple for a banana | no apple please, my son is allergic. a banana maybe
+> now a banana lies next to the lunch box
+object, wide red box, black handle top, white band, small silver block front
+right small the banana
+
+214 | the pipes in our church are silver | silver pipes not gold | all that gold is too much, what about silver pipes
+> now the organ has silver pipes
+object, wide brown box, white keys, seven thick silver pole top, three tall thick silver pole top, wide low brown box bottom
+
+215 | where's her mane? purple would be pretty | a purple mane please, my daughter insists | she's bald lol, give her purple hair
+> now the unicorn has a purple mane
+object, tall white oval, pink ears, tall narrow gold cone top, big sky eyes, pink oval front lower, purple hair
+
+216 | it's december, so snow instead of rain and a warm hat | winter version? | brrr, let it snow and put a beanie on him
+> now it snows and he wears a warm red hat
+person, waving smiling, yellow coat, navy trousers, red shoes, brown hair, wearing red beanie, holding red umbrella
+above small the snow cloud
+
+217 | i'm a woman, so it has to be obrigada | it should end with an a, obrigada | wrong ending, women say obrigada
+> now it says obrigada
+green text OBRIGADA
+below face, yellow face, happy eyes, smiling mouth, blush
+
+218 | my name is dj tom, write it please | can my name be there too? tom | dj tom!! that's me
+> now it says dj tom below the headphones
+magenta text DJ TOM
+top big object, cyan headphones
+
+219 | wrong country! belgium is black, yellow and red with upright stripes | i'm from belgium, so the stripes go down and are black, yellow, red | we need the belgian one
+> now it's the flag of belgium with upright stripes
+flag, black yellow red stripes down
+
+219 | it's for oktoberfest, so a beer next to it | prost! where's the beer | a bit more oktoberfest!
+> now a big beer stands next to the flag
+flag, black red gold stripes
+right the beer
+
+220 | she gets a million likes, so hearts above her | more likes!! | likes are hearts, let a few of them fly up
+> now three red hearts fly up above her
+person, reaching smiling, white shirt, sky skirt, long pink hair, holding the smartphone
+right object, big thick white ring, silver pole bottom
+above three tiny object, red heart
+
+221 | a little girl should blow those bubbles | nobody is blowing? put a child there | my daughter loves bubbles, can she be in it
+> now a little girl stands next to the bubble wand
+object, pink ring, thick pink pole bottom, big cyan bubbles
+left big person, child reaching smiling, yellow dress, brown ponytail hair
+
+222 | foul! he shows a red card too | and a red card pls | the ref needs his red card
+> now a red card stands next to the whistle
+object, silver ball, silver box right upper, black disc front, red strap
+right small object, tall red block
+
+223 | tomorrow looks bad, there's a storm coming | sunny? have you looked outside? thunder and lightning | she has bad news, a thunderstorm instead of the sun
+> now she points at a thunderstorm
+person, pointing smiling, red dress, red shoes, long black hair
+right small the thunderstorm
+
+224 | we always throw a stick, not a ball | the ball is gone, give him a stick | dogs love sticks more than balls
+> now the child holds a stick for the dog
+person, child reaching laughing, green shirt, blue shorts, short red hair, holding long brown pole
+right the jumping dog, facing left
+below grass
+
+225 | the one in mint didn't catch it, she should be crying | one of the two is heartbroken, the one on the far right | there's always one who cries at weddings, the last one in the row
+> now the woman in the mint dress cries
+person, cheering laughing, white gown, long brown hair, holding bouquet
+right person, lifting surprised, pink dress, long yellow hair
+right person, lifting crying, mint dress, black bun hair
+
+226 | somebody should be riding him, a girl with long hair maybe | my daughter rides him every sunday, can she sit on him | a horse needs a rider
+> now a girl rides on the black horse
+person, riding smiling, red shirt, white trousers, long brown hair
+on animal, walking, indigo body, long legs, long upright neck, sky horse mane, small head, long drooping snout, small ears, flowing tail
+
+226 | he should gallop, he's free | faster! he's a race horse | let him run with his mane in the wind
+> now the black horse gallops
+animal, running, indigo body, long legs, long upright neck, sky horse mane, small head, long drooping snout, small ears, flowing tail
+
+227 | he's called dragon, so he should breathe fire lol | bearded dragons spit fire too, don't they | fire please! it's a dragon
+> now the bearded dragon breathes fire
+animal, amber body, short thin legs, no neck, big head, no ears, orange spikes, long tail, breathing fire
+
+228 | green feels safer than blue | our company color is green, so the shield too | in green?
+> now the shield is green
+object, green shield, big the padlock front
+
+229 | we're just friends, lose the heart | the heart is too cheesy, only the tower please | it's a business trip lol, so no heart
+> now the tower stands alone without the heart
+object, thick amber bar, long thick amber pole bottom left tilted right, long thick amber pole bottom right tilted left, small amber arch bottom, huge tall narrow amber triangle top
+
+230 | my grandpa flew a propeller plane | something more old-school, with a propeller | jets are boring, he should have a propeller plane
+> now a propeller plane stands next to the pilot
+person, saluting smiling, navy suit, gold details, short black hair, brown skin, wearing white baseball cap
+right big the propeller plane
+
+230 | every pilot has cool sunglasses | aviator shades please | he looks into the sun all day, so sunglasses
+> now the pilot wears sunglasses
+person, saluting smiling, navy suit, gold details, short black hair, brown skin, wearing white baseball cap, wearing sunglasses
+right big the jet
+
+231 | the show is over, let him smile and hold flowers | he got a bouquet and he's so happy | applause! happy face, and flowers instead of the skull
+> now the actor smiles and holds a bouquet
+person, reaching smiling, black shirt, black trousers, red cape, long yellow hair, holding bouquet
+above small the masks
+
+232 | i can hardly see the worm, can it be bigger and pink | the worm is as green as the leaf, pink would be better, and bigger | where's the worm?? oh there. it should be bigger, and pink
+> now a big pink worm looks out of the apple
+object, red ball, short brown pole top, green leaf top right, big pink curve right
+
+233 | retro fridges are red | i want one of those red ones from the fifties | blue? in my kitchen everything is red
+> now the fridge is red
+object, tall red block, white bar front upper, white pole front upper left, white pole front lower left
+
+234 | where's the dj? somebody has to play | a dj with headhpones behind the desk please | does the desk play by itself?
+> now a dj with headphones stands behind the desk
+object, wide purple box, big cyan disc front left, big cyan disc front right, small red block front upper, small yellow block front lower
+behind person, dancing laughing, lime shirt, navy trousers, wearing cyan headphones
+
+235 | no bread, i'm gluten free. a carrot maybe | the baguette should be a carrot | can we swap the bread for a big carrot, that's healthier
+> now the bag has a big carrot instead of the bread
+object, tan block, big carrot top left, green cloud top, red ball top right
+
+236 | we can't afford 50, it's only 30 percent | the sale is 30 not 50 | my boss says thirty is enough
+> now the sign says 30
+object, red disc, twelve short red spikes, white text 30 front
+
+237 | i meant download, so the arrow goes down | other way round, from the cloud to me | the arrow should point down, it's a download
+> now the green arrow points down from the cloud
+object, white cloud
+below object, green arrow, lying
+
+238 | it's a secret club, they need a flag on top | a flag on the roof would be cool, a red one with a star | put a flag up there so everybody knows it's their house
+> now a red flag with a white star flies on top
+the treehouse
+left small person, child waving laughing, red shirt, brown hair
+right small person, child cheering laughing, violet dress, ponytail yellow hair
+top small flag, red cloth, white star
+
+239 | i play the trumpet, so that instead of the cello | can the cello be a trumpet | no cello in our band, but a trumpet
+> now a trumpet is on the left instead of the cello
+person, cheering, indigo suit, white afro hair, holding thin white pole
+right small the violin
+left small the trumpet
+above small the music notes, gold
+
+240 | it's a fossil, so grey like stone | they've been dead for millions of years, i'd expect something grey | it should look like it's made of stone
+> now the trilobite is grey like a fossil
+bug, oval grey body, ten short silver legs, long feelers, white stripes
+
+241 | the lion should jump through the ring | why is he just sitting there? it's a circus, he has to jump | come on lion, jump!
+> now the lion jumps towards the ring
+person, reaching, red coat, white trousers, black shoes, wearing black top hat, holding big gold ring
+right the lion, jumping, facing left
+
+242 | the board is tiny, nobody can hit that | he already had three beers, give him a bigger dartboard | even a pro would miss such a small board
+> now a big dartboard hangs next to him
+person, pointing, purple shirt, black trousers, short brown hair
+right big the dartboard
+
+243 | ours is grey, for the barbecue | here they are grey not red | red is for something else, propane comes in grey bottles
+> now the gas bottle is grey
+object, tall grey pillow, silver block top, white band, orange flame front lower
+
+244 | falling leaves are missing, it's autumn | some orange leaves in the wind please | november without leaves isn't november
+> now orange leaves fall next to the umbrella
+object, wide grey cloud, blue drops
+below huge object, wide brown canopy, short silver pole bottom
+left three tiny object, orange leaf, tilted left
+
+244 | november is so depressing, can it be more colorful | too much grey and brown, a bit of color please | the umbrella could be more cheerful than that
+> now the umbrella is bright pink with a yellow stick
+object, wide grey cloud, blue drops
+below huge object, wide magenta canopy, short yellow pole bottom
+
+245 | her mood is like a thunderstorm, show that | a dark storm cloud over her head would say it all | she could be even angrier, with lightning above her
+> now a thunderstorm hangs above her head
+person, angry reaching, black shirt, long red hair, holding the stop sign
+above small the thunderstorm
+
+246 | they're both in the air, where's the sea | water please! she's a mermaid | the ocean is missing under them
+> now the mermaid and the dolphin are in the sea
+person, waving smiling, violet shirt, green fish tail, long red hair
+right big the jumping dolphin, facing left
+below sea
+
+246 | she's the princess of the sea, so a crown and a trident | her dad is the king of the ocean, she'd have a crown and a trident | a crown on her head and a trident in her hand
+> now the mermaid wears a crown and holds a trident
+person, waving smiling, violet shirt, green fish tail, long red hair, wearing gold crown, holding trident
+right big the jumping dolphin, facing left
+
+247 | there should be a timer on it | tick tock, put a clock on it | how much time is left? a clock on the front please
+> now a clock ticks on the dynamite
+object, tall red block, two crimson bars, thick black band, tan curve top, big yellow sparks of curve, clock
+
+248 | nine legs? it's called a millipede! | way more legs please | it needs as many legs as possible
+> now the millipede has twelve legs
+object, long flat navy pillow, five sky bars, twelve short thin orange legs, navy ball right, small white ball front of ball
+
+249 | our rowing club has red blades | the blades in red, like our team | blue is the other club, ours are red
+> now both oars have red blades
+object, long thick brown pole, huge narrow tall red pillow bottom, tilted left
+behind small object, long thick brown pole, huge narrow tall red pillow bottom, tilted right
+
+250 | they hunt with eagles, so one above him | an eagle should fly over his head | put an eagle in the sky, that's his hunting partner
+> now an eagle flies above the warrior
+person, riding, crimson shirt, brown trousers, short black beard, tan skin, wearing brown fur hat, holding bow
+on the running horse
+above small the flying eagle
+
+251 | nobody's on stage! where's the singer with the microphone | somebody should stand in the light and sing | my sister sings, can she be in the spotlight
+> now a singer stands in the light
+object, tall yellow lampshade, small black bucket top upside-down, small black arch top of bucket, white plate bottom
+front person, reaching smiling, red gown, long yellow hair, holding microphone
+
+252 | in europe it's green with a white cross | ours is green, and the cross is white | green box, white cross please, that's the official one here
+> now the first aid kit is green with a white cross
+object, wide green box, big white plus front, red handle top
+
+253 | surprise, they're twins! | my sister had twins, both girls. it must be two babies | it's two girls!! can you change it
+> now two babies sit above the words it's twins
+pink text IT'S TWINS
+above two the baby
+
+254 | he should be eating, that's all they do | give him some bambo to chew on | a hungry panda with bamboo in his paw please
+> now the panda holds a piece of bamboo
+cub, white body, black patches, holding long green pole
+right object, long green pole, green leaves top
+left object, long green pole, green leaves top
+
+254 | good night version please | it's bedtime for pandas, with a moon and a sleepy face | he's so tired, let him look sleepy under the moon
+> now the sleepy panda sits under the moon
+cub, sleepy face, white body, black patches
+right object, long green pole, green leaves top
+left object, long green pole, green leaves top
+above small object, gold moon
+
+255 | flowers in her hair would be lovely | shes so pretty! flower crown? | she needs something pretty on her head, maybe flowers
+> now she wears a flower crown
+person, reaching smiling, pink gown, long yellow hair, wearing flower crown, holding the mirror
+
+255 | she should sit on the moon, that would be magical | a bit more dreamy please, maybe on a crescent moon | put her on the moon
+> now she sits on a golden crescent moon
+person, sitting smiling, pink gown, long yellow hair, holding the mirror
+on moon
+
+256 | no house inside, a little snowman please | mine has a snowman in it, with a black hat | a snowman would be cuter than the house
+> now a little snowman stands in the snow globe
+object, big sky ring, three small white dots, small white ball inside lower, white ball top of ball, black hat top of ball, wide brown box bottom
+
+256 | more christmas feeling please | it's a christmas present, so a little tree in there | i'd rather have a christmas tree inside than a house
+> now a christmas tree stands in the snow globe
+object, big sky ring, three small white dots, the christmas tree inside, wide brown box bottom
+
+257 | only two stars? the sky is full of them | on a clear night you see so many more | more stars please, that's why they're out there
+> now seven stars shine in the sky
+person, pointing, navy coat, black trousers
+right object, long thick sky pole lying tilted left, sky block right, three long brown legs
+above seven tiny object, yellow star
+
+257 | make a wish! there should be a shooting star | i saw a falling star that night, can you show it | a shooting star instead of the two normal ones
+> now a shooting star flies across the sky
+person, pointing, navy coat, black trousers
+right object, long thick sky pole lying tilted left, sky block right, three long brown legs
+above small the shooting star
+
+258 | his water buffalo should help him | a buffalo on the left please, like in vietnam | where's his buffalo
+> now a water buffalo stands next to the farmer
+person, reaching, blue shirt, navy trousers, black hair, tan skin, wearing tan straw hat
+right three tiny object, thick green pole, three long green leaves
+left the water buffalo
+below sea
+
+259 | aliens have antennas! at least two | it needs those little things on its head | without antennas it's just a green egg lol
+> now the alien has two antennas
+object, lime egg upside-down, narrow black egg front left tilted left, narrow black egg front right tilted right, tiny red bar front lower, two lime antenna
+
+259 | he comes in peace, so let him smile | too creepy, my kid is afraid of him. can he look nicer | a friendly alien please
+> now the alien smiles
+object, lime egg upside-down, narrow black egg front left tilted left, narrow black egg front right tilted right, red smile
+
+260 | it's got nothing to iron, put a shirt under it | where's the shirt? | can you put a white shirt below it, i have a job interview tomorrow
+> now a white shirt lies under the iron
+object, blue shoe, thick silver bar bottom, small black handle top, white steam
+below object, white shirt
+
+181 | he carries everything alone, he's my superhero | can he look like a superhero? he's so strong | a red cape please, he's my hero today
+> now he lifts the boxes in a red superhero cape
+person, lifting smiling, green shirt, red cape, brown hair
+top object, tan box, brown box top, small tan box top of box
+right huge the truck, facing left

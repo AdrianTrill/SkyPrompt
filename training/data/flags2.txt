@@ -1,0 +1,239 @@
+# Flags
+
+flag of cameroon | cameroon | cameroonian flag
+> a flag with three upright stripes in green, red and yellow and a yellow star in the middle
+flag, green red yellow stripes down, yellow star
+
+mali flag | mali
+> a flag with three upright stripes in green, yellow and red on a silver pole
+flag, green yellow red stripes down
+
+guinea flag | guinea conakry
+> a flag with three upright stripes in red, yellow and green on a silver pole
+flag, red yellow green stripes down
+
+flag of armenia | armenia | armenian flag
+> a flag with three flat stripes in red, blue and orange on a silver pole
+flag, red blue orange stripes
+
+bolivia | bolivian flag | flag from bolivia
+> a flag with three flat stripes in red, yellow and green on a silver pole
+flag, red yellow green stripes
+
+flag of burkina faso | burkina faso
+> a flag with a red upper and a green lower half and a yellow star in the middle
+flag, red green stripes, yellow star
+
+myanmar flag | burma
+> a flag with three flat stripes in yellow, green and red and a big white star in the middle
+flag, yellow green red stripes, white star
+
+somalia | somali flag | flag of somalia
+> a light blue flag with one white star in the middle
+flag, sky cloth, white star
+
+palau flag | palau
+> a light blue flag with a big round yellow moon in the middle
+flag, sky cloth, yellow disc
+
+flag of laos | laos
+> a flag with a red stripe above and below a wide blue one, a white disc in the middle
+flag, red blue blue red stripes, white disc
+
+niger flag | niger
+> a flag with three flat stripes in orange, white and green and an orange disc in the middle
+flag, orange white green stripes, orange disc
+
+costa rica | flag of costa rica | pura vida
+> a flag with a wide red stripe in the middle between thin white and blue stripes
+flag, blue white red red white blue stripes
+
+gabon flag | gabon
+> a flag with three flat stripes in green, yellow and blue on a silver pole
+flag, green yellow blue stripes
+
+flag of sierra leone | sierra leone
+> a flag with three flat stripes in green, white and blue on a silver pole
+flag, green white blue stripes
+
+mauritius | flag of mauritius | mauritian flag
+> a flag with four flat stripes in red, blue, yellow and green
+flag, red blue yellow green stripes
+
+bahamas flag | the bahamas
+> a flag with cyan, yellow and cyan stripes and a dark triangle on the left side
+flag, cyan yellow cyan stripes, black triangle
+
+flag of sudan | sudan
+> a flag with flat red, white and dark stripes and a green triangle on the left side
+flag, red white black stripes, green triangle
+
+azerbaijan flag | baku
+> a flag with flat blue, red and green stripes and a white crescent moon with a star
+flag, blue red green stripes, white moon
+
+flag of libya | libya
+> a flag with a red, a wide dark and a green stripe and a white crescent moon with a star
+flag, red black black green stripes, white moon
+
+german flag | germany flag | deutschland | black red gold
+> a flag with three flat stripes in black, red and gold on a silver pole
+flag, black red gold stripes
+
+french flag waving | france flag | vive la france | tricolore
+> a flag with three upright stripes in blue, white and red on a silver pole
+flag, blue white red stripes down
+
+italy flag | bandiera italiana | italia
+> a flag with three upright stripes in green, white and red on a silver pole
+flag, green white red stripes down
+
+ukraine flag | stand with ukraine | slava ukraini
+> a flag with a blue upper half and a yellow lower half on a silver pole
+flag, blue yellow stripes
+
+sweden flag | swedish cross flag | sverige
+> a blue flag with a yellow cross on a silver pole
+flag, blue yellow cross
+
+norway flag | norge | norwegian cross
+> a red flag with a white cross and a blue cross in the middle of it
+flag, red white navy cross
+
+denmark flag | dannebrog | danmark
+> a red flag with a white cross on a silver pole
+flag, red white cross
+
+swiss flag | switzerland flag | schweiz | suisse
+> a red flag with a thick white cross in the middle
+flag, red cloth, white plus
+
+japan flag | land of the rising sun flag | nippon
+> a white flag with a big red disc in the middle
+flag, white cloth, red disc
+
+canada flag | maple leaf flag | canadian pride
+> a flag with a red stripe on each side and a red maple leaf on the white middle
+flag, red white white red stripes down, red leaf
+
+usa flag | us flag | stars and stripes flag | 4th of july flag
+> a flag with red and white stripes and a blue corner full of white stars
+flag, red white red white red white red white red stripes, blue corner
+
+europe flag | eu flag with stars | european union flag
+> a blue flag with twelve golden stars in a circle
+flag, blue cloth, gold ring
+
+flag of england | england | st george's cross
+> a white flag with a thick red cross that reaches all four edges
+object, wide white box, long thick red bar front, tall thin red block front, tall silver pole left lower
+
+flag of scotland | scotland | saltire
+> a blue flag with two white bars that cross from corner to corner
+object, wide blue box, long white bar front tilted left, long white bar front tilted right, tall silver pole left lower
+
+flag of georgia | georgia country | georgian flag
+> a white flag with a big red cross and a small red cross in each of its four corners
+object, wide white box, long red bar front, tall narrow thin red block front, tiny red plus front upper left, tiny red plus front upper right, tiny red plus front lower left, tiny red plus front lower right, tall silver pole left lower
+
+pirate flag | jolly roger flag | black flag with a skull
+> a dark flag with a white skull in front of two crossed bones on a brown pole
+object, wide black box, long cream bone front tilted left, long cream bone front tilted right, white skull front, tall brown pole left lower
+
+rainbow flag waving | pride | lgbt flag | love is love flag
+> a flag with six flat stripes in all colors of the rainbow
+flag, red orange yellow green blue purple stripes
+
+trans flag | transgender pride flag
+> a flag with five flat stripes in light blue, pink, white, pink and light blue
+flag, sky pink white pink sky stripes
+
+chequered flag | finish line flag | race flag | formula racing finish
+> a white flag with a pattern of dark squares on a silver pole
+object, wide white box, small wide low black block front upper left, small wide low black block front upper right, small wide low black block front, small wide low black block front lower left, small wide low black block front lower right, tall silver pole left lower
+
+white flag | i surrender | i give up | peace please
+> a plain white flag on a silver pole
+flag, white cloth
+
+red flag | warning flag | huge red flag
+> a plain red flag on a silver pole
+flag, red cloth
+
+football fan | fan with a flag | come on you reds | cheering for my team
+> a laughing fan in a red shirt and white trousers raises both arms and swings a red flag
+person, cheering laughing, red shirt, white trousers, short brown hair, holding red flag
+
+brazil fan | brasil | world cup supporter
+> a cheering woman in a yellow shirt and blue trousers with long dark hair waves a green flag
+person, cheering smiling, yellow shirt, blue trousers, black long hair, holding green flag
+
+man waving a white flag | surrender | we give up
+> a sad man in a brown shirt holds up a white flag
+person, reaching sad, brown shirt, olive trousers, holding white flag
+
+dog holding a flag | patriotic puppy
+> a light brown dog with floppy ears sits upright and holds a blue flag
+cub, sitting, tan body, floppy ears, cream belly, holding blue flag
+
+bear with a german flag | germany bear | teddy from berlin
+> a brown bear waves next to a flag with black, red and golden stripes
+cub, waving, brown body, tan belly
+right flag, black red gold stripes
+
+astronaut plants a flag on the moon | moon landing flag
+> an astronaut in a white spacesuit holds a red flag and stands on a big silver moon
+person, reaching, white spacesuit, cyan trousers, holding red flag
+on object, silver ball, grey dots
+
+soldier salutes the flag | saluting the french flag
+> a soldier in a green suit salutes in front of a big flag in blue, white and red
+person, saluting, green suit, green trousers, brown shoes, wearing green helmet
+right big flag, blue white red stripes down
+
+flag on the top of a mountain | we made it to the summit | reached the peak
+> a pointed blue mountain with a big red flag on its peak, a small white cloud next to it
+object, indigo triangle, red flag top, small white cloud left upper
+
+golf flag | hole in one | golf course
+> a green hill with a red flag in the hole and a small white ball next to it
+object, wide green hill, big red flag top, tiny white ball top left
+
+sandcastle with a flag | castle at the beach with a flag
+> a golden sandcastle with a tall tower in the middle, two small towers, a brown door and a small brown flag
+building, tall amber crenel block, left narrow amber crenel block, right narrow amber crenel block, no windows, brown door, flag
+below sand
+
+party bunting | string of colorful flags | garden party decoration
+> a long rope with three big triangular flags in red, green and magenta that hang down
+object, long thick tan rope lying, small red triangle bottom left upside-down, small green triangle bottom upside-down, small magenta triangle bottom right upside-down
+
+germany and austria | two flags next to each other | german austrian friendship
+> two flags whose poles stand side by side, one red, white and red, the other black, red and gold
+flag, red white red stripes, facing left
+right flag, black red gold stripes
+
+pirate captain with his flag | pirates ahoy
+> a pirate in a red coat with a dark beard stands next to a dark flag with a white skull
+person, pointing smiling, red coat, brown trousers, black short beard, wearing pirate hat
+right object, wide black box, long cream bone front tilted left, long cream bone front tilted right, white skull front, tall brown pole left lower
+
+race car at the finish line | winning the race | checkered flag and race car
+> a red race car drives towards a flag with a pattern of dark and white squares
+car, race, red body
+right object, wide white box, small wide low black block front upper left, small wide low black block front upper right, small wide low black block front, small wide low black block front lower left, small wide low black block front lower right, tall silver pole left lower
+
+penguin with a flag at the south pole | antarctica
+> a dark blue penguin with a white belly stands in the snow next to a red flag
+bird, short stout upright indigo body, white belly, indigo wings, no neck, big head, short orange beak, short legs
+right flag, red cloth
+below snow
+
+girl with a rainbow flag | pride parade | happy pride
+> a laughing girl in a white shirt and blue trousers cheers next to a big rainbow flag
+person, cheering laughing, white shirt, blue trousers, magenta long hair
+right flag, red orange yellow green blue purple stripes
+
+flag with a heart | flag of love | make love not war flag
+> a white flag with a big red heart in the middle on a silver pole
+object, wide white box, big red heart front, tall silver pole left lower

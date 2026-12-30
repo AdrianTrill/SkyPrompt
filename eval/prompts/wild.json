@@ -1,0 +1,205 @@
+{
+  "purpose": "Open wishes, the way people type them. Written before the training data of the second model, and kept out of it. May be looked at and tuned on.",
+  "prompts": [
+    {
+      "id": "w01",
+      "kind": "odd",
+      "text": "a wombat with a backpack"
+    },
+    {
+      "id": "w02",
+      "kind": "odd",
+      "text": "a barber cutting hair"
+    },
+    {
+      "id": "w03",
+      "kind": "odd",
+      "text": "a wheelbarrow full of pumpkins"
+    },
+    {
+      "id": "w04",
+      "kind": "odd",
+      "text": "a samovar"
+    },
+    {
+      "id": "w05",
+      "kind": "odd",
+      "text": "two dogs playing with a ball"
+    },
+    {
+      "id": "w06",
+      "kind": "odd",
+      "text": "a cat chasing a mouse"
+    },
+    {
+      "id": "w07",
+      "kind": "odd",
+      "text": "a giant robot attacking a city"
+    },
+    {
+      "id": "w08",
+      "kind": "odd",
+      "text": "a whale in the sky under the moon"
+    },
+    {
+      "id": "w09",
+      "kind": "odd",
+      "text": "a snail carrying a house on its back"
+    },
+    {
+      "id": "w10",
+      "kind": "odd",
+      "text": "a toaster with two slices of bread"
+    },
+    {
+      "id": "w11",
+      "kind": "odd",
+      "text": "an accordion"
+    },
+    {
+      "id": "w12",
+      "kind": "odd",
+      "text": "a shark in a suit"
+    },
+    {
+      "id": "w13",
+      "kind": "odd",
+      "text": "a king sitting on a throne"
+    },
+    {
+      "id": "w14",
+      "kind": "odd",
+      "text": "a cactus wearing a sombrero"
+    },
+    {
+      "id": "w15",
+      "kind": "odd",
+      "text": "a man walking his dog"
+    },
+    {
+      "id": "w16",
+      "kind": "odd",
+      "text": "a ninja on a rooftop"
+    },
+    {
+      "id": "w17",
+      "kind": "odd",
+      "text": "three ducks in a row"
+    },
+    {
+      "id": "w18",
+      "kind": "odd",
+      "text": "a sad clown in the rain"
+    },
+    {
+      "id": "w19",
+      "kind": "odd",
+      "text": "a wolf howling at the moon"
+    },
+    {
+      "id": "w20",
+      "kind": "odd",
+      "text": "a pineapple with sunglasses"
+    },
+    {
+      "id": "w21",
+      "kind": "odd",
+      "text": "a boxing kangaroo"
+    },
+    {
+      "id": "w22",
+      "kind": "odd",
+      "text": "a bear sleeping in a hammock"
+    },
+    {
+      "id": "w23",
+      "kind": "odd",
+      "text": "a heart with a key"
+    },
+    {
+      "id": "w24",
+      "kind": "odd",
+      "text": "a tree with a red door"
+    },
+    {
+      "id": "w25",
+      "kind": "odd",
+      "text": "a bee on a sunflower"
+    },
+    {
+      "id": "w26",
+      "kind": "odd",
+      "text": "a knight fighting a dragon"
+    },
+    {
+      "id": "w27",
+      "kind": "odd",
+      "text": "a blue vintage car with a surfboard on the roof"
+    },
+    {
+      "id": "w28",
+      "kind": "odd",
+      "text": "an old man feeding pigeons"
+    },
+    {
+      "id": "w29",
+      "kind": "odd",
+      "text": "a hot dog with legs"
+    },
+    {
+      "id": "w30",
+      "kind": "odd",
+      "text": "a scarecrow with a crow on its arm"
+    },
+    {
+      "id": "w31",
+      "kind": "odd",
+      "text": "a sewing machine"
+    },
+    {
+      "id": "w32",
+      "kind": "odd",
+      "text": "a baby in a crib"
+    },
+    {
+      "id": "w33",
+      "kind": "odd",
+      "text": "winter"
+    },
+    {
+      "id": "w34",
+      "kind": "odd",
+      "text": "freedom"
+    },
+    {
+      "id": "w35",
+      "kind": "odd",
+      "text": "i love pizza"
+    },
+    {
+      "id": "w36",
+      "kind": "odd",
+      "text": "good night"
+    },
+    {
+      "id": "w37",
+      "kind": "odd",
+      "text": "happy new year 2027"
+    },
+    {
+      "id": "w38",
+      "kind": "odd",
+      "text": "happy birthday mom"
+    },
+    {
+      "id": "w39",
+      "kind": "odd",
+      "text": "a spider hanging from a thread"
+    },
+    {
+      "id": "w40",
+      "kind": "odd",
+      "text": "a coral reef"
+    }
+  ]
+}

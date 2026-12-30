@@ -1,6 +1,6 @@
-"""Live mode: a model of your own designs whatever you type, on the spot.
+"""SkyPrompt on your own computer, with a language model that designs whatever you type.
 
-    uv run python -m skyprompt.live               the small model that was trained on this Mac
+    uv run python -m skyprompt.live               the small model from this Mac, which runs in the page
     uv run python -m skyprompt.live --model env   any other language model, from .env
 
 Needs the built page (cd web && npm run build). Only this computer can reach the server. The page never learns
@@ -14,6 +14,7 @@ import threading
 import traceback
 from collections.abc import AsyncGenerator, Awaitable, Callable, Iterator
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 from typing import Any
 
 import uvicorn
@@ -27,13 +28,13 @@ from skyprompt.camera import SITE, Camera
 from skyprompt.designer import DesignError, RefusedError
 from skyprompt.model import Model, ModelError, StoppedError
 from skyprompt.reviewer import versions
-from skyprompt.settings import SettingsError, load_settings
+from skyprompt.settings import ROOT, SettingsError, load_settings
+
+OWN = ROOT / "work" / "browser" / "model"  # made by training/to_browser.py
 
 
 class Wish(BaseModel):
     prompt: str = Field(min_length=1, max_length=200)
-    # The prompt with the recipes of the closest shapes, for the small model.
-    question: str = Field(default="", max_length=8000)
 
 
 # What a designer yields goes to the page as it is. Its second argument says when to stop.
@@ -41,13 +42,12 @@ Designer = Callable[[Wish, Callable[[], bool]], Iterator[dict[str, Any]]]
 
 
 class Workshop:
-    """Designs one wish at a time, in a thread of its own, because both Playwright's browser and the models of
-    MLX only work in the thread that opened them. A design stops when nobody is waiting for it any more."""
+    """Designs one wish at a time, in a thread of its own, because Playwright's browser only works in the
+    thread that opened it. A design stops when nobody is waiting for it any more."""
 
-    def __init__(self, designer: Designer, prepare: Callable[[], None] = lambda: None) -> None:
+    def __init__(self, designer: Designer) -> None:
         self._designer = designer
         self._thread = ThreadPoolExecutor(1)
-        self._thread.submit(prepare)
 
     def _work(self, wish: Wish, stopped: threading.Event) -> Iterator[dict[str, Any]]:
         if stopped.is_set():
@@ -84,9 +84,10 @@ class Workshop:
             stopped.set()
 
 
-def create_app(designer: Designer, model: str = "own", prepare: Callable[[], None] = lambda: None) -> FastAPI:
+def create_app(designer: Designer | None = None, model: Path | None = None) -> FastAPI:
+    """With a designer it answers wishes. With the folder of a small model the page designs them itself."""
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
-    workshop = Workshop(designer, prepare)
+    mode = "data-live" if designer else 'data-model="/model"'
 
     @app.middleware("http")
     async def only_this_page(request: Request, answer: Callable[[Request], Awaitable[Response]]) -> Response:
@@ -105,13 +106,18 @@ def create_app(designer: Designer, model: str = "own", prepare: Callable[[], Non
         file = SITE / name / "index.html"
         if not file.resolve().is_relative_to(SITE.resolve()) or not file.exists():
             return Response(status_code=404)
-        html = file.read_text(encoding="utf-8").replace("<html", f'<html data-live="{model}"', 1)
+        html = file.read_text(encoding="utf-8").replace("<html", f"<html {mode}", 1)
         return HTMLResponse(html, headers={"Cache-Control": "no-store"})
 
-    @app.post("/design")
-    def design(wish: Wish) -> StreamingResponse:
-        return StreamingResponse(workshop.design(wish), media_type="application/x-ndjson")
+    if designer:
+        workshop = Workshop(designer)
 
+        @app.post("/design")
+        def design(wish: Wish) -> StreamingResponse:
+            return StreamingResponse(workshop.design(wish), media_type="application/x-ndjson")
+
+    if model:
+        app.mount("/model/resolve/main", StaticFiles(directory=model))
     app.mount("/", StaticFiles(directory=SITE))
     return app
 
@@ -130,31 +136,6 @@ def language_model(rounds: int | None) -> Designer:
     return design
 
 
-def own_model() -> tuple[Designer, Callable[[], None]]:
-    """The small trained model and its eyes, both on this Mac. The second function loads them in advance."""
-    from skyprompt.apprentice import Apprentice, check_trained, tries
-    from skyprompt.eyes import SMALL, Eyes
-
-    check_trained()
-    tools: list[tuple[Apprentice, Eyes, Camera]] = []
-
-    def prepare() -> None:
-        if not tools:
-            tools.append((Apprentice(), Eyes(SMALL), Camera().__enter__()))
-
-    def design(wish: Wish, stopped: Callable[[], bool]) -> Iterator[dict[str, Any]]:
-        prepare()
-        apprentice, eyes, camera = tools[0]
-        nothing = True
-        for made in tries(apprentice, camera, eyes, wish.prompt, wish.question, stopped=stopped):
-            nothing = False
-            yield {"recipe": made.recipe, "note": "designed by your own model"}
-        if nothing and not stopped():
-            yield {"problem": "The small model found no recipe for that. Try other words."}
-
-    return design, prepare
-
-
 def main() -> None:
     options = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     options.add_argument("--port", type=int, default=8010)
@@ -163,15 +144,13 @@ def main() -> None:
     chosen = options.parse_args()
     if not (SITE / "index.html").exists():
         raise SystemExit("The page isn't built yet. Run: cd web && npm run build")
+    if chosen.model == "own" and not (OWN / "tensor-cache.json").exists():
+        raise SystemExit(f"There is no trained model in {OWN}. See training/README.md")
     try:
-        if chosen.model == "own":
-            designer, prepare = own_model()
-        else:
-            designer, prepare = language_model(chosen.rounds), lambda: None
-    except (SettingsError, ModelError, FileNotFoundError) as error:
+        app = create_app(model=OWN) if chosen.model == "own" else create_app(language_model(chosen.rounds))
+    except (SettingsError, ModelError) as error:
         raise SystemExit(str(error)) from None
     print(f"Open http://127.0.0.1:{chosen.port} (Ctrl+C stops it)", flush=True)
-    app = create_app(designer, chosen.model, prepare)
     uvicorn.run(app, host="127.0.0.1", port=chosen.port, log_level="warning")
 
 

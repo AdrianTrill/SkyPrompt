@@ -1,7 +1,8 @@
 // Photographs shapes for the tools on the Mac (python/skyprompt/camera.py), exactly as the page shows them.
 import { BASE } from '../base';
 import { Planner, Show, type Plan, type Target } from '../core/core';
-import { cook, mend } from '../kits/recipe.ts';
+import { readAnswer, type Answer } from '../designer/answer.ts';
+import { cook } from '../kits/recipe.ts';
 import { Library } from '../match/library.ts';
 import { drawText } from '../picture';
 import { quoted } from '../prompt';
@@ -19,11 +20,12 @@ interface PhotoOptions {
 const nextFrame = () => new Promise((resolve) => requestAnimationFrame(resolve));
 
 export async function openStudio(canvas: HTMLCanvasElement): Promise<void> {
-  const [stage, show, planner] = await Promise.all([Stage.create(canvas, DRONES, false), Show.load(DRONES), Planner.load()]);
+  const rows = fetch(`${BASE}/library/shapes.json`).then((reply) => reply.json() as Promise<[string[], string, string][]>);
+  const [stage, show, planner, library] = await Promise.all([Stage.create(canvas, DRONES, false), Show.load(DRONES), Planner.load(), rows.then((r) => Library.from(r))]);
 
   /** Puts the drones where they belong at once, without the flight. Takes a shape, or a recipe as text. */
   async function photograph(value: unknown, { plain, turn, moment }: PhotoOptions): Promise<string> {
-    const shape = typeof value === 'string' ? cook('photo', value) : parseShape(value);
+    const shape = typeof value === 'string' ? cook('photo', value, library.known) : parseShape(value);
     show.restart();
     const plan = planner.plan(show.positions.slice(), { kind: 'parts', numbers: encodeShape(shape), count: shape.parts.length });
     if (!plan) return 'The drones do not fit into this shape';
@@ -43,14 +45,13 @@ export async function openStudio(canvas: HTMLCanvasElement): Promise<void> {
   let flights = 0;
   /** For films: sends the drones on their way, as if somebody had typed this, and then moves the show on by one picture at a time. */
   async function takeOff(prompt: string): Promise<void> {
-    const library = Library.from((await (await fetch(`${BASE}/library/shapes.json`)).json()) as [string[], string, string][]);
     const text = quoted(prompt);
     let target: Target;
     if (text) {
       const { data, width, height } = drawText(text, stage.aspect);
       target = { kind: 'picture', rgba: data, width, height };
     } else {
-      const shape = cook('film', library.answer(prompt)!.recipe);
+      const shape = cook('film', library.answer(prompt)!.recipe, library.known);
       target = { kind: 'parts', numbers: encodeShape(shape), count: shape.parts.length };
     }
     upcoming = planner.plan(show.stop(), target)!;
@@ -68,6 +69,9 @@ export async function openStudio(canvas: HTMLCanvasElement): Promise<void> {
     return show.flying || upcoming !== null;
   }
 
-  Object.assign(window, { photograph, mend, takeOff, step });
+  /** What the page makes of an answer of the small model. */
+  const read = (text: string): Answer => readAnswer(text, library.known);
+
+  Object.assign(window, { photograph, read, takeOff, step });
   document.body.dataset.studio = 'ready';
 }

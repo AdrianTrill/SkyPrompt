@@ -1,0 +1,457 @@
+laptop | an open laptop | notebook computer
+> an open laptop with a bright blue screen in a dark frame and a silver keyboard with dark keys
+object, black box, big sky screen, wide thick silver bar bottom, black keys of bar
+
+love message on a phone | a heart on my phone
+> a tall dark phone with a white screen shows a big red heart
+object, narrow tall black block, big white screen, big red heart front
+
+ringing telephone | old rotary phone is ringing | the phone rings
+> an old red telephone with a round white dial and a big handset on top rings, yellow lines fly up
+object, red lampshade, big white disc front, black dots of disc, wide flat red arch top, yellow sparks of arch
+
+smartwatch | fitness watch with heart rate
+> a square dark smartwatch with an orange strap shows a red heart on its white screen
+object, black block, big white screen, red heart front, tall orange box top, tall orange box bottom
+
+usb stick | flash drive | memory stick
+> a blue usb stick with a silver plug on top that has two dark holes
+object, narrow tall blue block, small silver block top, two small black block front of block
+
+floppy disk | save icon | old diskette
+> a square blue floppy disk with a silver slider on top and a white label below
+object, blue block, silver box front upper, wide white box front lower
+
+compact disc | a cd
+> a shiny silver disc with a sky blue ring and a small dark hole in the middle
+object, silver disc, big sky ring front, small white disc front, small black disc front of disc
+
+server | server rack | data center
+> a tall dark server rack with silver stripes and small lime lights
+object, narrow tall black block, six silver stripes, lime dots
+
+wifi router | internet router | my wifi box
+> a low white router with three antennas on top and four small lime lights
+object, wide low white box, three silver cyan antenna, four lime buttons
+
+satellite dish | dish antenna | tv dish
+> a big white dish points to the sky, it stands on a silver pole
+object, white bowl tilted right, silver antenna, thick silver pole bottom, silver bar bottom of pole
+
+satellite | a satellite in space with solar panels
+> a golden satellite with an antenna and two wide blue solar panels with white lines
+object, gold block, big wide blue box left, white grid of box, big wide blue box right, white grid of box, silver antenna
+
+movie camera | old film camera on a tripod | cinema camera
+> an old dark film camera with two silver film wheels on top stands on three long legs
+object, black box, two big silver wheel top, silver block right, three long silver legs
+
+film projector | movie projector | home cinema
+> a dark film projector with two silver film wheels throws a wide yellow beam of light to the right
+object, black box, two big silver wheel top, huge yellow wedge right, two black feet
+
+old television | retro tv | tv with antenna
+> an old brown television with a round cyan screen, two antennas and two legs
+object, brown box, big cyan pillow front, two silver antenna, two brown legs
+
+flat screen tv | watching tv | television
+> a wide flat television shows a green hill under a yellow sun
+object, wide black box, big sky screen, green hill front lower, small yellow disc front right upper, thick silver bar bottom
+
+game controller | gamepad | video game controller
+> a white game controller with a dark cross on the left, two red buttons on the right and two round grips
+object, wide white pillow, white oval bottom left, white oval bottom right, black plus front left, two small red disc front right
+
+handheld game console | retro handheld game
+> a silver handheld game with a lime screen on top, a dark cross and two magenta buttons below
+object, tall silver box, wide lime box front upper, small black plus front left lower, two tiny magenta disc front right lower
+
+arcade machine | arcade game | retro arcade cabinet
+> a tall purple arcade machine with a cyan screen, a yellow control panel and a red joystick
+object, narrow tall purple block, big cyan block front upper, thick yellow bar front, small red ball front lower, small thick red bar top
+
+joystick | flight stick for games
+> a joystick with a big red ball on a silver stick stands on a wide dark box with a yellow button
+object, wide low black box, thick silver pole top, big red ball top of pole, small yellow disc front right
+
+loudspeaker | speaker box | a big speaker
+> a tall dark speaker box with a big silver circle below and a small one above
+object, narrow tall black block, big silver disc front lower, black disc front of disc, small silver disc front upper
+
+boombox | ghetto blaster | portable stereo from the eighties
+> a wide silver boombox with a handle on top, two big dark speakers and a red cassette door
+object, wide silver box, black handle top, big black disc front left, big black disc front right, small red box front
+
+cassette tape | music cassette | mixtape
+> a wide red cassette tape with a white label and two dark wheels
+object, wide red box, big wide white pillow front, black wheel front left, black wheel front right
+
+studio microphone | old microphone | retro mic
+> an old silver microphone with dark stripes stands on a short dark stand
+object, silver egg, five black stripes, thick black pole bottom, black dome bottom of pole
+
+walkie talkie | two way radio
+> a yellow walkie talkie with a thick dark antenna, a lime screen and three dark stripes
+object, narrow tall yellow block, thick black pole top left, small lime box front upper, small black disc front lower
+
+robot waving hello | friendly robot | a robot
+> a silver robot with a square head, cyan eyes and an antenna waves with one arm
+object, silver block, silver box top, big cyan eyes of box, silver antenna of box, silver arms, two thick silver legs, red buttons
+
+sad old robot | lonely robot
+> a rusty robot with a square head looks sad, its arms and legs are grey
+object, rust block, rust box top, big white eyes of box, black frown of box, grey arms, two thick grey legs
+
+robot arm | industrial robot | factory robot arm
+> an orange robot arm on a dark base bends to the right and holds a silver gripper
+object, wide low black box, thick orange pole top, big orange ball top of pole, long thick orange bar tilted right right of ball, silver magnet bottom right of bar
+
+an old computer | retro computer says hey | desktop pc from the eighties
+> an old cream computer with a dark screen shows the green word HEY, a tan keyboard lies in front of it
+object, cream block, wide black box front upper, lime text HEY front of box, wide low tan box bottom, white keys of box
+
+smartphone with colorful apps | mobile phone | cell phone
+> a tall dark smartphone with a white screen shows six app icons in different bright colors
+object, narrow tall black block, big white screen, small red block front left upper, small lime block front right upper, small blue block front left, small orange block front right, small magenta block front left lower, small cyan block front right lower
+
+charging phone | phone on the charger
+> a tall dark phone shows a big lime lightning bolt, a silver cable comes out at the bottom
+object, narrow tall black block, big navy screen, big lime bolt front, short thin silver pole bottom
+
+red phone booth | telephone box
+> a tall narrow red phone booth with big cyan windows and a round red roof
+object, narrow tall red block, big cyan screen, red grid of screen, small red dome top, small red bar bottom
+
+wristwatch | an elegant watch
+> a round golden wristwatch with white hours on a dark dial and a brown leather strap
+object, gold ring, white clock, tall brown box top, tall brown box bottom
+
+computer mouse | pc mouse
+> a white computer mouse with two buttons divided by dark lines and a wavy dark cable on top
+object, white egg, thin black band, thick black pole front upper, big black curve top
+
+surveillance camera | security camera | cctv
+> a white security camera with a dark lens and a red light hangs from a grey arm and looks down
+object, wide low white box, narrow black block right, small red disc front right, thick grey pole top, thick grey bar top of pole, tilted right
+
+instant camera with a photo | polaroid picture comes out of a camera
+> a white camera with a dark lens and a yellow flash, a photo of the blue sky comes out below
+object, white block, black disc front, cyan disc front of disc, tiny yellow block front left upper, big white block bottom, big sky block front of block
+
+camera with flash | taking a photo | photo camera
+> a dark camera with a big silver lens and a red button, its flash on top shines yellow
+object, wide black box, big silver disc front, cyan disc front of disc, tiny red box top right, small black box top, huge yellow sparks of box
+
+clapperboard | film clapper | lights camera action
+> a dark film clapper with white bars on its top edge and the yellow word CUT
+object, wide black box, wide thick black bar top, seven white bars of bar, yellow text CUT front
+
+remote control | tv remote | where is the remote
+> a long dark remote control with a red button on top, three white buttons and a silver ring below
+object, narrow tall black block, small red disc front upper, three white buttons, big silver ring front lower
+
+headphones | big headphones | headset for music
+> big headphones with a silver bow on top and two thick red ear cups
+object, silver arch, narrow tall red pillow sides lower
+
+gramophone | old phonograph
+> an old gramophone with a big golden horn that opens upwards, on a brown wooden box
+object, brown box, black plate top, huge gold funnel tilted right top right, black feet
+
+vinyl record | a record | lp
+> a round dark vinyl record with a red label and a small white hole in the middle
+object, black disc, red disc front, tiny white disc front of disc
+
+old radio | antique radio | grandma's radio
+> an old brown radio with a round top, a big tan speaker with dark bars and two gold buttons
+object, brown block, brown dome top, big tan disc front upper, black bars of disc, small gold disc front left lower, small gold disc front right lower
+
+quadcopter | drone | camera drone
+> a dark flying drone with two round white rotors on top, a cyan camera and two short legs
+object, wide flat black pillow, tiny white plate top left, tiny white plate top right, small low black box bottom, small cyan disc front of box, two short silver legs
+
+solar panel | solar energy | solar power
+> a wide blue solar panel with white lines stands on a silver pole under a bright yellow sun
+object, wide blue box, white grid, thick silver pole bottom, silver bar bottom of pole
+above small object, yellow ball, yellow rays
+
+battery | a full battery
+> a green battery with a silver tip, a gold band and a big white lightning bolt
+object, narrow tall green block, small silver box top, thick gold band top, big white bolt front
+
+low battery | empty battery | I have no energy left
+> a white empty battery frame, only one small red block is left inside
+object, wide low white frame, narrow red block inside left, small white block right
+
+power plug | electric plug
+> an orange plug with two silver pins on top and a dark cable below
+object, orange bucket upside-down, two thick silver pole top, long black pole bottom
+
+nuclear power plant | cooling towers | atomic power station
+> two big silver cooling towers with white smoke rising from them
+object, tall silver lampshade, big white smoke
+right object, tall silver lampshade, big white smoke
+
+oil rig | oil platform in the sea | drilling platform
+> an orange oil platform with a tall silver tower and a burning flame stands on four legs in the sea
+object, wide low orange box, four long thick silver legs, narrow tall silver triangle top, orange flame top right
+below sea
+
+water wheel | old mill wheel
+> a big brown water wheel with paddles turns in blue waves
+object, brown wheel, twelve short brown spikes, cyan water
+
+electric car charging station | ev charger
+> a tall white charging station with a cyan screen, a big lime lightning bolt and a dark cable
+object, narrow tall white block, small cyan box front upper, big lime bolt front, big black curve right
+
+gas pump | petrol station pump | fuel pump
+> a tall red gas pump with a white display, a white drop on its front and a dark hose
+object, narrow tall red block, big white box front upper, white drop front, big black curve right, small thick grey bar bottom
+
+sad broken phone | my phone is broken | dead phone
+> a tall dark phone with a white screen makes a sad face with big eyes and a bent mouth
+object, narrow tall black block, big white screen, big sky eyes, big black frown
+
+printer | a printer prints a page
+> a wide grey printer with lime buttons, white paper goes in on top and a big printed page comes out below
+object, wide grey box, low white box top, big low white paper bottom, three lime buttons
+
+record player | turntable | playing vinyl
+> a brown record player with a big dark record with a red middle and a silver arm on the right
+object, brown box, big black disc front, red disc front of disc, long thick silver pole tilted left front right
+
+mars rover | robot car on mars
+> a golden rover with three dark wheels, a blue solar panel and a camera on a pole drives over sand
+object, wide low gold box, three black wheels, low blue box top left, white grid of box, thick silver pole top right, small white box top of pole
+below sand
+
+wind turbine | wind power
+> a tall silver wind turbine with three long white blades and a red hub stands on green grass
+object, long silver pole, white propeller back upper
+below grass
+
+power socket | wall outlet | electric outlet
+> a square white wall socket with a round grey middle and two dark holes
+object, white block, big grey disc front, two small navy disc front of disc
+
+light bulb | I have an idea | glowing light bulb
+> a big yellow light bulb with a silver base shines with white rays all around
+object, yellow pear upside-down, small silver box bottom, white rays
+
+speed meter | gauge with a needle | meter in the green
+> a half round meter with rainbow colors and a thick white needle that points to the right
+object, rainbow, long thick white pole tilted right front, small white disc front lower
+
+hot summer day thermometer | hot weather | it is so hot today
+> a white thermometer filled with red, next to it a bright yellow sun with rays
+object, narrow tall thin white pillow, big red ball bottom, huge thick red pole front
+right small object, yellow ball, yellow rays
+
+cuckoo clock | black forest clock
+> a brown wooden clock with a pointed roof, two gold chains hang below and a yellow bird sits on top
+object, brown frame, rust roof top, white clock, gold chain bottom left, gold chain bottom right
+top small bird, yellow body, orange beak, short legs
+
+grandfather clock | tall old clock with a pendulum
+> a tall brown clock with a white dial under a pointed roof and a round golden pendulum
+object, narrow tall brown block, rust frame top, white clock of frame, brown roof top of frame, gold disc front swinging
+
+ringing alarm clock | alarm clock | time to wake up
+> a round red alarm clock with two bells and two feet rings, yellow lines fly up
+object, red ring, white clock, small gold dome top left, small gold dome top right, red feet, yellow sparks
+
+stopwatch | timer | how fast can you run
+> a round silver stopwatch with a dark dial and a big red button on top
+object, silver ring, white clock, small silver block top, small thick red bar top of block
+
+sundial | old sun clock
+> a flat grey stone plate on a pillar with a golden pointer, the yellow sun shines above it
+object, wide silver plate, big gold wedge top, thick grey pole bottom, grey bar bottom of pole
+above small object, yellow ball, yellow rays
+
+3d printer | 3d printing a vase
+> a dark square 3d printer, a silver print head hangs above an orange vase
+object, black frame, small silver block inside upper, orange vase inside lower, thick black bar bottom
+
+factory with smoking chimneys | factory | industry
+> a wide red factory with yellow windows and two tall grey chimneys with silver smoke
+object, wide rust box, tall grey bucket upside-down top left, silver smoke of bucket, tall grey bucket upside-down top right, silver smoke of bucket, five yellow windows
+
+radio tower | transmission tower | broadcasting tower
+> a tall pointed red tower with white stripes, yellow signals shoot from its top
+object, narrow tall red triangle, three white stripes, small red ball top, huge yellow sparks of ball
+
+typewriter | old typewriter
+> an old red typewriter with white keys, a sheet of white paper sticks out of it on top
+object, wide low red lampshade, white paper top, long thick black pole lying top, white keys
+
+electric scooter | e-scooter | kick scooter
+> a scooter with a long dark board, two dark wheels and a tall silver handlebar on the right
+object, long lime bar, two black wheels, big silver pole top right, thick black bar top of pole
+
+lava lamp | retro lava lamp
+> a tall yellow lava lamp with red blobs floating inside and a silver foot
+object, narrow tall yellow egg, red disc front lower, small red disc front, tiny red disc front upper, big silver lampshade bottom
+
+keyboard | computer keyboard
+> a wide dark keyboard with two rows of white keys and a long space bar below
+object, wide low black box, six short white keys, huge flat black box bottom, six short white keys of box, huge flat black box bottom of box, big white bar front of box
+
+oil pump | pumpjack | oil well pump
+> a red oil pump with a big curved head on a long beam that rests on a dark triangle
+object, narrow tall black triangle, long thick red bar top, big red moon upside-down left of bar, short silver rope bottom left of bar, tiny grey block bottom right of bar
+
+electricity pylon | power line tower | high voltage tower
+> a tall pointed silver power tower with two wide white arms and yellow lightning on both sides below
+object, narrow tall silver triangle, small white bar back upper, white bar back, yellow bolt sides lower
+
+freezing cold thermometer | very cold weather | below zero
+> a white thermometer with only a little blue at the bottom stands in falling snow
+object, narrow tall thin white pillow, big blue ball bottom, thick blue pole front lower, white snow
+
+pocket watch | old watch on a chain
+> a round golden pocket watch with a dark dial hangs on a golden chain
+object, gold ring, white clock, big gold chain top
+
+digital clock | digital alarm clock | it is seven thirty
+> a wide dark digital clock shows the red time 7:30
+object, wide low black box, red text 7:30 front
+
+hourglass | sand clock | time is running out
+> a cyan hourglass with golden ends, golden sand runs from the upper half into the lower one
+object, cyan hourglass
+
+time flies | a clock with wings | flying clock
+> a round golden clock with a dark dial flies on two white wings
+object, gold ring, white clock, white wings
+
+metronome | pendulum for keeping the beat
+> a tall pointed brown metronome with a long silver needle that leans to the right
+object, narrow tall brown lampshade, huge silver pole tilted right front, thick gold bar bottom
+
+calculator | pocket calculator
+> a tall grey calculator with a lime display on top and two rows of round white buttons
+object, narrow tall grey block, big lime box front upper, three white buttons, black box front lower, three white buttons of box
+
+electric fan | table fan | a fan on a hot day
+> a round silver fan with three big cyan blades stands on a silver foot
+object, silver ring, big cyan propeller inside, thick silver pole bottom, big silver dome bottom of pole
+
+conveyor belt | factory conveyor belt with boxes | assembly line
+> three boxes travel on a long dark conveyor belt with five silver rollers
+object, long flat black pillow, five silver disc front, small brown block top left, small gold block top, small brown block top right
+
+radar screen | radar
+> a round green radar screen with lime rings, a lime line and small red dots
+object, forest disc, big lime ring front, small lime ring front, lime pole tilted right front upper, tiny red disc front left upper, tiny red disc front right lower
+
+ai chip | microchip | computer chip with the letters ai
+> a square dark computer chip with silver pins above and below and the big yellow letters AI
+object, black block, big silver comb upside-down top, big silver comb bottom, yellow text AI front
+
+disco ball | mirror ball | party ball
+> a silver mirror ball with dark lines hangs on a pole, magenta light shines all around
+object, silver ball, black grid, thick silver pole top, short magenta rays
+
+play button | press play | video play icon
+> a round red button with a big white triangle that points to the right
+object, red disc, big white triangle front, lying
+
+power button | switch it on | on off button
+> a lime ring with a thick lime line in its upper half, the sign for power
+object, lime ring, thick lime pole inside upper
+
+settings icon | gear icon | settings
+> a big silver gear with a dark hole in the middle
+object, silver gear
+
+new email | you got mail | one unread message
+> a big white envelope with a round red sign that shows the number 1
+object, white envelope, red disc front right upper, white text 1 front of disc
+
+typing message | chat bubble | someone is typing
+> a sky blue speech bubble with three white dots inside
+object, sky pillow, three big white buttons, sky wedge bottom left
+
+error 404 | page not found | my computer has an error
+> a dark computer screen on a short silver stand shows the big yellow number 404
+object, wide black box, big navy screen, yellow text 404 front of screen, tiny silver block bottom, huge silver bar bottom of block
+
+game over | you lost the game
+> the red words GAME OVER above a white game controller with a dark cross and red buttons
+red text GAME OVER
+below object, wide white pillow, white oval bottom left, white oval bottom right, black plus front left, two small red disc front right
+
+pixel monster | retro game alien | little video game monster
+> a lime video game monster with big white eyes, two antennas, short arms and four short legs
+object, wide lime box, big white eyes, four short thick lime legs, two lime lime antenna, lime arms
+
+robot dog | mechanical dog
+> a silver robot dog with a square head, cyan eyes, pointed ears, four thick legs and a tail
+object, wide low silver box, silver block right upper, big cyan eyes of block, silver ears of block, four thick silver legs, silver tail
+
+robot with a flower | robot in love
+> a sky blue robot with a square head and a red heart on its chest holds a red flower
+object, sky block, sky box top, big white eyes of box, silver antenna of box, red heart front, silver arms, two thick silver legs, holding red flower
+
+giant robot in the city | giant robot attacks
+> a huge red robot with yellow eyes stands between a small blue and a small purple tower with yellow windows
+object, red block, red box top, big yellow eyes of box, silver antenna of box, red arms, two thick red legs
+left small object, narrow tall sky block, yellow grid
+right small object, narrow tall purple block, yellow grid
+
+old cell phone | the first mobile phone | brick phone
+> a thick navy phone with a short antenna, a lime screen and two rows of white buttons
+object, narrow tall navy block, big lime box front upper, three white buttons, black box front lower, three white buttons of box, thick black pole top right
+
+tape recorder | reel to reel tape machine
+> a brown tape recorder with two big silver wheels above and red buttons on a dark strip below
+object, brown block, silver wheel front left upper, silver wheel front right upper, big black bar front lower, four red buttons of bar
+
+broken clock | a clock that fell apart
+> a round golden clock with a dark dial is broken, silver springs jump out and a gear hangs below it
+object, gold ring, white clock, silver spring tilted right right upper, silver spring tilted left left upper, silver spring bottom, small gold gear bottom of spring
+
+vending machine | snack machine | drinks machine
+> a tall red vending machine, an orange can and a blue bottle stand behind its white window above a dark slot
+object, tall red block, wide white block front upper, orange can front left of block, blue bottle front right of block, black box front lower
+
+tesla coil | electricity experiment | lightning machine
+> a tall rust coil with dark stripes and a silver top, big yellow lightning shoots to both sides
+object, narrow tall rust block, eight thin black stripes, small silver oval top, yellow bolt sides upper
+
+computer virus | hacked computer | malware on my pc
+> a dark computer screen on a short silver stand shows a big white skull
+object, black box, big navy screen, huge white skull front, tiny silver block bottom, huge silver bar bottom of block
+
+qr code | scan me
+> a white square with three dark squares in its corners and small dark squares between them
+object, white block, small black block front left upper, small black block front right upper, small black block front left lower, tiny black block front, tiny black block front right lower
+
+3d glasses | cinema glasses | glasses for a 3d movie
+> white glasses with one red and one cyan window, above them the cyan letters 3D
+object, wide low white box, big red box front left, big cyan box front right, short white bar sides upper
+above small cyan text 3D
+
+robot chef | cooking robot
+> a silver robot with a big white chef hat and cyan eyes holds a frying pan
+object, silver block, silver box top, big cyan eyes of box, huge chef hat top of box, silver arms, two thick silver legs, holding frying pan
+
+music player | mp3 player
+> a white music player with a sky blue screen above and a dark ring as its button below
+object, narrow tall white pillow, big sky box front upper, black ring front lower
+
+car battery | battery of a car
+> a wide dark battery with a white plus and a white minus, one red and one blue pole on top
+object, wide black box, small red block top left, small blue block top right, white plus front left, tiny thick white bar front right
+
+submarine periscope | periscope in the sea
+> a grey periscope bends to the right at its top, its round cyan eye looks over the blue waves
+object, long thick grey pole, big grey box right upper, big cyan disc right of box
+below sea
+
+binoculars | field glasses
+> dark binoculars with two thick tubes side by side, small grey eyepieces on top and cyan glass below
+object, narrow black bucket upside-down, small grey block top, tiny cyan plate bottom, small black box right
+right object, narrow black bucket upside-down, small grey block top, tiny cyan plate bottom

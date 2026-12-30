@@ -1,0 +1,342 @@
+# Numbers, letters and short words
+
+the number 7 | 7 | lucky seven | big seven
+> a huge blue number 7
+blue text 7
+
+number one | 1 | we are number 1 | first place
+> a big golden number 1 with a golden crown above it
+gold text 1, wearing gold crown
+
+the number 3 | 3 | a red three
+> a huge red number 3
+red text 3
+
+my son turns 5 | number 5 birthday candle | 5 years old
+> a big golden number 5 with a small burning flame on top, like a candle
+object, gold text 5, small orange flame top
+
+10 | ten | top 10
+> a big yellow number 10 inside a circle of small white stars
+yellow text 10
+around ten tiny object, white star
+
+100 with fire | 100 | hundred points | 100 percent
+> a red number 100 with three big orange flames that burn on top of it
+object, red text 100, flames top
+
+2027 | happy new year 2027 | new year
+> the golden year 2027 with two magenta fireworks with golden trails that burst above it
+gold text 2027
+above two flower, puff, magenta petals, short gold stem, no leaves
+
+class of 2027 | graduation 2027 | we graduated
+> the cyan number 2027 under a big dark graduation cap with a golden tassel
+cyan text 2027
+top object, graduation cap
+
+18 | finally 18 | eighteenth birthday
+> a big cyan number 18 with a bunch of colorful balloons next to it
+cyan text 18
+right object, balloons
+
+sweet sixteen | 16 | sweet 16 party
+> a big pink number 16 with a red heart above it
+pink text 16
+above small object, red heart
+
+30th birthday | turning thirty | 30
+> a golden number 30 above a cream birthday cake with pink icing and three burning candles
+gold text 30
+below object, wide cream box, pink icing, three red pole top, three tiny yellow flame top of pole
+
+50 | golden anniversary | 50 years together | fifty
+> a golden number 50 in a circle of green leaves
+object, gold text 50, twelve small green leaf around
+
+friday the 13th | 13 | unlucky number
+> a purple number 13 with a dark cat with yellow eyes that sits next to it
+purple text 13
+right animal, sitting, slim indigo body, thin legs, short neck, big head, flat snout, pointed ears, raised tail, yellow eyes
+
+404 | error 404 | page not found
+> a red number 404 with a sad yellow face below it
+red text 404
+below face, yellow face, dot eyes, sad mouth
+
+countdown | 3 2 1 | three two one go
+> the white numbers 3, 2 and 1 in a row above a yellow star
+white text 3 2 1
+below small object, yellow star
+
+digital clock | 12:30 | what time is it | alarm clock with numbers
+> a wide dark clock with the glowing red time 12:30 and two small feet
+object, wide black box, red text 12:30 front, two feet
+
+pi day | 3.14 | the number pi
+> the yellow number 3.14 above a round golden pie with a brown edge and a brown grid on top
+yellow text 3.14
+below object, amber disc, brown grid, huge brown ring front
+
+42 | the answer to everything
+> a cyan number 42 between small yellow stars
+cyan text 42
+around eight tiny object, yellow star
+
+1000 followers | 1000 likes | thank you for 1000
+> a white number 1000 with a big red heart above it
+white text 1000
+above object, red heart
+
+football jersey number 10 | shirt with a 10 | my soccer number
+> a blue shirt with a big white number 10 on it
+object, blue shirt, white text 10 front
+
+we won 3:2 | final score 3 2 | football result
+> the white score 3:2 with a white and dark ball below it
+white text 3:2
+below small object, white ball, black dots
+
+18+ | adults only | not for kids
+> a thick red ring with the white text 18+ inside
+object, white text 18+, big red ring back
+
+letter a in gold | A | golden A | capital letter a
+> a big golden letter A inside a circle of small yellow stars
+gold text A
+around eight tiny object, yellow star
+
+letter b | B | blue b
+> a huge blue letter B
+blue text B
+
+letter m | M for mia | pink m with a crown
+> a big pink letter M that wears a golden crown
+pink text M, wearing gold crown
+
+letter s like a snake | S | snake letter
+> a green letter S with two big white eyes and a red tongue, like a snake
+object, green text S, eyes, small red ribbon right upper
+
+red r | R | the letter r in red
+> a huge red letter R
+red text R
+
+h for helicopter | landing pad | helipad sign
+> a white ring with a big yellow letter H in the middle
+object, white ring, tiny yellow text H inside
+
+A+ | best grade | i got an a in math
+> a white sheet of paper with a big red A+ on it
+object, white paper, red text A+ front
+
+abc | alphabet | kindergarten letters | learning to read
+> three toy blocks in red, blue and green with the white letters A, B and C
+object, red block, white text A front
+right object, blue block, white text B front
+right object, green block, white text C front
+
+initials a & m in a heart | A & M | our initials | A + M
+> a big red heart with the white letters A and M and a plus between them
+object, red heart, small white text A & M front
+
+j + l forever | J & L | two initials with a heart
+> a cyan J and a cyan L with a big red heart between them
+cyan text J
+right object, red heart
+right cyan text L
+
+wedding e and s | E & S | save the date e & s
+> the golden letters E and S with two linked golden rings below them
+gold text E & S
+below object, gold ring, huge gold ring right
+
+? | question mark | why | what
+> a huge magenta question mark
+magenta text ?
+
+! | exclamation mark | attention | listen up
+> a big red exclamation mark, a drop shape with a round dot below it
+object, red drop upside-down, red ball bottom floating
+
+ok | okay | all good
+> the big green letters OK
+green text OK
+
+she said yes | YES
+> the pink word YES above a golden ring with a cyan diamond
+pink text YES
+below object, gold ring, cyan gem top
+
+no | nope | no way
+> the big red word NO with a red stop hand below it
+red text NO
+below object, crimson hexagon, white hand front
+
+HI | hey | say hi
+> the cyan word HI next to an open waving hand
+cyan text HI
+right object, skin hand tilted right, sparks
+
+hello speech bubble | saying hi | someone says hello
+> a white speech bubble with a tip at the lower left and the blue word HI
+object, white pillow, small white triangle bottom left upside-down, blue text HI front
+
+love | the word love | LOVE with a heart
+> the red word LOVE, where a pink heart takes the place of the letter O
+red text L
+right object, pink heart
+right big red text VE
+
+wow | amazing | incredible
+> the yellow word WOW with a big white star above it
+yellow text WOW
+above small object, white star
+
+BOOM | comic explosion | kaboom
+> the white word BOOM on a huge orange star, like an explosion in a comic
+object, orange star, small white text BOOM front
+
+sos | help me | emergency
+> the red letters SOS above an orange life ring that floats on blue waves
+red text SOS
+below object, orange ring, blue water
+
+MOM | best mom | mama
+> the pink word MOM with a big red flower above it
+pink text MOM
+above flower, red petals, yellow center, short stem
+
+dad | best dad ever | for papa
+> the blue word DAD with a long red tie below it
+blue text DAD
+below object, red tie
+
+party | let's party | PARTY tonight
+> the magenta word PARTY under a silver disco ball with white sparks
+magenta text PARTY
+above object, silver ball, white grid, cyan rays
+
+sale | big discount | black friday
+> a wide red sign with the big white word SALE, a yellow star sits on its upper left corner
+object, wide red box, white text SALE front, small yellow star top left
+
+open | neon open sign | we are open
+> a blue neon frame with the glowing pink word OPEN inside
+object, wide blue frame, small pink text OPEN inside
+
+welcome home | WELCOME | nice to have you back
+> the yellow word WELCOME above a small house with a red roof and a brown door
+yellow text WELCOME
+below object, white block, red roof top, brown door
+
+THANK YOU | thanks a lot
+> the cyan words THANK YOU with a big red heart below them
+cyan text THANK YOU
+below object, red heart
+
+i am sorry | sorry | forgive me
+> the white word SORRY above a red flower with two green leaves
+white text SORRY
+below flower, red petals, yellow center, green stem
+
+GOOD LUCK | fingers crossed
+> the yellow words GOOD LUCK above a green four-leaf clover
+yellow text GOOD LUCK
+below flower, four wide green petals, small lime center, short stem, no leaves
+
+go team | GO | go go go | cheering
+> the lime word GO with a big yellow arrow that points to the right
+lime text GO
+below object, yellow arrow
+
+winner | WIN | we won | victory
+> the golden word WIN above a golden cup with two handles
+gold text WIN
+below object, tall gold bowl, gold handle sides, small thick gold pole bottom, brown box bottom of pole
+
+game over | you lost
+> the red words GAME OVER with a white skull below them
+red text GAME OVER
+below object, white skull
+
+LEVEL UP | next level
+> the lime words LEVEL UP with a big green arrow that points up
+lime text LEVEL UP
+below object, green arrow, facing left, lying
+
+loading | please wait | LOADING 50%
+> the white word LOADING above a long frame that is filled with green up to the middle
+white text LOADING
+below big object, wide low white frame, green box inside left
+
+ZZZ | sleeping | so tired
+> the cyan letters Z Z Z next to a big golden crescent moon
+cyan text ZZZ
+left object, gold moon
+
+lol | haha | laughing out loud
+> the yellow letters LOL with a laughing face with tears below them
+yellow text LOL
+below face, yellow face, happy eyes, grinning mouth, tears
+
+OMG | oh my god text
+> the magenta letters OMG with a shocked yellow face below them
+magenta text OMG
+below face, yellow face, wide eyes, open mouth
+
+hot | spicy | extra hot
+> the red word HOT with orange flames that burn on top of the letters
+object, red text HOT, flames top
+
+ice cold | ICE | freezing
+> the cyan word ICE with a row of long white icicles that hang down from the letters
+object, cyan text ICE, seven white spikes bottom
+
+music | i love music
+> the violet word MUSIC with two yellow notes joined by a bar above it
+violet text MUSIC
+above object, thick yellow bar, yellow pole bottom left, huge yellow oval bottom of pole, yellow pole bottom right, huge yellow oval bottom of pole
+
+luna | the name luna | LUNA with a moon
+> the violet name LUNA under a golden crescent moon with a small star
+violet text LUNA
+above object, gold moon, small yellow star right
+
+leo | the name leo | LEO with a crown
+> the orange name LEO with a big golden crown on top
+orange text LEO
+top object, gold crown
+
+happy birthday anna | birthday text for anna | anna's birthday
+> the pink words HAPPY BIRTHDAY ANNA above a cream cake with pink icing and burning candles
+pink text HAPPY BIRTHDAY ANNA
+below object, wide cream box, pink icing, five red pole top, five tiny yellow flame top of pole
+
+vip | very important person
+> the golden letters VIP with a big golden star above them
+gold text VIP
+above object, gold star
+
+DJ | disc jockey
+> the magenta letters DJ with big cyan headphones over them
+magenta text DJ
+top big object, cyan headphones
+
+rip | tombstone | grave | rest in peace
+> a grey tombstone with a round top and the dark letters RIP, green grass at the bottom
+object, tall narrow grey dome, white text RIP front, thick green bar bottom
+
+TNT | dynamite | bomb box
+> a red box with the white letters TNT and a short fuse with yellow sparks on top
+object, red block, white text TNT front, small tan rope top, small yellow star top of rope
+
+dream big | follow your dreams
+> the violet words DREAM BIG with a golden moon and stars around them
+violet text DREAM BIG
+above object, gold moon, small yellow star right
+
++1 | plus one | one more
+> the big green text +1 with a red heart next to it
+green text +1
+right small object, red heart

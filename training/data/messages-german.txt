@@ -1,0 +1,229 @@
+# Greetings and messages in German: the words in letters (ä = AE, ö = OE, ü = UE, ß = SS), and one picture that goes with them.
+
+guten morgen | guten morgen zusammen | guten morgen ihr lieben
+> the yellow words GUTEN MORGEN above a proud rooster with a red comb and a colorful tail
+yellow text GUTEN MORGEN
+below the rooster
+
+guten tag | einen schönen guten tag | einen schoenen guten tag
+> the white words GUTEN TAG above a smiling man in a blue suit who waves and wears a grey top hat
+white text GUTEN TAG
+below big person, waving smiling, blue suit, blue trousers, brown hair, wearing grey top hat
+
+hallo | hallöchen | halloechen
+> the lime word HALLO above an orange fox with a white belly that sits and waves
+lime text HALLO
+below big cub, waving, orange body, white belly, pointed ears, bushy tail, happy face
+
+grüß gott | gruess gott | grüß gott aus den bergen
+> the white words GRUESS GOTT above a green mountain with a white top and a golden cross on its peak
+white text GRUESS GOTT
+below object, wide green mountain, the golden cross top
+
+tschüss | tschuess | tschüss bis morgen
+> the cyan word TSCHUESS above a red steam train with golden trim that drives away
+cyan text TSCHUESS
+below big train, steam, red body, gold trim, no wagons
+
+alles gute zum geburtstag lukas | alles gute lukas | lukas hat heute geburtstag
+> the orange words ALLES GUTE LUKAS above a brown sailing ship with two white sails and red flags on blue waves
+orange text ALLES GUTE LUKAS
+below big ship, sail, brown hull, white sails, two masts, red flags
+
+herzlichen glückwunsch zum geburtstag marie | herzlichen glueckwunsch marie | glückwunsch marie
+> the pink words GLUECKWUNSCH MARIE above a violet present with a golden ribbon
+pink text GLUECKWUNSCH MARIE
+below small object, violet block, gold bars, gold band, big gold ribbon top
+
+alles liebe zum geburtstag oma | alles liebe oma | oma hat heute geburtstag
+> the lilac words ALLES LIEBE OMA above a smiling grandma with a grey bun and a teal dress who holds a bouquet
+lilac text ALLES LIEBE OMA
+below big person, smiling, teal dress, silver bun hair, holding bouquet
+
+emma wird 5 | emma wird heute fünf | emma wird heute fuenf
+> the magenta words EMMA WIRD 5 above a white pony with a pink mane and a golden crown
+magenta text EMMA WIRD 5
+below big animal, walking, stout white body, short legs, pink horse mane, flowing tail, wearing gold crown
+
+opa wird 80 | opa wird heute achtzig | alles gute zum 80. opa
+> the golden words OPA WIRD 80 above a laughing bald grandpa with a long white beard and a fishing rod
+gold text OPA WIRD 80
+below big person, laughing, olive shirt, brown trousers, bald, long white beard, holding fishing rod
+
+endlich 18 | jetzt bin ich volljährig | jetzt bin ich volljaehrig
+> the cyan words ENDLICH 18 above a big golden key
+cyan text ENDLICH 18
+below the key
+
+ben wird 3 | ben wird heute drei | ben feiert seinen dritten geburtstag
+> the lime words BEN WIRD 3 above a big yellow bulldozer
+lime text BEN WIRD 3
+below big the bulldozer
+
+zum geburtstag viel glück sophie | zum geburtstag viel glueck sophie | viel glück und viel segen sophie
+> the golden words VIEL GLUECK SOPHIE between a cyan music note and a pink cake with four burning candles
+gold text VIEL GLUECK SOPHIE
+above small the music note, cyan
+below object, wide pink box, white icing, four cyan pole top, four tiny yellow flame top of pole
+
+vielen dank | vielen lieben dank | tausend dank
+> the orange words VIELEN DANK above three yellow sunflowers with brown centers
+orange text VIELEN DANK
+below three small flower, eighteen yellow petals, brown center, long leaves
+
+danke für alles | danke fuer alles | danke für deine hilfe
+> the pink words DANKE FUER ALLES above a red heart between two open hands
+pink text DANKE FUER ALLES
+below object, red heart, skin hand left lower, skin hand right lower
+
+ich liebe dich | ich lieb dich | ich liebe dich mein schatz
+> a big brown gingerbread heart from the fair with a magenta strap and the white words ICH LIEBE DICH
+object, brown heart, white text ICH LIEBE DICH front, magenta strap
+
+hab dich lieb | hdl | ich hab dich so lieb
+> the pink words HAB DICH LIEB above two brown teddy bears that open their arms for a hug
+pink text HAB DICH LIEB
+below two cub, hugging, brown body, tan belly, round ears, happy face
+
+du fehlst mir | ich vermisse dich | du fehlst mir so sehr
+> the sky blue words DU FEHLST MIR above a sad grey koala that holds a red heart
+sky text DU FEHLST MIR
+below cub, sitting, silver body, white belly, big side ears, big nose, sad face, holding red heart
+
+willst du mich heiraten | heirate mich | willst du meine frau werden
+> the red words WILLST DU MICH HEIRATEN? above an open blue box with a golden ring and a bright diamond
+red text WILLST DU MICH HEIRATEN?
+below object, wide low blue box, gold ring top, small cyan gem top of ring, big blue dome back upper
+
+hoch lebe das brautpaar | ein hoch auf das brautpaar | hoch lebe das brautpar
+> the golden words HOCH LEBE DAS BRAUTPAAR above a bride in white and a groom in a dark suit
+gold text HOCH LEBE DAS BRAUTPAAR
+below small the wedding couple
+
+abi 2027 | abi geschafft | abitur bestanden
+> the golden words ABI 2027 under three dark graduation caps that fly through the air
+gold text ABI 2027
+above three small object, graduation cap
+
+führerschein bestanden | fuehrerschein bestanden | endlich führerschein
+> the white word BESTANDEN between a green check mark and a small red car
+white text BESTANDEN
+above small the check mark
+below car, hatch, red body
+
+finn ist da | willkommen kleiner finn | unser finn ist geboren
+> the sky blue words FINN IST DA above a blue baby carriage with white wheels and a long handle
+sky text FINN IST DA
+below object, wide blue bowl, big sky dome top left, white wheels, thin white pole right upper tilted right
+
+fröhliche weihnachten | froehliche weihnachten | fröhliche weihnachten euch allen
+> the red words FROEHLICHE WEIHNACHTEN above a wooden nutcracker with a tall hat and a white beard
+red text FROEHLICHE WEIHNACHTEN
+below small the nutcracker
+
+schönen ersten advent | schoenen ersten advent | einen schönen 1. advent
+> the orange words 1. ADVENT above a green wreath with four red candles, only one of them burns
+orange text 1. ADVENT
+below object, wide flat green oval, four thick red pole top, orange flame top left of pole
+
+schönen nikolaustag | schoenen nikolaustag | heute kommt der nikolaus
+> the white words SCHOENEN NIKOLAUSTAG above a red boot with a white edge and a green present in it
+white text SCHOENEN NIKOLAUSTAG
+below object, red boot, white band top, green gift top left
+
+guten rutsch | guten rutsch ins neue jahr | rutscht gut rein
+> the lime words GUTEN RUTSCH above a pink lucky pig that slides on a sled
+lime text GUTEN RUTSCH
+below the pig on a sled
+
+prosit neujahr | prost neujahr | prosit neujahr euch allen
+> the golden words PROSIT NEUJAHR between colorful fireworks and two champagne glasses that touch each other
+gold text PROSIT NEUJAHR
+above the fireworks
+below the clinking glasses
+
+frohe ostern | schöne ostern | schoene ostern
+> the lime words FROHE OSTERN above a brown nest with a red, a yellow and a blue egg
+lime text FROHE OSTERN
+below object, wide brown bowl, red egg top left, big yellow egg top, blue egg top right
+
+kölle alaaf | koelle alaaf | dreimal kölle alaaf
+> the red words KOELLE ALAAF above a white clown face with a pink pointed hat
+red text KOELLE ALAAF
+below the clown face
+
+schönen muttertag | schoenen muttertag | alles gute zum muttertag
+> the pink words ALLES GUTE ZUM MUTTERTAG above a big red heart with the white word MAMA in it
+pink text ALLES GUTE ZUM MUTTERTAG
+below object, red heart, white text MAMA front
+
+schönen vatertag | schoenen vatertag | alles gute zum vatertag
+> the yellow words SCHOENEN VATERTAG above a brown handcart that carries a big golden barrel of beer
+yellow text SCHOENEN VATERTAG
+below object, wide low brown box, big silver wheels, big amber barrel top, long brown pole right upper tilted right
+
+mein erster schultag | erster schultag | alles gute zur einschulung
+> the cyan words ERSTER SCHULTAG above a tall red school cone with a golden star and a big white bow
+cyan text ERSTER SCHULTAG
+below object, tall red triangle upside-down, gold star front upper, big white ribbon top
+
+viel glück | viel glueck | viel glück morgen
+> the red words VIEL GLUECK above a red ladybug with dark dots next to a green four-leaf clover
+red text VIEL GLUECK
+below the lucky ladybug
+
+ich drück dir die daumen | ich drueck dir die daumen | daumen sind gedrückt
+> the orange words DAUMEN GEDRUECKT above two closed fists
+orange text DAUMEN GEDRUECKT
+below two small object, skin fist
+
+kopf hoch | kopf hoch das wird schon | alles wird gut
+> the cyan words KOPF HOCH above a yellow giraffe with brown spots that stretches its endless neck up
+cyan text KOPF HOCH
+below animal, standing, amber body, brown spots, long legs, endless neck, small head
+
+gute nacht mein schatz | gute nacht schatz | gute nacht mein engel
+> the violet words GUTE NACHT MEIN SCHATZ under a golden moon with two eyes and a cyan nightcap
+violet text GUTE NACHT MEIN SCHATZ
+above the moon with a nightcap
+
+träum süß | traeum suess | träum was schönes
+> the lilac words TRAEUM SUESS above an orange cat that sleeps on a soft blue cloud
+lilac text TRAEUM SUESS
+below object, wide sky cloud, the sleeping cat top
+
+werd schnell wieder gesund | werd bald wieder gesund | gute besserung papa
+> the lime words WERD SCHNELL GESUND above a white first aid case with a red cross and a red handle
+lime text WERD SCHNELL GESUND
+below object, wide white box, red plus front, red handle top
+
+prost | prösterchen | proesterchen
+> the golden word PROST above two big mugs of beer with white foam that touch each other
+gold text PROST
+below the two beers clinking
+
+mahlzeit | mahlzeit zusammen | mahlzeit liebe kollegen
+> the orange word MAHLZEIT above a blue plate with a fried egg between a silver fork and a silver knife
+orange text MAHLZEIT
+below object, blue disc, big white cloud front, yellow ball front of cloud, huge tall silver fork left floating, huge tall silver knife right floating
+
+ich glaub mein schwein pfeift | mein schwein pfeift | ich glaub mein schwein pfeifft
+> the white words MEIN SCHWEIN PFEIFT above a pink pig with a cyan music note next to its head
+white text MEIN SCHWEIN PFEIFT
+below object, the cute pig, cyan the music note right upper
+
+null bock | kein bock | ich hab heute keinen bock
+> the white words NULL BOCK above a tired tan goat with a brown horn that lies on the ground
+white text NULL BOCK
+below animal, lying, tan body, cream muzzle, brown goat horns, stubby tail
+
+tor | tor für deutschland | tor fuer deutschland
+> a football player in white jumps and cheers next to a ball under the yellow word TOOOR
+person, jumping cheering laughing, white shirt, black shorts, brown hair
+right tiny object, white ball, black dots
+above huge yellow text TOOOR
+
+schönes wochenende | schoenes wochenende | endlich wochenende
+> the cyan words SCHOENES WOCHENENDE above a green tent with a burning campfire next to it
+cyan text SCHOENES WOCHENENDE
+below the tent with a campfire

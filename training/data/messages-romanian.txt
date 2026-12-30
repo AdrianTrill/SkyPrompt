@@ -1,0 +1,320 @@
+# Romanian greetings and messages: the words in letters, and one picture that goes with them.
+
+# Greetings
+
+bună dimineața | buna dimineata | neața la toată lumea
+> the orange words BUNA DIMINEATA above a colorful rooster with a red comb and a big tail
+orange text BUNA DIMINEATA
+below the rooster
+
+bună ziua | buna ziua | o zi bună tuturor
+> the yellow words BUNA ZIUA above a smiling village woman with a red headscarf and a long blue dress who waves
+yellow text BUNA ZIUA
+below person, waving smiling, blue gown, wearing red headscarf
+
+bună seara | buna seara | o seară liniștită
+> the amber words BUNA SEARA next to a grey street lamp with a bright yellow light
+amber text BUNA SEARA
+right object, tall thin grey pole, huge yellow block top, big grey cone top of block, wide grey box bottom
+
+salut | salutare | salut prieteni
+> the cyan word SALUT above a brown bear with a tan belly that waves happily
+cyan text SALUT
+below cub, waving, brown body, tan belly, round ears, happy face
+
+servus din cluj | salutări din cluj | salutari din cluj
+> the white words SERVUS DIN CLUJ above three green fir trees in a row
+white text SERVUS DIN CLUJ
+below three tree, green pine crown, short trunk
+
+pe curând | pe curand | la revedere
+> the sky blue words PE CURAND above a red steam train with two wagons that leaves
+sky text PE CURAND
+below train, steam, red body, gold trim, two wagons
+
+# Birthdays, name days
+
+la mulți ani elena | la multi ani elena | la mulți ani draga mea elena
+> the pink words LA MULTI ANI ELENA under three colorful balloons
+pink text LA MULTI ANI ELENA
+above the three balloons
+
+la mulți ani ștefan | la multi ani stefan | ștefan face 8 ani
+> the lime words LA MULTI ANI STEFAN above a yellow bulldozer with a silver blade
+lime text LA MULTI ANI STEFAN
+below the bulldozer
+
+la mulți ani mădălina | la multi ani madalina | mădălina e sărbătorita zilei
+> the violet words LA MULTI ANI MADALINA above a pink and white cake with a red heart on top
+violet text LA MULTI ANI MADALINA
+below object, wide low pink block, white block top, white icing, red heart top of block
+
+la mulți ani ionuț | la multi ani ionut | ionuț împlinește 30 de ani
+> the white words LA MULTI ANI IONUT above a red motorcycle with silver wheels
+white text LA MULTI ANI IONUT
+below bike, motorcycle, red frame, silver wheels
+
+la mulți ani bunico | la multi ani bunico | bunica face 80 de ani
+> the magenta words LA MULTI ANI BUNICO above a smiling grandmother with a silver bun who holds flowers
+magenta text LA MULTI ANI BUNICO
+below person, smiling, purple dress, silver bun hair, holding bouquet
+
+la mulți ani tati | la multi ani tati | la mulți ani celui mai bun tată
+> the sky blue words LA MULTI ANI TATI above a proud father in a green suit with an orange cape
+sky text LA MULTI ANI TATI
+below person, heroic smiling, green suit, orange cape
+
+azi fac 18 ani | petrecere de majorat | am implinit 18 ani
+> the golden words 18 ANI above a silver disco ball with violet rays
+gold text 18 ANI
+below object, silver ball, white grid, violet rays
+
+matei a împlinit un anișor | matei a implinit un anisor | prima aniversare a lui matei
+> the sky blue words MATEI 1 AN above a tan teddy bear that holds a red balloon
+sky text MATEI 1 AN
+below cub, sitting, tan body, cream belly, happy face, holding red balloon
+
+la mulți ani de sfântul ion | la multi ani de sfantul ion | la mulți ani ioane
+> the red words LA MULTI ANI IOANE above a brown clay jug with cream zigzag lines
+red text LA MULTI ANI IOANE
+below object, rust jug, cream zigzag
+
+la mulți ani de sfânta maria | la multi ani de sfanta maria | sfânta maria
+> the white words SFANTA MARIA above a white lily with a yellow center and long green leaves
+white text SFANTA MARIA
+below flower, six long white petals, yellow center, long leaves
+
+# Thanks
+
+mulțumesc din suflet | multumesc din suflet | îți mulțumesc din tot sufletul
+> the pink words MULTUMESC DIN SUFLET above a red heart that shines with golden rays
+pink text MULTUMESC DIN SUFLET
+below object, big red heart, gold rays
+
+mersi | mersi mult | mersi frumos
+> the lime word MERSI next to a white daisy with a yellow center
+lime text MERSI
+right small flower, twelve white petals, big yellow center, short stem
+
+mulțumim doamna învățătoare | multumim doamna invatatoare | mulțumim doamna
+> the green words MULTUMIM DOAMNA above a red apple that lies on a thick blue book
+green text MULTUMIM DOAMNA
+below object, wide low blue box, white band, the apple top
+
+sărut mâna pentru masă | sarut mana pentru masa | săru'mâna
+> the orange words SARUT MANA above a round white plate between a silver fork and a silver knife
+orange text SARUT MANA
+below the plate with knife and fork
+
+# Love
+
+te iubesc până la lună și înapoi | te iubesc pana la luna si inapoi | te iubesc până la stele
+> the red words TE IUBESC PANA LA LUNA under a golden moon with a small red heart
+red text TE IUBESC PANA LA LUNA
+above object, big gold moon, small red heart right
+
+mi-e dor de tine | mie dor de tine | mi-e tare dor de tine
+> the sky blue words MI-E DOR DE TINE above a white letter with a red heart and two wings
+sky text MI-E DOR DE TINE
+below object, white envelope, red heart front, white wings
+
+vrei să fii soția mea | vrei sa fii sotia mea | mărită-te cu mine
+> the golden words VREI SA FII SOTIA MEA? above a man in a dark suit who kneels and holds up a ring
+gold text VREI SA FII SOTIA MEA?
+below person, kneeling smiling, navy suit, holding gold ring
+
+casă de piatră | casa de piatra | casă de piatră mirilor
+> the white words CASA DE PIATRA above a bride in white and a groom in a dark suit
+white text CASA DE PIATRA
+below the bride and groom
+
+te pup | pupici | te pup dulce
+> the pink words TE PUP above two big red lips
+pink text TE PUP
+below object, red lips
+
+la mulți ani de dragobete | la multi ani de dragobete | dragobetele sărută fetele
+> the red word DRAGOBETE under a green and a pink bird that kiss below a small red heart
+red text DRAGOBETE
+above the two lovebirds
+
+te iubesc mamă | te iubesc mama | cea mai bună mamă
+> the magenta words TE IUBESC MAMA above a blue vase with three red flowers
+magenta text TE IUBESC MAMA
+below object, blue vase, three red flower top
+
+andrei și maria | andrei si maria | andrei + maria
+> the white words ANDREI + MARIA above a golden padlock with a red heart
+white text ANDREI + MARIA
+below object, gold block, silver arch top, red heart front
+
+# Congratulations
+
+felicitări | felicitari | felicitări pentru reușită
+> the yellow word FELICITARI above a green bottle of champagne that pops
+yellow text FELICITARI
+below the champagne bottle popping
+
+bravo | bravo ție | bravo tie
+> the lime word BRAVO next to a big yellow hand with its thumb up
+lime text BRAVO
+right object, yellow thumb
+
+am luat bacul | am luat bacu | felicitări pentru bac
+> the golden words AM LUAT BACUL under a dark graduation cap and above a rolled cream diploma with a red ribbon
+gold text AM LUAT BACUL
+above object, graduation cap
+below object, long low cream pillow, huge red ribbon front
+
+am luat permisul | am luat carnetul de șofer | am luat carnetul de sofer
+> the cyan words AM LUAT PERMISUL above a small red car with blue windows
+cyan text AM LUAT PERMISUL
+below car, hatch, red body, sky windows
+
+am luat nota 10 | nota zece | am luat zece la română
+> the yellow words NOTA 10 above a golden star with eyes and a smile
+yellow text NOTA 10
+below object, gold star, eyes, smile
+
+am ieșit la pensie | am iesit la pensie | în sfârșit la pensie
+> the green words LA PENSIE above an old man with a red cap and an orange shirt who goes fishing
+green text LA PENSIE
+below person, smiling, orange shirt, tan trousers, white beard, wearing red baseball cap, holding fishing rod
+
+# Holidays
+
+crăciun fericit | crăciun fericit dragilor | craciun fericit dragii mei
+> the red words CRACIUN FERICIT above a white snowman with a dark hat, a red scarf and a carrot nose
+red text CRACIUN FERICIT
+below object, big white ball, wide flat red pillow top, big white ball top of pillow, black hat top of ball, orange cone front of ball, brown arms
+
+sărbători fericite | sarbatori fericite | sărbători fericite tuturor
+> the green words SARBATORI FERICITE above a small red christmas ball with a golden zigzag
+green text SARBATORI FERICITE
+below small object, red ball, gold zigzag, tiny gold block top
+
+un an nou fericit | la mulți ani 2027 | la multi ani 2027
+> the golden words UN AN NOU FERICIT under a golden clock that shows midnight, with yellow sparks above it
+gold text UN AN NOU FERICIT
+above object, gold ring, white clock, big yellow sparks
+
+a venit moș nicolae | a venit mos nicolae | ce mi-a adus moș nicolae
+> the red words MOS NICOLAE above a big brown boot with a green present on top
+red text MOS NICOLAE
+below object, big brown boot, green gift top
+
+paște fericit | paste fericit | un paște fericit alături de cei dragi
+> the yellow words PASTE FERICIT above a brown basket with three red eggs
+yellow text PASTE FERICIT
+below object, wide brown bowl, three red egg top, big brown arch top
+
+hristos a înviat | hristos a inviat | adevărat a înviat
+> the golden words HRISTOS A INVIAT between two white candles with orange flames
+gold text HRISTOS A INVIAT
+left small object, white pole, big orange flame top, gold bowl bottom
+right small object, white pole, big orange flame top, gold bowl bottom
+
+un mărțișor pentru tine | un martisor pentru tine | 1 martie
+> the white word MARTISOR above a red and white bow with a golden heart that hangs below it
+white text MARTISOR
+below object, big red ribbon, white ribbon front, gold heart bottom
+
+la mulți ani de 8 martie | la multi ani de 8 martie | 8 martie
+> the pink words 8 MARTIE above three white snowdrops with long green leaves
+pink text 8 MARTIE
+below three flower, bell, white petals, long leaves
+
+la mulți ani românia | la multi ani romania | 1 decembrie ziua națională
+> the white words LA MULTI ANI ROMANIA above a flag with a blue, a yellow and a red stripe
+white text LA MULTI ANI ROMANIA
+below flag, blue yellow red stripes down
+
+sorcova vesela | umblăm cu sorcova | umblam cu sorcova
+> the yellow word SORCOVA above a long stick with pink, red and blue paper flowers
+yellow text SORCOVA
+below object, tall tan pole, big pink flower top, big red flower sides upper, big sky flower sides
+
+la mulți ani copii | la multi ani copii | 1 iunie ziua copilului
+> the orange words LA MULTI ANI COPII above a red and yellow kite with a white tail
+orange text LA MULTI ANI COPII
+below the kite
+
+# Good luck, good night, get well
+
+multă baftă | multa bafta | baftă la toată lumea
+> the lime words MULTA BAFTA above a golden horseshoe that is open at the top
+lime text MULTA BAFTA
+below object, gold arch upside-down, tiny gold block top left, tiny gold block top right
+
+succes la examen | succes mâine la examen | succes maine la examen
+> the sky blue words SUCCES LA EXAMEN above a wise brown owl with a dark graduation cap
+sky text SUCCES LA EXAMEN
+below the owl, wearing graduation cap
+
+țin pumnii pentru tine | tin pumnii pentru tine | îți țin pumnii
+> the orange words TIN PUMNII above two closed fists side by side
+orange text TIN PUMNII
+below two object, skin fist
+
+noapte bună | noapte buna | noapte bună și vise plăcute
+> the white words NOAPTE BUNA above a sleeping orange cat and under a small golden moon
+white text NOAPTE BUNA
+below the cat, orange, sleeping
+above small object, gold moon
+
+somn ușor | somn usor | somn ușor puiule
+> the lilac words SOMN USOR above a brown bear that sleeps on a bed with a blue blanket
+lilac text SOMN USOR
+below the bear in bed
+
+însănătoșire grabnică | insanatosire grabnica | fă-te bine repede
+> the lime words INSANATOSIRE GRABNICA above a blue bowl of hot soup with a silver spoon and white steam
+lime text INSANATOSIRE GRABNICA
+below object, big sky bowl, huge flat amber oval front upper, big silver spoon tilted right top right, white steam
+
+multă sănătate | multa sanatate | sănătate să fie
+> the green words MULTA SANATATE above a big red apple with a green leaf
+green text MULTA SANATATE
+below the apple
+
+# Jokes, cheers
+
+hai noroc | hai noroc și sănătate | hai noroc si sanatate
+> the golden words HAI NOROC above two mugs of beer with white foam that touch each other
+gold text HAI NOROC
+below the two beers clinking
+
+hai românia | hai romania | hai tricolorii
+> the yellow words HAI ROMANIA above a cheering fan in a yellow shirt with a blue, yellow and red flag
+yellow text HAI ROMANIA
+below person, cheering laughing, yellow shirt, blue trousers, wearing red beanie, holding the flag of romania
+
+poftă bună | pofta buna | poftă mare la toată lumea
+> the amber words POFTA BUNA above a dark pot full of yellow polenta with white steam
+amber text POFTA BUNA
+below object, wide black pot, big yellow dome top, black handle sides, white steam
+
+în sfârșit vineri | in sfarsit vineri | e vineri în sfârșit
+> the magenta words IN SFARSIT VINERI above a laughing man with sunglasses who dances
+magenta text IN SFARSIT VINERI
+below person, dancing laughing, cyan shirt, white trousers, wearing sunglasses
+
+hai la mici | hai la mici și bere | hai la mici si bere
+> the red words HAI LA MICI above a dark grill with three brown sausages over orange flames
+red text HAI LA MICI
+below object, wide silver bar, three small rust oval top, big wide black bowl bottom, three small flame front of bowl, two long black legs
+
+mă doare-n cot | ma doare-n cot | mă doare în cot
+> the red words MA DOARE-N COT above a bent arm with a yellow lightning bolt at the elbow
+red text MA DOARE-N COT
+below object, the strong arm, big yellow bolt right lower
+
+vine vacanța | vine vacanta | a venit vacanța mare
+> the cyan words VINE VACANTA above a green palm tree on a small island
+cyan text VINE VACANTA
+below tree, green palm crown, island
+
+mâine e luni | maine e luni | nu vreau să fie luni
+> the white words MAINE E LUNI above a red alarm clock with two bells that rings
+white text MAINE E LUNI
+below object, red ring, white clock, two red dome top, red feet, big yellow sparks

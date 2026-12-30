@@ -234,7 +234,8 @@ export const cubDefaults = {
   coat: 'belly', // plain, patches, stripes
   nose: 'muzzle', // dot, pig, big, beak, none
   tail: 'none', // thin, bushy, curl
-  pose: 'sit', // wave, hug, stand
+  pose: 'sit', // wave, hug, stand, cheer
+  mood: 'happy', // sad, angry, sleepy, surprised
   head: [1.9, 1.7], // width and height
   color: 'brown',
   second: 'tan', // belly, muzzle, inner ears. With patches also ears, arms and legs
@@ -270,14 +271,21 @@ export function cub(o: Cub): Model {
   if (!stands) pieces.push(tube('legs', limbs, [[0.62, -1.25, 0.1], [1.0, -1.42, 0.55]], 0.4, 0.4, both), ball('paws', limbs, [1.08, -1.44, 0.62], [0.88, 0.88, 0.3], 0, { ...both, weight: 1.2 }), ball('pads', o.coat === 'patches' ? shade(o.second, 0.75) : light, [1.1, -1.44, 0.8], [0.44, 0.44, 0.1], 0, { ...both, weight: 1.6 }));
   // The arms: hanging, waving, or stretched out for a hug.
   const left: Point[] = o.pose === 'hug' ? [[0.86, 0.1, 0.1], [1.4, 0.16, 0.2], [1.9, 0.5, 0.3]] : [[0.84, 0.1, 0.2], [1.24, -0.3, 0.42], [1.1, -0.72, 0.62]];
-  const right: Point[] = o.pose === 'wave' ? [[0.86, 0.12, 0.2], [1.5, 0.3, 0.3], [1.78, 1.0, 0.4]] : left;
-  if (right === left) pieces.push(tube('arms', limbs, left, 0.29, 0.25, { ...both, weight: 1.15 }));
+  const up: Point[] = [[0.86, 0.12, 0.2], [1.5, 0.3, 0.3], [1.78, 1.0, 0.4]];
+  const right: Point[] = o.pose === 'wave' || o.pose === 'cheer' ? up : left;
+  if (o.pose === 'cheer') pieces.push(tube('arms', limbs, up, 0.29, 0.25, { ...both, weight: 1.15, move: swing([0.86, 0.12, 0.2], 8) }));
+  else if (right === left) pieces.push(tube('arms', limbs, left, 0.29, 0.25, { ...both, weight: 1.15 }));
   else pieces.push(tube('arm', limbs, right, 0.29, 0.25, { weight: 1.15, move: swing([0.86, 0.12, 0.2], 10) }), tube('arm', limbs, left.map(([a, b, c = 0]): Point => [-a, b, c]), 0.29, 0.25, { weight: 1.15 }));
   pieces.push(ball('head', o.color, [0, y], [w, h, 1.3], 0, { weight: 1.15 }));
   // The face
   if (o.coat === 'patches') pieces.push(ball('eye patches', o.second, [w * 0.21, y + h * 0.06, 0.54], [w * 0.25, h * 0.34, 0.14], 28, { ...both, weight: 1.7 }));
-  pieces.push(ball('eyes', o.coat === 'patches' ? 'white' : o.accent, [w * 0.2, y + h * 0.1, 0.68], [w * 0.11, h * 0.15, 0.08], 0, { ...both, weight: 2.4 }));
+  const eyes = o.coat === 'patches' ? 'white' : o.accent;
+  if (o.mood === 'sleepy') pieces.push(tube('eyes', eyes, [[w * 0.13, y + h * 0.11, 0.68], [w * 0.2, y + h * 0.06, 0.7], [w * 0.27, y + h * 0.11, 0.68]], 0.045, 0.045, { ...both, weight: 2.4 }));
+  else pieces.push(ball('eyes', eyes, [w * 0.2, y + h * 0.1, 0.68], o.mood === 'surprised' ? [w * 0.15, h * 0.21, 0.08] : [w * 0.11, h * 0.15, 0.08], 0, { ...both, weight: 2.4 }));
+  if (o.mood === 'angry') pieces.push(tube('brows', eyes, [[w * 0.08, y + h * 0.17, 0.74], [w * 0.3, y + h * 0.29, 0.7]], 0.05, 0.05, { ...both, weight: 2.4 }));
+  if (o.mood === 'sad') pieces.push(tube('brows', eyes, [[w * 0.09, y + h * 0.29, 0.74], [w * 0.29, y + h * 0.2, 0.7]], 0.045, 0.045, { ...both, weight: 2.4 }), ball('tear', 'cyan', [w * 0.24, y - h * 0.08, 0.74], [w * 0.08, h * 0.15, 0.06], 0, { weight: 2.4 }));
   const low = y - h * 0.18;
+  const nosePieces = pieces.length;
   switch (o.nose) {
     case 'muzzle': pieces.push(ball('muzzle', light, [0, low, 0.6], [w * 0.42, h * 0.36, 0.26], 0, { weight: 1.5 }), ball('nose', o.accent, [0, low + h * 0.09, 0.78], [w * 0.16, h * 0.11, 0.1], 0, { weight: 2.2 }), tube('mouth', 'red', [[-w * 0.1, low - h * 0.05, 0.78], [0, low - h * 0.1, 0.78], [w * 0.1, low - h * 0.05, 0.78]], 0.035, 0.035, { weight: 2.2 })); break;
     case 'dot': pieces.push(ball('nose', o.accent, [0, low + h * 0.1, 0.72], [w * 0.13, h * 0.1, 0.1], 0, { weight: 2.2 }), tube('mouth', 'red', [[-w * 0.13, low - h * 0.03, 0.66], [0, low - h * 0.1, 0.68], [w * 0.13, low - h * 0.03, 0.66]], 0.035, 0.035, { weight: 2.2 })); break;
@@ -285,6 +293,15 @@ export function cub(o: Cub): Model {
     case 'pig': pieces.push(ball('snout', o.second, [0, low + h * 0.04, 0.66], [w * 0.36, h * 0.27, 0.24], 0, { weight: 1.6 }), ball('nostrils', o.accent, [w * 0.075, low + h * 0.04, 0.82], [w * 0.07, h * 0.1, 0.06], 0, { ...both, weight: 2.4 }), tube('mouth', 'red', [[-w * 0.14, low - h * 0.14, 0.64], [0, low - h * 0.2, 0.64], [w * 0.14, low - h * 0.14, 0.64]], 0.035, 0.035, { weight: 2.2 })); break;
     case 'beak': pieces.push(panel('beak', 'orange', [[-w * 0.15, low + h * 0.1, 0.72], [0, low + h * 0.17, 0.84], [w * 0.15, low + h * 0.1, 0.72], [0, low - h * 0.12, 0.84]], { weight: 2.2 })); break;
   }
+  // The corners of the mouth hang down, or it is open.
+  if (o.mood === 'sad' || o.mood === 'angry' || o.mood === 'surprised')
+    for (let i = nosePieces; i < pieces.length; i++) {
+      const piece = pieces[i]!;
+      if (piece.name !== 'mouth' || piece.kind !== 'tube') continue;
+      const [x0, middle, x1] = [piece.from, piece.via![0]!, piece.to];
+      const k = middle[1] - x0[1];
+      pieces[i] = o.mood === 'surprised' ? ball('mouth', 'red', [0, x0[1] + k * 0.8, middle[2] + 0.02], [w * 0.1, h * 0.13, 0.08], 0, { weight: 2.2 }) : { ...piece, from: [x0[0], x0[1] + k, x0[2]], via: [[middle[0], middle[1] - k, middle[2]]], to: [x1[0], x1[1] + k, x1[2]] };
+    }
   const paw = right.at(-1)!;
   return { pieces, head: { at: [0, y + h * 0.5 - w * 0.36, 0], size: w * 0.8 }, back: [0, 0.4, 0], hand: [paw[0], paw[1], (paw[2] ?? 0) + 0.45] as Vec3, ground: stands ? -2.2 : -1.85 };
 }

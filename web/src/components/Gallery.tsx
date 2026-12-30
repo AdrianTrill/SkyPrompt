@@ -7,9 +7,14 @@ import { Picture } from './Picture';
 import { useShow, withTheater } from './useShow';
 
 /** The order in the gallery. Whatever is missing here comes last. */
-const ORDER = ['Odd combinations', 'Animals', 'Birds', 'Sea animals', 'Insects and small animals', 'Dinosaurs and legends', 'People', 'On wheels', 'On the water', 'Sky and space', 'Buildings', 'Nature', 'Food and drinks', 'Things', 'Music', 'Sport', 'Toys and games', 'School and technology', 'Love and celebrations', 'Faces', 'Animal faces', 'Body', 'Signs and symbols', 'Flags'];
+const ORDER = [
+  'Stories', 'Funny animals', 'Things with a face', 'Ideas and sayings', 'Love and family', 'Everyday life', 'Feelings', 'Holidays', 'Space stories', 'Odd combinations', 'Animals with feelings', 'Messages',
+  'People doing things', 'Landscapes', 'Seasons and hobbies', 'Animals', 'Birds', 'Sea animals', 'Insects and small animals', 'Dinosaurs and legends', 'People', 'On wheels', 'On the water', 'Sky and space',
+  'Buildings', 'Nature', 'Food and drinks', 'Kitchen', 'At home', 'Garden and camping', 'Tools', 'Clothes', 'Things', 'All kinds of things', 'History and magic', 'Music', 'Sport', 'Toys and games', 'School and technology',
+  'Love and celebrations', 'Faces', 'Animal faces', 'Body', 'Signs and symbols', 'Flags',
+]; // prettier-ignore
 
-/** A number that depends on the name in no visible way, to mix the odd combinations. Otherwise the first 14 are cats. */
+/** A number that depends on the name in no visible way, to mix a category. Otherwise the first 14 odd combinations are cats. */
 const luck = (name: string) => [...name].reduce((hash, letter) => Math.imul(hash ^ letter.charCodeAt(0), 16777619), 2166136261) >>> 0;
 
 export function Gallery() {
@@ -24,7 +29,7 @@ export function Gallery() {
   const categories = useMemo(() => {
     const counts = new Map<string, Entry[]>();
     for (const entry of library?.entries ?? []) counts.set(entry.category, [...(counts.get(entry.category) ?? []), entry]);
-    counts.get(ORDER[0]!)?.sort((a, b) => luck(a.names[0]!) - luck(b.names[0]!));
+    for (const name of ['Stories', 'Odd combinations']) counts.get(name)?.sort((a, b) => luck(a.names[0]!) - luck(b.names[0]!));
     const place = (name: string) => (ORDER.indexOf(name) + ORDER.length + 1) % (ORDER.length + 1);
     return new Map([...counts].sort(([a], [b]) => place(a) - place(b)));
   }, [library]);

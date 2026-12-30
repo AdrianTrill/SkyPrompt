@@ -106,12 +106,15 @@ interface Found {
 export class Library {
   private readonly byWords = new Map<string, Entry>();
   private readonly joined = new Map<string, Entry>(); // "firetruck" is a fire truck
+  private readonly words = new Set<string>();
   constructor(readonly entries: readonly Entry[]) {
     for (const entry of entries)
       for (const name of entry.names) {
-        const key = sorted(plainWords(name));
+        const words = plainWords(name);
+        for (const word of words) this.words.add(word);
+        const key = sorted(words);
         if (key && !this.byWords.has(key)) this.byWords.set(key, entry);
-        const joined = plainWords(name).join('');
+        const joined = words.join('');
         if (joined && !this.joined.has(joined)) this.joined.set(joined, entry);
       }
   }
@@ -125,6 +128,22 @@ export class Library {
     const words = plainWords(text);
     return this.byWords.get(sorted(words)) ?? this.joined.get(words.join(''));
   }
+
+  /** If a wish is in English, as far as thousands of names can tell. */
+  isEnglish(text: string): boolean {
+    const words = plainWords(text);
+    return words.filter((word) => this.words.has(word)).length > 0.6 * words.length;
+  }
+
+  /** The recipe behind "the cat". A small language model may also say "the old lighthouse", which is a lighthouse. */
+  readonly known = (name: string): string | undefined => {
+    const words = name.trim().split(' ');
+    for (let from = 0; from < words.length; from++) {
+      const entry = this.named(words.slice(from).join(' '));
+      if (entry) return entry.recipe;
+    }
+    return undefined;
+  };
 
   /** The same, but a letter or two may be wrong. The first letter hardly ever is, and short words are other words. */
   private misspelled(words: readonly string[]): Entry | undefined {
@@ -276,7 +295,7 @@ export class Library {
     recipe = all.slice(0, 4).join(';');
     if (all.length > 4) exact = false;
     try {
-      cook(title.slice(0, 60), recipe);
+      cook(title.slice(0, 60), recipe, this.known);
     } catch {
       return { recipe: main.recipe, title: main.name, exact: false, ...unsure };
     }

@@ -1,0 +1,455 @@
+a claw hammer | hammer | hammer for nails
+> a hammer with a long brown handle and a wide silver head that ends in a pointed claw on the left
+object, long thick brown pole, big wide silver box top, big silver wedge upside-down left of box
+
+screwdriver | a red screwdriver
+> a screwdriver with a thick red handle with yellow stripes and a long thin silver shaft below it
+object, narrow tall thin red pillow, two yellow bars, big long silver pole bottom, tiny silver box bottom of pole
+
+wrench | a spanner | open end wrench
+> a long silver wrench with an open jaw on top and a ring at its lower end, slightly tilted
+object, long thick silver pole, huge silver magnet upside-down top, big silver ring bottom, tilted left
+
+hand saw | a saw for wood | carpenter's saw
+> a long silver saw blade with sharp teeth along the bottom and a brown wooden handle on the right
+object, low wide silver wedge, twelve silver spikes bottom, brown pillow right, small black oval front of pillow
+
+pliers | a pair of pliers | pincers
+> pliers with two curved red handles below and a pointed silver jaw with a dark screw on top
+object, narrow tall red arch, big silver drop top, small black disc front lower of drop
+
+axe | a woodcutter's axe | lumberjack axe
+> an axe with a long brown handle and a big curved silver blade at the upper left
+object, long thick brown pole, big silver moon upside-down left upper, silver box left upper
+
+an axe stuck in a tree stump | axe in a stump
+> an axe with a brown handle and a big curved silver blade is stuck in a wide brown tree stump
+object, low wide brown bucket upside-down, small tan plate top, big thick brown pole top, huge silver moon upside-down left of pole, big silver box left of pole
+
+power drill | electric drill | a cordless drill
+> a yellow power drill with a black handle and a battery below, and a silver bit that points to the right
+object, wide low yellow box, narrow tall black box bottom left, yellow box bottom of box, small black block right, huge long silver pole right of block
+
+tape measure | measuring tape | a tape measure pulled out
+> a square yellow tape measure with a dark circle, a long white tape with dark marks is pulled out to the right
+object, yellow block, big black disc front, long thick white bar right lower, eight small black bars of bar
+
+spirit level | a bubble level | level tool for hanging pictures
+> a long yellow spirit level with a lime window and a white air bubble in its middle
+object, long low yellow box, lime pillow front, small white oval front of pillow, small black disc front left, small black disc front right
+
+a nail | iron nail
+> a silver nail with a flat wide head on top and a sharp point at the bottom
+object, long thick silver blade upside-down, big thick silver bar top
+
+a screw | wood screw
+> a silver screw with a round head on top, a twisted thread and a sharp point at the bottom
+object, thick silver blade upside-down, silver dome top, six grey stripes
+
+nut and bolt | a bolt with a nut | nuts and bolts
+> a thick silver bolt with a six-sided head stands upright, a small gold nut with a round hole lies beside it
+object, short thick silver pole, big silver hexagon top, four grey stripes
+right tiny object, gold hexagon, big black disc front
+
+toolbox | a red toolbox full of tools | tool box
+> an open red toolbox with a gold lock, a hammer, a yellow and a blue handle stick out of it
+object, wide red box, hammer top left, thick yellow pole top, thick cyan pole top right, black band top, small gold block front
+
+wooden mallet | carpenter's mallet
+> a wooden mallet with a thick brown handle and a big square tan head
+object, thick brown pole, huge tan box top, two brown bars of box
+
+shovel | a digging shovel | spade
+> a shovel with a brown handle, a small bar on top and a big pointed silver blade below
+object, thick brown pole, huge silver shield bottom, thick brown bar top
+
+garden rake | a rake for leaves
+> a rake with a brown handle and a wide green head with many teeth at the bottom
+object, brown pole, huge wide green comb bottom
+
+pitchfork | hay fork
+> a pitchfork with a long brown handle, a silver bar and four long silver prongs on top
+object, thick brown pole, thick silver bar top, four long thick silver pole top of bar
+
+watering can | a green watering can | can for watering the plants
+> a green watering can with a long spout on the left, a round handle on the right and falling drops
+object, green block, big green spout, green handle, cyan drops of spout
+
+wheelbarrow | a wheelbarrow full of dirt
+> a green wheelbarrow filled with brown soil, with a black wheel on the right and long handles on the left
+object, tall green hull, low brown dome top, big black wheel bottom right, short thick silver pole bottom left, long brown pole left upper
+
+ladder against a wall | a ladder leaning on a brick wall
+> a tan ladder leans against a tall red brick wall with white lines
+object, big tan ladder tilted right
+right object, tall rust block, white grid
+
+ladder to the moon | climbing up to the moon
+> a tan ladder reaches up to a big golden crescent moon
+object, tan ladder, huge gold moon top
+
+tower crane | construction crane | crane on a building site
+> a tall yellow crane with a long arm, a brown crate hangs on a rope from its right end
+object, long thick yellow pole, huge long yellow bar top, short silver rope bottom right of bar, big brown block bottom of rope, tiny grey block bottom left of bar
+
+excavator | a digger | yellow digger at work
+> a yellow excavator with black tracks, a cyan window and a bent yellow arm with a silver bucket
+object, yellow box, huge low black pillow bottom, cyan block front right, thick yellow bar tilted left right upper, thick yellow bar tilted right right of bar, big silver bowl right lower of bar
+
+bulldozer | a yellow bulldozer
+> a yellow bulldozer with a cab, black tracks with silver wheels and a tall silver blade on the right
+object, wide low yellow box, yellow block top left, cyan block front of block, huge flat black pillow bottom, four silver disc front of pillow, big narrow tall silver box right lower
+
+jackhammer | pneumatic drill | drill for breaking concrete
+> a yellow jackhammer with a black handlebar on top and a long silver chisel that breaks a grey rock
+object, tall narrow yellow box, wide thick black bar top, big silver pole bottom, huge grey rock bottom of pole
+
+traffic cone | orange road cone | a cone on the street
+> an orange traffic cone with two white stripes stands on a flat orange base
+object, narrow orange triangle, two white stripes, thick orange bar bottom
+
+hard hat | construction helmet | builder's helmet
+> a yellow safety helmet with an orange ridge in the middle and a wide brim at the bottom
+object, yellow dome, long thick orange pole front, yellow plate bottom
+
+safety goggles | protective glasses
+> safety goggles with two big cyan windows in an orange frame and short black straps on both sides
+object, low orange pillow, two big cyan pillow front, short thick black bar sides
+
+high vis vest | safety vest
+> an orange safety vest with two bright yellow stripes across the chest
+object, orange shirt, two yellow stripes
+
+work gloves | a pair of work gloves | gardening gloves
+> two yellow work gloves with orange cuffs, the thumbs point outwards
+object, yellow glove, orange band bottom
+right object, yellow glove, orange band bottom, facing left
+
+padlock | a gold padlock | closed lock
+> a golden padlock with a thick silver arch on top and a dark keyhole in the middle
+object, gold block, silver arch top, small black disc front, small thick black pole front lower
+
+open padlock | an unlocked lock
+> a golden padlock whose silver arch hangs open at the right side
+object, gold block, narrow silver arch top right, small black disc front, small thick black pole front lower
+
+an old key | antique key | golden key
+> an old golden key with a big ring on top, a long shaft and two square teeth at the lower right
+object, gold ring, long thick gold pole bottom, small gold box right lower of pole, small gold box right of pole
+
+a bunch of keys | keys on a key ring
+> a gold, a silver and a red key hang from a big silver ring
+object, silver ring, big gold key bottom left, big cyan key bottom, big red key bottom right
+
+a safe | bank safe | steel safe for money
+> a grey steel safe with a thick dark door, a white wheel in the middle and two feet
+object, grey block, big black block front, white wheel front of block, two grey feet
+
+keyhole | the keyhole of an old door
+> a tall golden metal plate with a dark keyhole, a circle above a small triangle
+object, narrow tall gold pillow, small black disc front upper, black triangle front
+
+fishing rod | a fishing rod with a fish on the line | gone fishing
+> a brown fishing rod bends over, and a cyan fish hangs from its thin white line
+object, brown arch, long thick brown pole bottom left, white rope bottom right, huge cyan fish bottom of rope
+
+fishing hook with a worm | worm on a hook
+> a big silver fishing hook with a ring on top and a pink worm on its lower end
+object, silver hook, silver ring top, big pink curve front lower
+
+fishing float | bobber on the water | a red and white bobber
+> a red ball with a white band and a thin tip floats upright on blue waves
+object, red ball, white band, silver pole top, cyan water
+
+needle and thread | sewing needle
+> a long silver needle with a dark eye and a wavy red thread that hangs from it
+object, long silver blade upside-down, tall black oval front upper, huge red curve right upper, tilted right
+
+spool of thread | a reel of red thread
+> a wooden spool with wide tan ends, red thread is wound around its middle and one end hangs out
+object, red block, wide thick tan bar top, wide thick tan bar bottom, four rose stripes, red curve right
+
+sewing machine | an old sewing machine
+> a white sewing machine with a long arm, a silver needle, a red wheel and a small red spool on top
+object, wide low white box, narrow white block top right, big wide white box left upper of block, tiny silver pole bottom left of box, small red disc right upper of block, small red block top of box
+
+scissors | a pair of scissors
+> open scissors with two silver blades and two round red handles
+object, red scissors
+
+ball of yarn with knitting needles | knitting | wool and needles
+> a pink ball of yarn with two long tan needles crossed behind it and a loose thread
+object, pink ball, four magenta stripes, big long tan pole tilted left back, big long tan pole tilted right back, pink curve right lower
+
+walking stick | a cane | grandpa's walking cane
+> a brown walking stick with a round bent handle on top and a black tip at the bottom
+object, brown arch, huge long brown pole bottom left, small black block bottom of pole
+
+shirt button | a red button with two holes
+> a round red button with a pink rim and two dark holes in the middle
+object, red disc, huge rose ring front, two small black disc front
+
+fire extinguisher | a red fire extinguisher
+> a tall red fire extinguisher with a black valve on top, a black hose on the right and a white label
+object, tall red can, small black block top, black bar top of block, black curve right upper, white label
+
+fire hydrant | a red hydrant
+> a red fire hydrant with a round top, gold caps on both sides and a gold disc in front
+object, narrow red block, small red dome top, small gold box sides upper, gold disc front, thick red bar bottom
+
+paintbrush with blue paint | a wide paint brush | brush for painting walls
+> a wide brush with a red handle, a silver band and tan bristles dipped in cyan paint
+object, low silver box, big thick red pole top, huge low tan box bottom, huge low cyan box bottom of box
+
+bucket of paint | paint can | open paint bucket
+> a silver bucket with an arched handle, magenta paint runs down over its edge
+object, silver bucket, big magenta icing, silver strap
+
+easel with a painting | painter's easel
+> a white canvas with a yellow sun over a green hill stands on three long brown legs
+object, wide white block, small yellow disc front right upper, green hill front lower, three long brown legs, short thick brown pole top
+
+chainsaw | a running chainsaw
+> an orange chainsaw with a black handle on top and a long silver blade with sharp teeth on the right
+object, orange box, black handle top, long thick silver bar right, ten short silver spikes top of bar, ten short silver spikes bottom of bar
+
+circular saw blade | round saw blade
+> a round silver saw blade with sharp teeth all around and a dark hole in the middle
+object, silver disc, twelve silver spikes, small black disc front
+
+anvil | blacksmith's anvil
+> a heavy grey anvil with a pointed horn on the left and a wide base, yellow sparks fly up
+object, low wide grey box, big grey wedge upside-down left, small low grey block bottom, huge thick grey bar bottom of block, yellow sparks
+
+a hammer hitting a nail | hammer and nail
+> a hammer with a brown handle comes down on a silver nail in a brown board
+object, wide low brown box, silver pole top left, thick silver bar top of pole
+above object, narrow tall silver box, big long thick brown pole right
+
+sickle | a hand sickle for cutting grass
+> a sickle with a big curved silver blade and a short brown handle
+object, silver moon, short thick brown pole bottom
+
+scythe | farmer's scythe
+> a scythe with a long brown handle and a long pointed silver blade to the left on top
+object, long brown pole, big long silver wedge upside-down left upper
+
+plunger | toilet plunger
+> a plunger with a brown stick and a big red rubber cup at the bottom
+object, brown pole, big red dome bottom
+
+swiss army knife | pocket knife | folding knife with many tools
+> a red pocket knife with a white cross, two silver blades stick out to the left and to the right
+object, wide low red pillow, white plus front, big silver blade tilted left top left, big silver blade tilted right top right
+
+life ring | lifebuoy | life preserver
+> a round red life ring with four white stripes and cyan water in the middle
+object, red disc, huge white plus front, big cyan disc front of plus
+
+gas mask | an old gas mask
+> a grey gas mask with two big round cyan eyes, a dark mouthpiece and a black filter on each side
+object, grey shield, two big cyan disc front upper, black disc front lower, small black can sides lower
+
+painter's palette | artist palette with colors
+> a wide brown palette with a dark thumb hole and small blobs of red, yellow, green, blue and white paint
+object, wide brown disc, small black disc front right lower, tiny red disc front left, tiny yellow disc front left upper, tiny green disc front upper, tiny blue disc front right upper, tiny white disc front left lower
+
+spray can | spray paint | graffiti can
+> a tall red spray can with a white cap that sprays a big pink cloud to the left
+object, tall red can, small low white block top, huge pink cloud left of block
+
+crossed hammer and wrench | repair sign | maintenance
+> a hammer with a brown handle and a silver wrench are crossed like an X
+object, long thick brown pole, big silver box top, tilted left
+behind small object, long thick silver pole, big silver magnet upside-down top, tilted right
+
+pickaxe | miner's pick | mining pickaxe
+> a pickaxe with a long brown handle and a wide curved silver head on top
+object, long thick brown pole, small wide flat silver arch back upper
+
+flashlight | a torch light | flashlight in the dark
+> a black flashlight with a silver head shines a wide yellow beam of light to the right
+object, narrow tall black block, low silver bucket top, huge wide tall yellow bucket top of bucket, small red disc front, lying
+
+a burning match | match | matchstick on fire
+> a long wooden match with a red tip burns with a big orange flame
+object, thick tan pole, small red ball top, huge orange flame top
+
+lighter | cigarette lighter | a lighter with a flame
+> a red lighter with a silver top and a tall orange flame
+object, narrow tall red box, silver box top, huge orange flame top of box
+
+wooden crate | wooden box | crate
+> a square brown wooden crate with a light tan frame and two boards across
+object, brown block, huge tan frame front, two tan bars
+
+birdhouse | a birdhouse on a pole | nesting box
+> a brown birdhouse with a red roof and a round dark hole stands on a long pole
+object, brown block, red roof top, black disc front, tiny tan ball front lower, long tan pole bottom
+
+old hand water pump | hand pump in the yard | village water pump
+> a green water pump with a round top, a bent spout on the left, a long lever on the right and drops
+object, narrow tall green block, small green dome top, small green arch left upper, long thick green pole tilted right right upper, cyan drops bottom of arch
+
+gas can | jerry can | fuel canister
+> a tall red gas can with a black handle and a short black spout on top, a white drop on its front
+object, tall red box, small black handle top, short thick black pole top right, big white drop front
+
+bicycle pump | air pump | bike pump
+> a long blue bicycle pump with a black handle on top, a black foot and a black hose
+object, long thick blue pole, silver pole top, thick black bar top of pole, thick black bar bottom, black curve right lower
+
+gears | cogs turning | gears working together
+> three gears in silver, gold and rust red turn and touch each other
+object, silver gear, big gold gear right upper, rust gear right lower
+
+dripping tap | leaking faucet | water faucet
+> a silver tap with a red handle on top, a big cyan drop falls from its spout on the right
+object, low silver box, narrow silver block bottom right, thick silver pole top, thick red bar top of pole, narrow tall silver box left, big cyan drop bottom floating of block
+
+wrecking ball | demolition ball hits a wall
+> a big grey ball on a long silver chain swings against a tall red brick wall
+object, grey ball, big silver chain top
+right object, tall rust block, white grid
+
+forklift | fork lift truck with a crate
+> a yellow forklift with a black cage and two black wheels lifts a brown crate on its fork
+object, yellow box, two big black wheels, big black frame top left, big tall thick black pole right upper, long black pole right lower, big brown block top of pole
+
+road roller | steamroller | roller for asphalt
+> a yellow road roller with two big silver drums and a roof on two dark posts
+object, wide low yellow box, big silver disc bottom left, big silver disc bottom right, two black pole top, thick yellow bar top of pole
+below road
+
+embroidery hoop | cross stitch
+> a tan wooden ring with white cloth inside, a red flower with a green stem is stitched on it
+object, tan ring, huge white disc inside, big red flower inside
+
+dress form | tailor's dummy | mannequin with a dress
+> a magenta dress hangs on a brown stand with a round foot
+object, magenta dress, small brown ball top, long brown pole bottom, brown dome bottom of pole
+
+pottery wheel | making a clay vase | clay vase on a potter's wheel
+> a rust red clay vase with tan stripes turns on a flat grey wheel
+object, rust vase, two tan stripes, grey plate bottom, thick grey pole bottom of plate
+
+workbench | workbench with tools
+> a long brown workbench on two legs, a hammer and a red toolbox stand on it
+object, long thick brown bar, two long thick brown legs, small hammer top left, small red box top right, black handle top of box
+
+paint roller | a roller for painting walls
+> a wide magenta paint roller held by a curved silver rod with a long red handle
+object, wide low magenta pillow, flat silver arch upside-down bottom, thick red pole bottom of arch
+
+a well | an old water well | wishing well
+> an old well with a red roof on two brown posts, a brown bucket hangs on a rope above a grey stone wall
+object, wide red roof, two long brown legs, tiny silver rope bottom, brown bucket bottom of rope, huge low grey box bottom of legs, white grid of box
+
+an old oil lamp | oil lamp | paraffin lamp
+> an old golden lamp with a round handle, an orange flame burns under a tall cyan glass
+object, low gold lampshade, narrow tall cyan arch top, big orange flame top, gold handle, thick gold bar bottom
+
+lantern | an old lantern with a flame | camping lantern
+> a golden lantern with a big orange flame inside, a pointed roof and a ring on top
+object, gold frame, huge orange flame inside, gold roof top, small gold ring top of roof, thick gold bar bottom
+
+a ten kilo weight | iron weight | 10 kg weight
+> a heavy dark iron weight with a ring on top and a big yellow number 10
+object, tall black lampshade, small black ring top, yellow text 10 front
+
+road barrier | construction barrier | road closed
+> a white barrier with red stripes stands on two legs, two yellow lamps shine on top
+object, wide low white box, five thick red bars, two thick silver legs, tiny yellow ball top left, tiny yellow ball top right
+
+warning sign | danger sign | triangle sign with exclamation mark
+> a yellow triangle with a dark exclamation mark stands on a silver pole
+object, yellow triangle, black drop upside-down front, tiny black disc front lower, silver pole bottom
+
+lawn mower | cutting the grass | mowing the lawn
+> a red lawn mower with black wheels and a long silver handle on the left stands on green grass
+object, wide low red box, big black wheels, small black block top, big long silver pole tilted left left upper
+below grass
+
+pin cushion | needles in a pin cushion
+> a round red pin cushion with five silver pins that have yellow heads
+object, red oval, five silver yellow antenna
+
+mop and bucket | cleaning bucket with a mop
+> a blue bucket with a silver handle, next to it a mop with a long brown stick and white strings
+object, blue bucket, silver strap
+right object, long thick brown pole, big low white dome bottom, white fringe of dome
+
+metal spring | a coil spring
+> a silver metal spring between two flat silver plates
+object, silver spring, thick silver bar top, thick silver bar bottom
+
+tools hanging on a wall | tool wall in the workshop
+> a hammer, red scissors and a blue brush hang on a wide tan board
+object, wide navy box, huge hammer front left, huge red scissors front, huge yellow brush front right
+
+a bucket full of fish | caught fish in a bucket
+> a blue bucket with a silver handle, two orange fish look out of it
+object, blue bucket, silver strap, two orange fish upside-down top
+
+saw cutting a log | sawing wood | sawing a log
+> a silver saw with sharp teeth and a brown handle cuts into a thick brown log
+object, long low brown box, small tan disc right
+above object, low silver wedge, eight silver spikes bottom, rust pillow right
+
+spinning wheel | old spinning wheel for wool
+> an old brown spinning wheel on a bench with three legs, a white tuft of wool on a stick at its left
+object, brown wheel, long thick brown bar bottom, three brown legs of bar, tall brown pole left, white cloud top of pole
+
+a heart shaped lock | love lock | heart padlock
+> a red heart-shaped padlock with a silver arch on top and a gold keyhole
+object, red heart, narrow silver arch top, small gold disc front, small thick gold pole front lower
+
+a key with a heart | the key to my heart
+> a golden key with a big red heart as its handle and two square teeth
+object, red heart, long thick gold pole bottom, small gold box right lower of pole, small gold box right of pole
+
+construction worker | builder with a hammer
+> a smiling builder in an orange vest wears a yellow helmet and holds a hammer
+person, smiling, orange shirt, navy trousers, wearing yellow helmet, holding hammer
+
+chain | a metal chain | silver chain links
+> a silver chain of round links hangs down
+object, silver chain, tilted right
+
+coil of rope | a rolled up rope
+> a long tan rope is rolled up in a round spiral
+object, tan spiral
+
+broom | an old straw broom
+> a broom with a brown stick, a red band and a wide golden bundle of straw at the bottom
+object, thick brown pole, huge gold lampshade bottom, red band top of lampshade, gold fringe of lampshade
+
+flat iron | an iron for clothes | clothes iron
+> a cyan iron with a pointed front, a black handle on top and a silver plate at the bottom
+object, low cyan wedge, small black handle top, silver bar bottom, facing left
+
+fishing net with a fish | a fish in a landing net
+> an orange fish lies in a round net with white mesh and a brown handle
+object, big brown ring, white grid inside, big orange fish inside, thick brown pole bottom
+
+hacksaw | a metal saw
+> a hacksaw with a high silver frame, a thin blade with small teeth and a red handle on the right
+object, wide silver arch, silver bar bottom, twelve short silver spikes bottom of bar, small red block right lower
+
+a happy hammer | hammer with a smiley face
+> a hammer with a short brown handle, its big grey head has two eyes and a red smile
+object, short thick brown pole, huge grey box top, big white eyes of box, red smile of box
+
+weather vane | weathercock on a roof
+> a golden rooster stands on an arrow that shows the wind, below it a red roof
+object, big gold arrow, thick silver pole bottom, huge red roof bottom of pole
+top small bird, gold body, comb crest, rooster tail, orange beak
+
+tube of paint | red oil paint tube
+> a silver paint tube with a white label and a dark neck squeezes out a big red drop of paint
+object, tall silver lampshade upside-down, white label, small black block bottom, huge red drop bottom of block
+
+crossed oars | two paddles
+> two brown oars with wide blue blades are crossed like an X
+object, long thick brown pole, huge narrow tall blue pillow bottom, tilted left
+behind small object, long thick brown pole, huge narrow tall blue pillow bottom, tilted right

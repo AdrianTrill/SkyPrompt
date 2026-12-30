@@ -17,7 +17,7 @@ export const beastDefaults = {
   color: 'brown',
   second: '', // muzzle, markings, mane
   accent: 'white', // horns, eye, shell
-  pose: 'stand', // walk, run, jump, sit, lie, sleep
+  pose: 'stand', // walk, run, jump, sit, lie, sleep, rear, graze, howl
 };
 export type Beast = typeof beastDefaults;
 
@@ -136,6 +136,7 @@ const STEPS: Record<string, readonly (readonly [number, number])[]> = {
   walk: [[26, 10], [-14, -36], [-6, -36], [32, 2]],
   run: [[62, 30], [36, 74], [-34, -64], [-12, -82]],
   jump: [[66, 48], [46, 80], [-52, -70], [-34, -86]],
+  rear: [[62, -34], [34, -64], [-44, -30], [-22, -10]],
 };
 
 export function beast(o: Beast): Model {
@@ -146,7 +147,8 @@ export function beast(o: Beast): Model {
   const far = shade(o.color);
   const pieces: Piece[] = [];
   if (o.pose === 'sit' || o.pose === 'lie' || o.pose === 'sleep') return resting(o);
-  const tilt = o.pose === 'jump' ? 14 : 0;
+  if (o.pose === 'howl') return resting({ ...o, pose: 'sit', snout: [o.snout[0]!, o.snout[1]!, 58] });
+  const tilt = o.pose === 'jump' ? 14 : o.pose === 'rear' ? 48 : 0;
   const ground = -h / 2 - long;
   const at = (x: number, y: number, z = 0): Vec3 => {
     const a = (tilt * Math.PI) / 180;
@@ -171,15 +173,16 @@ export function beast(o: Beast): Model {
   pieces.push(...backPieces(o, w, h), ...coatPieces(o, w, h, d));
   pieces.push(leg('near hind leg', -w * 0.33, d * 0.36, angles[2]!, o.color, 1.8, 0.5), leg('near front leg', w * 0.32, d * 0.36, angles[0]!, o.color, 1.4, 0));
   const root = at(w * 0.37, h * 0.16);
-  const nape = toward(root, lift + tilt, reach);
-  const crown = toward(nape, lift * 0.4 + tilt, o.head * 0.22);
-  if (o.mane === 'horse') {
+  const down = o.pose === 'graze';
+  const nape = down ? toward(root, -52, Math.max(reach, 0.5 * (h / 2 + long))) : toward(root, lift + tilt * (o.pose === 'rear' ? 0.5 : 1), reach);
+  const crown = down ? toward(nape, -60, o.head * 0.22) : toward(nape, lift * 0.4 + tilt * (o.pose === 'rear' ? 0.5 : 1), o.head * 0.22);
+  if (o.mane === 'horse' && !down) {
     const back = (k: number, out: number) => toward(toward(root, lift + tilt, reach * k), lift + tilt + 90, slim + out);
     pieces.push(panel('mane', o.second || o.color, [back(0.02, 0.02), back(0.5, -0.04), back(1.05, -0.02), toward(crown, 80, o.head * 0.62), back(1.1, 0.24), back(0.6, 0.24), back(0.1, 0.2)], { smooth: true, weight: 1.4 }));
   }
   if (reach > 0.05) pieces.push(tube('neck', o.color, [root, nape], Math.min(h * 0.42, slim * 1.75), slim, { weight: 1.1 }));
-  pieces.push(...headPieces(o, crown, tilt * 0.5));
-  return { pieces, head: { at: toward(crown, 100, o.head * 0.12), size: o.head }, back: at(-w * 0.04, h * 0.44), hand: toward(crown, o.snout[2]!, o.head * 0.5 + o.snout[0]!), ground: o.pose === 'jump' ? ground - 0.3 : ground };
+  pieces.push(...headPieces(down ? { ...o, snout: [o.snout[0]!, o.snout[1]!, Math.min(o.snout[2]!, -30) - 14] } : o, crown, o.pose === 'rear' ? 12 : tilt * 0.5));
+  return { pieces, head: { at: toward(crown, 100, o.head * 0.12), size: o.head }, back: at(-w * 0.04, h * 0.44), hand: toward(crown, o.snout[2]!, o.head * 0.5 + o.snout[0]!), ground: o.pose === 'jump' ? ground - 0.3 : o.pose === 'rear' ? -w * 0.33 * Math.sin((48 * Math.PI) / 180) - long - h * 0.3 : ground };
 }
 
 /** Sitting like a dog, or lying on the ground. */

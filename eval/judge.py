@@ -34,7 +34,7 @@ def photograph(folder: Path) -> dict[tuple[str, int], bytes]:
 
 def main() -> None:
     options = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    options.add_argument("prompts", choices=["dev", "final", "unseen"])
+    options.add_argument("prompts", choices=["dev", "final", "new", "unseen", "wild"])
     options.add_argument("folders", type=Path, nargs="+")
     options.add_argument(
         "--only", choices=["all", "ends"], default="all", help="ends: first and last version"

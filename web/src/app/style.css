@@ -132,6 +132,14 @@ nav .icon {
   pointer-events: auto;
   margin: 0;
 }
+/* A soft shadow, so that everything can be read above bright reflections in the water. */
+.show > main::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -34px max(0px, calc(50% - 25rem)) -30px;
+  background: radial-gradient(closest-side, rgb(1 3 11 / 0.72), transparent);
+}
 .caption,
 .message {
   grid-area: 1 / 1;
@@ -157,6 +165,32 @@ nav .icon {
   color: var(--quiet);
   font-size: 13px;
 }
+.caption button {
+  display: inline-flex;
+  align-items: center;
+  justify-self: center;
+  gap: 6px;
+  margin-top: 5px;
+  padding: 4px 13px 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--glass);
+  color: var(--quiet);
+  font-size: 13px;
+}
+.caption button:hover {
+  color: var(--text);
+  border-color: rgb(110 205 255 / 0.5);
+}
+.caption .icon {
+  width: 14px;
+  height: 14px;
+}
+.caption .looking {
+  margin-top: 5px;
+  padding: 4px 0;
+}
+.looking::after,
 .message[data-busy]::after {
   content: '';
   display: inline-block;
@@ -283,6 +317,98 @@ nav .icon {
   background: rgb(4 10 24 / 0.5);
   font-size: 24px;
   pointer-events: none;
+}
+
+
+/* --- the small model at work: the lights go down, and its sketch glows in the sky --- */
+
+[data-ready][data-thinking] .sky {
+  opacity: 0.4;
+  transition-duration: 0.4s;
+}
+.sketch {
+  position: fixed;
+  top: 39%;
+  left: calc((100% - var(--panel)) / 2);
+  width: min(92vh, calc((100% - var(--panel)) * 0.8));
+  height: 58vh;
+  opacity: 0;
+  filter: drop-shadow(0 0 7px rgb(140 200 255 / 0.75));
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.9s;
+}
+.sketch[data-seen] {
+  opacity: 0.8;
+  transition-duration: 0.25s;
+}
+.offer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: min(33rem, 100%);
+  padding: 13px 14px 13px 20px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  color: var(--quiet);
+  font-size: 13.5px;
+  animation: rise 0.5s var(--ease);
+}
+@keyframes rise {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+}
+.offer p {
+  flex: 1;
+  margin: 0;
+}
+.offer strong {
+  color: var(--text);
+  font-weight: 500;
+}
+.offer > div {
+  display: grid;
+  gap: 4px;
+  text-align: center;
+}
+.offer button {
+  padding: 7px 15px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.offer button:hover {
+  color: var(--text);
+}
+.offer .yes {
+  color: #04101f;
+  background: var(--glow);
+}
+.offer .yes:hover {
+  color: #04101f;
+  background: #a2e2ff;
+}
+.offer progress {
+  width: 42%;
+  height: 4px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 4px;
+  background: rgb(140 180 255 / 0.2);
+}
+.offer progress::-webkit-progress-bar {
+  background: rgb(140 180 255 / 0.2);
+}
+.offer progress::-webkit-progress-value {
+  background: var(--glow);
+  transition: width 0.3s;
+}
+.offer progress::-moz-progress-bar {
+  background: var(--glow);
 }
 
 /* --- the panel at the side --- */

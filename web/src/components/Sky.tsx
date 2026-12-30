@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { BASE } from '../base';
+import { Offer, Sketch } from './Designer';
 import { usePictures } from './files';
 import { Icon } from './Icon';
 import { Prompt } from './Prompt';
@@ -16,15 +17,17 @@ export function Sky() {
 
 function Show() {
   const canvas = useRef<HTMLCanvasElement>(null);
-  const { ready, title, note, message, busy } = useShow();
+  const { ready, title, note, message, busy, idea, sketch, ai, changeable, looking } = useShow();
+  const thinking = idea !== '' || sketch !== null;
   const home = usePathname() === '/';
   const dropping = usePictures();
   useEffect(() => {
     void import('../show/theater').then(({ openTheater }) => openTheater(canvas.current!, BASE));
   }, []);
   return (
-    <div className="show" data-ready={ready || undefined} data-home={home || undefined}>
+    <div className="show" data-ready={ready || undefined} data-home={home || undefined} data-thinking={thinking || undefined}>
       <canvas ref={canvas} className="sky" role="img" aria-label={`2,000 lit drones in the night sky over a lake${title && `, forming: ${title}`}`} />
+      <Sketch />
       <header>
         <Link className="name" href="/">
           SkyPrompt
@@ -42,17 +45,24 @@ function Show() {
         </nav>
       </header>
       <main>
-        <p className="caption" aria-hidden={!!message}>
-          {message ? null : (
+        <div className="caption" aria-hidden={!!message || thinking}>
+          {message || thinking ? null : (
             <>
               <strong>{title}</strong>
               {note && <span>{note}</span>}
+              {looking && <span className="looking">Trying more ideas</span>}
+              {changeable && !looking && ai !== 'none' && (
+                <button type="button" onClick={() => withTheater((theater) => void theater.ask('another idea'))}>
+                  <Icon name="again" /> Another idea
+                </button>
+              )}
             </>
           )}
+        </div>
+        <p className="message" role="status" aria-live="polite" data-busy={(busy && !thinking) || undefined}>
+          {message || (thinking && `${idea} …`)}
         </p>
-        <p className="message" role="status" aria-live="polite" data-busy={busy || undefined}>
-          {message}
-        </p>
+        <Offer />
         <Prompt />
         <Facts />
       </main>
@@ -73,7 +83,7 @@ function Share() {
     setTimeout(() => setCopied(false), 2200);
   };
   return (
-    <button type="button" onClick={() => void share()} disabled={!shared} title={shared ? 'Copy a link to this show' : 'A picture stays on your device, so it has no link'}>
+    <button type="button" data-link={shared} onClick={() => void share()} disabled={!shared} title={shared ? 'Copy a link to this show' : 'A picture stays on your device, so it has no link'}>
       <Icon name="share" />
       <span>{copied ? 'Link copied' : 'Share'}</span>
     </button>
@@ -81,7 +91,7 @@ function Share() {
 }
 
 function Facts() {
-  const { speed } = useShow();
+  const { speed, ai, eyes } = useShow();
   const closest = useRef<HTMLOutputElement>(null);
   useEffect(() => {
     withTheater((theater) => {
@@ -98,6 +108,7 @@ function Facts() {
       <button type="button" title="Switch between 5 times and real speed" onClick={() => withTheater((theater) => theater.toggleSpeed())}>
         {speed === 1 ? 'real speed' : `${speed}× speed`}
       </button>
+      {ai === 'ready' && <span title={`A small AI in your browser designs whatever the drones don't know yet${eyes ? ', looks at the result, and tries again if it can do better' : ''}`}>AI on</span>}
     </p>
   );
 }

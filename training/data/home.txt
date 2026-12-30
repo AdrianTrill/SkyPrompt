@@ -1,0 +1,570 @@
+# Furniture
+
+sofa | couch | a comfy blue sofa
+> a wide blue sofa with a light blue back, two round arms and short brown legs
+object, wide low blue box, huge low sky box top, tall blue pillow sides upper, two short brown legs
+
+armchair | a cozy green armchair | reading chair
+> a green armchair with a high back, two thick arms, a light green cushion and short legs
+object, green block, big low lime pillow front lower, tall green pillow sides lower, two short brown legs
+
+teddy bear on an armchair | a teddy in the big chair
+> a brown teddy bear with round ears sits on a big green armchair with thick arms
+cub, sitting, brown body, tan belly, round ears
+on object, green block, tall green pillow sides lower, two short brown legs
+
+rocking chair | grandpa's rocking chair
+> a brown wooden chair with a high back and a red cushion stands on a wide curved runner
+object, wide flat brown bowl, big brown chair top, red bar front of chair
+
+wooden chair | chair | a kitchen chair
+> a brown wooden chair from the side with a high straight back and a flat red cushion
+object, brown chair, long thick red bar front
+
+stool | a three legged stool | small wooden stool
+> a round red seat on three long brown wooden legs that spread out
+object, flat red oval, three long brown legs
+
+bar stool | a stool for the bar
+> a flat round red seat on one long silver pole with a round silver foot
+object, flat red oval, long silver pole bottom, silver plate bottom of pole
+
+table with a flower vase | a wooden table | table
+> a brown wooden table with four thick legs, and a red flower in a blue vase stands on it
+object, wide thick brown bar, four thick brown legs, small sky vase top, flower top of vase
+
+dining table with two chairs | dinner for two | kitchen table and chairs
+> a brown table with a small blue vase stands between two brown chairs that face each other
+object, wide thick brown bar, two thick brown legs, small sky vase top
+left small object, brown chair
+right small object, brown chair, facing left
+
+desk | a writing desk with a lamp and a book | office desk
+> a wide brown desk with drawers on both sides, a red lamp and a white book stand on it
+object, wide thick brown bar, small brown block bottom left, small brown block bottom right, small red lampshade top left, small white book top right
+
+office chair | swivel chair | desk chair on wheels
+> a dark padded chair with a high back on one silver leg with two wheels
+object, tall black pillow, big low black pillow bottom, silver pole bottom of pillow, silver bar bottom of pole, black wheels of bar
+
+bookshelf | a shelf full of books | bookcase
+> a tall brown shelf with three rows of books, red above, green in the middle and blue below
+object, tall brown block, big wide low red box front upper, big wide low green box front, big wide low blue box front lower, six thin brown bars
+
+wardrobe | closet | an old wooden wardrobe
+> a tall brown wardrobe with a dark line between its two doors, two golden knobs and round feet
+object, tall brown block, long thin black pole front, two tiny gold ball front, small thick brown bar top, brown feet
+
+chest of drawers | dresser | a pink dresser
+> a wide pink chest with white lines between three rows of drawers and golden knobs
+object, wide rose box, two white stripes, tiny gold ball front upper, tiny gold ball front, tiny gold ball front lower, black feet
+
+night table with a lamp | nightstand | bedside table
+> a small brown table with a golden drawer and four short legs, a yellow lamp stands on it
+object, brown block, big amber box front upper, tiny brown disc front of box, short silver pole top, big yellow lampshade top of pole, short brown legs
+
+bed | a bed with a white pillow | my bed
+> a bed from the side with a blue blanket, a big white pillow and brown wood at both ends
+object, wide low blue box, white pillow top left, tall narrow brown box left, narrow brown box right, two short brown legs
+
+monster under the bed | something is hiding under my bed
+> two big green eyes look out from under a blue bed with a white pillow and brown legs
+object, wide low blue box, white pillow top left, tall narrow brown box left, narrow brown box right, two brown legs, two small lime eye bottom
+
+bunk bed | a bunk bed with a ladder | kids bunk bed
+> a brown bunk bed with a red bed above, a blue bed below and a ladder at its right side
+object, brown frame, wide low red box inside upper, wide low blue box inside lower, tan ladder right
+
+clothes rack | clothes rail | shirts and dresses on a rack
+> a blue shirt and a red dress hang on a silver rail with one long pole in the middle
+object, long silver bar, blue shirt bottom left, red dress bottom right, long thin silver pole bottom
+
+coat stand | coat rack | hat and scarf on a coat stand
+> a brown wooden stand with a golden ball on top, a purple hat and a red scarf hang on it
+object, long thick brown pole, gold ball top, brown bar top, brown plate bottom, purple hat left upper, red scarf right upper
+
+shelf with a plant and a book | a small wall shelf
+> a brown shelf with a green plant in an orange pot on the left and a blue book on the right
+object, wide brown bar, small orange bucket top left, green leaves top of bucket, blue book top right
+
+# Clocks and mirrors
+
+grandfather clock | an old grandfather clock | tall pendulum clock
+> a tall brown wooden clock with a round white dial, a pointed top and a golden pendulum in its body
+object, brown block, big white disc front, black hands front of disc, brown roof top, big tall brown block bottom, gold pole front of block, gold disc front lower of block, brown bar bottom of block
+
+cuckoo clock | black forest clock
+> a brown clock like a little house with a green roof, a white dial and a golden pendulum
+object, brown block, white disc front, black hands front of disc, green roof top, short gold pole bottom, gold disc bottom of pole
+
+wall clock | kitchen clock | a round red clock
+> a round red clock with a dark dial, white marks for the hours and yellow hands
+object, red ring, white clock
+
+alarm clock | a ringing alarm clock | wake up
+> a round red alarm clock with two red bells on top rings, yellow sparks fly up
+object, red ring, white clock, two red dome top, red feet, big yellow sparks
+
+mirror | a round mirror with a golden frame | wall mirror
+> a round light blue mirror with a white line of light in a thick golden frame
+object, sky disc, big gold ring back, white pole tilted right front upper left
+
+magic mirror | mirror mirror on the wall | a talking mirror
+> a round blue mirror in a golden frame with two big eyes and a red smile
+object, sky disc, big gold ring back, white eyes, smile
+
+# Lamps and candles
+
+floor lamp | standing lamp
+> a tall lamp with a wide yellow shade on a long silver pole with a flat round foot
+object, big yellow lampshade, long thick silver pole bottom, silver plate bottom of pole
+
+table lamp | bedside lamp | a lamp with a blue base
+> a lamp with a wide yellow shade on a round blue vase with a golden foot
+object, yellow lampshade, big blue vase bottom, gold bar bottom of vase
+
+banker's lamp | green desk lamp | library lamp
+> a flat green glass shade on a golden pole with a round foot and a thin golden chain
+object, wide green dome, gold pole bottom, gold plate bottom of pole, gold rope bottom right
+
+light bulb | a glowing light bulb | I have an idea
+> a yellow light bulb, round above and narrow below, with a silver base and rays of light on top
+object, yellow pear upside-down, small silver box bottom, big yellow sparks
+
+ceiling lamp | hanging lamp | pendant lamp over the table
+> a round orange lamp shade hangs on a long white cable, a yellow ball of light under it
+object, big orange dome, long thin white pole top, yellow ball bottom
+
+chandelier | a golden chandelier with candles | crystal chandelier
+> a wide golden chandelier with four burning white candles hangs on a golden chain
+object, wide gold hull, four cream pole top, four flame top of pole, long gold chain top
+
+lava lamp | a purple lava lamp | retro lamp
+> a purple glass, narrow in the middle, with red blobs floating in it between silver ends
+object, tall violet gourd, red ball front lower, small red ball front upper, silver bucket bottom, silver lampshade top
+
+old oil lamp | kerosene lamp | oil lamp
+> a light blue glass with an orange flame inside on a golden bowl with a flat foot
+object, sky vase, orange flame front lower, gold bowl bottom, gold bar bottom of bowl
+
+burning candle | candle | a candle in the dark
+> a thick white candle with an orange flame stands on a flat golden plate
+object, thick cream pole, orange flame top, big gold plate bottom, gold handle right of plate
+
+candelabra | candle holder with three candles | three armed candlestick
+> a golden stand with one long leg and a bar on top that carries three burning white candles
+object, wide gold bar, three thick cream pole top, three flame top of pole, gold pole bottom, gold plate bottom of pole
+
+candle with a heart on it | scented candle | a romantic candle
+> an orange flame burns on a thick pale candle with a big red heart on its front
+object, cream bucket, orange flame top, big red heart front
+
+candle in the window | a christmas candle in the window
+> a dark blue window with white bars, and a white candle with an orange flame stands in front of it
+object, blue block, white grid, big thick cream pole front lower, orange flame top of pole
+
+string of lights | fairy lights | colorful party lights
+> a red, a yellow and a blue light bulb hang on a long dark cable
+object, long black pole lying, red drop bottom left, yellow drop bottom, cyan drop bottom right
+
+disco ball | mirror ball | saturday night disco ball
+> a round silver ball with a grid of small mirrors hangs on a string, yellow light shines around it
+object, big silver ball, blue grid, thin white pole top, yellow rays
+
+chinese lantern | red paper lantern | lantern for the new year
+> a round red paper lantern with golden stripes, golden caps and a golden fringe below
+object, red ball, four gold bars, small thick gold bar top, small thick gold bar bottom, gold fringe of bar
+
+# Bathroom
+
+bathtub | a bubble bath | bath full of foam
+> a white bathtub on golden feet, full of white foam, with blue bubbles above it
+object, wide white bowl, white cloud top, cyan bubbles, gold feet
+
+rubber duck in the bathtub | bath time with a rubber duck
+> a yellow rubber duck with an orange beak swims in a silver bathtub with blue foam
+bird, swimming, short stout yellow body, yellow wings, big head, orange beak, no neck
+in bathtub
+
+rubber duck | rubber ducky | a little yellow bath duck
+> a round yellow rubber duck with a big head and an orange beak
+bird, swimming, short stout yellow body, yellow wings, big head, orange beak, no neck
+
+shower | shower head | taking a shower
+> a wide silver shower head on a pipe, and many blue drops of water fall down
+object, wide silver dome, thick silver pole top, twelve cyan drops
+
+toilet | a white toilet | the loo
+> a white toilet from the side with a round bowl on a thick foot and a tall water tank
+object, white bowl, white bar top, white block bottom, tall white block left upper
+
+toilet paper | a roll of toilet paper | loo roll
+> a round white roll of paper with a brown core, and one white sheet hangs down
+object, white disc, tan disc front, small black disc front of disc, tall white box bottom right
+
+toothbrush | brush your teeth | toothbrush with toothpaste
+> a long blue toothbrush with white bristles and a little mint green toothpaste on them
+object, long thick blue bar, small white comb upside-down top left, small mint cloud top of comb
+
+toothpaste | a tube of toothpaste
+> a white tube with a wide red band, a silver end on top and a red cap below
+object, tall white bucket, big red band, small red block bottom, small silver bar top
+
+a bar of soap | soap | soap with bubbles
+> a wide pink bar of soap with the white word SOAP, blue bubbles rise from it
+object, wide pink pillow, white text SOAP front, cyan bubbles
+
+soap dispenser | hand soap | liquid soap with a pump
+> a mint green bottle with a silver pump on top and a white drop on its front
+object, tall mint pillow, thick silver pole top, silver bar top of pole, white drop front
+
+hair dryer | blow dryer
+> a round pink hair dryer with a silver middle, a nozzle to the right and a handle below
+object, magenta ball, big low magenta box right, thick magenta pole bottom, silver disc front
+
+hairbrush | a brush for long hair
+> a round pink brush with dark bristles on a thick pink handle
+object, tall pink oval, black dots, thick pink pole bottom
+
+comb | a purple comb | hair comb
+> a purple comb with a thick back and ten thin teeth
+object, purple comb
+
+towel | a towel on a rail | bath towel
+> a light blue towel with two white stripes hangs on a silver rail with round ends
+object, long silver bar, big sky block bottom, two white stripes of block, small silver ball sides
+
+a stack of towels | fresh clean towels | folded towels
+> four soft folded towels lie on each other, green, pink, white and blue
+object, wide low sky pillow, huge low white pillow top, huge low rose pillow top of pillow, huge low mint pillow top of pillow
+
+bathroom scale | weighing scale | I gained weight
+> a white bathroom scale with round corners and a dark display that shows 75 KG
+object, big white pillow, big black box front, big white text 75 KG front of box
+
+toilet plunger | plunger | the toilet is blocked
+> a red rubber cup shaped like a half ball with a long brown stick on top
+object, red dome, long brown pole top
+
+perfume | a bottle of perfume
+> a square pink glass bottle with a golden cap and a white heart on it
+object, rose block, gold box top, white heart front
+
+lipstick | a red lipstick
+> a red lipstick with a slanted tip comes out of a golden ring in a dark case
+object, tall narrow black box, gold block top, huge crimson fin top of block
+
+# Bedroom
+
+pillow | time to sleep | a soft pillow
+> a wide soft white pillow with three big blue letters Z above it
+object, wide white pillow, big blue text ZZZ top
+
+hot water bottle | a warm hot water bottle
+> a red rubber bottle with round corners, a short neck and a white heart on it
+object, tall red pillow, red box top, white heart front
+
+clothes hanger | coat hanger | hanger
+> a flat brown wooden triangle with a bent silver hook on top
+object, wide low brown roof, silver hook upside-down top
+
+dream catcher | dreamcatcher | a dream catcher with feathers
+> a purple ring with a white net like a star inside, and three blue feathers hang from it
+object, violet ring, white snowflake inside, three cyan leaf upside-down bottom
+
+# Cleaning and laundry
+
+broom | sweep the floor | an old broom
+> a thick brown stick with a wide yellow brush at the bottom and a red band around it
+object, thick brown pole, huge yellow lampshade bottom, red band front of lampshade, rust strings front of lampshade
+
+mop and bucket | mopping the floor | cleaning day
+> a brown mop with white strings stands beside a blue bucket with a silver handle and soap bubbles
+object, thick brown pole, sky box bottom, long white fringe of box
+right small object, blue bucket, silver handle top, cyan bubbles
+
+vacuum cleaner | hoover | a red vacuum cleaner
+> a round red vacuum cleaner with a white band on two dark wheels, with a long bent hose
+object, red dome, black wheels, big black tail left, white band
+
+spray bottle | cleaning spray | glass cleaner
+> a tall blue bottle with a white label and a white spray head, a blue drop comes out
+object, tall narrow blue pillow, white label, big white boot upside-down top, small cyan drop left of boot floating
+
+window squeegee | squeegee | cleaning the windows
+> a wide dark rubber blade on a yellow stick, and blue drops of water run down below it
+object, thick black bar, long yellow pole top, cyan drops
+
+garbage bag | trash bag | take out the trash
+> a full round blue garbage bag, tied at the top with a yellow ribbon
+object, blue drop, yellow ribbon front upper
+
+washing machine | laundry day | a washing machine with bubbles
+> a white washing machine with a round blue window, a red button and bubbles above it
+object, white block, sky disc front, big black ring front, small red disc front upper right, cyan bubbles top
+
+iron | clothes iron | a hot steam iron
+> a blue iron with a flat silver plate, a dark handle on top and white steam
+object, blue shoe, thick silver bar bottom, small black handle top, white steam
+
+ironing board | ironing board with an iron on it
+> a long light blue board on crossed silver legs, a small red iron stands on it
+object, long low sky pillow, short thick silver pole tilted left bottom, short thick silver pole tilted right bottom, small red shoe top
+
+clothesline | laundry on the line | clothes drying outside
+> a red shirt, blue trousers and a yellow dress hang side by side on a white line
+object, long thin white pole lying, red shirt bottom left, blue trousers bottom, yellow dress bottom right
+
+laundry basket | a basket full of dirty clothes | dirty laundry
+> a light blue basket with a white grid, full of red clothes, a yellow sock hangs over its edge
+object, sky bucket, white grid, red cloud top, small yellow sock front upper right
+
+needle and thread | sewing needle | a needle with red thread
+> a long thin silver needle with an eye at the bottom and a wavy red thread
+object, long thin silver blade, small silver ring bottom, long red curve right lower
+
+button | a shirt button | blue button with four holes
+> a round light blue button with a thick darker rim and four small dark holes
+object, sky disc, big blue ring back, tiny black disc front upper left, tiny black disc front upper right, tiny black disc front lower left, tiny black disc front lower right
+
+spool of thread | thread | red sewing thread
+> red thread is wound around a brown wooden spool, and its end hangs out to the right
+object, red block, big thick brown bar top, big thick brown bar bottom, four crimson stripes, red curve right
+
+ball of yarn | knitting | wool and knitting needles
+> a round pink ball of wool with a loose thread and two long silver knitting needles in it
+object, pink ball, big magenta spiral front, long silver pole tilted left top left, long silver pole tilted right top right, long pink curve right lower
+
+sewing machine | grandma's old sewing machine
+> a black sewing machine with a long arm, a silver needle and a red wheel on a brown table
+object, wide thick brown bar, black block top right, huge wide low black box top left of block, short thin silver pole bottom left of box, small red wheel right of box
+
+# Decoration
+
+picture on the wall | a painting of a mountain | golden picture frame
+> a wide golden frame with a picture of a purple mountain with snow and a yellow sun
+object, wide gold frame, small indigo mountain inside, small yellow disc inside upper right
+
+flowers in a vase | a vase with three flowers | fresh flowers
+> a blue vase with a red, a yellow and a pink flower with green stems
+object, blue vase, big red flower tilted left top left, big yellow flower top, big pink flower tilted right top right
+
+persian carpet | carpet | an oriental rug
+> a wide dark red carpet with golden lines, a golden diamond in the middle and a fringe
+object, wide crimson box, gold grid, gold kite front, gold fringe
+
+aquarium | fish tank | two fish in an aquarium
+> a wide blue tank of water with an orange fish above and a yellow fish below
+object, tall sky block, big orange fish front left, yellow fish front lower right, lying
+
+goldfish bowl | a goldfish in a glass bowl | fish bowl
+> a round blue glass bowl with one big orange goldfish in it
+object, big sky ball, big orange fish front, lying
+
+empty bird cage | golden bird cage | birdcage
+> a round golden cage with thin bars and a big ring on top, there is no bird in it
+object, gold arch, eight gold strings, gold bar bottom, gold ring top
+
+wind chime | wind chimes on the porch
+> five long silver pipes hang side by side under a brown wooden bar on a rope
+object, wide brown bar, five long silver pole bottom, brown rope top
+
+piggy bank | saving money | a pink piggy bank with a coin
+> a fat pink pig with short legs and a curly tail, a golden coin hovers above its back
+animal, standing, short stout pink body, tiny legs, no neck, big head, short broad snout, curly tail
+top small object, gold disc
+
+globe | a globe on a stand | world globe for the desk
+> a blue ball with two green continents on a golden pole with a flat round foot
+object, blue ball, small green cloud front upper left, small green cloud front lower right, short gold pole bottom, gold plate bottom of pole
+
+snow globe | a snow globe with a little tree | christmas snow globe
+> a round glass ball with a green tree and falling snow on a red stand
+object, big sky ring, green triangle inside, white snow inside, wide red box bottom
+
+jewelry box | treasure box for jewelry
+> a purple box with a round lid and a big blue sparkling diamond on its front
+object, wide violet box, violet dome top, cyan gem front
+
+# Baby
+
+baby bottle | a bottle of milk for the baby
+> a white bottle with light blue lines, a pink ring and a soft tip on top
+object, tall narrow white pillow, three sky stripes, pink box top, peach egg top of box
+
+pacifier | dummy | a pink pacifier
+> a pink oval pacifier with a soft tip on top and a round pink ring below
+object, pink oval, pink ring bottom, peach egg top
+
+stroller | baby carriage | pram
+> a blue baby carriage with a round hood, two big wheels and a silver handle
+object, blue bowl, blue dome top left, big black wheels, silver pole tilted right right upper
+
+baby rattle | rattle
+> a yellow ball with pink stripes on a light blue handle with a small ring at its end
+object, yellow ball, pink stripes, thick sky pole bottom, sky ring bottom of pole
+
+baby mobile | mobile over the crib | moon and star mobile
+> a golden moon, a yellow star and a blue cloud hang from a white bar on a string
+object, wide white bar, white rope top, small gold moon bottom left, small yellow star bottom, small sky cloud bottom right
+
+baby crib | cot | a crib on wheels
+> a white baby bed with thin bars, a blue blanket inside and two white wheels
+object, wide white frame, eight white strings, big sky pillow inside lower, white wheels
+
+high chair | baby chair with a tray
+> a light blue baby chair with a back, a red tray and two long white legs
+object, sky pillow, sky block top, red bar top, two long thick white legs
+
+toy blocks | building blocks | abc blocks
+> three square toy blocks with letters, a red A and a blue B, and a yellow C on top of them
+object, red block, white text A front
+right object, blue block, white text B front
+top object, yellow block, red text C front
+
+stacking rings | ring tower for babies | baby toy with colorful rings
+> five colorful rings lie on each other, a big red one below and a small blue ball on top
+object, thick red plate, small thick orange plate top, small thick yellow plate top of plate, small thick green plate top of plate, blue ball top of plate
+
+rocking horse | a wooden rocking horse
+> a brown wooden horse with a pale mane and tail stands on a wide red curved runner
+animal, standing, brown body, short legs, cream mane, flowing tail
+on object, wide flat red bowl
+
+# Heating and cooling
+
+fireplace | a cozy fire | fireplace with a warm fire
+> a red brick fireplace with a brown shelf on top, and an orange fire burns in its dark opening
+object, wide red block, white grid, big black box front lower, orange flame front of box, brown bar top
+
+christmas stockings on the fireplace | fireplace at christmas
+> a fireplace with an orange fire, a green and a red stocking hang under its brown shelf
+object, wide rust block, big black box front lower, orange flame front of box, brown bar top, small green sock front upper left, small red sock front upper right
+
+wood stove | iron stove | an old stove with a chimney
+> a dark iron stove on short legs with a big orange fire, grey smoke comes out of its pipe
+object, black block, big orange flame front, thick black pole top, silver smoke top of pole, black legs
+
+radiator | heater | the heating is on
+> a wide white radiator with many upright ribs, and red warm air rises above it
+object, wide white box, eight silver bars, red steam top, white feet
+
+electric fan | fan | a fan for hot days
+> a big silver ring with three light blue blades inside on a tall silver stand
+object, big silver ring, big sky propeller inside, silver pole bottom, silver bar bottom of pole
+
+air conditioner | cold air from the air conditioner | ac
+> a wide low white box with thin grey lines, and three blue snowflakes float down from it
+object, wide low white box, thin silver stripes, three small cyan snowflake bottom floating
+
+# Doors and windows
+
+front door | a red door | house door
+> a tall red door with a small yellow window above and a round golden knob
+object, tall red block, small yellow box front upper, tiny gold ball front right
+
+door with a christmas wreath | christmas wreath on the door
+> a tall brown door with a round green wreath, a red ribbon and a golden knob
+object, tall brown block, green ring front upper, small red ribbon front, tiny gold ball front lower right
+
+window with red curtains | curtains | a window with drapes
+> a light blue window with white bars between two long red curtains
+object, sky block, white grid, big tall narrow red block sides, big thick red bar top
+
+window with shutters and flowers | flower box at the window
+> a yellow window with green shutters, and five red flowers in a brown box below it
+object, yellow block, white grid, big tall narrow green block sides, big thick brown bar bottom, five tiny red ball top of bar
+
+doormat | welcome mat | welcome home
+> a wide brown mat with the white word WELCOME and a golden fringe
+object, wide brown box, big white text WELCOME front, gold fringe
+
+keep out sign | door hanger | do not enter my room
+> a red door sign with a round hole for the knob and the white words KEEP OUT
+object, tall red box, red ring top, big white text KEEP OUT front
+
+key | an old golden key | house key
+> a long golden key with a round ring on top and a square tooth at the bottom
+object, long gold pole, gold ring top, small gold block right lower
+
+padlock | lock | a closed lock
+> a square golden lock with a thick silver bow on top and a dark keyhole
+object, gold block, silver arch top, black disc front, black pole front lower
+
+keyhole | looking through the keyhole
+> a dark keyhole, a round hole with a wedge below, in a golden plate shaped like an egg
+object, gold egg, black disc front, black triangle front lower
+
+mailbox | letter box | you've got mail
+> a round red mailbox with a white letter on it stands on a brown post
+object, red dome, red box bottom, big white envelope front of box, brown pole bottom of box
+
+# Odds and ends
+
+umbrella in the rain | umbrella | a red umbrella on a rainy day
+> an open red umbrella with a long silver stick and a brown handle, and blue drops of rain
+object, red canopy, long thin silver pole bottom, brown hook bottom of pole, cyan drops
+
+power socket | wall socket | electrical outlet
+> a round silver socket with two dark holes in a square white frame
+object, silver disc, tiny black disc front left, tiny black disc front right, big white frame back
+
+plug | electric plug | a plug with a cable
+> a white plug with two silver pins on top and a wavy white cable below
+object, white block, two thick silver pole top, white bowl bottom, long white curve bottom of bowl
+
+battery | a full battery | fully charged
+> a tall green battery with a silver top and a white plus sign
+object, tall green can, small silver box top, white plus front upper
+
+toolbox | a tool box with a hammer | tools for the repair
+> a wide blue tool box with a silver band, a hammer and a knife with a red handle stick out
+object, wide blue box, silver band, hammer tilted left top left, big silver red knife tilted right top right
+
+scissors | a pair of scissors
+> open scissors with two long silver blades and two round red handles
+object, red scissors
+
+remote control | tv remote | where is the remote
+> a dark remote control with a big red button on top, three white buttons and a green cross
+object, tall narrow black pillow, red disc front upper, three white buttons, green plus front lower
+
+old telephone | rotary phone | a red telephone
+> an old red telephone, wide at the bottom, with a round white dial and a long receiver on top
+object, red lampshade, white disc front, black dots front of disc, wide thick red bar top
+
+fire extinguisher | extinguisher
+> a tall red bottle with a dark head, a long dark hose to the right and a white label
+object, tall red can, small black block top, big black curve right upper, white label
+
+first aid kit | first aid box | medicine box
+> a wide white box with a red handle on top and a big red cross in the middle
+object, wide white box, big red plus front, red handle top
+
+magnifying glass | magnifier | detective's magnifying glass
+> a round blue glass in a silver ring with a thick brown handle, tilted to the left
+object, sky disc, big silver ring back, thick brown pole bottom of ring, tilted left
+
+a burning match | match | light a match
+> a long thin wooden match with a big orange flame at its top
+object, long tan pole, big orange flame top
+
+box of matches | matches | matchbox
+> a wide red box with a yellow flame on it, and four wooden matches stick out on top
+object, wide red box, big yellow flame front, four tan pole top
+
+thermometer | it is so hot today | fever thermometer
+> a white thermometer with a red ball at the bottom and a red line up to the top
+object, tall narrow thin white pillow, big red ball bottom, huge long red pole front
+
+fly swatter | kill that fly
+> a square light green swatter with a white grid on a long thin green stick
+object, lime block, white grid, long thin green pole bottom
+
+safe | a steel safe | bank vault at home
+> a heavy square grey safe with a big silver ring and a dark dial with a silver cross
+object, grey block, big silver ring front, black disc front, silver plus front of disc, black feet
+
+shopping bag | sale | a pink shopping bag
+> a square pink bag with a thin handle on top and the white word SALE
+object, magenta block, magenta strap top, white text SALE front

@@ -1,0 +1,29 @@
+{
+  "purpose": "What people could say to a shape that is in the sky, in other words than in the training data. A program checks the answers: \"has\" must be in the new recipe, \"not\" must be gone, and \"keeps\" must still be there.",
+  "changes": [
+    { "id": "c01", "title": "a cat on a skateboard", "recipe": "animal, standing, orange body, short legs, pointed ears, raised tail\non skateboard", "wish": "i'd like the cat in pink", "has": ["pink body"], "keeps": ["raised tail", "on skateboard"] },
+    { "id": "c02", "title": "a knight fighting a dragon", "recipe": "person, reaching angry, silver armor, wearing silver helmet, holding sword\nright big the dragon, facing left", "wish": "make the dragon tiny", "has": ["right (tiny|small) the dragon"], "keeps": ["silver armor", "holding sword"] },
+    { "id": "c03", "title": "a snowman", "recipe": "object, white ball bottom, white ball top, tiny black eyes, orange cone front, wearing top hat", "wish": "swap his hat for a santa hat", "has": ["wearing santa hat"], "not": ["top hat"], "keeps": ["orange cone"] },
+    { "id": "c04", "title": "a penguin", "recipe": "cub, standing, black body, white belly, beak nose, no ears", "wish": "could he carry a red balloon?", "has": ["holding red balloon"], "keeps": ["white belly", "beak nose"] },
+    { "id": "c05", "title": "a king on a throne", "recipe": "person, sitting smiling, red robe, white beard, wearing gold crown\non object, tall purple chair", "wish": "he looks too happy, make him grumpy", "has": ["(angry|sad)"], "not": ["smiling"], "keeps": ["red robe", "gold crown", "purple chair"] },
+    { "id": "c06", "title": "a lighthouse", "recipe": "object, tall narrow white cone, three red stripes, yellow box top\nbelow sea", "wish": "it should be night, with a moon", "has": ["(above|behind).*moon"], "keeps": ["red stripes", "below sea"] },
+    { "id": "c07", "title": "two dogs", "recipe": "animal, sitting, brown body, floppy ears\nright animal, sitting, white body, floppy ears, facing left", "wish": "put party hats on them", "has": ["wearing .*party hat"], "keeps": ["brown body", "white body"] },
+    { "id": "c08", "title": "a robot", "recipe": "object, silver block, big silver block top, cyan eyes of block, silver arms, silver legs", "wish": "in gold it would be nicer", "has": ["gold block"], "keeps": ["cyan eyes"] },
+    { "id": "c09", "title": "a horse", "recipe": "animal, standing, brown body, long legs, horse mane, flowing tail", "wish": "make it gallop", "has": ["running"], "not": ["standing"], "keeps": ["brown body", "horse mane"] },
+    { "id": "c10", "title": "happy birthday", "recipe": "pink text HAPPY BIRTHDAY\nbelow small object, wide cream box, pink icing, three red pole top", "wish": "add the name sofia", "has": ["SOFIA"], "keeps": ["pink icing"] },
+    { "id": "c11", "title": "a woman with an umbrella", "recipe": "person, walking, red dress, long black hair, holding blue umbrella", "wish": "she should have short blonde hair", "has": ["short (yellow|gold) hair"], "not": ["black hair"], "keeps": ["red dress", "blue umbrella"] },
+    { "id": "c12", "title": "a tree", "recipe": "tree, green round crown, brown trunk", "wish": "it's autumn, so orange leaves please", "has": ["orange (round )?(crown|leaves)"], "keeps": ["trunk"] },
+    { "id": "c13", "title": "an elephant", "recipe": "animal, huge grey body, thick legs, big ears, trunk", "wish": "place it on a big ball like in the circus", "has": ["on (big )?(object, .*)?ball"], "keeps": ["trunk", "grey body"] },
+    { "id": "c14", "title": "a wizard and a cat", "recipe": "person, reaching, blue robe, long white beard, wearing blue wizard hat, holding staff\nright small animal, sitting, black body, pointed ears", "wish": "i don't want the cat", "not": ["animal", "cat"], "keeps": ["blue robe", "wizard hat"] },
+    { "id": "c15", "title": "a fish", "recipe": "fish, orange body, white stripes, fan tail", "wish": "more of them, maybe four", "has": ["^four "], "keeps": ["orange body", "white stripes"] },
+    { "id": "c16", "title": "a car", "recipe": "car, vintage, blue body, cream windows", "wish": "looks boring. hearts all around it!", "has": ["around .*heart"], "keeps": ["blue body"] },
+    { "id": "c17", "title": "a ballerina", "recipe": "person, dancing, pink tutu, brown bun hair", "wish": "give her fairy wings", "has": ["wings"], "keeps": ["pink tutu", "bun hair"] },
+    { "id": "c18", "title": "a dragon", "recipe": "the dragon", "wish": "make it spit blue flames", "has": ["breathing (blue|cyan|sky) fire"], "keeps": ["the dragon"] },
+    { "id": "c19", "title": "a house", "recipe": "building, cream gable block, red roof, yellow windows, brown door", "wish": "blue door and a chimney", "has": ["blue door", "chimney"], "keeps": ["red roof"] },
+    { "id": "c20", "title": "a giraffe", "recipe": "animal, yellow body, brown spots, long legs, long neck", "wish": "the neck could be even longer", "has": ["endless.*neck"], "keeps": ["brown spots", "long legs"] },
+    { "id": "c21", "title": "a man with a dog", "recipe": "person, walking, green shirt, blue trousers\nleash animal, walking, brown body, floppy ears", "wish": "replace the dog with a pig", "has": ["leash .*(pig|pink)"], "keeps": ["green shirt"] },
+    { "id": "c22", "title": "a bear", "recipe": "cub, sitting, brown body, tan belly, round ears", "wish": "let it rain on the poor bear", "has": ["above .*cloud"], "keeps": ["brown body", "round ears"] },
+    { "id": "c23", "title": "a boat", "recipe": "ship, sail, brown hull, white sails, one mast", "wish": "i'd prefer red sails", "has": ["red sails"], "not": ["white sails"], "keeps": ["brown hull"] },
+    { "id": "c24", "title": "an owl with a book", "recipe": "bird, stout upright brown body, cream belly, big head, holding red book", "wish": "it needs glasses and a graduation cap", "has": ["wearing (graduation cap|sunglasses)"], "keeps": ["brown body", "red book"] }
+  ]
+}

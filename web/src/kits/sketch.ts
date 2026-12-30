@@ -130,10 +130,15 @@ export function bounds(pieces: readonly Piece[]): Bounds {
   };
   for (const piece of pieces) {
     const around = (x: number, y: number, w = 0, h = w) => {
-      const { count = 1, step = [0, 0, 0] } = piece.copies ?? {};
-      for (const k of step[0] || step[1] ? [0, count - 1] : [0])
+      const { count = 1, step = [0, 0, 0], center = [0, 0, 0], angle } = piece.copies ?? {};
+      for (const k of step[0] || step[1] ? [0, count - 1] : angle ? Array.from({ length: count }, (_, i) => i) : [0]) {
+        const a = angle ? (k * angle * Math.PI) / 180 / count : 0;
+        const [dx, dy] = [x - center[0], y - center[1]];
+        const [px, py] = a ? [center[0] + dx * Math.cos(a) - dy * Math.sin(a), center[1] + dx * Math.sin(a) + dy * Math.cos(a)] : [x, y];
+        const [pw, ph] = a ? [Math.hypot(w * Math.cos(a), h * Math.sin(a)), Math.hypot(w * Math.sin(a), h * Math.cos(a))] : [w, h];
         for (const side of piece.mirror === 'x' ? [1, -1] : [1])
-          for (const [sx, sy] of [[-1, -1], [1, 1]] as const) add(side * (x + k * step[0] + sx * w), y + k * step[1] + sy * h);
+          for (const [sx, sy] of [[-1, -1], [1, 1]] as const) add(side * (px + k * step[0] + sx * pw), py + k * step[1] + sy * ph);
+      }
     };
     if ('size' in piece) {
       const a = ((piece.turn?.[2] ?? 0) * Math.PI) / 180;

@@ -1,0 +1,617 @@
+# Animals in poses and moods, young and old ones, fat and wet ones, and animals with a small extra
+
+a sleeping fox | fox taking a nap | the fox is asleep
+> an orange fox sleeps with its head on its paws, with a white muzzle, a big fluffy tail and a white Z above it
+animal, sleeping, stout orange body, white muzzle, pointed ears, plumed tail
+above tiny white text Z
+
+an angry cat arching its back | angry cat | scared cat with raised hair | hissing cat
+> a dark cat arches its back with all its hair up like spikes, with white paws, huge yellow eyes and a straight tail
+object, wide indigo magnet, indigo ball right upper, indigo ears of ball, big yellow eyes of ball, indigo spikes top, long indigo pole top left
+
+a cat stretching | stretching cat | cat with an arched back
+> an orange cat makes a high round back like a bridge, with a big round head, green eyes and a raised tail
+object, orange arch, big orange ball right upper, orange ears of ball, green eyes of ball, orange tail left
+
+a lazy sloth | lazy sloth sleeping on a branch | me on monday
+> a brown sloth hangs upside down from a green branch with long arms and sleeps
+animal, short stout brown body, long thick legs, long neck, big head, flat broad snout, cream muzzle, no ears, no tail, upside-down
+top big object, long green pole lying
+
+a baby deer | fawn | baby deer with white dots | cute little deer
+> a small slim orange baby deer with white spots, a big head, very long thin legs and a white tail
+animal, short slim orange body, white spots, long thin legs, big head, short thin snout, pointed ears, stubby tail
+
+a proud lion on a rock | lion standing on a rock | lion overlooking his kingdom
+> a proud golden lion with a huge rust mane sits high up on a wide grey rock
+animal, sitting, long amber body, thick legs, short thick neck, rust lion mane, big head, short broad snout, round ears, tufted tail
+on object, wide grey rock
+
+lion with a crown | king lion | royal lion | lion wearing a crown
+> a golden lion with a big rust mane sits upright and wears a golden crown with red stones
+animal, sitting, amber body, thick legs, short thick neck, rust lion mane, big head, short broad snout, round ears, tufted tail, wearing gold crown
+
+a wet dog | wet dog shaking off water | dog after a bath
+> a brown dog with floppy ears stands there and big cyan water drops fly away on all sides
+animal, brown body, tan muzzle, floppy ears, thin tail
+around twelve tiny object, cyan drop
+
+a sad dog in the rain | sad puppy | lonely dog in the rain
+> a brown puppy with floppy ears cries under a grey cloud with cyan rain drops
+cub, brown body, tan belly, floppy ears, sad face
+above object, wide grey cloud, drops
+
+a fat hamster | a chubby hamster | round hamster
+> a very fat round golden hamster with a white muzzle, tiny legs, small round ears and a pink nose
+animal, short huge amber body, tiny thin legs, no neck, huge head, flat broad snout, white muzzle, round ears, stubby tail, pink nose
+
+hamster in a wheel | a hamster running in its wheel | hamster wheel
+> a golden hamster runs fast in the middle of a big silver wheel with white spokes
+animal, running, short stout amber body, short thin legs, no neck, big head, flat snout, white muzzle, round ears, no tail
+behind object, silver wheel
+
+a rabbit eating a carrot | bunny with a carrot | rabbit nibbling a carrot
+> a white rabbit with long ears sits and nibbles a big orange carrot with green leaves
+animal, sitting, short white body, tiny legs, no neck, short snout, pink muzzle, long ears, stubby tail, holding carrot
+
+bunny holding a carrot | a cute bunny with a carrot in its hand
+> a white bunny with very long pink ears sits, looks at you and holds an orange carrot
+cub, white body, pink belly, long ears, dot nose, holding carrot
+
+a horse rearing up | rearing horse | horse standing on its hind legs | wild stallion
+> a brown horse stands up on its hind legs, with a white mane, a long neck and a flowing white tail
+animal, rearing, brown body, long legs, long neck, white horse mane, small head, long drooping snout, small ears, flowing tail
+
+a sheep with black face | black faced sheep | fluffy sheep | sheep like a cloud
+> a sheep with a white woolly body like a cloud, a black face with white eyes and four thin black legs
+object, big white cloud, black oval right, white cloud top of oval, white eyes of oval, four black legs
+
+a fat cat | fat orange cat | my cat is too fat | chonky cat
+> a very fat orange cat sits upright, with a round belly, a white muzzle, pointed ears and green eyes
+animal, sitting, short huge orange body, tiny legs, no neck, big head, flat broad snout, white muzzle, pointed ears, raised tail, lime eyes
+
+round cat | a cat shaped like a ball | cat as a ball
+> an orange cat that is round like a ball, with pointed ears, big green eyes, tiny feet and a curved tail
+object, big orange ball, orange ears, white oval front lower, lime eyes, orange feet, orange tail
+
+a wolf howling at the moon | howling wolf | wolf and full moon
+> a grey wolf sits and howls in front of a huge golden full moon, with a white muzzle and a bushy tail
+animal, howling, grey body, white muzzle, pointed ears, bushy tail
+behind object, big gold disc
+
+wolf on a hill at night | lonely wolf | wolf and crescent moon
+> a grey wolf howls on a green hill next to a big golden crescent moon
+animal, howling, grey body, white muzzle, pointed ears, bushy tail
+on object, wide forest hill
+right object, gold moon
+
+a cat playing with yarn | kitten with a ball of wool | cat and wool
+> an orange cat lies in front of a pink ball of wool with a loose thread, with its tail up
+animal, lying, short orange body, big head, flat snout, white muzzle, pointed ears, raised tail, lime eyes
+right small object, magenta ball, pink spiral front, pink curve right
+
+a cat looking at a fish bowl | cat and goldfish | hungry cat watching a fish
+> a dark cat with yellow eyes sits and stares at an orange fish in a round cyan bowl
+animal, sitting, indigo body, flat snout, white muzzle, pointed ears, raised tail, yellow eyes
+right object, cyan bowl, orange fish inside
+
+a tiger jumping through a ring of fire | circus tiger | tiger and fire ring
+> an orange tiger with black stripes jumps through a red ring with orange flames on top
+animal, jumping, orange body, black stripes, short broad snout, round ears, raised tail
+behind object, red ring, orange flames top
+
+a cow jumping over the moon | cow over the moon | flying cow
+> a white cow with dark patches jumps high over a golden crescent moon
+animal, jumping, stout white body, black patches, small ears, cow horns, tufted tail
+below object, gold moon
+
+a flying pig | when pigs fly | pig with wings
+> a pink pig with big white wings flies over a white cloud, with short legs and a curly tail
+animal, running, stout pink body, short legs, no neck, big head, short broad straight snout, pointed ears, white wings, curly tail
+below object, wide white cloud
+
+an otter floating on its back | sea otter | otter swimming on its back
+> a brown otter lies on its back in the blue sea, with its small paws up and a long tail
+animal, long slim brown body, tiny legs, no neck, flat broad snout, cream muzzle, small ears, long tail, upside-down
+below sea
+
+an elephant and a mouse | elephant afraid of a mouse | big and small friends
+> a huge grey elephant with a long trunk stands in front of a tiny silver mouse with a pink nose
+animal, huge grey body, massive legs, short thick neck, huge head, big ears, trunk, thin tail
+right tiny animal, short silver body, tiny legs, no neck, big head, pink muzzle, round ears, thin tail, facing left
+
+two rams fighting | rams butting heads | two sheep headbutting
+> a white ram and a brown ram with big curled horns run against each other, head to head
+animal, running, stout white body, level thick neck, small ears, gold ram horns, stubby tail
+right animal, running, stout brown body, level thick neck, small ears, cream ram horns, stubby tail, facing left
+
+a wolf in sheep's clothing | wolf dressed as a sheep | fake sheep
+> a grey wolf with a long white snout walks with a big white woolly fleece on its back
+animal, walking, grey body, long snout, white muzzle, pointed ears, bushy tail, carrying big white cloud
+
+a barking dog | dog barking woof | angry dog barking
+> a tan dog with floppy ears stands and barks, with the big yellow word WOOF above it
+animal, tan body, brown muzzle, floppy ears, raised tail
+above big yellow text WOOF
+
+a roaring lion | lion roaring | lion saying roar
+> a golden lion with a huge rust mane lifts its head and roars, with the red word ROAR above it
+animal, long amber body, thick legs, thick neck, rust lion mane, big head, short broad snout, round ears, tufted tail
+above big red text ROAR
+
+a dog with a bone | dog chewing a bone | happy dog with his bone
+> a tan dog with brown floppy ears and a raised tail sits and holds a big white bone in its mouth
+animal, sitting, tan body, brown muzzle, floppy ears, raised tail, holding bone
+
+a dog catching a frisbee | dog jumping for a frisbee | dog and frisbee
+> a tan dog with floppy ears jumps high through the air to catch a flying red disc
+animal, jumping, tan body, brown muzzle, floppy ears, raised tail, holding red plate
+
+a dog playing with a ball | dog chasing a ball | dog and ball
+> a brown dog with floppy ears runs after a big red ball with a white band
+animal, running, brown body, cream muzzle, floppy ears, raised tail
+right tiny object, red ball, white band
+
+a dog in a bathtub | washing the dog | dog taking a bath
+> a brown dog with floppy ears stands in a white bathtub with cyan bubbles
+animal, brown body, long neck, tan muzzle, floppy ears, raised tail
+in bathtub
+
+a cat in a box | if i fits i sits | cat sitting in a cardboard box
+> an orange cat with pointed ears and green eyes looks out of a tan cardboard box
+cub, orange body, white belly, big head, pointed ears, dot nose, lime eyes
+in box
+
+a cow eating grass | grazing cow | cow on a green meadow
+> a white cow with dark patches lowers its head and eats grass on a green meadow
+animal, grazing, stout white body, black patches, small ears, cow horns, tufted tail
+below grass
+
+a deer drinking water | deer at the lake | thirsty deer
+> a slim rust colored deer with long legs lowers its long neck and drinks from the blue water
+animal, grazing, slim rust body, long thin legs, long neck, small head, white muzzle, pointed ears, stubby tail
+below sea
+
+an elephant on a ball | circus elephant | elephant balancing on a ball
+> a huge grey elephant with a long trunk and white tusks balances on a red ball with stripes
+animal, huge grey body, massive legs, short thick neck, huge head, big ears, trunk, thin tail
+on ball
+
+an elephant with a balloon | elephant holding a balloon | elephant birthday
+> a grey elephant with a long trunk, big ears and massive legs holds a red balloon
+animal, huge grey body, massive legs, short thick neck, huge head, big ears, trunk, thin tail, holding red balloon
+
+two giraffes in love | giraffe couple | giraffes kissing
+> two yellow giraffes with brown spots and very long necks look at each other under a red heart
+animal, short amber body, brown spots, long thin legs, endless upright neck, small ears, tufted tail
+right animal, short amber body, brown spots, long thin legs, endless upright neck, small ears, tufted tail, facing left
+above small object, red heart
+
+cats in love | two cats and a heart | cat love
+> an orange cat and a white cat sit face to face with their tails up, with a red heart above them
+animal, sitting, orange body, flat snout, white muzzle, pointed ears, raised tail
+right animal, sitting, white body, flat snout, pink muzzle, pointed ears, raised tail, facing left
+above small object, red heart
+
+two snakes in love | snake love | snake couple
+> a green snake and a pink snake wind up next to each other, with big white eyes, under a red heart
+object, tiny green spring, green oval top, white eyes of oval
+right object, tiny pink spring, pink oval top, white eyes of oval
+above small object, red heart
+
+a frog catching a fly | frog with a long tongue | hungry frog
+> a green frog with huge round eyes shoots out its long red tongue at a small fly
+object, green oval, two green disc top, big white eyes of disc, wide red smile, big green feet, long red pole right
+right tiny flyer, stout indigo body, white bee wings, feelers face
+
+the tortoise and the hare | turtle and rabbit race | race between a hare and a turtle
+> a tan hare with long ears runs behind a small turtle with a brown shell that is in front
+object, big brown dome, amber grid, green ball right lower, black eyes of ball, green feet, small green tail
+left animal, running, slim tan body, long legs, flat snout, long ears, stubby tail
+
+a kitten | baby cat | tiny kitten with big eyes | cute kitten
+> a tiny grey kitten with a very big head, pointed ears, a white belly, blue eyes and a thin tail
+cub, silver body, white belly, big head, pointed ears, dot nose, thin tail, blue eyes
+
+a puppy | baby dog | cute puppy
+> a small tan puppy sits and looks at you, with a big head, brown floppy ears and a brown belly
+cub, tan body, brown belly, big head, floppy ears
+
+a lion cub | baby lion | little lion
+> a little golden lion cub without a mane sits, with round ears, a cream belly and a thin tail
+cub, amber body, cream belly, big flat head, round ears, thin tail
+
+a tiger cub | baby tiger | cute little tiger
+> a little orange tiger with black stripes on its belly waves, with round ears and a thin tail
+cub, waving, orange body, black stripes, round ears, thin tail
+
+a baby elephant | little elephant | small elephant with big ears
+> a small round silver elephant with a huge head, very big ears, a short trunk and thick short legs
+animal, walking, short stout silver body, short thick legs, no neck, huge head, big ears, trunk, thin tail
+
+elephant mother and baby | elephant family | mama elephant with her calf
+> a huge grey elephant walks in front of a small silver elephant, both with a trunk and big ears
+animal, walking, huge grey body, massive legs, short thick neck, huge head, big ears, trunk, thin tail
+left small animal, walking, short stout silver body, short thick legs, no neck, huge head, big ears, trunk, thin tail
+
+a foal | baby horse | newborn foal
+> a small slim amber foal stands on very long thin legs, with a short brown mane and a short tail
+animal, short slim amber body, long thin legs, upright neck, brown horse mane, small head, drooping snout, small ears, stubby tail
+
+a piglet | baby pig | tiny piglet
+> a tiny round rose piglet with a very big head, a pink snout, pointed ears and a curly tail
+animal, short stout rose body, tiny legs, no neck, huge head, flat broad straight snout, pink muzzle, pointed ears, curly tail, magenta nose
+
+a jumping lamb | baby sheep | lamb in spring | little lamb
+> a small white lamb jumps over green grass, with a black face, thin legs and a short tail
+animal, jumping, short stout white body, thin legs, short snout, black muzzle, small ears, stubby tail
+below grass
+
+a baby giraffe | little giraffe | giraffe calf
+> a small amber giraffe with brown spots, a long neck, a big head and long thin legs
+animal, short amber body, brown spots, long thin legs, long upright neck, brown horse mane, big head, short snout, small ears, tufted tail
+
+a bear cub | baby bear | little brown bear
+> a small brown bear cub sits and waves, with a big head, round ears and a tan belly
+cub, waving, brown body, tan belly, big head, round ears
+
+polar bear with her cub | polar bear mom and baby | polar bear family
+> a big white polar bear walks over the snow, and a small white cub walks behind it
+animal, walking, long huge white body, thick legs, raised thick neck, small head, silver muzzle, round ears, stubby tail
+left small animal, walking, short stout white body, short legs, silver muzzle, round ears, stubby tail
+below snow
+
+an angry bear | bear attack | angry grizzly standing up
+> a brown bear stands up on two legs with both arms in the air and makes an angry face
+cub, cheering, brown body, tan belly, round ears, angry face
+
+bear hug | a bear giving a hug | free hugs bear | hugging bear
+> a brown bear with a tan belly opens its arms wide for a hug, with a red heart above its head
+cub, hugging, brown body, tan belly, round ears
+above tiny object, red heart
+
+a bear with honey | bear eating honey | bear and honey pot
+> a brown bear with round ears and a tan belly sits next to a brown pot with golden honey that runs over
+cub, brown body, tan belly, round ears
+right small object, brown pot, gold icing
+
+a bear catching a fish | bear fishing in the river | bear with salmon
+> a brown bear stands in the blue river and holds a fish in its mouth
+animal, huge brown body, thick legs, short thick neck, big head, short broad snout, tan muzzle, round ears, stubby tail, holding fish
+below sea
+
+a sleeping bear in winter | hibernating bear | bear sleeping in the snow
+> a big brown bear sleeps in the snow with its head on its paws, with a blue Z above it
+animal, sleeping, long huge brown body, thick legs, big head, tan muzzle, round ears, stubby tail
+above tiny cyan text Z
+below snow
+
+a sleeping cat | cat sleeping on a pillow | lazy cat on a cushion
+> an orange cat sleeps on a wide purple pillow, with its head on its paws and its tail up
+animal, sleeping, short stout orange body, big head, flat snout, white muzzle, pointed ears, raised tail
+on small object, wide low purple pillow
+
+a sleeping puppy | puppy sleeping on the moon | dog sleeping on a crescent moon
+> a small tan puppy with brown floppy ears sleeps on a golden crescent moon between stars
+animal, sleeping, tan body, short legs, big head, brown muzzle, floppy ears, thin tail
+on moon
+
+a sleepy koala | tired koala | koala falling asleep
+> a silver koala with huge round ears and a big nose closes its eyes, with a white Z above it
+cub, silver body, white belly, big flat head, big ears, big nose, sleepy face
+above tiny white text Z
+
+a crying kitten | sad kitten | sad little cat
+> a white kitten with pointed ears cries, with sad eyes, a cyan tear and a thin tail
+cub, white body, rose belly, big head, pointed ears, thin tail, sad face
+
+a surprised monkey | shocked monkey | monkey with open mouth
+> a brown monkey with wide eyes and an open mouth, with big ears at the sides and a curled tail
+cub, brown body, peach belly, flat head, side ears, curled tail, surprised face
+
+a grumpy cat | grumpy cat face | cat in a bad mood
+> a tan cat with a white belly, light blue eyes and a wide flat head makes an angry face
+cub, tan body, white belly, big flat head, pointed ears, angry face, sky eyes
+
+an angry bull | bull charging | running bull
+> a huge dark bull runs with its head low, with red horns and a red nose, and leaves a cloud of dust behind
+animal, running, huge indigo body, thick legs, level massive neck, big head, broad drooping snout, small ears, red cow horns, tufted tail
+left small object, silver cloud
+
+a hissing snake | angry snake | snake saying sss
+> a green snake winds up with huge yellow eyes, and white letters SSS come out of its mouth
+object, tiny green spring, green oval top, yellow eyes of oval
+right small white text SSS
+
+a skinny dog | a very thin dog | hungry stray dog
+> a very thin tan dog with long thin legs, a thin neck, a small head and a hanging tail
+animal, long slim tan body, long thin legs, thin neck, small head, long thin snout, brown muzzle, floppy ears, thin tail
+
+a fat pig | big fat pig | pig in the mud
+> a huge fat pink pig lies in brown mud, with a rose snout, pointed ears and a curly tail
+animal, lying, huge pink body, short legs, no neck, big head, short broad straight snout, rose muzzle, pointed ears, curly tail, magenta nose
+below floor
+
+a sniffing dog | dog following a trail | detective dog
+> a brown dog with floppy ears lowers its head and sniffs the green ground, with its tail up
+animal, grazing, brown body, tan muzzle, floppy ears, raised tail
+below grass
+
+a swimming dog | dog swimming in the lake | dog paddle
+> a golden dog with floppy ears swims in the blue water, only its back and its head look out
+animal, walking, long amber body, tiny legs, raised neck, cream muzzle, floppy ears, raised tail
+below sea
+
+a dog with sunglasses | cool dog | dog wearing shades
+> a cool tan dog with floppy ears sits, looks at you and wears big blue sunglasses
+cub, tan body, brown belly, big head, floppy ears, wearing sunglasses
+
+a cat with headphones | cat listening to music | dj cat
+> an orange cat sits upright and listens to music with big cyan headphones, with its tail up
+animal, sitting, orange body, flat snout, white muzzle, no ears, raised tail, lime eyes, wearing headphones
+
+a birthday dog | dog with a party hat | happy birthday dog with cake
+> a tan dog with brown floppy ears wears a magenta party hat and sits next to a cake with three candles
+cub, tan body, brown belly, floppy ears, wearing party hat
+right small object, wide cream box, pink icing, three thin red pole top, three tiny yellow flame top of pole
+
+a christmas cat | cat with a santa hat | santa cat
+> a white cat with a big head and a thin tail wears a red santa hat and holds a present
+cub, white body, silver belly, small ears, dot nose, thin tail, lime eyes, wearing santa hat, holding red gift
+
+a hedgehog with an apple | hedgehog carrying an apple on its back | hedgehog in autumn
+> a small tan hedgehog with brown spikes carries a red apple with a green leaf on its back
+animal, stout tan body, tiny thin legs, no neck, short thin snout, round ears, brown spikes, no tail
+top small object, red ball, green leaf top
+
+a mouse with cheese | mouse and cheese | hungry mouse
+> a small silver mouse with big pink ears sits next to a huge yellow piece of cheese with holes
+cub, silver body, pink belly, big ears, dot nose, curled tail
+right object, yellow wedge, amber dots
+
+a gorilla lifting weights | strong gorilla | gorilla in the gym
+> a dark gorilla with a silver chest and an angry face lifts a heavy barbell over its head
+cub, cheering, indigo body, silver belly, flat head, side ears, angry face, holding barbell
+
+a waving panda | panda saying hello | panda waving goodbye
+> a black and white panda sits and waves with one arm, with round black ears and black eye patches
+cub, waving, white body, black patches
+
+a panda doing a handstand | panda upside down | panda doing a somersault
+> a white panda stands on its head with its black legs up in the air
+cub, white body, black patches, upside-down
+
+a pack of wolves | wolf pack | three wolves howling
+> three grey wolves with white muzzles and pointed ears sit side by side and howl at the sky
+three animal, howling, stout grey body, white muzzle, pointed ears, stubby tail
+
+a herd of elephants | elephants walking in a line | three elephants
+> three grey elephants with long trunks, white tusks and big ears walk in a line
+three animal, walking, huge grey body, massive legs, huge head, big ears, trunk, thin tail
+
+the black sheep | black sheep of the family | a black sheep among white sheep
+> two white sheep with black faces stand next to one dark sheep that looks at them
+two animal, huge white body, short thin legs, short broad drooping snout, black muzzle, small ears, stubby tail
+right animal, huge indigo body, short thin legs, short broad drooping snout, silver muzzle, small ears, stubby tail, facing left
+
+a camel caravan | camels in the desert | caravan in the sahara
+> two amber camels with two humps walk one after the other over the desert sand under a yellow sun
+two animal, walking, amber body, long legs, long raised neck, small ears, two humps, tufted tail
+above small object, yellow ball, rays
+below sand
+
+a cheetah chasing a gazelle | cheetah hunting | cheetah and antelope
+> a slim amber cheetah with black spots runs fast behind an orange gazelle with long horns
+animal, running, slim amber body, black spots, long thin legs, round ears, long tail
+right animal, jumping, slim orange body, long thin legs, long thin neck, white muzzle, small ears, spear horns, stubby tail
+
+a cat chasing a mouse | cat and mouse | cat hunting a mouse
+> an orange cat runs with long steps behind a tiny grey mouse with a pink snout
+animal, running, orange body, flat snout, white muzzle, pointed ears, raised tail, lime eyes
+right tiny animal, running, short silver body, tiny legs, no neck, big head, pink muzzle, round ears, thin tail
+
+cat and dog friends | a cat and a dog | dog and cat sitting together
+> a tan dog with brown floppy ears and a grey cat with pointed ears sit side by side and look at each other
+animal, sitting, tan body, brown muzzle, floppy ears, thin tail
+right small animal, sitting, silver body, flat snout, white muzzle, pointed ears, raised tail, lime eyes, facing left
+
+a beaver chewing a tree | beaver cutting down a tree | beaver at work
+> a brown beaver with orange teeth and a flat tail sits in front of a tall tree trunk
+animal, sitting, short huge brown body, tiny thick legs, no neck, big head, flat broad snout, orange muzzle, small ears, flat tail
+right big tree, green crown, tall thick trunk
+
+a hippo in the water | hippo taking a bath | swimming hippo
+> a fat violet hippo with a pink snout and tiny ears stands in the blue water up to its belly
+animal, long huge violet body, tiny massive legs, short level massive neck, huge head, massive straight snout, pink muzzle, small ears, stubby tail
+below sea
+
+a bird on a hippo | hippo with a bird on its back | hippo and little bird
+> a huge violet hippo with a pink snout carries a small yellow bird on its back
+animal, long huge violet body, tiny massive legs, short level massive neck, huge head, massive straight snout, pink muzzle, small ears, stubby tail
+top small bird, yellow body, orange beak, short tail
+
+a cat on the roof | cat sitting on a roof | cat on a hot roof
+> an orange cat sits on the top of a big red roof with its tail up
+animal, sitting, orange body, flat snout, white muzzle, pointed ears, raised tail, lime eyes
+on object, wide red roof
+
+a black cat in front of the moon | halloween cat | witch's cat
+> a dark cat with yellow eyes and a raised tail stands in front of a huge golden full moon
+animal, indigo body, flat snout, black muzzle, pointed ears, raised tail, yellow eyes
+behind object, big gold disc
+
+an elephant taking a shower | elephant spraying water | elephant splashing water
+> a grey elephant with big ears, a long trunk and white tusks stands under big cyan water drops
+animal, huge grey body, massive legs, short thick neck, huge head, big ears, trunk, thin tail
+above object, three cyan drop, drops
+
+a fox jumping in the snow | fox hunting in winter | fox in the snow
+> an orange fox with a white muzzle and a bushy tail jumps high over the white snow
+animal, jumping, slim orange body, thin legs, white muzzle, pointed ears, bushy tail
+below snow
+
+a donkey with a sombrero | donkey with a big straw hat | donkey wearing a hat
+> a grey donkey with a white muzzle wears a golden sombrero and carries a red pack on its back
+animal, grey body, horse mane, long drooping snout, white muzzle, no ears, tufted tail, wearing sombrero, carrying small red pillow
+
+a cow with a flower | cow with a flower in its mouth | happy cow
+> a white cow with dark patches and small horns holds a yellow flower in its mouth
+animal, stout white body, black patches, level neck, broad drooping snout, small ears, cow horns, tufted tail, holding yellow flower
+
+a deer at sunset | stag in front of the sun | deer silhouette
+> a dark stag with big cream antlers and long legs stands in front of a huge orange sun
+animal, indigo body, long thin legs, long upright neck, small head, violet muzzle, small ears, cream antlers, stubby tail
+behind object, orange disc
+
+a charging rhino | angry rhino | rhino running
+> a huge silver rhino runs with its head low and its big white horns in front, with a cloud of dust behind
+animal, running, long huge silver body, thick legs, short level massive neck, big head, long massive snout, small ears, white rhino horns, thin tail
+left small object, tan cloud
+
+a sloth with coffee | tired sloth drinking coffee | monday morning sloth
+> a tan sloth with sleepy eyes and a cream belly holds up a red cup of hot coffee
+cub, waving, tan body, cream belly, no ears, dot nose, sleepy face, holding red cup
+
+a cat with a fish | cat with a fish in its mouth | cat stealing a fish
+> a grey cat with pointed ears walks away with its tail up and a cyan fish in its mouth
+animal, walking, silver body, flat snout, white muzzle, pointed ears, raised tail, lime eyes, holding fish
+
+a kitten in a teacup | teacup kitten | cat in a cup
+> a grey kitten with pointed ears and blue eyes sits in a big sky blue teacup with a white saucer
+cub, silver body, white belly, big head, pointed ears, dot nose, blue eyes
+in teacup
+
+a raccoon in a trash can | raccoon in the garbage | trash panda at night
+> a white raccoon with a black mask and pointed ears looks out of a green trash can
+cub, white body, black patches, big flat head, pointed ears
+in object, forest bucket, lime bars
+
+a rabbit coming out of a magic hat | rabbit in a hat | magic trick with a bunny
+> a white rabbit with long pink ears looks out of a big dark top hat with a red band
+cub, white body, pink belly, long ears, dot nose
+in object, wide indigo bucket, red band top, wide indigo plate top
+
+the easter bunny | easter bunny with eggs | bunny and easter eggs
+> a white bunny with long pink ears sits between a big yellow egg and a big cyan egg with stripes
+cub, white body, pink belly, long ears, dot nose
+right small object, cyan egg, pink stripes
+left small object, yellow egg, magenta dots
+
+a mouse flying with balloons | mouse with balloons | mouse in the sky
+> a silver mouse with big ears and a curled tail holds colorful balloons and floats over a small cloud
+cub, waving, silver body, pink belly, big ears, dot nose, curled tail, holding balloons
+below small object, wide white cloud
+
+a turtle on a skateboard | skating turtle | fast turtle
+> a turtle with a brown shell and a green head rolls on a magenta skateboard with cyan wheels
+object, big brown dome, amber grid, green ball right lower, black eyes of ball, green feet, small green tail
+on skateboard
+
+a mother cat with her kittens | cat family | cat with two kittens
+> an orange cat lies on the ground, and two tiny orange kittens sit in front of it and look at it
+animal, lying, long orange body, flat snout, white muzzle, pointed ears, raised tail, lime eyes
+right two tiny animal, sitting, short orange body, white muzzle, pointed ears, raised tail, facing left
+
+a monkey under a palm tree | monkey next to a palm tree | monkey in the jungle
+> a brown monkey with a curled tail and big ears waves next to a tall palm tree with coconuts
+cub, waving, brown body, tan belly, side ears, curled tail
+right big tree, green palm crown, tall trunk, brown fruit
+
+a camel under a palm tree | camel in an oasis | desert with camel and palm
+> a sandy camel with one tall hump stands on yellow sand next to a green palm tree
+animal, tan body, long legs, long neck, broad drooping snout, small ears, hump, tufted tail
+right big tree, green palm crown, tall trunk
+below sand
+
+three little pigs | three pigs in a row | 3 little pigs
+> three round pink pigs with big heads, rose snouts, pointed ears and curly tails stand in a row
+three animal, short stout pink body, short legs, no neck, big head, flat broad straight snout, rose muzzle, pointed ears, curly tail, magenta nose
+
+two horses running on the beach | wild horses | horses galloping
+> a brown horse and a white horse gallop one behind the other over yellow sand, with flowing manes and tails
+animal, running, brown body, long legs, long neck, rust horse mane, long drooping snout, small ears, flowing tail
+right animal, running, white body, long legs, long neck, silver horse mane, long drooping snout, small ears, flowing tail
+below sand
+
+a boxing kangaroo | kangaroo with boxing gloves | kangaroo boxer
+> a rust colored kangaroo stands upright, with tall ears and a thick tail, and boxes against a hanging red bag
+biped, upright rust body, cream belly, long legs, long arms, short thin neck, small head, closed mouth, long hanging tail, ears
+right object, tall narrow red box, white band, silver chain top
+
+a koala with her baby | koala mom and baby | koala family
+> a silver koala with big ears and a big nose sits next to a tiny koala baby
+cub, silver body, white belly, big flat head, big ears, big nose
+right small cub, silver body, white belly, big flat head, big ears, big nose
+
+a cat under an umbrella | cat in the rain | cat with a red umbrella
+> a grey cat with pointed ears holds a red umbrella over its head while cyan rain falls from a cloud
+cub, waving, silver body, white belly, pointed ears, dot nose, lime eyes, holding red umbrella
+above object, wide grey cloud, drops
+
+a polar bear eating ice cream | polar bear with ice cream | bear with an ice cream cone
+> a white polar bear with round ears and a silver belly sits and holds a big ice cream cone
+cub, white body, silver belly, round ears, holding ice cream
+
+a bear on a bicycle | circus bear | bear riding a bike
+> a brown bear with round ears and a tan belly rides on a small red bicycle
+cub, brown body, tan belly, round ears
+on small bike, bicycle, red frame
+
+a dog in front of its dog house | dog house | guard dog at home
+> a tan dog with brown floppy ears sits next to a small brown dog house with a red roof
+animal, sitting, tan body, brown muzzle, floppy ears, raised tail
+left building, brown gable block, red roof, no windows, wide black door
+
+a lazy dog | a dog lying on the floor | tired dog | bored dog
+> a tan dog with brown floppy ears and a bushy tail lies flat on the brown floor and rests
+animal, lying, long tan body, brown muzzle, floppy ears, bushy tail
+below floor
+
+a cat looking at the stars | cat watching the night sky | dreaming cat
+> a dark cat with yellow eyes sits upright and looks at three golden stars above it
+animal, sitting, indigo body, long neck, flat snout, white muzzle, pointed ears, raised tail, yellow eyes
+above three small object, gold star
+
+a mouse riding an elephant | mouse on an elephant | tiny mouse on top of an elephant
+> a tiny silver mouse with big pink ears sits on the back of a huge grey elephant with a long trunk
+animal, walking, huge grey body, massive legs, short thick neck, huge head, big ears, trunk, thin tail
+top small cub, silver body, pink belly, big ears, dot nose
+
+a frog with a crown | frog prince | the frog king | kiss the frog
+> a green frog with huge round eyes and a wide red smile wears a golden crown on its head
+object, green oval, two green disc top, big white eyes of disc, wide red smile, big green feet, big gold crown top of disc
+
+a brown bear and a polar bear hugging | two bears hugging | bear friends
+> a brown bear and a white polar bear open their arms and stand side by side under a red heart
+cub, hugging, brown body, tan belly, round ears
+right cub, hugging, white body, silver belly, round ears
+above small object, red heart
+
+a giraffe eating from a tree | hungry giraffe | giraffe eating leaves
+> a yellow giraffe with brown spots stretches its endless neck to the green crown of a tall tree
+animal, short amber body, brown spots, long thin legs, endless upright neck, brown horse mane, small ears, tufted tail
+right big tree, flat green umbrella crown, tall thin trunk
+
+a lion lying in the sun | sleepy lion | lion taking a nap
+> a golden lion with a big rust mane lies on the ground under a yellow sun with rays
+animal, lying, long amber body, thick legs, rust lion mane, big head, short broad snout, round ears, tufted tail
+above small object, yellow ball, rays
+
+a horse eating grass | grazing horse | horse on a meadow
+> a brown horse with a white tail lowers its long neck and eats the green grass
+animal, grazing, brown body, long legs, long neck, small head, long drooping snout, white muzzle, small ears, flowing tail
+below grass
+
+a dog with a stick | dog fetching a stick | good boy with a stick
+> a tan dog with floppy ears runs and carries a long brown stick in its mouth
+animal, running, tan body, cream muzzle, floppy ears, raised tail, holding long brown pole lying
+
+a squirrel with a huge nut | squirrel and a giant acorn | squirrel collecting nuts
+> a rust colored squirrel with a huge plumed tail sits in front of an acorn that is as big as itself
+animal, sitting, short rust body, tiny thin legs, no neck, short thin snout, cream muzzle, pointed ears, plumed tail
+right small object, amber egg upside-down, brown dome top, brown stem
+
+a rabbit hiding in the grass | scared rabbit | rabbit in the meadow
+> a tan rabbit with very long ears and a white tail sits in the green grass
+animal, sitting, short tan body, tiny legs, no neck, short snout, white muzzle, long ears, stubby tail
+below grass

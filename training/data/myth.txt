@@ -1,0 +1,523 @@
+# Mythical creatures and monsters of all cultures, and cute little monsters
+
+a dragon | green dragon | dragon with big wings
+> a green dragon with a big horned head spreads huge red wings, with a golden belly and a long tail with a point
+flyer, stout green body, crimson dragon wings, huge head, horns face, spade tail, gold belly
+
+a dragon breathing fire | fire breathing dragon | dragon spitting fire
+> a big red dragon with orange wings and golden horns on four thick legs breathes a long orange flame
+animal, stout crimson body, short thick legs, long raised neck, gold goat horns, orange wings, no ears, long tail, breathing fire
+
+an ice dragon | white dragon | frost dragon
+> a light blue dragon with a horned head and white wings, with white snowballs falling around it
+flyer, stout cyan body, white dragon wings, huge head, horns face, spade tail, white belly
+around ten tiny object, white ball
+
+a chinese dragon | long asian dragon | lucky dragon from china
+> a very long slim red dragon with tiny legs, a golden mane, golden antlers and golden spikes on its back
+animal, walking, long slim red body, tiny legs, long raised neck, gold lion mane, gold antlers, gold spikes, no ears, long tail
+
+a dragon dance | dragon for lunar new year | chinese new year dragon
+> a red dragon with a wavy body like a snake, a big face with golden horns and hair, and a flame at its tail
+object, four red arch
+right small object, red oval, two big white eyes, gold horns, white teeth, gold hair
+left tiny object, orange flame
+
+a baby dragon hatching | little dragon in an egg | dragon coming out of its egg
+> a small lime green baby dragon with golden horns and orange wings looks out of a cracked cream egg
+flyer, fat short lime body, short orange dragon wings, huge head, horns face, no tail, yellow belly
+in small object, cream bowl, cream spikes top
+
+a sleeping dragon on gold | dragon guarding its treasure | dragon sleeping on coins
+> a green dragon with orange wings and horns sleeps on a big hill of gold
+animal, sleeping, stout green body, short legs, short neck, gold goat horns, orange wings, no ears, long tail
+on object, wide gold hill
+
+a three headed dragon | hydra | dragon with three heads
+> a fat green monster with four thick legs, a long tail and three long lime necks with heads that look to the right
+object, wide green dome, three tall lime green sock upside-down top, green tail right, four thick green legs, facing left
+
+a griffin | gryphon | half eagle half lion
+> a golden lion body with big white eagle wings, white feathers around its head and a tufted tail
+animal, amber body, short upright neck, big head, short broad drooping snout, white lion mane, pointed ears, white wings, tufted tail
+
+a pegasus | flying horse | white horse with wings
+> a white horse rears up on its hind legs and spreads two big light blue wings
+animal, rearing, white body, long legs, long neck, small head, long drooping snout, small ears, sky wings, flowing tail
+
+a unicorn | magical unicorn | unicorn with a pink mane
+> a white unicorn with a long golden horn, a pink mane and a pink flowing tail
+animal, white body, long legs, long raised neck, pink horse mane, small head, long drooping snout, small ears, unicorn horn, flowing tail
+
+a unicorn with a rainbow | unicorn jumping over a rainbow | rainbow unicorn
+> a white unicorn with a violet mane and a golden horn jumps in front of a big colorful rainbow
+animal, jumping, white body, long legs, long raised neck, violet horse mane, small head, long drooping snout, small ears, unicorn horn, flowing tail
+behind object, rainbow
+
+a winged unicorn | alicorn | unicorn with wings
+> a pink unicorn with a golden horn, big violet wings and a violet tail
+animal, walking, pink body, long legs, long raised neck, small head, long drooping snout, small ears, unicorn horn, violet wings, flowing tail
+
+a minotaur | bull man | half man half bull
+> a strong brown man with two long curved bull horns on his head and red shorts holds a big axe
+person, strong angry, brown shirt, red shorts, brown shoes, brown hair, brown skin, holding axe
+carrying small object, wide brown dome, huge cream horns
+
+a cyclops | giant with one eye | one eyed giant
+> a big orange giant with one huge eye in the middle of his face, white teeth, a small horn and strong arms
+object, tall orange egg, one huge white eyes, white teeth, tiny white cone top, big orange arms, brown band bottom, two short thick orange legs
+
+a troll | ugly troll | troll with a club
+> a fat green troll with dark green hair, a brown shirt and brown shorts holds a big white bone
+person, fat, brown shirt, brown shorts, short forest hair, lime skin, holding bone
+
+an ogre | big green monster | hungry ogre
+> a huge round olive green ogre with small eyes, two white teeth, ears on the sides, strong arms and a brown belt
+object, olive egg, two small white eyes, two white teeth, small olive leaf sides upper lying, big olive arms, brown band bottom, two short thick olive legs
+
+a goblin | green goblin with big ears | little goblin
+> a green goblin head with huge pointed ears to both sides, yellow eyes and sharp white teeth
+object, lime egg upside-down, two big yellow eyes, white teeth, big green leaf sides lying
+
+a garden gnome | gnome | little gnome with a red hat
+> a tiny gnome with a tall pointed red hat, a long white beard and a blue coat
+person, dwarf, blue robe, long white beard, wearing red party hat
+
+a dwarf with a hammer | dwarf blacksmith | bearded dwarf
+> a short strong dwarf with a long orange beard and silver armor holds a heavy hammer
+person, dwarf, silver armor, brown trousers, long orange beard, holding hammer, wearing silver helmet
+
+a fairy | pixie | fairy with wings
+> a small fairy with long yellow hair, a pink dress and big violet butterfly wings waves a magic wand
+person, waving smiling, pink dress, long yellow hair, violet butterfly wings, holding wand
+
+a tooth fairy | fairy with a tooth
+> a fairy with a blue dress, brown hair and big violet wings holds a big white tooth
+person, reaching smiling, sky dress, long brown hair, violet butterfly wings, holding white tooth
+
+an elf with a bow | elf archer | wood elf
+> a slim elf with long yellow hair, green clothes and a pointed green hat holds a wooden bow
+person, slim reaching, green shirt, brown trousers, long yellow hair, wearing green party hat, holding bow
+
+a giant | giant and a small village | huge man over the houses
+> a gigantic man in a brown shirt stands between two tiny houses with red roofs
+person, giant bald, brown shirt, navy trousers, short brown beard
+left tiny building, cream gable block, red roof
+right tiny building, sky gable block, red roof
+
+a mermaid | mermaid with red hair | mermaid waving
+> a mermaid with long red hair, a blue top and a violet fish tail waves her hand above the sea
+person, waving smiling, blue top, violet fish tail, long red hair
+below sea
+
+a merman | merman with a crown | old god of the sea
+> a strong merman with a long white beard, a blue fish tail and a golden crown holds a trident
+person, reaching, blue fish tail, long white beard, wearing gold crown, holding trident
+
+a kraken attacking a ship | giant octopus and a ship | sea monster sinks a ship
+> a giant red kraken with yellow eyes and ten long arms rises out of the sea next to a small sailing ship
+octopus, tall crimson head, ten long spread curled red arms, big yellow eyes
+right small ship, sail, brown hull, white sails
+
+a sea serpent | sea snake monster | sea monster with humps
+> a teal sea serpent with three round humps and a lime head on a tall neck swims through blue waves
+object, three teal arch
+right small object, tall lime teal sock upside-down, small yellow ball front upper, facing left
+below sea
+
+the loch ness monster | lake monster | loch ness
+> a big green lake monster with a very long upright neck and a tiny head swims in blue water
+animal, lying, huge green body, tiny legs, endless upright neck, tiny head, short snout, no ears, long tail
+below sea
+
+a werewolf | werewolf howling at the moon | wolf man
+> a big grey werewolf stands on two legs with sharp teeth and pointed ears under a round yellow moon
+biped, slim upright grey body, silver belly, long arms, short upright neck, open mouth, short tail, ears
+above small object, yellow disc
+
+a vampire | count with a cape | vampire with a red cape
+> a pale vampire with black hair and a black suit raises his arms in front of his wide dark red cape
+person, cheering, black suit, white skin, short black hair
+behind small object, tall crimson lampshade
+
+a vampire in his coffin | sleeping vampire | vampire at daytime
+> a pale vampire with black hair and a black suit sleeps with closed eyes in a tall brown coffin
+person, asleep, black suit, white skin, short black hair
+behind object, tall narrow brown hexagon
+
+a mummy | mummy coming out of the tomb | mummy wrapped in bandages
+> a cream colored mummy wrapped in white bandages with two dark eyes stretches out its arms
+cub, hugging, cream body, white stripes, no ears, no nose
+
+a ghost | white ghost | cute ghost
+> a white ghost with two big dark eyes, a small smile, two arms and a jagged edge at the bottom
+object, tall white dome, five white spikes bottom, two big black eyes, black smile, white arms
+
+a ghost saying BOO | ghost that scares people | ghost shouting boo
+> a white ghost with dark eyes below the word BOO in orange letters
+object, tall white dome, white spikes bottom, two big black eyes, small black oval front lower
+above big orange text BOO
+
+a zombie | green zombie | zombie that wants my brain
+> a green zombie with torn brown clothes stretches both arms forward
+person, pushing zombie, brown shirt, grey trousers, black shoes, lime skin, forest hair
+
+a zombie hand | hand coming out of the grave | hand from the ground
+> a green hand with spread fingers reaches out of a brown hill of earth next to a grey grave stone
+object, brown hill, big lime hand top
+right small object, tall grey block, grey dome top, black plus front
+
+a skeleton | dancing skeleton | funny skeleton
+> a white skeleton with a big skull dances and swings its bony arms
+person, dancing, bones
+
+the grim reaper | death with a scythe | reaper
+> a tall figure in a long black robe with a white skull as its face holds a silver axe
+person, tall skull bald, black robe, holding axe
+
+a demon | red demon with wings | devil with bat wings
+> a red demon with a horned head spreads dark purple bat wings, with a long tail with a point
+flyer, slim red body, purple bat wings, huge head, horns face, spade tail, gold markings
+
+a devil | red devil with a trident | satan
+> a red devil with two curved horns, a black beard and dark red clothes holds a golden trident
+person, smiling, crimson shirt, crimson trousers, short black beard, red skin, holding gold trident
+carrying tiny object, wide red dome, huge red horns
+
+a guardian angel | angel with big wings | angel with a halo
+> an angel with a long white gown, yellow hair, a golden halo and two huge white wings folds its hands
+person, praying, white gown, long yellow hair, white angel wings, wearing halo
+
+cupid with bow and arrow | little angel of love | cupid with his love arrow
+> a small child with white wings and white clothes holds a bow, and a red heart floats above
+person, child reaching smiling, white shirt, white shorts, curly yellow hair, white angel wings, holding bow
+above tiny object, red heart
+
+a yeti | abominable snowman | snow monster from the himalaya
+> a gigantic white hairy yeti with a light blue angry face and a long white beard raises both arms
+person, giant cheering angry, white shirt, white trousers, white shoes, long white beard, sky skin
+
+bigfoot | sasquatch | hairy forest monster
+> a gigantic hairy brown creature with a long brown beard walks with big steps
+person, giant walking angry, brown shirt, brown trousers, brown shoes, long brown beard, brown skin
+
+a golem | stone monster | rock giant
+> a huge giant made of grey stone blocks with a small head, glowing yellow eyes and thick arms and legs
+object, wide grey block, small silver block top, two yellow eyes of block, tall narrow silver box sides, two tall narrow silver box bottom
+
+a gargoyle | stone demon on a roof | gargoyle on a church
+> a grey stone gargoyle with horns and bat wings sits on top of a tall grey column
+flyer, stout short grey body, grey bat wings, huge head, horns face, no tail, silver markings
+on object, tall narrow silver block, wide silver bar top, silver bars
+
+medusa | woman with snakes for hair | snake lady
+> a woman with green skin, angry eyes and a teal gown has wavy green snakes on her head instead of hair
+person, reaching angry bald, teal gown, lime skin
+carrying small object, wide green dome, five green spring top
+
+a centaur | half man half horse | horse man
+> a strong man with long red hair and a bow grows out of the body of a brown horse with four legs
+person, strong reaching, skin shirt, brown trousers, long rust hair, holding bow
+in animal, brown body, long legs, no neck, tiny head, flat snout, no ears, flowing tail
+
+a sphinx | egyptian sphinx | lion statue in front of a pyramid
+> a golden lion with a round blue headdress lies on the sand in front of a big yellow pyramid
+animal, lying, gold body, short upright thick neck, blue lion mane, big head, flat snout, no ears, no tail
+behind object, amber triangle
+below sand
+
+anubis | egyptian jackal god | black jackal statue
+> a black jackal with tall pointed ears and a long thin nose lies on a golden box
+animal, lying, slim black body, long upright neck, long thin snout, long ears, thin tail
+on object, wide gold box, blue bars
+
+a phoenix | fire bird | phoenix bird
+> a bright orange bird spreads huge red wings with yellow markings and a long split tail like fire
+flyer, orange body, huge red angel wings, bird face, forked tail, yellow markings
+
+a phoenix rising from the ashes | phoenix out of the fire | rise like a phoenix
+> an orange phoenix with wide red wings rises above three big orange flames
+flyer, orange body, wide red angel wings, bird face, forked tail, yellow markings
+below object, big orange flame, orange flame left, orange flame right
+
+a thunderbird | bird of thunder | lightning bird
+> a huge indigo bird with wide blue wings and a yellow head flies above two yellow lightning bolts
+flyer, indigo body, huge blue angel wings, bird face, fan tail, yellow markings
+below two small object, yellow bolt
+
+a nine tailed fox | kitsune | magical fox with many tails
+> an orange fox with a white nose sits in front of its nine white tails that spread out like a fan
+animal, sitting, orange body, white muzzle, pointed ears, long thin snout, no tail
+behind object, low white dome, nine huge white leaves
+
+an oni | japanese demon | red ogre with a club
+> a strong red demon with two white horns, black hair and yellow shorts holds a heavy grey club
+person, strong angry, red shirt, yellow shorts, red shoes, curly black hair, red skin, holding grey pear upside-down
+carrying tiny object, wide black dome, huge white horns
+
+a tengu | long nose demon | japanese mask with a long nose
+> a round red face with a very long yellow nose, angry eyes and white teeth
+face, red face, angry eyes, long nose, teeth mouth
+
+a kappa | water goblin | japanese turtle monster
+> a green water creature with a yellow beak, a lime belly and a white plate of water on its head
+cub, standing, green body, lime belly, no ears, beak nose
+carrying tiny object, white plate, cyan plate top
+
+an alien | little green man | alien from space
+> a small green alien with a huge head, two giant black eyes and a thin body
+object, lime egg upside-down, two huge black eyes, small green smile, green egg bottom, green arms of egg
+
+a friendly alien | alien waving hello | alien visitor
+> a small green alien in a silver suit with two antennas on its head waves its hand
+person, child waving smiling bald, silver shirt, silver trousers, lime skin
+carrying tiny object, lime dome, two lime antenna
+
+an alien with three eyes | three eyed alien | funny alien
+> a round teal alien with three big eyes in a row, a wide smile and two antennas
+object, teal ball, three big white eyes, smile, two teal antenna, teal arms, two short thick teal legs
+
+a robot monster | evil robot | angry killer robot
+> a huge square grey robot with red eyes, sharp white teeth, an antenna and heavy arms and legs
+object, grey block, two big red eyes, white teeth, silver antenna, tall narrow silver box sides, two tall narrow silver box bottom
+
+a slime | green slime | slime monster
+> a soft lime green blob like jelly with two big eyes and a happy smile, with green bubbles above it
+object, lime dome, two big white eyes, smile, green bubbles
+
+the king of the slimes | slime with a crown | big blue slime
+> a big blue jelly blob with two eyes and a smile wears a golden crown
+object, big sky dome, two big white eyes, smile, gold crown top
+
+a cute monster with one eye | little purple monster | one eyed monster
+> a round purple monster with one huge eye, a happy smile, two small horns and short legs
+object, purple ball, one huge white eyes, white smile, small white horns, two short thick purple legs, purple arms
+
+a furry monster | hairy little monster | fluffy blue monster
+> a round blue monster with wild sky blue hair, two huge eyes, white teeth and small orange feet
+object, blue ball, big sky hair, two huge white eyes, white teeth, blue arms, two orange feet
+
+a monster with many eyes | five eyed monster | monster with a lot of eyes
+> a wide orange monster with five white eyes in a row, a smile and six short legs
+object, orange dome, five white eyes, red smile, six short brown legs
+
+a monster with a big mouth | hungry monster | monster with sharp teeth
+> a round red monster that is almost only a mouth full of huge white teeth, with two small eyes on top
+object, crimson ball, two small yellow eyes, huge white teeth, small orange horns, two crimson feet
+
+a flying monster | little bat monster | monster with bat wings
+> a round violet monster with one huge yellow eye, small white horns, a smile and two big purple wings
+object, violet ball, one huge yellow eyes, white smile, small white horns, big purple wing sides
+
+a bed monster | scary monster in my bedroom | monster hiding under the bed
+> a dark blue monster with big yellow eyes and white teeth hides under a bed
+object, wide indigo dome, two big yellow eyes, big white teeth
+above big the bed
+
+a treasure chest with teeth | mimic | monster chest
+> an open brown treasure chest with sharp white teeth, two yellow eyes in its lid and a long red tongue
+object, wide brown box, eight small white spikes top, wide brown dome top floating, two big yellow eyes of dome, gold band of box, big red tie front of box
+
+an eyeball with wings | flying eye | evil eye monster
+> a huge white eyeball with a red iris flies with two purple bat wings
+object, white ball, big red disc front, black disc front, purple wing sides
+
+a man eating plant | carnivorous plant monster | plant with teeth
+> a plant with a big round magenta head, white eyes, huge sharp teeth and two leaves grows out of a brown pot
+object, magenta ball, huge white teeth, two white eyes, thick green pole bottom, big brown bucket bottom of pole, big green leaf sides of pole
+
+a swamp monster | bog creature | monster from the lagoon
+> a tall green monster covered with long hanging plants, with yellow eyes, rises out of the water
+object, tall forest dome, two yellow eyes, white frown, five green hair, green arms, lime fringe
+below sea
+
+a fire spirit | living flame | fire elemental
+> a living orange flame with two white eyes, a smile and two small arms
+object, orange flame, two white eyes, red smile, orange arms
+
+a water spirit | living water drop | water elemental
+> a big blue drop of water with two eyes, a smile and two small arms
+object, cyan drop, two white eyes, smile, blue arms
+
+a living tree | tree monster | treant
+> an old tree with a face on its thick brown trunk, two branches as arms and a big green crown
+object, tall narrow brown block, two yellow eyes, black frown, big brown arms, huge green cloud top, brown roots
+
+a snow monster | ice golem | angry snowman monster
+> a big white and blue monster made of snowballs with angry eyes, teeth and ice spikes on its back
+object, big white ball, white ball top, two cyan eyes of ball, blue teeth of ball, big white arms of ball, sky spikes top of ball
+
+a bone dragon | skeleton dragon | undead dragon
+> a white dragon made of bones with a horned head, torn grey wings and a long tail
+flyer, thin white body, grey bat wings, huge head, horns face, spade tail, silver markings
+
+two dragons fighting | dragon fight | red dragon against blue dragon
+> a red dragon and a blue dragon with open wings look at each other, with a flame between them
+animal, stout crimson body, short thick legs, long raised neck, gold goat horns, orange wings, no ears, long tail
+right small object, orange flame
+right animal, stout blue body, short thick legs, long raised neck, white goat horns, cyan wings, no ears, long tail, facing left
+
+a knight fighting a dragon | knight vs dragon | brave knight and a dragon
+> a small knight in silver armor with a sword stands in front of a big green dragon with orange wings
+animal, stout green body, short thick legs, long raised neck, gold goat horns, orange wings, no ears, long tail, facing left
+left tiny the knight
+
+a dragon on a castle | dragon on a tower | dragon attacks the castle
+> a red dragon with orange wings sits on top of a grey castle with three towers
+flyer, stout crimson body, orange dragon wings, huge head, horns face, no tail, gold belly
+on building, tall grey crenel block, left narrow silver crenel block, right narrow silver crenel block, yellow windows
+
+a cute dragon | baby dragon | friendly little dragon
+> a cute lime green baby dragon with a yellow belly, orange wings and two small horns waves its hand
+cub, waving, lime body, yellow belly, no ears, dot nose
+behind flyer, slim lime body, orange dragon wings, no face, no tail
+carrying tiny object, wide lime dome, big orange horns
+
+a dragon egg | mysterious egg | egg of a dragon
+> a big green egg with a lime pattern like scales lies on a wide hill of gold
+object, green egg, lime grid, wide gold hill bottom
+
+a manticore | lion with wings and a scorpion tail
+> an orange lion with a red mane, dark red bat wings and a raised tail walks to the right
+animal, walking, amber body, short neck, crimson lion mane, big head, round ears, crimson wings, raised tail
+
+a cockatrice | basilisk | half rooster half snake
+> a green bird with a red comb, a yellow beak and a long tail of a dragon with bright wings
+bird, stout green body, lime belly, crimson wings, thick neck, short yellow pointed beak, comb crest, rooster tail
+
+a feathered serpent | quetzalcoatl | flying snake with feathers
+> a long green snake flies with wide wings of teal and green feathers and a long wavy tail
+flyer, slim endless green body, wide teal feather wings, beak face, long tail, yellow markings
+
+a jackalope | rabbit with antlers | horned hare
+> a small brown rabbit with very long ears and big deer antlers sits on the grass
+animal, sitting, short tan body, short legs, short neck, short snout, long ears, brown antlers, stubby tail
+below grass
+
+a turtle carrying the world | world turtle | the earth on a turtle
+> a green turtle with a brown shell carries the round blue and green earth on its back
+animal, walking, green body, tiny legs, short neck, brown shell, short broad snout, no ears, stubby tail
+top object, blue ball, green cloud front upper left, green cloud front lower right
+
+the rabbit in the moon | moon rabbit | bunny on the moon
+> a white rabbit with long ears sits in front of a huge round pale yellow moon
+animal, sitting, short white body, short legs, short neck, short snout, long ears, stubby tail
+behind object, cream disc
+
+a witch hut with chicken feet | baba yaga house | house that can walk
+> a small brown wooden hut with a red roof and a yellow window stands on two long orange chicken legs with feet
+object, brown block, red roof top, one big yellow windows, two long orange legs, two orange feet of legs
+
+a leprechaun | leprechaun and his gold | st patricks day leprechaun
+> a small man with a green suit, a green hat and an orange beard stands next to a pot of gold
+person, dwarf smiling, green suit, green trousers, short orange beard, wearing green top hat
+right small object, black pot, wide gold dome top
+
+a genie | genie from the magic lamp | blue genie
+> a smiling blue genie with a black beard and a tail of smoke floats out of a golden lamp
+person, smiling, purple top, cyan fish tail, cyan shoes, short black beard, cyan skin
+below object, wide gold oval, gold spout, gold handle, gold lid
+
+a banshee | ghost woman | screaming ghost lady
+> a pale ghost woman with long white hair and a long silver gown screams with raised arms
+person, cheering surprised, silver gown, long white hair, white skin
+
+krampus | christmas demon | scary christmas monster
+> a brown furry demon with an angry face, two huge horns and a long tail stands and raises its arms
+cub, cheering, brown body, rust belly, pointed ears, angry face, thin tail
+carrying small object, wide brown dome, huge white horns
+
+a naga | snake woman | half woman half snake
+> a woman with long black hair and a golden top has the long green body of a snake instead of legs
+person, reaching smiling, gold top, green fish tail, lime shoes, long black hair
+
+a qilin | chinese unicorn | kirin
+> a teal deer like creature with golden antlers, a golden mane and a long flowing tail
+animal, walking, teal body, long legs, raised neck, gold horse mane, gold antlers, small ears, flowing tail
+
+an umbrella ghost | one eyed umbrella | kasa obake
+> a closed purple umbrella with one huge eye and one single leg with a red shoe
+object, purple cone, one huge white eyes, short tan pole bottom, red shoe bottom of pole
+
+a giant lizard monster in the city | huge monster destroys the city | monster attack
+> a gigantic green lizard with spikes on its back and an open mouth stands in front of tall buildings
+biped, long stout green body, lime belly, thick legs, big head, open mouth, long tail, lime spikes
+behind building, narrow towering sky block, left tall indigo block, right tall purple block, yellow windows
+
+a monster eating a cookie | hungry cookie thief | monster loves cookies
+> a round green monster with big eyes and white teeth holds a big brown cookie
+object, green ball, two huge white eyes, white teeth, small orange horns, two green feet
+right small object, tan disc, brown dots
+
+a two headed monster | monster with two heads | monster twins
+> a wide purple monster with two round heads, and each head has one big eye and a smile
+object, wide purple pillow, purple ball top left, one huge white eyes of ball, white smile of ball, purple ball top right, one huge white eyes of ball, white smile of ball, purple arms of pillow, two short thick purple legs of pillow
+
+a tentacle monster | monster with tentacles | alien octopus monster
+> a round green monster with one huge yellow eye, a smile and three wavy lime tentacles on each side
+object, green ball, one huge yellow eyes, white smile, three lime curve left, three lime curve right
+
+two ghosts in love | ghost couple | cute ghosts holding hands
+> two white ghosts with dark eyes and smiles float side by side under a red heart
+object, tall white dome, five white spikes bottom, two big black eyes, black smile
+right object, tall white dome, five white spikes bottom, two big black eyes, black smile
+above small object, red heart
+
+a sad monster | lonely monster | crying monster
+> a round blue monster with droopy horns looks down with big wet eyes, a sad mouth and falling tears
+object, blue ball, two huge white eyes, white frown, small sky horns, two blue feet, cyan drops
+
+an alien and its ufo | alien landing | aliens are coming
+> a small green alien with huge dark eyes stands below a silver flying saucer with a yellow light beam
+object, lime egg upside-down, two huge black eyes, small green smile, green egg bottom
+above big rocket, saucer, silver body, lime nose
+
+a lava monster | fire giant | volcano monster
+> a big dark red rock monster with yellow eyes, bright cracks and orange flames on its head
+object, crimson rock, two big yellow eyes, yellow teeth, orange flames top, big crimson arms
+
+a three headed dog | cerberus | hell hound with three heads
+> a strong black dog with thick legs, three heads with long noses and glowing red eyes
+animal, stout black body, short thick legs, raised neck, long snout, pointed ears, thin tail, red eyes
+behind small animal, stout black body, short thick legs, long upright neck, long snout, pointed ears, no tail, red eyes
+behind small animal, grazing, stout black body, short thick legs, long neck, long snout, pointed ears, no tail, red eyes
+
+the headless horseman | rider with a pumpkin head | pumpkin rider
+> a rider with an orange pumpkin as his head and a black coat gallops on a dark horse and holds up a sword
+person, riding bald, black coat, orange skin, holding sword
+on animal, running, black body, long legs, long raised neck, purple horse mane, long drooping snout, flowing tail
+
+a unicorn head | face of a unicorn | cute unicorn face
+> a round white unicorn face with a long golden horn, two ears, dark eyes and a big pink nose
+object, white ball, tall narrow gold cone top, big white ears, two black white eyes, pink oval front lower
+
+a unicorn with hearts | unicorn in love | unicorn for my girlfriend
+> a white unicorn with a golden horn and a light blue mane walks in the middle of ten pink hearts
+animal, walking, white body, long legs, long raised neck, sky horse mane, small head, long drooping snout, small ears, unicorn horn, flowing tail
+around ten tiny object, pink heart
+
+a troll on a bridge | bridge troll | troll guarding a bridge
+> a fat green troll with brown clothes and a big bone stands on a stone bridge
+person, fat, brown shirt, brown shorts, short forest hair, lime skin, holding bone
+on the stone bridge
+
+a pumpkin monster | living pumpkin | pumpkin with arms and legs
+> a wide orange pumpkin with glowing yellow eyes and teeth has green arms and two short green legs
+object, wide orange ball, short green pole top, two big yellow eyes, big yellow teeth, green arms, two short green legs
+
+an imp | little red devil | small demon with wings
+> a small red imp with pointed ears, an angry face, a thin tail and dark red bat wings raises its arms
+cub, cheering, red body, orange belly, pointed ears, thin tail, angry face
+behind flyer, slim red body, crimson bat wings, no face, no tail
+
+the skeleton king | skeleton with a crown and a sword | king of the dead
+> a white skeleton with a golden crown on its skull holds a long silver sword
+person, reaching, bones, wearing gold crown, holding sword
+
+a ghost with a witch hat | witch ghost | halloween ghost with a hat
+> a white ghost with big dark eyes and a smile wears a tall dark witch hat
+object, tall white dome, five white spikes bottom, two big black eyes, black smile, wearing witch hat
+
+a jiangshi | chinese hopping vampire | hopping zombie
+> a man with green skin, a long dark blue robe and a black hat stretches both arms straight forward
+person, pushing bald, navy robe, lime skin, wearing black top hat

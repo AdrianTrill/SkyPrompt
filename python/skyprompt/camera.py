@@ -64,15 +64,14 @@ class Camera:
             raise ValueError(problem)
         return self.page.screenshot()
 
-    def mend(self, recipe: str) -> str:
-        """The recipe without what a small model made up. Raises a ValueError if too little is left."""
-        attempt = (
-            "recipe => { try { return [mend(recipe), ''] } catch (error) { return ['', error.message] } }"
-        )
-        mended, problem = self.page.evaluate(attempt, recipe)
+    def read(self, answer: str) -> tuple[str, str]:
+        """The idea and the recipe in an answer of the small model, without what it made up. Raises a
+        ValueError if too little is left."""
+        attempt = "text => { try { return [read(text), ''] } catch (error) { return [null, error.message] } }"
+        made, problem = self.page.evaluate(attempt, answer)
         if problem:
             raise ValueError(problem)
-        return str(mended)
+        return made["idea"], made["recipe"]
 
     def print_page(self, content: str, suffix: str) -> bytes:
         """A picture of a whole HTML page, e.g. with several photos on it."""

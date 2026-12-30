@@ -1,0 +1,396 @@
+# Birthday, wedding, New Year, Christmas, Easter, Halloween, Valentine, baby, graduation, carnival and religious feasts
+
+birthday cake | cake with candles | happy birthday cake
+> a cream cake with pink icing and three burning red candles stands on a white plate
+object, wide cream box, pink icing, three small red candle top, white plate bottom
+
+three tier birthday cake | huge cake | cake with many layers
+> a tall cake with a pink, a white and a cyan layer, one on top of the other, and one candle
+object, wide pink box, white icing, wide low white box top, low cyan box top of box, gold candle top of box
+
+cupcake with a candle | muffin with a candle | little birthday cake
+> a cupcake with a cyan paper cup, a pink swirl of cream and one burning candle
+object, cyan bucket, white bars, big low magenta cloud top, big gold candle top of cloud
+
+candle number one | first birthday candle | turning one
+> a thick pink number 1 as a candle with an orange flame on its top
+object, magenta text 1, orange flame top right
+
+gift with a big ribbon | a present | wrapped birthday present
+> a red present with golden ribbons, one up and one across, and a big golden bow
+object, red block, gold band, huge thick gold pole front, big gold ribbon top
+
+stack of presents | pile of gifts | lots of presents
+> three presents in blue, red and green lie on top of each other with golden ribbons
+object, wide blue box, gold band, big low red box top, gold band of box, low green box top of box, big gold ribbon top of box
+
+three balloons | bunch of balloons | party balloons
+> a red, a yellow and a cyan balloon float together on long white strings
+object, yellow ball, big red ball left lower, big cyan ball right lower, long white rope bottom, white rope bottom left, white rope bottom right
+
+heart balloon | balloon in the shape of a heart | love balloon
+> a big shiny red heart balloon with a small knot on a white string
+object, red heart, tiny red triangle bottom, long white rope bottom, tiny white disc front upper left
+
+party hat | birthday hat | pointed party hat
+> a tall pink pointed hat with yellow dots, a white pompom and a cyan edge
+object, tall magenta triangle, yellow dots, small white ball top, cyan bar bottom
+
+party horn | party blower | blow out whistle
+> a rolled striped paper tube in pink with a yellow mouthpiece on the left
+object, magenta spiral, long magenta bar left lower, small yellow block left of bar
+
+confetti popper | party popper | confetti cannon
+> a golden paper cone with pink stripes shoots yellow sparks and colorful stars into the air
+object, gold bucket, three magenta stripes, small cyan star top left floating, small lime star top right floating, big yellow sparks, tilted right
+
+pinata | donkey pinata | mexican pinata
+> a colorful paper donkey in pink with cyan stripes and yellow mane hangs on a string
+animal, standing, short magenta body, cyan stripes, yellow horse mane, long ears, short legs
+above small object, long white rope
+
+bunting | party garland | string of little flags
+> three little triangle flags in red, yellow and blue hang in a row on a white line
+object, long thin white bar, small red triangle upside-down bottom left, small yellow triangle upside-down bottom, small cyan triangle upside-down bottom right
+
+champagne bottle that pops | popping champagne | uncorking the sparkling wine
+> a green bottle with a golden label shoots its cork into the air with white bubbles
+object, green gold bottle, big white bubbles, small brown block left upper floating
+
+two champagne glasses | cheers | clinking glasses
+> two slim glasses with golden sparkling wine lean towards each other and touch
+object, tall white gold goblet, tilted right
+right object, tall white gold goblet, tilted left
+above small object, yellow star
+
+slice of birthday cake | piece of cake | cake slice for you
+> a slice of cream cake with pink layers and a red cherry on top lies on a white plate
+object, cream wedge, two magenta stripes, small red ball top right, white plate bottom
+
+balloon numbers 30 | thirtieth birthday | turning 30
+> the big golden balloon numbers 30 float on two white strings with sparks above
+object, gold text 30, long white rope bottom left, long white rope bottom right, yellow sparks
+
+wedding cake | tall white cake for a wedding | cake for the bride
+> a tall white cake with three layers, pink ribbons and a big red heart on its top
+object, wide white box, magenta band bottom, big low white box top, magenta band bottom of box, low white box top of box, red heart top of box
+
+wedding rings | two rings | rings for the bride and groom
+> a golden and a silver ring overlap each other, and a bright stone shines on top
+object, gold ring, silver ring back right, small cyan gem top left
+
+bridal bouquet | bouquet of flowers | flowers of the bride
+> pink, red and yellow flowers with green stems in rose paper with a white ribbon around it
+object, rose bucket, big red flower top left, huge magenta flower top, big yellow flower top right, white band
+
+wedding dress | white bridal gown | dress of the bride
+> a white dress with a narrow waist, a pink bow and a wide fluffy skirt
+object, white dress, wide low silver cloud bottom, small magenta ribbon front
+
+ring in a box | engagement ring box | proposal ring
+> an open red box with a golden ring and a bright blue diamond in it
+object, wide low red box, gold ring top, small cyan gem top of ring, big red dome back upper
+
+love letter | letter with a heart | valentine's mail
+> a white letter with a red heart in the middle, and small hearts fly up from it
+object, white envelope, red heart front, small magenta heart top left floating, small rose heart top right floating
+
+heart with an arrow | pierced heart | cupid's arrow hit me
+> a big red heart with a long golden arrow through it that points to the right
+object, red heart, big long thin gold arrow back
+
+love lock | padlock with a heart | lock on a bridge for lovers
+> a golden padlock with a silver bow and a red heart in the middle
+object, gold block, big silver arch top, big red heart front
+
+wedding bells | church bells | two bells with a bow
+> two golden bells swing against each other, with a white bow above them
+object, gold bell, tilted right
+right object, gold bell, tilted left
+top small object, white ribbon
+
+lucky horseshoe | horseshoe | good luck horseshoe
+> a silver horseshoe, open at the top, with a red bow at its lowest point
+object, silver arch upside-down, big red ribbon bottom
+
+midnight on new year's eve | new year's eve clock | countdown to midnight
+> a round golden clock with a dark dial shows midnight, with yellow sparks above it
+object, gold disc, white clock, big yellow sparks, two gold feet
+
+new year 2027 | happy 2027 | 2027
+> the golden number 2027 shines below two bursting fireworks in pink and cyan
+gold text 2027
+above small object, magenta ball, magenta rays
+above tiny object, cyan ball, cyan rays
+
+fireworks | firework in the sky | colorful fireworks
+> three round fireworks burst with long rays in pink, green and cyan
+object, small white disc, twelve huge long magenta spikes
+right small object, small white disc, twelve huge long lime spikes
+left small object, small white disc, twelve huge long cyan spikes
+
+firework rocket | fireworks rocket | rocket for new year's eve
+> a red paper rocket with a blue pointed tip on a wooden stick flies up with orange flames
+object, tall narrow red block, big blue triangle top, two thin white stripes, big orange flames, short tan pole bottom
+
+sparkler | burning sparkler | sparkling stick
+> a thin silver stick with a bright white tip that throws long yellow sparks all around
+object, small white disc, twelve huge long yellow spikes, huge long silver pole bottom
+
+red lantern | chinese lantern | chinese new year lantern
+> a round red lantern with golden lines, a golden top and long golden threads below
+object, red oval, thin gold bars, small low gold box top, small low gold box bottom, gold fringe of box
+
+red envelope | lucky money envelope | hongbao
+> a tall red envelope with a golden band and a round golden seal with a red star
+object, tall red block, gold band top, big gold disc front, red star front of disc
+
+firecracker | banger | new year firecracker
+> a thick red firecracker with golden bands and a burning fuse with yellow sparks
+object, tall red can, gold band, small tan rope top, yellow sparks top of rope, tilted right
+
+christmas tree | xmas tree | decorated christmas tree
+> a green tree of three triangles with colorful balls, a golden star on top and a brown trunk
+object, wide green triangle, sprinkles, huge small green triangle top, gold star top of triangle, small brown block bottom
+
+crooked little christmas tree | sad christmas tree | the ugliest christmas tree
+> a thin crooked green tree bends to the side and carries only one red ball
+object, tall narrow forest triangle, short brown pole bottom, small red ball right lower, small gold star top, tilted right
+
+christmas ball | christmas bauble | tree ornament
+> a shiny red ball with a white zigzag, a golden cap and a small ring to hang it
+object, red disc, white zigzag, two thin gold stripes, small low gold box top, small gold ring top of box
+
+candy cane | christmas candy stick | red and white candy cane
+> a red and white striped candy stick with a red bend at its top
+object, red arch, long thick white pole bottom left, six red stripes of pole
+
+christmas stocking | stocking full of presents | sock for santa
+> a red sock with a white edge and a golden star, and a green present looks out of it
+object, red sock, gold star front, small green box top left, small gold ribbon top of box
+
+christmas wreath | door wreath | wreath with a red bow
+> a round wreath of green leaves with red berries and a big red bow at the bottom
+object, green ring, twelve short green petals, six tiny red ball around, big red ribbon bottom
+
+gingerbread man | gingerbread cookie | cookie man
+> a brown cookie man with a smile, white eyes and three white buttons
+object, tall brown pillow, big brown ball top, white eyes of ball, white smile of ball, three small white buttons, brown arms, two thick brown legs
+
+snow globe | snow globe with a house | shaking a snow globe
+> a glass ball with white snowflakes and a small red house in it stands on a brown foot
+object, big sky ring, three small white dots, small red block inside lower, white roof top of block, wide brown box bottom
+
+gingerbread house | cookie house | house made of candy
+> a small brown house with white icing on its roof, colorful candy dots and a pink door
+object, brown block, white roof top, sprinkles, magenta door
+
+santa's sack | bag full of gifts | sack with presents
+> a big brown sack with a golden rope, and red and green presents look out of the top
+object, brown pot, gold band top, red gift top left, green gift top right, small gold star front
+
+sleigh bell | jingle bell | christmas bell with holly
+> a round golden bell with a dark hole, two green leaves and a red berry on top
+object, gold ball, small black disc front lower, big green leaf tilted left top left, big green leaf tilted right top right, small red ball top
+
+advent wreath | four advent candles | christmas candle wreath
+> four burning red candles stand in a flat green wreath with colorful balls
+object, wide low green oval, four red candle top, sprinkles
+
+melting snowman | snowman in the sun | my snowman is melting
+> a snowman melts to a wide white puddle, only his head with a dark hat and a carrot nose is left
+object, wide flat white oval, white ball top, black hat top of ball, small orange cone front of ball
+
+mistletoe | kiss under the mistletoe | mistletoe with a ribbon
+> green leaves and three small white berries hang down from a red bow
+object, red ribbon, big green leaf upside-down tilted left bottom left, big green leaf upside-down tilted right bottom right, huge green leaf upside-down bottom, three tiny white ball bottom
+
+christmas angel | angel for the christmas tree | angel figurine
+> a small white angel with a dress like a triangle, golden wings and a golden ring over its head
+object, tall white triangle, gold wings, skin ball top, tiny black eyes of ball, gold hoop top floating of ball
+
+fireplace with stockings | christmas fireplace | cozy fireplace
+> a red brick fireplace with a warm fire, and two stockings hang above it
+object, wide tall rust box, black block front lower, small orange flame front lower, wide white bar top, small red sock front upper left, small green sock front upper right
+
+easter basket | basket with easter eggs | easter eggs
+> a brown basket with a round handle, full of pink, yellow and cyan eggs
+object, brown bowl, tan grid, big brown arch top, magenta egg top left, yellow egg top, cyan egg top right
+
+painted easter egg | easter egg | egg with patterns
+> a big cyan egg with a yellow zigzag in the middle and a pink stripe above and below
+object, cyan egg, yellow zigzag, two magenta stripes
+
+chick hatching from an egg | easter chick | baby chick in an egg shell
+> a yellow chick with an orange beak looks out of a broken white egg shell
+object, tall white bowl, white spikes top, big yellow ball top, white eyes of ball, small orange triangle upside-down front of ball
+
+chocolate bunny with one ear | easter bunny with a bitten ear | who ate the chocolate rabbit
+> a brown chocolate rabbit with a golden bow has only one long ear, the other one is bitten off
+object, brown egg, brown ball top, white eyes of ball, tall narrow brown egg top left of ball, small narrow brown block top right of ball, gold ribbon front upper
+
+easter bunny | bunny with an egg | rabbit brings easter eggs
+> a white rabbit with long ears and a pink belly stands and holds a colorful egg
+cub, standing, white body, rose belly, long ears, dot nose, holding cyan egg
+
+halloween pumpkin | jack-o'-lantern | scary pumpkin
+> an orange pumpkin with a green stem, glowing yellow eyes and a grin with pointed teeth
+object, wide orange disc, green stem, small yellow triangle front upper left, small yellow triangle front upper right, yellow teeth
+
+witch hat | halloween hat | hat of a witch
+> a tall purple pointed hat with a wide brim, an orange band and a golden buckle
+object, tall purple triangle, orange band bottom, small gold frame front lower, huge wide flat purple oval bottom
+
+witch's cauldron | bubbling cauldron | magic potion in a pot
+> a dark round pot with bright green brew and big green bubbles stands on orange flames
+object, purple pot, lime bar top, big lime bubbles, two purple legs, orange flame bottom
+
+halloween ghost | ghost costume with a sheet | boo
+> a white ghost with big dark eyes, an open mouth and a wavy lower edge
+object, tall white dome, huge white box bottom, white spikes bottom of box, big black eyes, small purple oval front lower
+
+tombstone | gravestone | rest in peace
+> a grey gravestone with a round top and the letters RIP stands on a green hill
+object, grey block, grey dome top, big white text RIP front, wide green hill bottom
+
+vampire's coffin | coffin | dracula's bed
+> a tall brown coffin with six corners and a golden cross on the lid
+object, tall brown hexagon, tall gold pole front, tiny gold bar front upper
+
+trick or treat bucket | halloween candy bucket | pumpkin bucket with sweets
+> an orange bucket with a pumpkin face, a dark handle and colorful sweets on top
+object, orange bucket, black eyes, black smile, black handle top, small magenta ball top left, small cyan ball top, small lime ball top right
+
+skull with a candle | spooky skull | halloween decoration
+> a white skull with dark eyes, and a red candle burns on its head
+object, white skull, big red candle top
+
+witch's broom | flying broomstick | halloween broom
+> a long brown broomstick with yellow bristles and a red band, held at a slant
+object, tall gold lampshade, red band top, huge long thick brown pole top, tilted right
+
+vampire teeth | vampire fangs | dracula's bite
+> big red lips with two long white pointed fangs and a red drop
+object, red lips, tall narrow white triangle upside-down front lower left, tall narrow white triangle upside-down front lower right, small red drop bottom right
+
+box of chocolates in a heart | heart box with chocolates | valentine chocolates
+> a red heart shaped box, open, with six round brown chocolates in it
+object, red heart, big rose heart front, three small brown disc front upper of heart, two small brown disc front of heart, small brown disc front lower of heart
+
+cupid's bow | cupid's bow with a heart arrow | love arrow
+> a golden bow with a white string shoots an arrow with a red heart as its tip
+object, gold arch, thin white bar bottom, tall silver pole front, red heart upside-down top, lying
+
+baby stroller | baby carriage | pram
+> a cyan baby carriage with a round hood, two wheels and a dark handle
+object, cyan bowl, big sky dome top left, two white wheels, black pole right upper tilted left
+
+baby bottle | milk bottle for the baby | bottle with a teat
+> a white bottle full of milk with a cyan ring and a soft tan teat on top
+object, tall white pillow, sky label, low cyan box top, small tall tan dome top of box
+
+pacifier | dummy for the baby | baby soother
+> a pink shield with a round ring to hold below it and a soft yellow teat on top
+object, wide magenta oval, amber ball top, big sky ring bottom
+
+baby rattle | rattle | toy for a newborn
+> a round yellow rattle with a white star, a pink stick and a ring at its end
+object, yellow ball, big white star front, short thick magenta pole bottom, small magenta ring bottom of pole
+
+baby crib | baby bed | cot for the baby
+> a wide pink baby bed with white bars all along, white rails and two white legs
+object, wide pink box, eight thin white bars, white band top, white band bottom, two thick white legs
+
+baby shoes | booties for the baby | first shoes
+> two small sky blue baby boots with white fur at the top and a white heart
+object, short sky boot, low white pillow top, small white heart front
+right object, short sky boot, low white pillow top, small white heart front
+
+baby romper | onesie | clothes for a baby
+> a small mint romper with short sleeves and a big yellow star, narrow at the bottom
+object, mint shirt, big mint triangle upside-down bottom, big gold star front
+
+graduation cap | mortarboard | cap for my graduation
+> a dark flat square cap with a small cap below it and a golden tassel on its side
+object, wide flat indigo indigo kite, indigo bowl bottom, tiny gold disc front, tall gold rope right lower, gold triangle bottom of rope
+
+diploma | certificate | degree with a red ribbon
+> a rolled cream paper with a red ribbon and a red bow around its middle
+object, wide low cream pillow, narrow red block front, big red ribbon bottom
+
+carnival mask | venetian mask | mask for a masquerade ball
+> a pink mask with two dark eye holes, colorful feathers on top and a golden stick
+object, magenta oval, huge magenta oval right, big cyan leaf tilted right top right of oval, big yellow leaf tilted left top left, big lime leaf top right, black oval front of oval, black oval front, long gold pole bottom left
+
+samba dancer | carnival in rio | dancer with feathers
+> a dancing woman in a golden dress with a big fan of pink feathers behind her
+person, dancing smiling, gold dress, long black hair, wearing gold crown
+behind object, magenta fan
+
+moon lantern | lantern walk | paper lantern with a smile
+> a round yellow paper lantern with a smiling face hangs from a brown stick
+object, yellow disc, black eyes, red smile, orange fringe, short white rope top, long brown bar top of rope
+
+menorah | hanukkah candles | candle holder with nine candles
+> a golden candle holder with nine small burning candles in a row and a wide foot
+object, long gold bar, nine small white candle top, thick gold pole bottom, wide gold box bottom of pole
+
+dreidel | hanukkah spinning top | spinning dreidel
+> a blue square spinning top with a white star, a handle above and a pointed tip below
+object, blue block, big white star front, short thick blue pole top, huge blue triangle upside-down bottom
+
+ramadan lantern | fanous | lantern and crescent moon
+> a golden lantern with bright glass and a pointed roof, next to a yellow crescent moon
+object, tall gold block, big orange box front, gold triangle top, small gold ring top of triangle, wide low gold box bottom
+right small object, yellow moon, small white star right
+
+diya lamp | diwali lamp | oil lamp for diwali
+> a small orange clay bowl with yellow dots and a big burning flame
+object, wide orange bowl, yellow dots, huge orange flame top, wide low rust plate bottom
+
+holi powder | bowls of color powder | holi festival colors
+> three golden bowls with high heaps of pink, green and blue powder
+object, gold bowl, magenta triangle top
+right object, gold bowl, lime triangle top
+left object, gold bowl, cyan triangle top
+
+leprechaun hat | st patrick's day hat | green hat with a buckle
+> a tall green hat with a dark band, a golden buckle and a flat wide brim
+object, green block, big black band bottom, small gold frame front lower, wide green plate bottom, small lime leaf top right
+
+pot of gold at the end of the rainbow | pot of gold | leprechaun's treasure
+> a dark pot full of gold coins stands below a big colorful rainbow
+object, black pot, big low gold cloud top, three black feet
+above huge object, rainbow
+
+gingerbread heart | heart from the fair | heart cookie with icing
+> a big brown gingerbread heart with a white edge, a small red heart and a pink ribbon
+object, white heart, huge brown heart front, small red heart front of heart, big magenta strap
+
+sugar skull | day of the dead skull | dia de los muertos
+> a white skull with a wreath of colorful flowers on its head and a small red heart on its forehead
+object, white skull, big flower crown top, small red heart front upper
+
+mother's day card | card for mom | greeting card for mum
+> a pink card with a red heart and the word MOM in white letters
+object, tall pink block, red heart front upper, big white text MOM front lower
+
+mug for dad | father's day | best dad mug
+> a blue mug with the word DAD in white letters and steam above it
+object, blue mug, big white text DAD front, white steam
+
+champagne in an ice bucket | bottle on ice | party champagne bucket
+> a green bottle leans out of a silver bucket full of white ice
+object, silver bucket, huge green gold bottle tilted left top, five tiny white block top, silver handle sides
+
+uncle sam hat | fourth of july hat | patriotic hat
+> a tall white hat with red stripes, a blue band and a wide blue brim
+object, white block, thin red bars, huge blue band bottom, wide blue plate bottom
+
+torah scroll | jewish scroll | open scroll
+> a wide cream paper with dark lines is rolled on two brown wooden rods
+object, wide cream box, thin black stripes, huge thick tall brown pole sides
+
+lotus lantern | floating lantern on the water | candle in a lotus flower
+> a pink lotus flower with wide open petals floats on blue water, and a flame burns in it
+object, wide pink leaf, rose leaf tilted right back right, rose leaf tilted left back left, orange flame top, water

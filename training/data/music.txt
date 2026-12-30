@@ -1,0 +1,302 @@
+# Instruments from all over the world, notes, and things for listening and for the stage
+
+acoustic guitar | a guitar | wooden guitar
+> a yellow wooden guitar with a dark round hole, white strings and a long brown neck
+object, amber gourd, small black disc front, long thick brown pole top, small brown box top of pole, four white strings
+
+electric guitar | rock guitar | red e-guitar
+> a red electric guitar with a body like a V, a long dark neck and a yellow bolt on it
+object, red heart upside-down, yellow bolt front, huge thick black pole top, small red box top of pole
+
+guitar with a broken string | broken guitar string | my guitar string snapped
+> a brown guitar with a dark hole, and one white string has jumped off and curls away from it
+object, brown gourd, black disc front, long thick tan pole top, red box top of pole, big white curve right, three white strings
+
+ukulele | a small hawaiian guitar | ukulele with a flower
+> a small yellow guitar with a short neck and a pink flower next to its hole
+object, yellow gourd, small black disc front, thick brown pole top, small brown box top of pole, pink flower front lower left
+
+banjo | a banjo | country music banjo
+> a round white banjo with a golden rim, a long brown neck and white strings
+object, white disc, huge gold ring front, huge thick brown pole top, small brown box top of pole, five thin black bars
+
+violin and bow | violin | fiddle
+> a brown violin with white strings and a dark neck, and a long thin bow next to it
+object, rust gourd, huge thick black pole top, small brown ball top of pole, white strings, huge tall tan pole right floating tilted right
+
+cello | a cello | cellist's instrument
+> a very big brown cello with a dark neck and white strings stands on a thin silver spike
+object, brown gourd, four white strings, long thick black pole top, small brown spiral top of pole, short silver pole bottom
+
+harp | golden harp | an angel's harp
+> a tall golden harp with a straight pillar on the left and many white strings
+object, tall gold sail, eight white strings, thick tall gold pole left
+
+lyre | ancient greek lyre | small harp from greece
+> a golden lyre, two curved arms with a bar on top and white strings between them
+object, gold arch upside-down, long gold bar top, three white strings, small gold box bottom
+
+mandolin | lute | old lute
+> a round brown mandolin like half a pear with a dark hole and a short neck bent at its end
+object, brown pear, black disc front, thick tan pole top, small red box top of pole, four white strings
+
+balalaika | russian balalaika | triangle guitar
+> an orange guitar with a body like a triangle, a small dark hole and a long brown neck
+object, orange triangle, small black disc front, huge thick brown pole top, small red box top of pole, three white strings
+
+sitar | indian sitar | long guitar from india
+> a round orange body and a very long wide neck with pegs on its side and a second small gourd
+object, orange ball, huge long thick brown pole top, small orange ball top of pole, small black disc front, white band
+
+upright piano | piano | old piano
+> a tall dark piano with white keys and golden candles stands on two legs
+object, black block, big wide low black box front, white keys of box, two short black legs, small gold candle top left, small gold candle top right
+
+grand piano | concert piano | black grand piano
+> a wide dark grand piano with an open lid, white keys and three legs
+object, wide low black box, white keys, big wide black wedge top, three black legs
+
+piano keys | piano keyboard | black and white keys
+> a row of four white piano keys with three short dark keys between them
+object, wide white box, three thin black bars, small narrow black block front upper left, small narrow black block front upper, small narrow black block front upper right
+
+piano on fire | burning piano | playing so hot the piano burns
+> flames shoot out of the top of a dark piano with white keys
+object, wide purple box, white keys, four orange flames top, two short purple legs
+
+synthesizer | electric keyboard | electronic piano
+> a long violet keyboard with white keys stands on two crossed silver legs
+object, wide low violet box, white keys, small silver pole bottom tilted left, small silver pole bottom tilted right
+
+accordion | squeezebox | playing the accordion
+> a red accordion with white folds in the middle and a dark part with buttons on each side
+object, red box, five white bars, tall black block sides, small white disc left
+
+church organ | pipe organ | organ with big pipes
+> tall golden pipes stand in a row on a brown organ with white keys
+object, wide brown box, white keys, seven thick gold pole top, three tall thick gold pole top, wide low brown box bottom
+
+snare drum | drum with sticks | little drummer's drum
+> a red drum with golden rims and a white zigzag, and two brown sticks on top
+object, wide red box, gold band top, gold band bottom, white zigzag, brown pole top left tilted left, brown pole top right tilted right
+
+drum kit | drum set | drummer's drums
+> a big red drum in the middle, two small blue drums above it and a golden cymbal on each side
+object, red disc, big white disc front, low blue block top left, low blue block top right, huge tall silver pole left, wide gold plate top of pole, huge tall silver pole right, wide gold plate top of pole
+
+bongos | bongo drums | two hand drums
+> two orange wooden drums with white skins stand side by side
+object, orange bucket, wide low white oval top, black band
+right small object, orange bucket, wide low white oval top, black band
+
+djembe | african drum | drum from africa
+> a brown drum like a cup, wide at the top and narrow in the middle, with a white zigzag
+object, tall brown bowl, wide low white oval top, tall brown bucket bottom upside-down, white zigzag
+
+kettledrum | timpani | big orchestra drum
+> a big copper drum like half a ball with a white skin on three legs, and two sticks above it
+object, wide rust bowl, wide white bar top, three black legs, small brown pole top left tilted left, small brown pole top right tilted right
+
+tambourine | a tambourine with bells | shaking a tambourine
+> a round white tambourine with a red frame and golden jingles all around it
+object, white disc, huge red ring front, ten small gold disc around
+
+crashing cymbals | cymbals | two cymbals crash together
+> two round golden plates with brown handles hit each other, and yellow sparks fly up
+object, gold disc, small brown disc front, yellow sparks
+right object, gold disc, small brown disc front, yellow sparks
+
+maracas | rumba shakers | mexican maracas
+> two red rattles with yellow stripes on brown sticks, held at a slant
+object, red egg, two yellow stripes, brown pole bottom, tilted left
+right object, green egg, two yellow stripes, brown pole bottom, tilted right
+
+xylophone | xylophone for kids | glockenspiel
+> a row of yellow bars, long on the left and short on the right, on a pink frame
+object, tall magenta lampshade, seven yellow stripes, lying
+
+castanets | spanish castanets | flamenco clappers
+> two brown wooden shells tied together with a red ribbon
+object, brown shell, huge brown shell right, red ribbon top right
+
+cowbell | a cow bell | more cowbell
+> a golden bell with straight sides and a round handle, and a brown stick that hits it
+object, gold bucket upside-down, small gold arch top, thin amber band bottom, tall brown pole right floating tilted right
+
+gong | big gong | chinese gong
+> a big round golden gong hangs in a square red frame on two feet
+object, red frame, big gold disc inside, amber disc front of disc, two short red legs
+
+hand bell | ringing bell | school bell with a handle
+> a golden bell with a brown handle swings to the side and rings
+object, gold bell, brown pole top, amber band bottom, tilted left
+
+trumpet | a trumpet | jazz trumpet
+> a golden trumpet with a wide open end on the right, a round loop below and three silver valves on top
+object, gold lampshade upside-down, long gold pole bottom, three tiny silver block left of pole, gold ring right of pole, small gold ball bottom of pole, lying
+
+trumpet full of flowers | flowers come out of a trumpet | musical bouquet
+> a golden trumpet points up, and pink, red and yellow flowers grow out of its wide end
+object, gold lampshade upside-down, long gold pole bottom, three tiny silver block left of pole, big magenta flower top, big red flower top left, big yellow flower top right
+
+trombone | slide trombone | brass band trombone
+> a golden trombone with a wide open end on the right and a long slide like a narrow frame
+object, gold lampshade upside-down, huge tall narrow gold frame bottom, silver bar bottom, lying
+
+tuba | a big tuba | brass instrument with a wide bell
+> a big golden tuba made of a thick round tube, with a wide bell that opens at the top
+object, gold ring, big gold lampshade top upside-down, amber ring inside, three tiny white disc front
+
+french horn | horn for the orchestra | brass horn
+> a golden round horn with a curled tube in the middle and a wide bell at the bottom
+object, gold ring, amber spiral inside, big gold lampshade bottom right, thin gold pole left upper
+
+saxophone | sax | jazz saxophone
+> a golden saxophone with a curved bottom, a wide open bell on the right and silver keys
+object, narrow gold arch upside-down, huge thick gold pole top left, three tiny white ball left of pole, small black bar top of pole, gold bucket top right
+
+clarinet | a clarinet | black woodwind
+> a long violet tube with thin silver rings and a wide open end at the bottom
+object, tall narrow thin violet block, four thin silver stripes, big violet lampshade bottom, small narrow black block top, tilted right
+
+flute | silver flute | playing the flute
+> a long silver flute with dark holes, and a cyan music note floats above it
+object, wide flat thin silver box, five black disc front, small silver bar left
+above small object, cyan oval, huge long cyan pole top right, big cyan leaf tilted left right upper of pole
+
+pan flute | panpipes | pipes from the andes
+> brown pipes side by side, long on the left and short on the right, with a red band
+object, brown wedge, six yellow bars, red band, upside-down
+
+bagpipes | scottish bagpipes | highland pipes
+> a red checked bag with three dark pipes that stick up and one pipe that hangs down
+object, red pillow, yellow grid, three thick black pole top, thick black pole bottom right, small white ball right upper
+
+harmonica | mouth organ | blues harp
+> a small flat silver harmonica with a red edge above and below and a row of dark holes
+object, wide low silver box, six black windows, red bar top, red bar bottom
+
+didgeridoo | didgeridoo from australia | long wooden pipe
+> a very long brown wooden pipe with yellow bands and white dots, wide at its lower end
+object, tall narrow thin rust lampshade, four thin yellow stripes, white dots, tilted right
+
+alphorn | alpine horn | long horn from switzerland
+> a very long wooden horn with a curved wide end in front of a mountain with snow
+object, amber horn, huge long thick amber pole left lower
+behind small object, indigo mountain
+
+music note | eighth note | a single note
+> a bright cyan music note with an oval head, a long stem and a small flag at the top
+object, cyan oval, huge long cyan pole top right, big cyan leaf tilted left right upper of pole
+
+two joined music notes | beamed notes | double note
+> two magenta notes with oval heads are joined by a thick bar on top
+object, long thick magenta bar, thick magenta pole bottom left, huge magenta oval bottom of pole, thick magenta pole bottom right, huge magenta oval bottom of pole
+
+treble clef | clef | music clef sign
+> a golden curled music sign with a long line through it, a loop on top and a round ball below
+object, gold spiral, huge gold pole front, gold ring top, small gold ball bottom
+
+sheet music | music sheet | notes on paper
+> a white sheet with thin dark lines and a red and a blue note on it
+object, wide tall white box, four thin black stripes, small red oval front lower left, small tall red pole front left, small blue oval front lower right, small tall blue pole front right
+
+music stand | note stand | stand for sheet music
+> a dark stand with a thin silver pole and a wide foot holds a white sheet of music
+object, wide black box, big wide white box front, two black stripes of box, silver pole bottom, small black roof bottom of pole
+
+conductor | orchestra conductor | man with a baton
+> a man in a dark suit with white hair raises his arm with a thin white stick
+person, reaching, black suit, curly white hair, holding tall white pole
+
+record player | turntable | playing vinyl
+> a brown box from above with a big dark record with a red middle and a silver arm
+object, wide brown box, huge black disc front left, small red disc front of disc, thick silver pole front right tilted right, small silver disc front upper right
+
+vinyl record | old record | LP
+> a round dark record with a thin grey ring and a small red label with a hole
+object, black disc, big grey ring front, small red disc front, tiny white disc front of disc
+
+cassette | cassette tape | mixtape from the 80s
+> an orange cassette with a white label, two round wheels and a dark window
+object, wide orange box, big wide low white box front, small black ring front left, small black ring front right, wide flat black box bottom
+
+boombox | ghetto blaster | big portable radio
+> a wide dark radio with two big round silver speakers, a bright display and a handle on top
+object, wide purple box, silver disc front left, silver disc front right, small cyan box front upper, black handle top, silver antenna
+
+headphones | big headphones | listening to music
+> big cyan headphones with two thick soft pads and a band over the top, and a pink heart between them
+object, cyan arch, tall narrow blue pillow bottom left, tall narrow blue pillow bottom right, magenta heart inside
+
+earbuds | wireless earphones | little headphones for the ear
+> two small white earphones with round heads and short stems
+object, white ball, thick white pole bottom, small black disc front
+right object, white ball, thick white pole bottom, small black disc front
+
+loudspeaker | speaker box | big speaker
+> a tall violet speaker box with a big and a small round silver speaker, and yellow bolts on its sides
+object, tall purple block, silver disc front lower, small black disc front of disc, small silver disc front upper, yellow bolt sides
+
+microphone | a mic | singer's microphone
+> a silver round microphone head with a grid, a golden ring and a dark handle
+object, silver ball, white grid, small gold bar bottom, tall narrow black bucket bottom, tilted left
+
+vintage microphone | old radio microphone | retro mic
+> an old silver microphone with rounded ends and dark lines on a short stand
+object, tall silver pillow, five thin black stripes, short thick silver pole bottom, wide black dome bottom of pole
+
+microphone stand | mic on a stand | microphone for the singer on stage
+> a silver microphone on a long pole with a flat dark foot
+object, long silver pole, black bucket top, huge silver ball top of bucket, huge flat black dome bottom
+
+jukebox | old jukebox | music machine with coins
+> a big red jukebox with a rainbow on top, a dark record behind glass and white buttons
+object, red block, rainbow top, big sky disc front upper, black disc front of disc, small low yellow box front lower
+
+gramophone | old gramophone | grandma's record player
+> a brown wooden box with a dark record on top and a big golden horn that opens to the upper right
+object, wide brown box, small black plate top, huge gold lampshade upside-down tilted right top of plate
+
+metronome | metronome for the piano | tick tock music timer
+> a brown wooden triangle with a silver hand that swings and a small golden weight
+object, tall narrow brown triangle, cream disc front lower, huge silver pole front tilted left, small gold bar bottom
+
+guitar amplifier | guitar amp | amplifier
+> a dark box with a grey net in front, a golden strip with knobs and a red cable
+object, purple block, big silver box front lower, black grid of box, gold band top, red curve right lower
+
+dj desk | dj mixing desk | dj turntables
+> a wide dark desk with two round cyan turntables and red and yellow buttons between them
+object, wide purple box, big cyan disc front left, big cyan disc front right, small red block front upper, small yellow block front lower
+
+dj at a party | dj with headphones | disc jockey
+> a dj with yellow headphones raises his arms behind a desk with two round bright records
+person, cheering laughing, lime shirt, wearing yellow headphones
+front huge object, wide purple box, cyan disc front left, magenta disc front right
+
+disco ball | mirror ball | party ball in the disco
+> a silver ball made of small mirrors hangs on a string, with bright stars all around it
+object, silver ball, white grid, long white rope top, six small yellow star around
+
+spotlight | stage light | theater lamp
+> a dark lamp at the top shines with a wide yellow beam down to a bright round spot
+object, tall yellow lampshade, small black bucket top upside-down, small black arch top of bucket, white plate bottom
+
+theater stage with curtains | stage curtain | the show begins
+> two big red curtains hang on the left and on the right of a dark stage, with a yellow star between them
+object, wide tall indigo box, big narrow red block front left, big narrow red block front right, small yellow star front, red bar top, wide gold bar bottom
+
+music box with a ballerina | music box | dancing ballerina box
+> a small ballerina in a pink tutu dances on a violet box with a golden heart
+person, dancing, pink shirt, pink tutu, bun brown hair
+on object, wide violet box, gold heart front
+
+singer on stage | singer with a microphone | pop star singing
+> a woman with long yellow hair in a red dress sings into a microphone on a small stage
+person, reaching laughing, red dress, long yellow hair, holding microphone
+below huge object, wide flat purple box, yellow dots
+
+rock star with a guitar | guitarist jumps | rock concert
+> a wild guitarist with an orange afro jumps with his red guitar
+person, jumping laughing, purple shirt, black trousers, afro orange hair, holding guitar

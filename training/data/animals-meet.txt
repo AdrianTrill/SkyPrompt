@@ -1,0 +1,654 @@
+# Two or more animals, or an animal and a thing: friends, enemies, riders, and jokes about large and small.
+
+a mouse riding an elephant | mouse on an elephant | tiny mouse sitting on the back of a big elephant
+> a huge grey elephant with big ears and a trunk carries a small white mouse on its back
+animal, walking, huge grey body, thick legs, big head, big ears, trunk
+carrying the mouse, white
+
+a giraffe and a snail | the tallest and the smallest | giraffe looking down at a snail
+> a very tall yellow giraffe with an endless neck stands in front of a tiny green snail
+animal, short yellow body, brown spots, towering legs, endless upright thick neck, small ears, tufted tail
+right tiny object, long flat lime oval, big brown disc top, lime ball right, two lime antenna top of ball, facing left
+
+a penguin on an iceberg with a parasol | penguin sunbathing on an iceberg | penguin with a sun umbrella on the ice
+> a black and white penguin with a red parasol stands on a light blue iceberg
+object, tall black egg, big white egg front lower, eyes, tiny orange triangle upside-down front, two orange feet, holding red umbrella
+on iceberg
+
+a monkey throwing bananas | monkey juggling bananas | naughty monkey throws a banana
+> a brown monkey with round ears throws five yellow bananas into the air
+cub, cheering, brown body, cream belly, side ears, curled tail
+around five the banana
+
+a cat looking at a fish bowl | cat and goldfish | hungry cat staring at the fish
+> an orange cat sits in front of a round glass bowl with a goldfish swimming in it
+the cat, sitting
+right object, cyan ring, big orange the goldfish inside, cyan bar bottom
+
+bees around a flower | busy bees and a flower | flower with bees flying around it
+> three yellow and black striped bees fly around a big pink flower with a yellow middle
+flower, pink petals, yellow center, long stem
+around three big flyer, fat yellow body, black stripes, white bee wings, feelers face
+
+a mouse chasing a cat | the cat runs away from a mouse | mouse hunts cat
+> an orange cat runs away from a tiny silver mouse
+the cat, running
+left tiny the mouse, running
+
+a cat and a dog hugging | cat and dog are best friends | dog and cat friendship
+> a tan dog and an orange cat hug each other under a red heart
+cub, hugging, tan body, brown belly, floppy ears
+close cub, hugging, orange body, white belly, pointed ears
+above small object, red heart
+
+two giraffes in love | giraffe couple | giraffes kissing
+> two yellow giraffes with endless necks look at each other under a red heart
+animal, short yellow body, brown spots, towering legs, endless upright thick neck, small ears, tufted tail
+right animal, short yellow body, brown spots, towering legs, endless upright thick neck, small ears, tufted tail, facing left
+above small object, red heart
+
+elephant afraid of a mouse | an elephant is scared by a tiny mouse
+> a huge grey elephant rears up in front of a tiny white mouse
+animal, rearing, huge grey body, thick legs, big head, big ears, trunk
+right tiny the mouse, white, facing left
+
+a bird sitting on a hippo | hippo with a bird on its back | hippo and bird are friends
+> a fat violet hippo with a pink mouth carries a small brown bird on its back
+the hippo
+carrying small the robin
+
+crocodile with a bird on its back | a brave little bird rides a crocodile
+> a long green crocodile carries a small yellow chick on its back
+the crocodile
+carrying small the chick
+
+a mother duck with her ducklings | duck family | three little ducks follow their mom
+> a brown duck with a green beak leads three small yellow ducklings
+the duck
+left three small the chick
+
+a hen with her chicks | chicken family | hen and three little chicks
+> a white hen with a red comb looks at three tiny yellow chicks
+the hen
+right three tiny the chick, facing left
+
+polar bear and penguin | a penguin meets a polar bear | polar bear visiting a penguin
+> a big white polar bear stands in front of a small black and white penguin in the snow
+the polar bear
+right small object, tall black egg, big white egg front lower, eyes, tiny orange triangle upside-down front, black leaf sides, two orange feet
+below snow
+
+big fish eats small fish | food chain in the sea | a big fish chasing a smaller fish chasing a tiny fish
+> a big silver piranha swims after a smaller orange goldfish that swims after a tiny blue fish
+the piranha
+right small the goldfish
+right tiny the fish
+
+a shark chasing a goldfish | shark behind a little fish | hungry shark
+> a big blue shark with a pointed fin and a white belly chases a small goldfish
+fish, long blue body, white belly, blue shark fins, forked tail
+right tiny the goldfish
+
+the hare and the tortoise | race between a rabbit and a turtle | turtle and hare running a race
+> a tan hare with long ears runs behind a slow green turtle on the grass
+the hare, running
+right the walking turtle
+below grass
+
+a snail riding a turtle | snail on a turtle, so fast! | snail travelling on the back of a turtle
+> a green turtle carries a small yellow snail with a brown shell on its back
+the walking turtle
+top object, long flat yellow oval, big brown disc top, yellow ball right, two yellow antenna top of ball
+
+a dog chasing a butterfly | dog and butterfly | puppy wants to catch a butterfly
+> a tan dog runs after an orange butterfly with yellow spots
+the dog, running
+above small flyer, slim black body, orange butterfly wings, feelers face, yellow markings
+
+cat on a tree and a dog below | dog barking at a cat in a tree | the cat escaped onto the tree
+> an orange cat sits on top of a green tree and a tan dog looks up from below
+tree, green crown, tall trunk
+top small the cat, sitting, facing left
+left small the dog, sitting
+
+animals standing on top of each other | donkey, dog, cat and rooster tower | the town musicians of bremen
+> a grey donkey carries a dog, the dog carries a cat, and a rooster stands on top
+the donkey
+carrying big the dog
+top small the cat
+top tiny the rooster
+
+owl in front of the full moon | an owl at night | owl and moon
+> a brown owl with big yellow eyes sits on a branch in front of a huge white moon
+the owl
+behind object, white disc
+
+a bear running away from bees | angry bees chase a bear | bear stole the honey
+> a big brown bear runs away from two yellow bees with black stripes and white wings
+the bear, running
+left two small flyer, fat yellow body, black stripes, white bee wings, feelers face
+
+a bear catching a fish | bear and salmon in the river | grizzly fishing for salmon
+> a big brown bear looks at a pink salmon that jumps out of the blue water
+the bear
+right fish, jumping, slim rose body, crimson spots, facing left
+
+an eagle with a fish | eagle caught a fish | eagle carrying a fish through the sky
+> a brown eagle with a white head and wide wings carries a blue fish
+the flying eagle
+below small the fish
+
+seagull stealing french fries | a gull steals my fries | seagull with a bag of fries
+> a white seagull with wide wings flies away with a red bag of golden fries
+the seagull
+below small the french fries
+
+a squirrel with a giant acorn | squirrel found a huge nut | squirrel and its acorn
+> a small red squirrel with a bushy tail sits in front of a giant brown acorn
+the squirrel
+right big the acorn
+
+two snails in love | kissing snails | snail couple
+> two green snails with round brown shells look at each other under a red heart
+object, long flat lime oval, big brown disc top, amber spiral front of disc, lime ball right, two lime antenna top of ball
+right object, long flat lime oval, big brown disc top, amber spiral front of disc, lime ball right, two lime antenna top of ball, facing left
+above small object, red heart
+
+two swans in love | swan couple on a lake | swans forming a heart
+> two white swans with long curved necks look at each other on blue water under a red heart
+the swan
+right the swan, facing left
+above small object, red heart
+below sea
+
+t-rex fighting a triceratops | tyrannosaurus vs triceratops | dinosaur fight
+> a green dinosaur with sharp teeth stands in front of an orange triceratops with horns
+the dinosaur
+right the triceratops, facing left
+
+a dinosaur meets a chicken | t-rex and its great-grandchild, a chicken | dinosaur and hen
+> a big green dinosaur with an open mouth looks at a small white hen
+the dinosaur
+right tiny the hen, facing left
+
+a unicorn falls in love with a rhino | rhino and unicorn | two animals with a horn
+> a white unicorn with a pink mane and a grey rhino look at each other under a heart
+the unicorn
+right the rhino, facing left
+above small object, red heart
+
+a group of penguins | four penguins in a row | penguins waiting for the bus
+> four black and white penguins with orange feet stand in a row on white snow
+four object, tall black egg, big white egg front lower, eyes, tiny orange triangle upside-down front, two orange feet
+below snow
+
+a wolf and three little pigs | a wolf looking at three pigs | three pigs meet a wolf
+> a big grey wolf with a bushy tail looks at three small pink pigs
+the wolf
+right three tiny the pig, facing left
+
+three cats on a wall at night | cats singing in the moonlight | three cats and the moon
+> three black cats sit on a brown brick wall under a golden moon
+three the cat, black, sitting
+on small object, long orange box, white grid
+above object, gold moon
+
+a cat in a box | cat sitting in a cardboard box | my cat loves boxes
+> an orange cat with pointed ears looks out of a brown cardboard box
+cub, orange body, white belly, pointed ears
+in box
+
+a dog with a giant bone | dog found a huge bone | happy dog and its bone
+> a tan dog stands in front of a giant white bone
+the dog
+right object, long white bone
+
+hedgehog kissing a cactus | a hedgehog in love with a cactus | hedgehog and cactus couple
+> a spiky brown hedgehog looks at a green cactus in an orange pot under a red heart
+the hedgehog
+right small object, green cactus, orange bucket bottom
+above small object, red heart
+
+a giraffe eating leaves | giraffe and tree | giraffe eating from the top of a tree
+> a yellow giraffe with an endless neck eats from the green top of a tall tree
+animal, short yellow body, brown spots, towering legs, endless upright thick neck, small ears, tufted tail
+right tree, flat green umbrella crown, tall trunk
+
+a hippo and a mouse on a seesaw | mouse is heavier than the hippo | seesaw with a hippo and a mouse
+> a violet hippo stands high up on a tilted brown plank over a red ball, a small mouse stands on the low end
+object, long thick brown bar, red ball bottom, the hippo top left, small the mouse top right, tilted right
+
+circus elephant on a ball | an elephant balancing on a ball | elephant doing a circus trick
+> a huge grey elephant with a red hat balances on a red ball with yellow stripes
+animal, huge grey body, short thick legs, big head, big ears, trunk, wearing red party hat
+on tiny object, red ball, yellow stripes
+
+elephant watering a flower | an elephant gives water to a flower | elephant as a gardener
+> a huge grey elephant with a trunk stands in front of a red flower, blue water drops fall on it
+animal, huge grey body, thick legs, big head, big ears, trunk
+right object, red flower, big cyan drops top
+
+an elephant in the room | elephant stuck in a small house | big elephant in a tiny house
+> a huge grey elephant fills a small house with an orange roof
+animal, huge grey body, short thick legs, big head, big ears, trunk
+behind object, amber frame, orange roof top
+
+two seahorses in love | seahorse couple | seahorses kissing under water
+> two orange seahorses with curled tails look at each other under a red heart
+the seahorse
+right the seahorse, facing left
+above small object, red heart
+
+a whale carrying a boat on its water | whale lifts a ship with its fountain | boat on top of a whale
+> a big blue whale blows a fountain and lifts a small red boat with a white sail
+the blue whale
+top ship, sail, short red hull, white sails, one masts
+
+dolphin jumping through a ring | dolphin show | a dolphin jumps through a hoop
+> a light blue dolphin jumps out of the water through a golden ring
+fish, jumping, slim sky body, white belly, whale tail, shark fins, bottle nose
+behind small object, gold ring
+
+bat in front of the moon | a bat at full moon | halloween bat
+> a tan bat with wide purple wings flies in front of a big yellow moon
+the bat
+behind tiny object, yellow disc
+
+a ladybug on a leaf | ladybug sitting on a big green leaf | little ladybird and a leaf
+> a red ladybug with black spots sits on a big green leaf
+the ladybug
+behind big object, green leaf
+
+caterpillar meets a butterfly | a caterpillar dreams of being a butterfly | before and after, caterpillar and butterfly
+> a green caterpillar looks up at a pink butterfly with yellow spots
+the caterpillar
+above flyer, slim black body, magenta butterfly wings, feelers face, yellow markings
+
+a caterpillar on an apple | caterpillar eating an apple | hungry caterpillar and a big apple
+> a green caterpillar with a yellow head sits on a big red apple with a green leaf
+the caterpillar
+on small the apple
+
+the early bird catches the worm | bird looking at a worm | a hungry bird and a worm
+> a brown bird with an orange belly looks at a pink worm on the ground
+the robin
+right small object, thick pink curve
+
+bird feeding its babies | bird nest with hungry chicks | mother bird and her chicks in the nest
+> a brown bird looks at a nest with three small yellow chicks
+the robin
+right object, wide brown bowl, three the chick top
+
+a stork and a frog | frog afraid of a stork | hungry stork looking at a frog
+> a white stork with long red legs and a long beak looks down at a small green frog
+the stork
+right small the frog
+
+raining cats and dogs | it's raining cats and dogs | cats and dogs falling from the sky
+> two orange cats and two tan dogs fall down from a big grey cloud
+object, wide grey cloud
+below two small the cat
+below two small the dog
+
+a fly in my soup | waiter, there is a fly in my soup | fly swimming in the soup
+> a dark fly with white wings swims in a white plate of orange soup
+object, big white disc, huge orange disc front, the housefly front
+
+ants in the pants | trousers full of ants | ants around a pair of jeans
+> six brown ants crawl around blue trousers
+object, tall blue trousers, gold band top
+around six the ant
+
+a bull in a china shop | bull running into vases | angry bull breaking vases
+> a big brown bull with white horns runs towards three blue vases
+the bull, running
+right three small object, sky vase
+
+cat and dog watching tv | a cat and a dog in front of the television | movie night for cat and dog
+> an orange cat and a tan dog sit next to each other in front of an old television
+the cat, sitting
+right the dog, sitting
+right small object, wide brown box, big sky screen, two silver antenna, two brown legs
+
+a fox and a chicken | fox sneaking up on a hen | hungry fox behind a chicken
+> an orange fox with a bushy tail sneaks up behind a white hen
+the fox, walking
+right small the hen
+
+the fox and the crow with the cheese | crow in a tree with a piece of cheese and a fox below
+> a dark crow with yellow cheese sits on a bare tree, an orange fox looks up from below
+tree, bare crown, brown trunk
+top small the crow, facing left, holding yellow wedge
+left small the fox, sitting
+
+a lion and a mouse | lion afraid of a mouse | mouse visiting a sleeping lion
+> an amber lion with a huge orange mane lies in front of a tiny silver mouse
+the lion, lying
+right tiny the mouse, facing left
+
+a cat sleeping on a dog | cat and dog sleeping together | sleepy cat on top of a sleepy dog
+> an orange cat sleeps on the back of a big sleeping dog
+the bulldog, sleeping
+carrying big the cat, sleeping
+
+mouse sleeping on a bear | a tiny mouse sleeps on a sleeping bear
+> a small silver mouse lies on the back of a big sleeping brown bear
+the bear, sleeping
+carrying the mouse
+
+a frog riding a crocodile | brave frog on a crocodile | frog with a crown sitting on a crocodile
+> a small green frog with a golden crown sits on the back of a long green crocodile
+the crocodile
+carrying the frog, wearing gold crown
+
+monkey riding a camel | a monkey on a camel in the desert
+> a brown monkey sits on the back of a tan camel that walks over yellow sand
+animal, walking, tan body, long legs, long neck, two humps, small ears, tufted tail
+carrying cub, waving, brown body, cream belly, side ears, curled tail
+below sand
+
+a cat riding a unicorn | cat on a unicorn | kitty rides through the night on a unicorn
+> an orange cat sits on the back of a white unicorn with a pink mane and a golden horn
+the unicorn, running
+carrying cub, waving, orange body, white belly, pointed ears
+
+chicken riding a pig | a rooster on a pig | farm animals riding each other
+> a colorful rooster with a red comb stands on the back of a fat pink pig
+the pig
+carrying big the rooster
+
+a penguin riding a polar bear | penguin on the back of a polar bear
+> a small black and white penguin stands on the back of a big white polar bear
+the polar bear
+carrying big object, tall black egg, big white egg front lower, eyes, tiny orange triangle upside-down front, black leaf sides, two orange feet
+
+a raccoon riding an alligator | raccoon on a crocodile | crazy raccoon rides a croc
+> a silver raccoon with a striped tail stands on the back of a long green crocodile
+the crocodile
+carrying big the raccoon
+
+sloth riding a turtle | a sloth on a turtle, slowest race ever | slow and slower
+> a tan sloth sits on the back of a green turtle and throws up its arms
+the walking turtle
+top cub, cheering, tan body, cream belly, no ears, sleepy face
+
+a dog riding a dinosaur | puppy on a dinosaur | dog riding a t-rex
+> a tan dog waves from the back of a big green dinosaur with sharp teeth
+the dinosaur
+carrying cub, waving, tan body, brown belly, floppy ears
+
+a cat in a fish bowl and the fish outside | fish looking at a cat in a bowl | cat and fish changed places
+> an orange goldfish looks at a cat that sits in a round fish bowl
+the goldfish
+right big object, cyan ring, big orange the cat inside, cyan bar bottom
+
+a dog walking a man | a giant dog takes a small man for a walk | dog and human changed roles
+> a huge tan dog holds a red leash in its mouth and walks a small man in blue
+the dog, walking
+leash small person, walking, blue shirt, navy trousers
+
+mother elephant and baby elephant | elephant family | big elephant and little elephant
+> a huge grey elephant walks behind a small baby elephant with a raised trunk
+animal, walking, huge grey body, thick legs, big head, big ears, trunk
+right small animal, walking, huge grey body, thick legs, big head, big ears, trunk
+
+a koala eating leaves | koala next to a eucalyptus tree | hungry koala with a green leaf
+> a grey koala with big round ears and a big nose holds a green leaf next to a tree
+cub, waving, grey body, silver belly, big ears, big nose, holding green leaf
+right tree, green crown, tall trunk
+
+a sloth hanging from a branch | lazy sloth hanging in a tree | sloth on a branch
+> a tan sloth with a sleepy face hangs with both arms on a long brown branch with green leaves
+cub, cheering, tan body, cream belly, no ears, sleepy face
+top huge object, long brown bar, small green leaves
+
+two flamingos in love | flamingo couple | flamingos making a heart
+> two pink flamingos with endless necks and long legs look at each other under a red heart
+bird, short pink body, rose wings, endless thin neck, small head, short black curved beak, long legs, short tail
+right bird, short pink body, rose wings, endless thin neck, small head, short black curved beak, long legs, short tail, facing left
+above small object, red heart
+
+a peacock impresses a pigeon | peacock showing off in front of a pigeon | peacock and pigeon
+> a blue peacock opens its huge green feather fan in front of a small grey pigeon
+bird, blue body, teal wings, long neck, plume crest, fan tail
+right small the pigeon, facing left
+
+a crow sitting on a scarecrow | scarecrow with a crow on its head | crow is not afraid of the scarecrow
+> a dark crow sits on the hat of a scarecrow in a red shirt
+the scarecrow
+top small the crow
+
+an octopus juggling balls | juggling octopus | octopus in the circus
+> a purple octopus with eight long arms juggles five yellow balls over its head
+octopus, purple head, long arms
+around five tiny object, yellow ball
+
+jellyfish and little fish | a jellyfish with a school of fish | small fish swimming around a jellyfish
+> a violet jellyfish with long pink arms floats between five small blue fish
+the jellyfish
+around five the fish
+
+a big whale and a tiny fish | whale meets a goldfish | the biggest and the smallest in the sea
+> a huge blue whale with a water fountain looks at a tiny orange goldfish
+the blue whale
+right tiny the goldfish, facing left
+
+owl and fireflies | an owl with glowing fireflies at night | fireflies dancing around an owl
+> a brown owl sits on a branch while eight yellow lights fly around it
+the owl
+around eight tiny object, yellow ball
+
+moths around a lamp | moths flying to the light | a street lamp and moths
+> three amber moths fly around a glowing yellow lamp on a tall pole
+object, yellow ball, rays, long thick silver pole bottom, wide silver bar bottom of pole
+around three the moth
+
+a tower of turtles | turtles standing on top of each other | three turtles stacked
+> three green turtles with brown, orange and red shells stand on top of each other
+animal, stout lime body, short legs, short neck, round ears, no tail, brown shell
+top big animal, stout lime body, short legs, short neck, round ears, no tail, orange shell
+top small animal, stout lime body, short legs, short neck, round ears, no tail, red shell
+
+what came first, the chicken or the egg | chicken or egg | hen looking at an egg
+> a white hen with a red comb looks at a big white egg under a question mark
+the hen
+right small object, cream egg
+above small the question mark
+
+a dog and its house | dog in front of a dog house | dog guarding its little house
+> a tan dog sits in front of a small red dog house with a dark round door
+the dog, sitting
+right object, red block, wide brown roof top, black dome front lower
+
+cat scared of a cucumber | a cat jumps because of a cucumber | cat vs cucumber
+> an orange cat jumps high into the air over a long green cucumber
+the cat, jumping
+below big object, long flat green pillow, lime dots
+
+two dogs and one bone | dogs fighting over a bone | two dogs want the same bone
+> a tan dog and a dark dog look at one white bone between them
+the dog
+right small object, long white bone
+right the dog, black, facing left
+
+cat, mouse and cheese | a cat watches a mouse that watches the cheese | mouse trap plan
+> an orange cat looks at a small mouse that looks at a yellow piece of cheese
+the cat, sitting
+right small the mouse
+right small the cheese
+
+a kitten on the head of a gorilla | a big gorilla with a small cat | gentle gorilla and a kitten
+> a big grey gorilla with a silver belly has a small orange cat sitting on its head
+cub, grey body, silver belly, side ears, flat head
+top small the cat, sitting
+
+a bear and a rabbit hugging | bear hugs a bunny | rabbit and bear are best friends
+> a big brown bear and a small white rabbit hug each other under a red heart
+cub, hugging, brown body, tan belly
+close small cub, hugging, white body, pink belly, long ears
+above small object, red heart
+
+a frog looking at a dragonfly | hungry frog and a dragonfly | frog on a lily pad with a dragonfly
+> a green frog sits on a lily pad and looks up at a blue dragonfly
+the frog
+above small the dragonfly
+below big object, wide flat forest oval
+
+a spider hanging on its thread | spider coming down from the ceiling | big spider on a thin thread
+> a purple spider with eight long legs and white eyes hangs on a thin white thread
+bug, plump purple body, eight long legs, no feelers
+top object, long thin white rope
+
+a pig with a butterfly on its nose | pig and butterfly | a butterfly visits a pig
+> a fat pink pig with a curly tail looks at an orange butterfly in front of its nose
+the pig
+right small flyer, slim black body, orange butterfly wings, feelers face, yellow markings
+
+kangaroo with a baby | a kangaroo and its joey | mother kangaroo and little kangaroo jumping
+> a big tan kangaroo with a long tail stands behind its small baby
+the kangaroo
+right small the kangaroo
+
+a hamster with a giant strawberry | hamster found a huge strawberry | hungry hamster and a strawberry
+> a fat amber hamster stands in front of a huge red strawberry with green leaves
+the hamster
+right object, red drop upside-down, five green leaves, yellow dots
+
+an ant carrying a leaf | strong ant with a big green leaf | ant brings a leaf home
+> a brown ant with six legs carries a big green leaf over its head
+the ant, holding green leaf
+
+two cats drinking milk | cats sharing a bowl of milk | cats and a milk bowl
+> an orange cat and a grey cat stand on both sides of a blue bowl with white milk
+the cat
+right small object, sky bowl, thick white bar top
+right the cat, grey, facing left
+
+duck in love with a rubber duck | a duck meets a rubber duck | duck and rubber duck
+> a brown duck with a green beak looks at a yellow rubber duck under a red heart
+the duck
+right small the rubber duck, facing left
+above small object, red heart
+
+a cat looks in the mirror and sees a lion | small cat, big dreams | cat with a lion as its reflection
+> a small orange cat sits in front of a golden mirror that shows a lion with a big mane
+the cat, sitting
+right big object, big gold ring, the lion face inside
+
+cat and dog playing table tennis | ping pong between a cat and a dog | dog and cat with rackets
+> a tan dog and an orange cat with red rackets stand on both sides of a green table
+cub, waving, tan body, brown belly, floppy ears, holding racket
+right small object, wide green bar, small white block top, two long silver legs
+right cub, waving, orange body, white belly, pointed ears, holding racket, facing left
+
+cat and mouse dancing together | a cat dances with a mouse | cat and mouse make peace
+> an orange cat and a small silver mouse with big ears dance with open arms under a music note
+cub, hugging, orange body, white belly, pointed ears
+right small cub, hugging, silver body, pink belly, big ears
+above small the music notes
+
+rabbit steals the nose of a snowman | a bunny eats the carrot nose of a snowman | snowman without a nose
+> a white snowman with a sad face looks at a small tan rabbit that holds an orange carrot
+object, big white ball, white ball top, black hat top of ball, eyes of ball, frown of ball, brown arms, black buttons
+right small cub, waving, tan body, cream belly, long ears, holding carrot
+
+husky pulling a sled with a cat | sled dog pulls a cat through the snow | cat on a dog sled
+> a small grey husky runs through the snow in front of a red sled with an orange cat on it
+cub, orange body, white belly, pointed ears, wearing red beanie
+on sled
+right the husky, running
+below snow
+
+birds sitting on a moose | moose with three little birds on its back | elk and small birds
+> a big brown moose with golden antlers carries three small blue birds on its back
+the moose
+carrying three small the robin, blue
+
+a chicken laid a giant egg | hen sitting on a huge egg | chicken with the biggest egg in the world
+> a white hen with a red comb stands on a giant white egg
+the hen
+on small object, cream egg
+
+a baby dinosaur hatching from an egg | dinosaur egg | little dino comes out of the egg
+> a small green dinosaur with a big head looks out of a broken white eggshell
+the baby dinosaur
+in small object, wide cream bowl, cream spikes top
+
+lion and lamb sleeping together | the lion and the lamb | peace between a lion and a sheep
+> an amber lion with an orange mane lies next to a small white lamb
+the lion, lying
+right small the lamb, lying, facing left
+
+a wolf in love with a sheep | wolf and sheep | a sheep and a wolf fall in love
+> a grey wolf and a fluffy cream sheep look at each other under a red heart
+the wolf
+right the sheep, facing left
+above small object, red heart
+
+a cat with a bird on its head | cat and bird are friends | little bird sitting on a cat
+> an orange cat sits still with a small yellow bird on its head
+the cat, sitting
+top small the canary
+
+a goldfish that pretends to be a shark | goldfish with a shark fin | fish wearing a fake shark fin
+> a small orange goldfish carries a big blue shark fin on its back
+object, the goldfish, sky fin top
+below sea
+
+a pink elephant on a cloud | pink elephant dancing on a cloud | i see pink elephants
+> a pink elephant with a long trunk and white tusks dances on a soft white cloud
+animal, rearing, stout pink body, thick legs, big head, big ears, trunk
+on cloud
+
+unicow | a cow with a unicorn horn | half cow, half unicorn
+> a white cow with black spots and a dark muzzle has a long golden unicorn horn
+animal, stout white body, black patches, short legs, unicorn horn, drooping broad snout, small ears, tufted tail
+
+a sheep with the neck of a giraffe | half sheep, half giraffe | sheep with a very long neck
+> a fluffy cream sheep has an endless neck like a giraffe
+animal, short huge cream body, short legs, endless upright neck, black muzzle, small ears, stubby tail
+
+a mouse with a lion's mane | mouse that wants to be a lion | lion mouse
+> a small silver mouse with a long thin tail wears a huge orange lion mane
+animal, silver body, tiny legs, no neck, orange lion mane, short thin snout, round ears, thin tail
+
+a snail with a donut instead of a shell | donut snail | sweet snail with a donut on its back
+> a lime green snail carries a big thick pink donut as its shell
+object, long flat lime oval, thick pink ring top, lime ball right, two lime antenna top of ball
+
+a hedgehog that is a cactus | cactus hedgehog | half hedgehog, half cactus
+> a green hedgehog with white spikes wears a crown of colorful flowers like a cactus
+animal, stout green body, white spikes, tiny legs, no neck, round ears, no tail, wearing flower crown
+
+a zebra with the neck of a giraffe | half zebra, half giraffe | giraffe with zebra stripes
+> a white zebra with black stripes and a black mane has an endless neck and long legs
+animal, white body, black stripes, long legs, endless upright thick neck, black horse mane, small ears, tufted tail
+
+a snake and a mouse are friends | snake looking at a mouse | mouse meets a snake
+> a long green snake with a red tongue looks at a small white mouse
+the snake, green, facing left
+right small the mouse, white, facing left
+
+a fox and a rabbit dancing | fox and bunny holding hands | rabbit dancing with a fox
+> an orange fox with a bushy tail and a white rabbit with long ears dance arm in arm
+cub, hugging, orange body, white belly, pointed ears, bushy tail
+close cub, hugging, white body, pink belly, long ears
+
+a rabbit meets a sausage dog | bunny and dachshund | dachshund looking at a rabbit
+> a long brown dachshund with short legs looks at a white rabbit with long ears
+the dachshund
+right small animal, sitting, white body, pink muzzle, long ears, stubby tail, short snout, facing left
+
+all my ducks in a row | rubber ducks in a row | four rubber ducks swimming one after another
+> four yellow rubber ducks with orange beaks swim in a row on blue water
+four the rubber duck
+
+a dragon and a tiny mouse | dragon scared by a mouse | big dragon small mouse
+> a big dragon with wide wings and a long tail looks at a tiny silver mouse
+the four-legged dragon
+right tiny the mouse, facing left
+
+a cat walking a dog | cat takes the dog for a walk | cat with a dog on a leash
+> a big orange cat holds a red leash with a small tan dog on it
+cub, waving, orange body, white belly, pointed ears
+leash small the dog, walking

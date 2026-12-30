@@ -1,0 +1,323 @@
+sun | the sun | bright yellow sun
+> a big round yellow sun with twelve rays shines in all directions
+object, big yellow ball, orange rays
+
+smiling sun | happy sun | sun with a face
+> a big yellow sun with orange rays has two white eyes and a wide red smile
+object, big yellow ball, orange rays, two eyes, big red smile
+
+sun with sunglasses | cool sun | summer vibes
+> a big yellow sun with orange rays wears dark blue sunglasses and smiles
+object, big yellow ball, orange rays, big red smile, wearing sunglasses
+
+sunrise over the sea | sunrise | good morning
+> half of a yellow sun with orange rays rises out of the blue sea
+object, big yellow dome, big orange sparks
+below sea
+
+sunset over the mountains | mountain sunset | evening in the mountains
+> a huge orange sun goes down behind a dark indigo mountain with a white peak
+object, indigo mountain
+behind object, orange disc
+
+sunset at the sea | romantic sunset | sun going down in the ocean
+> half of an orange sun with red stripes sinks into the blue sea, two white birds fly above
+object, big orange dome, three red stripes
+below sea
+above two small flyer, slim white body, white feather wings, fan tail
+
+moon | crescent moon | half moon in the night
+> a big golden crescent moon that opens to the right
+object, big gold moon
+
+moon and star | crescent with a star | moon with a little star
+> a big golden crescent moon holds a white star between its two tips
+object, big gold moon, white star right
+
+full moon | the moon with craters | big round moon
+> a big round silver moon is covered with grey craters
+object, big silver ball, big grey dots
+
+half moon | first quarter | moon cut in half
+> the right half of a cream moon with a few tan craters shines in the dark
+object, big cream dome, three big tan dots, lying
+
+sleeping moon | good night moon | sweet dreams
+> a round cream moon with closed eyes and a small smile wears a blue night cap between yellow stars
+face, cream face, sleepy eyes, smiling mouth, wearing blue beanie
+around five tiny object, yellow star
+
+blood moon | red moon | lunar eclipse
+> a big dark red moon with rust red spots stands in the night sky between small white stars
+object, big crimson ball, big rust dots
+around eight tiny object, white star
+
+moon behind clouds | cloudy night | moon looking out of the clouds
+> a big cream full moon hides behind two dark grey clouds
+object, big cream ball, wide grey cloud front lower left, grey cloud front upper right
+
+moon and stars | night sky | clear night
+> a golden crescent moon shines in the middle of ten yellow stars
+object, big gold moon
+around ten tiny object, yellow star
+
+starry night | sky full of stars | so many stars
+> a big white star shines in the middle of many small yellow and white stars
+object, small white star
+around seven object, yellow star
+around twelve tiny object, white star
+
+star | big yellow star | shining star
+> a big golden star with five pointed arms shines in the dark
+object, big gold star
+
+star with a happy face | cute little star | twinkle twinkle little star
+> a big yellow star with five points has two white eyes and a red smile
+object, big yellow star, two eyes, red smile
+
+shooting star | falling star | make a wish
+> a bright yellow star falls down to the right and pulls a long orange tail of fire behind it
+object, yellow star, huge orange flames left, tilted right
+
+meteor shower | falling stars | perseids
+> six yellow stars with orange tails of fire fall down to the right in two rows
+six object, yellow star, huge orange flames left, tilted right
+
+comet | comet with a long tail | halley's comet
+> a bright white ball of ice flies to the upper right with a long cyan tail
+object, white ball, huge long cyan flames left, tilted left
+
+asteroid heading for earth | meteor about to hit the earth | end of the dinosaurs
+> a brown rock with a tall orange and red tail of fire falls straight down on the blue and green earth
+object, big blue ball, green cloud front upper left, green cloud front lower right
+above big object, big wide orange red flame, big brown ball front lower
+
+saturn | planet with a ring | the ringed planet
+> a big amber planet with rust red stripes has a wide golden ring around it
+object, big amber ball, gold hoop, three rust stripes
+
+jupiter | giant planet with a red spot | biggest planet
+> a big tan planet with brown stripes and a small red oval storm
+object, big tan ball, four brown stripes, small red oval front lower right
+
+mars | the red planet | planet mars
+> a big rust red planet with dark brown spots and a white ice cap
+object, big rust ball, brown dots, small white cloud front upper
+
+earth | planet earth | our blue planet
+> a round blue planet with green land and white clouds
+object, big blue ball, big green cloud front upper left, green cloud front lower right, small white cloud front
+
+neptune | ice planet | blue planet far away from the sun
+> a big deep blue planet with cyan stripes has a thin white ring
+object, big blue ball, three cyan stripes, white hoop
+
+solar system | the planets | planets of our solar system
+> a yellow sun with rays, a small red planet, the blue earth and a gold planet with a ring stand in a row
+object, big yellow ball, orange rays
+right tiny object, rust ball
+right small object, blue ball, green cloud front
+right small object, amber ball, gold hoop
+
+earth and moon | the moon next to the earth | our planet and its moon
+> the big blue and green planet earth with the small grey moon next to it
+object, big blue ball, green cloud front upper left, green cloud front lower right
+right tiny object, silver ball, grey dots
+
+earthrise | the earth seen from the moon | view from the moon
+> the blue earth with green land floats above the wide grey ground of the moon
+object, long grey hill, silver dots
+above object, blue ball, green cloud front upper left, green cloud front lower right
+
+purple planet with two moons | alien planet | unknown world in space
+> a big purple planet with magenta stripes and a cyan ring has a small moon on each side
+object, big purple ball, magenta stripes, cyan hoop
+left tiny object, cream ball
+right tiny object, silver ball
+
+galaxy | milky way | andromeda galaxy
+> a wide tilted disc of violet and magenta light with a bright white middle shines between small stars
+object, wide low violet disc, wide low magenta disc front, small white ball front, tilted left
+around eight tiny object, white star
+
+black hole | black hole in space | event horizon
+> an empty black circle is surrounded by a glowing orange and yellow ring and a wide golden disc of light
+object, big orange ring, huge yellow ring inside, wide gold hoop
+
+nebula | colorful cloud in space | space clouds
+> big violet, magenta and blue clouds of gas with white stars between them
+object, big violet cloud, magenta cloud top left, blue cloud bottom right, four white star around
+
+supernova | star explosion | big bang
+> a white star explodes, huge orange rays shoot out in all directions
+object, big white star, huge orange rays
+
+solar eclipse | total eclipse | moon in front of the sun
+> the black moon covers the whole sun, only a golden ring and yellow rays shine around it
+object, big gold ring, yellow rays
+
+satellite | satellite in orbit | satellite above the earth
+> a white satellite with two blue solar panels flies above the round blue earth
+object, big blue ball, green cloud front upper left, green cloud front lower right
+above rocket, satellite, white body, gold nose, blue windows
+
+space station | astronaut at the space station | iss
+> a white space station with blue solar panels, an astronaut in a white suit floats below it
+rocket, station, white body, gold nose, blue windows
+below small person, flying, white spacesuit
+
+asteroid | rock in space | meteorite
+> a big grey rock with dark craters flies through space between small stars
+object, big grey rock, big black dots
+around five tiny object, white star
+
+cloud | white cloud | fluffy cloud
+> a big soft white cloud with a flat bottom
+object, big white cloud
+
+happy cloud | cloud with a face | cute cloud
+> a big soft silver cloud has a white face with happy eyes, pink cheeks and a wide smile
+face, wide flat white face, happy eyes, smiling mouth, blush
+behind big object, silver cloud
+
+angry storm cloud | bad weather cloud | grumpy cloud
+> a big dark cloud has a grey face with angry eyes and a sad mouth, a yellow lightning bolt shoots down
+face, wide flat grey face, angry eyes, sad mouth
+behind big object, black cloud
+below object, big yellow bolt
+
+rain cloud | rain | it's raining
+> cyan raindrops fall out of a wide grey cloud
+object, wide grey cloud, big cyan drops
+
+thunderstorm | thundercloud | storm with lightning
+> a big yellow lightning bolt and cyan raindrops come out of a wide dark cloud
+object, wide black cloud, huge yellow bolt bottom, cyan drops
+
+lightning | lightning bolt | flash
+> a big yellow lightning bolt with a zigzag shape
+object, big yellow bolt
+
+snow cloud | it's snowing | let it snow
+> three cyan snowflakes fall out of a wide white cloud
+object, wide white cloud, three tiny cyan snowflake bottom floating
+
+snowflake | ice crystal | first snowflake
+> a big cyan snowflake with six long arms and small white tips
+object, big cyan snowflake
+
+hail | hailstorm | hail stones
+> white balls of ice fall out of a dark grey cloud
+object, wide grey cloud, five tiny white ball bottom floating
+
+fog | foggy weather | mist
+> two long lines of silver and white fog lie under a wide grey cloud
+object, wide grey cloud, thick silver bar bottom floating, thick white bar bottom floating of bar
+
+wind | windy day | the wind is blowing
+> a white cloud blows three long sky blue lines of wind to the right
+object, big white cloud, three big long sky curve right
+
+rainbow | rainbow with clouds | over the rainbow
+> a big colorful rainbow ends in a white cloud on each side
+object, big rainbow, small white cloud bottom left, small white cloud bottom right
+
+rainbow after the rain | sun and rain | rainbow in the sun
+> a colorful rainbow stands between a yellow sun and a grey cloud with raindrops
+object, big rainbow
+left small object, yellow ball, orange rays
+right small object, wide grey cloud, cyan drops
+
+partly cloudy | sun behind a cloud | nice weather with some clouds
+> a white cloud covers the lower part of a yellow sun with orange rays
+object, big yellow ball, orange rays, big white cloud front lower
+
+tornado | twister | whirlwind
+> a grey tornado with white stripes hangs down from a wide dark cloud and gets thin at the bottom
+object, wide black cloud, big silver funnel bottom, four white stripes of funnel
+
+tornado and a flying house | house blown away by the wind | twister takes the house
+> a tall grey tornado with white stripes throws a small house with a red roof into the air
+object, tall silver funnel, five white stripes, wide grey cloud top
+right small building, cream gable block, red roof, tilted right
+
+hurricane | hurricane from above | cyclone satellite picture
+> a big white spiral of clouds with a dark eye turns above the blue sea
+object, big blue disc, huge thick white spiral front spinning, small navy disc front
+
+northern lights | aurora borealis | polar lights
+> long waves of violet, mint, green and cyan light shine in the sky above three dark pine trees
+object, long green curve, long mint curve top, long violet curve top of curve, long cyan curve bottom
+below three tree, forest pine crown
+
+sun and moon | day and night | sun meets moon
+> a yellow sun with orange rays stands next to a silver crescent moon
+object, big yellow ball, orange rays
+right object, big silver moon
+
+the sun loves the moon | sun and moon in love
+> a smiling yellow sun and a smaller smiling silver moon stand side by side under a red heart
+object, big yellow ball, orange rays, two eyes, big red smile
+right small object, silver ball, two eyes, big red smile
+above tiny object, red heart
+
+phases of the moon | moon phases | waxing and waning moon
+> a crescent, a round full moon and another crescent that opens to the other side stand in a row
+object, big cream ball
+left object, cream moon, facing left
+right object, cream moon
+
+stargazing | looking at the stars with a telescope | astronomer
+> a man points at two yellow stars above a long blue telescope on three legs
+person, pointing, navy coat, black trousers
+right object, long thick sky pole lying tilted left, sky block right, three long brown legs
+above two tiny object, yellow star
+
+heat wave | it's so hot today | hot summer day
+> a tall white thermometer with a red ball and a high red line stands under a glowing yellow sun
+object, long thick white pole, big red ball bottom, huge long thick red pole front
+above object, yellow ball, orange rays
+
+freezing cold | minus twenty degrees | winter is coming
+> a tall white thermometer with a blue ball and a short blue line stands between two cyan snowflakes
+object, long thick white pole, big blue ball bottom, huge short thick blue pole front lower
+left small object, cyan snowflake
+right small object, cyan snowflake
+
+rainy day | walking in the rain | man with an umbrella
+> a man in a yellow coat holds a red umbrella under a grey cloud with raindrops
+person, walking, yellow coat, wearing yellow helmet, holding red umbrella
+above object, wide grey cloud, cyan drops
+
+weather forecast | weather icons | sun clouds and rain
+> a yellow sun, a white cloud and a grey cloud with a bolt and rain stand side by side
+object, white cloud
+left object, yellow ball, orange rays
+right object, grey cloud, yellow bolt bottom, drops
+
+weather vane | weathercock | rooster on the roof
+> a golden rooster with a red comb stands on a long black arrow that shows where the wind comes from
+bird, upright gold body, amber wings, comb crest, rooster tail
+on object, long flat black arrow, thick black pole bottom
+
+raindrop | drop of water | a single drop
+> a big shining cyan drop of water with a pointed top
+object, big cyan drop
+
+clouds | cloudy sky | cloudy weather
+> three soft clouds in silver, white and grey float at different heights in the sky
+object, wide white cloud, silver cloud top left floating, grey cloud bottom right floating
+
+moon and stars hanging on strings | baby mobile | nursery decoration
+> a golden crescent moon and two yellow stars hang on long white strings
+object, big gold moon, long white rope top
+left small object, yellow star, long white rope top
+right small object, yellow star, long white rope top
+
+partial solar eclipse | the moon covers a part of the sun | sun with a bite
+> a big yellow sun with orange rays, a dark round moon covers its upper right part
+object, big yellow ball, orange rays, big navy disc front upper right
+
+raining hearts | love is in the air | cloud full of love
+> a wide pink cloud rains three red hearts
+object, wide pink cloud, three small red heart bottom floating

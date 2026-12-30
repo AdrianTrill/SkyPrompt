@@ -1,0 +1,175 @@
+{
+ "purpose": "Things that neither small model has ever seen, picked by chance from the handwritten examples and then left out of the training.",
+ "prompts": [
+  {
+   "id": "n01",
+   "kind": "plain",
+   "text": "a kettledrum"
+  },
+  {
+   "id": "n02",
+   "kind": "plain",
+   "text": "a cassette"
+  },
+  {
+   "id": "n03",
+   "kind": "plain",
+   "text": "a water molecule"
+  },
+  {
+   "id": "n05",
+   "kind": "plain",
+   "text": "a broken clock"
+  },
+  {
+   "id": "n06",
+   "kind": "plain",
+   "text": "a spotlight"
+  },
+  {
+   "id": "n07",
+   "kind": "plain",
+   "text": "a shish kebab"
+  },
+  {
+   "id": "n08",
+   "kind": "plain",
+   "text": "a vintage microphone"
+  },
+  {
+   "id": "n09",
+   "kind": "plain",
+   "text": "a crayon"
+  },
+  {
+   "id": "n10",
+   "kind": "plain",
+   "text": "a cape buffalo"
+  },
+  {
+   "id": "n11",
+   "kind": "plain",
+   "text": "a dingo"
+  },
+  {
+   "id": "n13",
+   "kind": "plain",
+   "text": "a basset hound"
+  },
+  {
+   "id": "n14",
+   "kind": "plain",
+   "text": "a claw machine"
+  },
+  {
+   "id": "n15",
+   "kind": "plain",
+   "text": "a wheel of fortune"
+  },
+  {
+   "id": "n16",
+   "kind": "plain",
+   "text": "a picket fence"
+  },
+  {
+   "id": "n17",
+   "kind": "plain",
+   "text": "a viking helmet"
+  },
+  {
+   "id": "n18",
+   "kind": "plain",
+   "text": "a bar of soap"
+  },
+  {
+   "id": "n19",
+   "kind": "plain",
+   "text": "paper towels"
+  },
+  {
+   "id": "n20",
+   "kind": "plain",
+   "text": "a waffle iron"
+  },
+  {
+   "id": "n21",
+   "kind": "plain",
+   "text": "a hydrangea"
+  },
+  {
+   "id": "n22",
+   "kind": "plain",
+   "text": "a margarita"
+  },
+  {
+   "id": "n23",
+   "kind": "plain",
+   "text": "a clipboard"
+  },
+  {
+   "id": "n24",
+   "kind": "plain",
+   "text": "an aloe vera"
+  },
+  {
+   "id": "n25",
+   "kind": "plain",
+   "text": "a shiba inu"
+  },
+  {
+   "id": "n26",
+   "kind": "plain",
+   "text": "a film projector"
+  },
+  {
+   "id": "n27",
+   "kind": "plain",
+   "text": "a winner's podium"
+  },
+  {
+   "id": "n28",
+   "kind": "plain",
+   "text": "a wood stove"
+  },
+  {
+   "id": "n30",
+   "kind": "plain",
+   "text": "a wooden chair"
+  },
+  {
+   "id": "n31",
+   "kind": "plain",
+   "text": "a lemonade stand"
+  },
+  {
+   "id": "n32",
+   "kind": "plain",
+   "text": "a humpback whale"
+  },
+  {
+   "id": "n33",
+   "kind": "plain",
+   "text": "an eyeshadow palette"
+  },
+  {
+   "id": "n34",
+   "kind": "plain",
+   "text": "a clothesline"
+  },
+  {
+   "id": "n35",
+   "kind": "plain",
+   "text": "a packet of seeds"
+  },
+  {
+   "id": "n36",
+   "kind": "plain",
+   "text": "a sunfish"
+  },
+  {
+   "id": "n37",
+   "kind": "plain",
+   "text": "a sieve"
+  }
+ ]
+}

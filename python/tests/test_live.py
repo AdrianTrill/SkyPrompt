@@ -17,7 +17,7 @@ from skyprompt.model import ModelError, StoppedError
 
 def designer(wish: live.Wish, _: Callable[[], bool]) -> Iterator[dict[str, Any]]:
     prompt = wish.prompt
-    yield {"recipe": f"{prompt} 1", "note": wish.question}
+    yield {"shape": f"{prompt} 1"}
     match prompt:
         case "sexual" | "hateful":
             raise RefusedError(prompt)
@@ -27,7 +27,7 @@ def designer(wish: live.Wish, _: Callable[[], bool]) -> Iterator[dict[str, Any]]
             raise ModelError("The model's server can't be reached.")
         case "bug":
             raise KeyError("http://private.example")
-    yield {"recipe": f"{prompt} 2"}
+    yield {"shape": f"{prompt} 2"}
 
 
 @pytest.fixture
@@ -41,8 +41,8 @@ def page(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> TestClient:
 
 
 def test_marks_its_page_as_live(page: TestClient) -> None:
-    assert page.get("/").text.startswith('<!doctype html><html data-live="own" lang="en">')
-    assert page.get("/gallery/").text == '<html data-live="own">gallery</html>'
+    assert page.get("/").text.startswith('<!doctype html><html data-live lang="en">')
+    assert page.get("/gallery/").text == "<html data-live>gallery</html>"
     assert page.head("/gallery/").status_code == 200
     assert page.get("/app.js").text == "fly()"
     assert page.get("/nothing/").status_code == 404
@@ -50,10 +50,19 @@ def test_marks_its_page_as_live(page: TestClient) -> None:
 
 
 def test_sends_every_version(page: TestClient) -> None:
-    ask = {"prompt": "a cat", "question": "a cat\n\nfox:\nbeast"}
-    lines = page.post("/design", json=ask).text.splitlines()
-    assert json.loads(lines[0])["note"] == ask["question"]
-    assert [json.loads(line)["recipe"] for line in lines] == ["a cat 1", "a cat 2"]
+    lines = page.post("/design", json={"prompt": "a cat"}).text.splitlines()
+    assert [json.loads(line)["shape"] for line in lines] == ["a cat 1", "a cat 2"]
+
+
+def test_hands_the_small_model_to_the_page(tmp_path: Path, page: TestClient) -> None:
+    model = tmp_path / "weights"
+    model.mkdir()
+    (model / "model.wasm").write_text("compute()")
+    own = TestClient(live.create_app(model=model), base_url="http://127.0.0.1:8010")
+    assert own.get("/").text.startswith('<!doctype html><html data-model="/model" lang="en">')
+    assert own.get("/model/resolve/main/model.wasm").text == "compute()"
+    assert own.post("/design", json={"prompt": "a cat"}).status_code == 405  # nobody here to ask
+    assert page.get("/model/resolve/main/model.wasm").status_code == 404
 
 
 @pytest.mark.parametrize(
@@ -79,7 +88,6 @@ def test_only_its_own_page_may_ask(page: TestClient) -> None:
     plain = page.post("/design", content=json.dumps(ask), headers={"content-type": "text/plain"})
     assert plain.status_code == 422
     assert page.post("/design", json={"prompt": "x" * 201}).status_code == 422
-    assert page.post("/design", json={**ask, "question": "x" * 8001}).status_code == 422
 
 
 def test_stops_when_nobody_waits_any_more() -> None:
@@ -89,7 +97,7 @@ def test_stops_when_nobody_waits_any_more() -> None:
         prompt = wish.prompt
         for k in range(3):
             made.append(f"{prompt} {k}")
-            yield {"recipe": prompt}
+            yield {"shape": prompt}
             while prompt == "old":  # the model thinks for a long time
                 if stopped():
                     raise StoppedError
@@ -106,17 +114,18 @@ def test_stops_when_nobody_waits_any_more() -> None:
     assert made == ["old 0", "new 0", "new 1", "new 2"]
 
 
-def test_prepares_in_the_thread_that_designs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    # The models of MLX and Playwright's browser only work in the thread that opened them.
+def test_designs_in_one_thread(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    # Playwright's browser only works in the thread that opened it.
     monkeypatch.setattr(live, "SITE", tmp_path)
     threads: list[int] = []
 
     def design(_: live.Wish, __: Callable[[], bool]) -> Iterator[dict[str, Any]]:
         threads.append(threading.get_ident())
-        yield {"recipe": "cub"}
+        yield {"shape": {}}
 
-    app = live.create_app(design, prepare=lambda: threads.append(threading.get_ident()))
-    TestClient(app, base_url="http://127.0.0.1:8010").post("/design", json={"prompt": "a cat"})
-    assert len(threads) == 2
+    client = TestClient(live.create_app(design), base_url="http://127.0.0.1:8010")
+    for _ in range(3):
+        client.post("/design", json={"prompt": "a cat"})
+    assert len(threads) == 3
     assert len(set(threads)) == 1
     assert threads[0] != threading.get_ident()

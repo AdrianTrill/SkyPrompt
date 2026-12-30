@@ -1,0 +1,693 @@
+# Fruit
+
+a red apple | apple | one shiny apple please
+> a round red apple with a short brown stem and a green leaf on top
+object, red ball, brown stem, green leaf top right
+
+half eaten apple | apple core | an apple that somebody already ate
+> an eaten apple, only the pale core with two brown seeds is left between its red top and bottom
+object, tall narrow cream box, red dome top, big red bowl bottom, two brown drop front, brown stem top of dome
+
+an apple with a bite taken out | bitten apple | someone took a bite of my apple
+> a round green apple with a big pale bite on its right side, a brown stem and a light green leaf
+object, green ball, cream disc front right, brown stem, lime leaf top left
+
+worm in an apple | a worm crawling out of an apple
+> a red apple with a stem and a leaf, and a pink worm crawls out of its right side
+object, red ball, brown stem, green leaf top left, pink tail right
+
+pear | a ripe green pear | juicy pear
+> a light green pear, narrow at the top and round at the bottom, with a brown stem and a leaf
+object, lime pear, brown stem, green leaf tilted left top
+
+peeled banana | a half peeled banana
+> a banana that is half peeled, the pale fruit looks out and yellow peels hang down at both sides
+object, tall yellow bucket, big tall cream egg top, big yellow leaf tilted left sides upper
+
+a bunch of bananas | bananas | three bananas
+> three curved yellow bananas hang side by side from a small brown stem
+object, yellow banana, yellow banana back left, yellow banana back right, small brown block top
+
+orange slice | a slice of orange | half an orange from the front
+> a round orange slice with a white ring under the skin and white lines between its segments
+object, orange disc, huge cream wheel front
+
+a lemon | lemon with a leaf | sour yellow lemon
+> a bright yellow lemon with a small tip at each end and a green leaf on top
+object, yellow oval, tiny yellow oval sides, green leaf tilted right top right
+
+a peach | fuzzy peach | sweet peach with leaves
+> a round soft pink peach with a fine red line down the middle and two green leaves
+object, rose ball, long thin crimson pole front, two green leaves
+
+two cherries | cherries | a pair of cherries on a stem
+> two round red cherries hang from one curved green stem with a small leaf on top
+object, two red ball, wide green arch top, green leaf top of arch
+
+a strawberry | strawberry | big juicy strawberry
+> a red strawberry shaped like a heart, with yellow seeds and a crown of green leaves
+object, red heart, yellow dots, five green leaves top
+
+grapes | a bunch of grapes | purple grapes from the vineyard
+> round purple grapes in three rows, wide at the top and narrow at the bottom, under a green leaf
+three object, purple ball
+below two big object, purple ball
+below big object, purple ball
+top huge object, green leaf, brown stem
+
+blueberries | a little pile of blueberries
+> five round blue berries lie in a small pile, each one with a dark little star
+three object, blue ball, navy star front upper
+top two big object, blue ball, navy star front upper
+
+pineapple wearing sunglasses | a cool pineapple | pineapple with shades on
+> a golden pineapple with a brown grid and long green leaves wears blue sunglasses
+object, tall narrow gold oval, brown grid, five green leaves top, wearing sunglasses
+
+a slice of watermelon | watermelon | watermelon slice for summer
+> a red triangle of watermelon with small dark seeds and a green rind at the bottom
+object, red triangle, green bar bottom, small black dots
+
+half a watermelon | watermelon cut in half | a watermelon sliced open
+> a watermelon cut in half, round red flesh with dark seeds inside a pale and a green ring
+object, red disc, black dots, big cream ring back, huge green ring back
+
+kiwi | a kiwi cut in half | kiwi slice
+> a round bright green kiwi slice with a pale center, dark seeds around it and brown skin
+object, brown disc, huge lime disc front, black dots front of disc, small cream disc front of disc
+
+half an avocado | avocado | avocado with the pit still in
+> half an avocado with dark green skin, light green flesh and a big round brown pit
+object, forest pear, huge lime pear front, brown ball front lower of pear
+
+pomegranate | a pomegranate full of seeds
+> a round dark red pomegranate with a small crown on top and pink seeds
+object, crimson ball, small crimson crown top, rose dots
+
+dragon fruit | half a dragon fruit | pitaya
+> a dragon fruit cut open, white flesh with dark dots in a magenta skin with green tips
+object, magenta egg, big white egg front, black dots front of egg, small green spikes
+
+fruit basket | a bowl full of fruit | fresh fruit bowl
+> a brown woven basket full of fruit, with a red apple, a yellow banana and an orange
+object, big brown bowl, amber grid, red ball top left, yellow banana top, orange ball top right
+
+# Vegetables
+
+tomato | a ripe tomato | red tomato
+> a round red tomato with a star of green leaves and a short stem on top
+object, big red oval, five green leaves top, green stem
+
+a carrot | carrot | crunchy orange carrot for the bunny
+> a long pointed orange carrot with a bush of green leaves on top
+object, long orange cone upside-down, five green leaves top
+
+corn on the cob | corn | a cob of sweetcorn
+> a long yellow corn cob with rows of kernels between two green leaves
+object, tall narrow yellow egg, amber grid, huge green leaf tilted right sides lower
+
+broccoli | a piece of broccoli | eat your broccoli
+> a green broccoli with a bushy round head on a thick light green stalk
+object, wide forest cloud, forest cloud top, lime bucket bottom
+
+cauliflower | a head of cauliflower
+> a white bumpy cauliflower sits in a bowl of green leaves
+object, big green bowl, big white cloud top, white cloud top of cloud, green leaf tilted right sides
+
+eggplant | aubergine | a purple eggplant
+> a long purple eggplant, thick at the bottom, with a small green cap and stem
+object, tall purple egg, small green dome top, green stem, tilted left
+
+chili pepper | a hot chili | something really spicy
+> a curved red chili pepper that gets thin to the left, with a green stem at its thick end
+object, red horn, short thick green pole right upper
+
+peas in a pod | green peas | five peas in a pod
+> an open green pod with five round light green peas in a row
+object, long green oval, five lime ball front
+
+pumpkin | an orange pumpkin | big pumpkin from the field
+> a wide round orange pumpkin with darker ribs and a curved green stem
+object, orange oval, four rust bars, thick green stem
+
+onion | a golden onion | one big onion
+> a round golden onion with brown lines, a pointed top and little roots at the bottom
+object, amber ball, four brown bars, small amber cone top, short brown roots
+
+a crying onion | an onion that makes you cry | sad onion with tears
+> a round golden onion with a pointed top, big white eyes and a sad mouth cries blue tears
+object, amber ball, small amber cone top, big white eyes, frown, two cyan drops
+
+garlic | a bulb of garlic
+> a white garlic bulb with a thin pointed top, fine lines and short brown roots
+object, white drop, silver strings, short brown roots
+
+radish | a little radish | pink radish with leaves
+> a round pink radish with a thin white tip at the bottom and green leaves on top
+object, magenta ball, small white cone upside-down bottom, five green leaves top
+
+a wild mushroom | porcini | mushroom from the forest
+> a brown mushroom with a round cap on a thick pale stem that gets wider at the bottom
+object, brown dome, big cream egg bottom
+
+a bundle of asparagus | asparagus | green asparagus tied together
+> green asparagus spears with pointed tips stand close together, tied with a purple band
+object, tall narrow green block, three lime strings, four lime drop top, big purple band
+
+salad bowl | a bowl of salad | healthy green salad
+> a brown bowl full of green salad with red tomatoes, and two wooden spoons stick out
+object, big brown bowl, green dome top, red dots front of dome, tan spoon tilted left top left, tan spoon tilted right top right
+
+# Dishes
+
+a slice of pizza | pizza slice | pizza with salami
+> a pointed slice of pizza with yellow cheese, round red salami and a thick brown crust on top
+object, yellow triangle, thick brown bar bottom, big red dots, upside-down
+
+pizza | a whole pizza | pepperoni pizza, freshly baked
+> a round pizza with a brown crust, yellow cheese and six red slices of salami
+object, brown disc, huge yellow disc front, big red dots front of disc
+
+burger | a hamburger | I'm hungry, show me a cheeseburger
+> a round bun with sesame, then green lettuce, a brown patty, yellow cheese and the lower bun
+object, amber dome, cream dots, thick green bar bottom, thick brown bar bottom of bar, yellow bar bottom of bar, huge flat amber pillow bottom of bar
+
+hot dog | hotdog with mustard
+> a long red sausage in a golden bun with a wavy line of yellow mustard
+object, long amber oval, huge long thin red oval front, yellow zigzag front of oval
+
+french fries | fries | a portion of chips to go
+> long yellow french fries stick out of a red paper box
+object, red bucket, five thick amber pole top, six long thick yellow pole top
+
+taco | a crunchy taco | taco tuesday
+> a golden taco shell shaped like a half moon, green lettuce looks out on top, with red tomato pieces
+object, amber dome, green dome back upper, red dots
+
+burrito | a burrito in foil | burrito to go
+> a soft brown burrito, its lower half is wrapped in silver foil, green salad looks out on top
+object, tall narrow tan pillow, huge silver box front lower, green cloud top, tilted right
+
+sandwich | a big sandwich | sandwich with an olive on top
+> a tall sandwich with bread, green salad, red tomato and yellow cheese, and an olive on a stick
+object, wide thick tan bar, green bar bottom, red bar bottom of bar, yellow bar bottom of bar, thick tan bar bottom of bar, short brown pole top, small green ball top of pole
+
+shish kebab | a barbecue skewer | meat on a stick
+> brown meat, a round green pepper and a red tomato on a long silver skewer
+object, brown block, huge green disc top, huge red disc bottom, huge brown block bottom of disc, long silver pole bottom of block
+
+doner kebab | kebab meat on a spit | gyros
+> a tall cone of brown meat with darker lines turns on a long silver spit
+object, big brown bucket, five rust stripes, short thick silver pole top, short thick silver pole bottom
+
+sushi roll | maki | a piece of salmon maki
+> a round sushi roll, orange salmon in white rice with a dark ring of seaweed, held by two chopsticks
+object, orange disc, big white ring back, huge indigo ring back, two long brown pole tilted right top right of ring
+
+salmon sushi | nigiri | sushi
+> a thick orange slice of salmon with thin white lines lies on a white block of rice
+object, wide white pillow, huge flat orange pillow top, thin white bars front of pillow
+
+onigiri | rice ball with seaweed | japanese rice triangle
+> a white triangle of rice with a dark green strip of seaweed at the bottom
+object, white triangle, big forest block front lower
+
+ramen | a bowl of ramen | hot noodle soup with chopsticks
+> a red bowl full of yellow noodles with an egg, two brown chopsticks and steam
+object, big red bowl, wide flat yellow cloud top, white disc top left, two long brown pole tilted right top right, steam
+
+tomato soup | a bowl of soup | hot soup with a spoon
+> a blue bowl of red tomato soup with a silver spoon, and white steam rises from it
+object, big sky bowl, huge flat red oval front upper, big silver spoon tilted right top right, white steam
+
+bowl of rice | rice with chopsticks | steamed rice
+> a blue bowl with a round hill of white rice and two brown chopsticks
+object, blue bowl, white dome top, two long brown pole tilted right top right
+
+noodle box | chinese takeaway | asian noodles to go
+> a white paper box with a red circle, yellow noodles look out on top with two chopsticks
+object, white bucket, big red disc front, wide yellow cloud top, two long brown pole tilted right top right
+
+spaghetti with meatballs | spaghetti | a plate of pasta
+> a round white plate with yellow spaghetti and three brown meatballs, and a silver fork lies beside it
+object, yellow disc, big amber spiral front, brown ball front upper, two brown ball front lower, big white ring back, big tall silver fork right of ring
+
+fried egg | sunny side up | an egg for breakfast
+> a white fried egg with a round yellow yolk in the middle
+object, white cloud, yellow ball front
+
+two fried eggs in a pan | eggs in a frying pan
+> a round black pan with a long handle, and two white fried eggs with yellow yolks lie in it
+object, black disc, long black pole right, white oval front upper, yellow ball front of oval, white oval front lower, yellow ball front of oval
+
+chicken drumstick | chicken leg | a crispy chicken leg
+> a crispy brown chicken leg with a white bone at the lower end
+object, brown egg, short thick white pole bottom, small white heart upside-down bottom of pole, tilted right
+
+roast chicken | a whole roasted chicken | christmas turkey
+> a brown roast chicken with two raised golden legs lies on a wide silver plate
+object, brown oval, amber pear tilted left sides upper, wide silver plate bottom
+
+shrimp | a cooked prawn
+> a curled pale orange shrimp with four darker stripes and a big orange fan as its tail
+object, peach moon, big orange fan bottom right, four rust stripes
+
+paella | a pan of paella | spanish rice with seafood
+> a round black pan with yellow rice, red tomatoes and green peas
+object, amber disc, big black ring back, black handle sides of ring, big red dots, small green dots
+
+dumplings in a steamer | dim sum | bao buns
+> three white dumplings sit in a round brown bamboo basket and white steam rises
+object, wide low tan box, brown band top, brown band bottom, three white dome top, steam
+
+
+cheese fondue | fondue
+> a red pot full of yellow cheese with two long silver forks, and a small flame under it
+object, red pot, flat huge yellow oval top, two long silver pole tilted right top, black handle left, orange flame bottom
+
+corn dog | a corn dog with mustard
+> a golden corn dog on a stick with a wavy line of yellow mustard
+object, tall narrow amber pillow, short tan pole bottom, yellow zigzag
+
+popcorn | a bucket of popcorn | popcorn for movie night
+> a white bucket with red stripes, full of white puffy popcorn
+object, white bucket, red bars, huge cream cloud top
+
+bucket of fried chicken | fried chicken
+> a white bucket with red stripes, and three brown chicken legs stick out of it
+object, white bucket, red bars, three brown pear upside-down top
+
+
+sausage on a fork | a grilled sausage | bratwurst
+> a long brown sausage with dark grill lines sticks on a silver fork
+object, tall narrow rust pillow, three brown stripes, silver fork bottom
+
+# Breakfast and bakery
+
+boiled egg | a soft boiled egg in an egg cup | breakfast egg
+> a white boiled egg with an open yellow top stands in a small blue egg cup
+object, white egg, blue bowl bottom, blue lampshade bottom of bowl, yellow disc front upper
+
+a bowl of cereal | cereal | cornflakes with milk
+> a blue bowl with a white rim, golden cereal rings lie in it and a silver spoon sticks out
+object, big blue bowl, white band top, five amber ring top, big silver spoon tilted right top right
+
+pancakes | a stack of pancakes with butter
+> a stack of round golden and brown pancakes with a yellow piece of butter on top, on a white plate
+object, flat amber oval, huge flat brown oval bottom, huge flat amber oval bottom of oval, huge flat brown oval bottom of oval, small yellow block top, white plate bottom of oval
+
+waffle | a waffle with a heart on it | belgian waffle
+> a round golden waffle with a brown grid and a red heart of jam in the middle
+object, amber disc, brown grid, small red heart front
+
+croissant | a fresh croissant | french breakfast croissant
+> a golden croissant bent like a half moon with its tips down, and brown lines across it
+object, amber moon, brown bar front upper, brown bar front, brown bar front lower, lying
+
+donut | a donut with sprinkles | pink doughnut
+> a round donut with pink icing, colorful sprinkles and a dark hole in the middle
+object, brown disc, huge pink disc front, sprinkles front of disc, small black disc front of disc
+
+toast with a fried egg | egg on toast
+> a slice of toast with a brown crust, and a white fried egg with a yellow yolk lies on it
+object, amber tan toast, white cloud front, small yellow ball front
+
+happy toast | a slice of toast with a smiley face | smiling bread
+> a slice of bread with a golden crust, two big blue eyes and a red smile
+object, amber toast, blue eyes, smile
+
+baguette | french bread | a long baguette
+> a long golden loaf of bread with pale cuts across its crust, a little tilted
+object, long low amber loaf, tilted left
+
+pretzel | a brown pretzel | bavarian pretzel
+> a brown pretzel, one big round loop with two smaller darker loops at its top
+object, big brown ring, brown ring front upper left, brown ring front upper right
+
+cinnamon roll | a cinnamon bun | sweet roll with icing
+> a round soft bun with a red brown spiral of cinnamon that winds to its center
+object, tan disc, huge rust spiral front
+
+blueberry muffin | muffin | a muffin with blueberries in it
+> a muffin with a round brown top and blue berries in a light blue paper cup with white stripes
+object, sky bucket, white bars, big brown dome top, blue dots front of dome
+
+cupcake | a cupcake with a cherry on top | pink cupcake
+> a pink striped cup with two soft layers of white cream and a red cherry on top
+object, pink bucket, white bars, big white cloud top, white cloud top of cloud, small red ball top of cloud
+
+cherry pie | a pie with a lattice top | grandma's cherry pie
+> a round cherry pie with a golden edge and a golden lattice over the dark red filling
+object, crimson disc, amber grid, big amber ring back
+
+bag of groceries | groceries | a paper bag full of food
+> a brown paper bag, a long bread, green lettuce, a red apple and an orange look out on top
+object, tan block, big tall narrow amber pillow top left, green cloud top, red ball top right
+
+# Cakes and sweets
+
+birthday cake with three candles | birthday cake | a cake for my birthday
+> a cake with two layers, pink below and cream above, white icing and three burning candles
+object, wide pink box, white icing, cream box top, three thick red pole top of box, three small flame top of pole
+
+wedding cake | a big white wedding cake | three tier cake
+> a white wedding cake with three layers, golden bands and a red heart on top
+object, wide white box, gold band, white box top, gold band front of box, white box top of box, small red heart top of box
+
+a slice of cake | piece of cake | strawberry cake
+> a piece of cream cake with pink layers, white icing and a red strawberry on a plate
+object, cream box, two pink stripes, white icing, small red heart top, white plate bottom
+
+chocolate cake slice | a slice of chocolate cake with a cherry
+> a pointed slice of brown chocolate cake with two cream layers and a red cherry on a plate
+object, brown wedge, two cream stripes, small red ball top right, white plate bottom
+
+ice cream | ice cream cone | an ice cream in a cone please
+> a golden cone with one big round pink scoop of ice cream and a red cherry on top
+object, amber cone upside-down, big pink ball top, small red ball top of ball
+
+three scoops of ice cream | ice cream with three flavors | triple scoop cone
+> three round scoops of ice cream, pink, green and brown, stand on a small golden cone
+object, amber cone upside-down, big pink ball top, huge mint ball top of ball, huge brown ball top of ball
+
+soft serve | vanilla soft ice cream | soft ice in a cone
+> white soft ice cream swirls up in smaller and smaller rings on a golden cone
+object, amber cone upside-down, big low white oval top, big low white oval top of oval, big white drop top of oval
+
+popsicle | an ice pop | red white and blue popsicle
+> an ice pop with a red top, a white middle and a blue bottom on a wooden stick
+object, tall narrow white pillow, huge red band top, huge blue band bottom, short tan pole bottom
+
+ice cream sundae | sundae | ice cream in a glass with a cherry
+> a tall glass with a pink and a brown scoop of ice cream, white cream and a red cherry
+object, sky rose goblet, pink ball top left, brown ball top right, white cloud top, small red ball top of cloud
+
+ice cream in a bowl | neapolitan ice cream | strawberry, vanilla and chocolate ice cream
+> three round scoops of ice cream, pink, cream and brown, side by side in a light blue glass bowl
+object, long sky hull, pink ball top left, cream ball top, brown ball top right
+
+lollipop | a swirly lollipop | a big round lolly
+> a round pink lollipop with a white spiral on a long thin white stick
+object, magenta disc, huge white spiral front, long white pole bottom
+
+candy | a piece of candy | wrapped sweet
+> a round red candy with white stripes, and its pink wrapper is twisted at both ends
+object, red ball, two white bars, big pink ribbon back
+
+candy cane | a christmas candy cane | peppermint stick
+> a white candy cane, bent at the top, with red stripes around its long stem
+object, white arch, long thick white pole bottom left, six red stripes front of pole
+
+cotton candy | candy floss | pink cotton candy from the fair
+> a huge fluffy pink cloud of cotton candy on a long thin white stick
+object, tall pink cloud, pink cloud top, white pole bottom
+
+chocolate chip cookie | cookie | fresh cookie
+> a round pale cookie with six big brown pieces of chocolate
+object, tan disc, big brown dots
+
+milk and cookies | cookies for santa | a glass of milk and a cookie
+> a tall glass of white milk stands beside a round golden cookie with brown chocolate pieces
+object, sky white glass
+right small object, amber disc, big brown dots
+
+gingerbread man | a gingerbread cookie | gingerbread man with a big smile
+> a brown gingerbread man with a round head, big eyes, a red smile and three white buttons
+object, tall brown pillow, big brown ball top, two thick brown legs, thick brown arms, tiny white disc front upper, tiny white disc front, tiny white disc front lower, white eyes front of ball, smile front of ball
+
+gingerbread house | a house made of gingerbread and candy
+> a brown gingerbread house with a white icing roof, red candy dots, white windows and a green door
+object, brown box, white roof top, red dots front of roof, white windows, green door
+
+macarons | three french macarons | colorful macaroons
+> three round macarons in a row, green, pink and yellow, each one with white cream in the middle
+object, low pink dome, white bar bottom, huge low pink bowl bottom of bar
+left object, low mint dome, white bar bottom, huge low mint bowl bottom of bar
+right object, low yellow dome, white bar bottom, huge low yellow bowl bottom of bar
+
+a bar of chocolate | chocolate | milk chocolate in a red wrapper
+> a brown bar of chocolate with pale lines between its pieces, the lower half is in a red wrapper
+object, tall brown block, cream grid, big red box bottom, gold band front of box
+
+box of chocolates | heart shaped box of chocolates | valentine chocolates
+> a red box shaped like a heart with a golden bow, round brown chocolates lie on pink paper
+object, big red heart, huge rose heart front, brown dots front of heart, gold ribbon top
+
+candy corn | halloween candy
+> a small pointed candy with a white tip, an orange middle and a yellow bottom
+object, orange triangle, huge white band top, huge yellow band bottom
+
+gummy bear | a red gummy bear | jelly bear
+> a shiny red gummy bear with round ears stands on two short legs and looks at you
+cub, standing, red body, red belly, round ears, no nose
+
+bubble gum machine | gumball machine
+> a round glass ball full of colorful gum on a red box, with a red lid and a silver knob
+object, big sky ball, sprinkles, red block bottom, red dome top, small silver disc front of block
+
+jelly | a wobbly red jelly | jello
+> a red wobbly jelly with pink lines and a cherry on top stands on a white plate
+object, red lampshade, four pink bars, small red ball top, white plate bottom
+
+flan | caramel pudding | creme caramel
+> a golden pudding, wide at the bottom, with brown caramel that runs down from its top, on a plate
+object, amber lampshade, big brown icing, white plate bottom
+
+painted easter egg | easter egg | a colorful egg for easter
+> a light blue egg with a pink zigzag line in the middle and two yellow bands
+object, sky egg, pink zigzag, yellow band top, yellow band bottom
+
+chocolate eclair | eclair
+> a long golden pastry with shiny brown chocolate on top and white cream lines
+object, long amber pillow, huge brown icing, white zigzag
+
+# Cheese, spices and jars
+
+cheese | a piece of cheese | swiss cheese with holes
+> a pointed yellow wedge of cheese with round orange holes
+object, yellow wedge, orange dots
+
+milk carton | a carton of milk | milk
+> a tall white milk carton with a blue pointed roof and the blue word MILK on it
+object, tall white block, small blue roof top, small blue bar top of roof, big blue text MILK front
+
+honey | a jar of honey | honey jar with a wooden honey spoon
+> a golden jar of honey with a yellow lid and a white label, a wooden stick stands behind it
+object, amber gold jar, white hexagon front, brown pole tilted right top right
+
+ketchup and mustard | sauce bottles | a bottle of ketchup and one of mustard
+> a red and a yellow bottle with white pointed tops stand side by side, each with a white band
+object, tall narrow red pillow, white cone top, white band
+right object, tall narrow yellow pillow, white cone top, white band
+
+salt shaker | salt | a shaker full of salt
+> a white salt shaker, wider at the bottom, with a big letter S and holes in its round silver top
+object, white lampshade, silver dome top, black dots front of dome, black text S front
+
+homemade jam | a jar of strawberry jam | jam made with love
+> a dark red jar of jam with a white lid and a red heart on its round white label
+object, crimson white jar, big white disc front, red heart front of disc
+
+olive oil | a bottle of olive oil
+> a green bottle with a golden label and a leaf on it, closed with a cork
+object, olive gold bottle, green leaf front of bottle
+
+strawberry yogurt | yogurt | a cup of yogurt with a spoon
+> a white cup of yogurt with a pink band, a red heart and a silver spoon in it
+object, white bucket, huge pink band, red heart front of band, silver spoon tilted right top right
+
+a bag of chips | potato chips | crisps
+> a tall yellow bag with silver ends, the red word CHIPS and one golden potato chip on it
+object, tall yellow block, small thick silver bar top, small thick silver bar bottom, big red text CHIPS front upper, amber oval front lower
+
+nachos | nachos with guacamole | tortilla chips and dip
+> a brown bowl with pointed yellow corn chips and a green dip in the middle
+object, big brown bowl, three big yellow triangle top, small green cloud top
+
+a tin of sardines | sardines in a can
+> an open silver tin with three little blue fish side by side in it
+object, wide silver pillow, three big blue fish front
+
+lobster on a plate | lobster dinner | fancy seafood
+> a red lobster with two big claws and a fan tail lies on a round white plate
+bug, long red body, ten legs, crab claws, fan tail
+behind object, white disc
+
+grilled fish on a plate | a fish for dinner
+> a whole blue fish lies on a long white plate with a round yellow slice of lemon
+object, tall white disc, big blue fish front, small yellow disc front upper right, lying
+
+oyster with a pearl | an open oyster
+> an open pale shell with fine lines, and a round white pearl shines in it
+object, peach shell, huge peach bowl bottom, white ball front lower
+
+# Drinks
+
+a cup of coffee with a heart on it | hot coffee | coffee made with love
+> a white cup with a big red heart on it, and white steam rises from the hot coffee
+object, white mug, red heart front, steam
+
+happy coffee cup | a smiling cup of coffee | good morning coffee
+> a yellow cup with two big eyes and a wide red smile, and white steam rises from it
+object, yellow mug, eyes, big smile, steam
+
+coffee to go | a paper cup of coffee | takeaway coffee
+> a tall white paper cup with a wide brown band and a brown lid
+object, tall white bucket, huge brown band, small thick brown bar top
+
+cappuccino from above | latte art | a coffee with a foam heart
+> a round white cup from above, brown coffee with a heart of pale milk foam in it
+object, brown disc, big cream heart front, big white ring back, white handle right of ring
+
+a cup of tea | tea | tea with a tea bag in it
+> a light blue tea cup on a white saucer, a yellow tea bag label hangs out and steam rises
+object, big sky bowl, sky handle right, small yellow block front lower left, thin white pole front upper left, white plate bottom, white steam
+
+hot chocolate | hot cocoa with marshmallows
+> a red mug full of round white marshmallows, and steam rises from it
+object, red mug, three small white ball top, steam
+
+iced coffee | a cold coffee with a straw
+> a clear cup of brown iced coffee with a round white lid and a green straw
+object, sky brown glass, white dome top, green pole tilted right top
+
+lemonade | a glass of lemonade with a straw | ice cold lemonade
+> a tall glass of yellow lemonade with a red straw and a round slice of lemon on its rim
+object, white yellow glass, red pole tilted right top right, yellow disc left upper
+
+cola with a straw | a cup of cola | soft drink
+> a tall red paper cup with the white word COLA, a white lid and a white straw
+object, tall red bucket, white text COLA front, small thick white bar top, white pole tilted right top
+
+energy drink | a can of soda | soda can
+> a green metal can with a silver top and a big white lightning bolt on it
+object, green can, big white bolt front
+
+orange juice | juice box | a little box of orange juice
+> an orange box with the white word JUICE, a yellow circle and a white straw
+object, tall orange box, white text JUICE front upper, yellow disc front lower, white pole tilted right top right
+
+a glass of water | ice water | cold water with ice cubes
+> a clear glass of bright blue water with two white ice cubes in it
+object, sky blue glass, small white block tilted left front upper, small white block tilted right front
+
+milkshake | strawberry milkshake | a pink milkshake with a cherry
+> a tall glass of pink milkshake with white cream, a red cherry and a straw
+object, white pink glass, white cloud top, small red ball top of cloud, red pole tilted right top right
+
+bubble tea | boba | bubble tea with black pearls
+> a brown cup of milk tea with a row of dark pearls, a round white lid and a thick pink straw
+object, tan bucket, six black ball front lower, white dome top, thick magenta pole top right
+
+a mug of beer | beer | a cold beer please
+> a big glass mug of golden beer with a thick white cloud of foam on top
+object, amber mug, two white bars, big white cloud top
+
+cheers | two beers clinking | let's have a beer together
+> two mugs of golden beer with white foam lean towards each other and touch
+object, amber mug, white cloud top, facing left, tilted right
+right object, amber mug, white cloud top, tilted left
+
+red wine | a bottle of wine and a glass | wine evening
+> a green wine bottle with a pale label stands beside a glass of red wine
+object, green cream bottle
+right small object, white crimson goblet
+
+champagne | two glasses of champagne | cheers to the new year
+> two tall narrow glasses of golden champagne lean towards each other, bubbles rise above them
+object, tall narrow white gold goblet, yellow bubbles, tilted right
+right object, tall narrow white gold goblet, yellow bubbles, tilted left
+
+champagne bottle popping | popping champagne | let's celebrate
+> a green champagne bottle with a golden label leans over, white foam and yellow sparks shoot out
+object, green gold bottle, white cloud top, yellow sparks top of cloud, tilted right
+
+martini | a martini with an olive | dry martini
+> a pointed cocktail glass on a thin stem with blue drink and a green olive on a stick
+object, cyan triangle upside-down, thin white pole bottom, white plate bottom of pole, small green ball front upper, thin brown pole tilted right front upper
+
+margarita | a margarita with salt and lime
+> a wide green cocktail glass with a white rim of salt and a round slice of lime
+object, lime bowl, white bar top, white pole bottom, white plate bottom of pole, green disc right upper
+
+mojito | a mojito with fresh mint | cocktail with mint leaves
+> a tall glass of light green drink with mint leaves, a white straw and a slice of lime
+object, white lime glass, five green leaves top, white pole tilted right top right, lime disc left upper
+
+summer cocktail | cocktail with a little umbrella | a tropical drink
+> an orange cocktail in a tall round glass with a pink paper umbrella and a slice of lemon
+object, sky orange goblet, magenta umbrella tilted right top right, yellow disc left upper
+
+coconut drink | a coconut with a straw | drinking from a coconut
+> a round brown coconut, open at the top, with a red straw and a pink paper umbrella
+object, brown ball, wide flat white oval front upper, red pole tilted left top left, magenta umbrella tilted right top right
+
+whisky on the rocks | whiskey | a glass of whisky with ice
+> a low wide glass of golden whisky with two white ice cubes
+object, wide low sky amber glass, small white block tilted left front left, small white block tilted right front right
+
+tequila shot | a shot of tequila with lime
+> a small low glass of golden tequila with a green slice of lime on its rim
+object, low white gold glass, lime disc right upper
+
+sangria | a jug of sangria | fruity red punch
+> a dark red jug with a big handle and three round orange slices in it
+object, crimson jug, small orange disc front upper, small orange disc front right, small orange disc front lower left
+
+moscow mule | a copper mug cocktail
+> a copper mug with green mint leaves on top and a round slice of lime
+object, rust mug, five green leaves top, lime disc left upper
+
+bloody mary | tomato juice with celery
+> a glass of red tomato juice with a green stick of celery and a slice of lemon
+object, white red glass, thick green pole top, four green leaves top of pole, yellow disc right upper
+
+# Food with something special
+
+happy avocado | an avocado with arms and legs | cute dancing avocado
+> half an avocado with big white eyes waves its two green arms and stands on two green legs
+object, forest pear, huge lime pear front, brown ball front lower of pear, small white eyes, arms, two legs
+
+I dropped my ice cream | ice cream on the floor | an ice cream cone upside down
+> an ice cream stands upside down, the golden cone points up, the pink scoop melts into a puddle
+object, amber cone, big pink ball bottom, wide flat pink cloud bottom of ball
+
+a cracked egg | broken egg | an egg that breaks open
+> a white egg breaks into two halves with a jagged edge, and a round yellow yolk is between them
+object, white bowl, white spikes top, yellow ball top, huge white dome top of ball
+
+a burning hot chili | extra spicy pepper on fire | chili with flames
+> a curved red chili pepper with a green stem, and three orange flames burn above it
+object, red horn, short thick green pole right upper, three orange flames top
+
+cute sushi with a face | kawaii sushi | a smiling piece of sushi
+> a white block of rice with two blue eyes and a red smile under a thick orange slice of salmon
+object, wide white pillow, huge flat orange pillow top, blue eyes, smile
+
+a basket of bread | bread basket | fresh bread from the bakery
+> three golden loaves of bread lie side by side on top of a brown woven basket
+object, big brown bowl, amber grid, three amber loaf top
+
+an orange with a straw in it | fresh orange juice straight from the orange
+> a round orange with a small green leaf, and a white straw sticks out of its top
+object, orange ball, green leaf tilted left top left, white pole tilted right top
+
+hot sauce | a bottle of hot sauce with a flame on it
+> a red bottle with a cork, a yellow label and an orange flame on the label
+object, red yellow bottle, orange flame front lower
+
+a burger with a little flag on it | burger with a flag
+> a burger with a golden bun, green salad, a brown patty and cheese, a small green flag stands on top
+object, amber dome, green bar bottom, thick brown bar bottom of bar, yellow bar bottom of bar, huge flat amber pillow bottom of bar, green flag top
+
+birthday cupcake | a cupcake with one candle | first birthday muffin
+> a brown muffin in a pink cup with white stripes, one white candle burns on top
+object, pink bucket, white bars, big brown dome top, white pole top of dome, small flame top of pole
+
+lemon with a sour face | a sad lemon
+> a yellow lemon with a leaf, two white eyes and a sad red mouth that points down
+object, yellow oval, tiny yellow oval sides, green leaf tilted right top right, eyes, frown
+
+turnip | a white turnip | a turnip from the garden
+> a round white turnip with a violet top, a pointed root and green leaves
+object, white ball, huge violet band top, small white cone upside-down bottom, five green leaves top

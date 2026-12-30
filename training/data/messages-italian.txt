@@ -1,0 +1,227 @@
+# Saluti e messaggi: greetings and messages in Italian, the words in letters, and one picture that goes with them.
+
+buon compleanno chiara | tanti auguri chiara | auguri chiara
+> the pink words BUON COMPLEANNO CHIARA above a slice of cake with pink icing
+pink text BUON COMPLEANNO CHIARA
+below small the piece of cake
+
+tanti auguri a te | tanti auguri | tanti auguri di buon compleanno
+> the orange words TANTI AUGURI A TE above a cyan cake with white icing and four red candles
+orange text TANTI AUGURI A TE
+below object, wide cyan box, white icing, four thin red pole top, four tiny yellow flame top of pole
+
+auguri marco | buon compleanno marco | tanti auguri marco
+> the red words AUGURI MARCO above a mint green motor scooter
+red text AUGURI MARCO
+below the mint green motor scooter
+
+buon compleanno nonna | auguri nonna | tanti auguri nonnina
+> the violet words AUGURI NONNA above a smiling grandmother with a grey bun, a green dress and a big spoon
+violet text AUGURI NONNA
+below person, smiling, green gown, silver bun hair, holding tan spoon
+
+buon compleanno papà | buon compleanno papa | auguri papà
+> the lime words AUGURI PAPA' above a dark green bottle of wine
+lime text AUGURI PAPA'
+below the bottle of wine
+
+finalmente 18 | oggi compio 18 anni | 18 anni finalmente maggiorenne
+> the golden words FINALMENTE 18 above a small red car
+gold text FINALMENTE 18
+below small car, hatch, red body
+
+grazie mille | mille grazie | grazie a tutti
+> the cyan words GRAZIE MILLE above a white daisy with a yellow center
+cyan text GRAZIE MILLE
+below the daisy
+
+grazie di cuore | ti ringrazio di cuore | grazie infinite
+> the orange words GRAZIE DI CUORE above a red heart with a golden bow
+orange text GRAZIE DI CUORE
+below object, red heart, big gold ribbon front
+
+ti amo | ti amo tanto | ti amo amore mio
+> the white words TI AMO above two full red lips
+white text TI AMO
+below the lips
+
+ti voglio bene | ti voglio tanto bene | tvb
+> the pink words TI VOGLIO BENE above a brown bear that opens its arms for a hug
+pink text TI VOGLIO BENE
+below the hugging bear
+
+mi manchi | mi manchi tanto | mi manchi da morire
+> the blue words MI MANCHI above an old red telephone
+sky text MI MANCHI
+below the old telephone, red
+
+mi vuoi sposare | vuoi sposarmi | sposami amore mio
+> the white words MI VUOI SPOSARE above a golden ring with a big cyan diamond
+white text MI VUOI SPOSARE
+below object, gold ring, big cyan gem top
+
+viva gli sposi | w gli sposi | evviva gli sposi
+> the golden words VIVA GLI SPOSI above a tall white wedding cake
+gold text VIVA GLI SPOSI
+below the wedding cake
+
+congratulazioni | complimenti | tantissime congratulazioni
+> the yellow word CONGRATULAZIONI above a green bottle of sparkling wine with white bubbles
+yellow text CONGRATULAZIONI
+below small object, green bottle, gold label, white bubbles top
+
+congratulazioni dottoressa | auguri dottoressa | auguri per la laurea
+> the red word DOTTORESSA above a green laurel wreath with a big red bow
+red text DOTTORESSA
+below small object, big forest ring, twelve small green leaf around, huge red ribbon bottom
+
+buon natale | buon natale a tutti | tanti auguri di buon natale
+> the red words BUON NATALE above a golden panettone with candied fruit in brown paper
+red text BUON NATALE
+below object, brown block, gold bars, big amber dome top, sprinkles of dome
+
+buon anno | buon anno 2027 | felice anno nuovo
+> the cyan words BUON ANNO 2027 under colorful fireworks
+cyan text BUON ANNO 2027
+above the fireworks
+
+buona befana | arriva la befana | buona epifania
+> the violet words BUONA BEFANA under an old witch who flies on her broom
+violet text BUONA BEFANA
+above the witch on a broom
+
+buona pasqua | auguri di buona pasqua | buona pasqua a tutti
+> the yellow words BUONA PASQUA above a brown chocolate egg with a big pink bow
+yellow text BUONA PASQUA
+below object, brown egg, pink band, big pink ribbon top
+
+buon ferragosto | felice ferragosto | buon ferragosto a tutti
+> the orange words BUON FERRAGOSTO above a colorful beach umbrella
+orange text BUON FERRAGOSTO
+below the beach umbrella
+
+festa della donna | buona festa della donna | auguri a tutte le donne
+> the yellow words FESTA DELLA DONNA above a green mimosa tree full of round yellow blossoms
+yellow text FESTA DELLA DONNA
+below tree, wide green round crown, yellow blossom, thin trunk
+
+auguri mamma | buona festa della mamma | sei la mamma migliore del mondo
+> the rose words AUGURI MAMMA above a heart made of flowers
+rose text AUGURI MAMMA
+below the heart made of flowers
+
+festa del papà | festa del papa | buona festa del papà
+> the blue words FESTA DEL PAPA' above a red tie with white dots
+sky text FESTA DEL PAPA'
+below object, red tie, white dots
+
+buon san valentino | san valentino | buon san valentino amore mio
+> the red words BUON SAN VALENTINO above a pink heart balloon on a white string
+red text BUON SAN VALENTINO
+below object, pink heart, white rope bottom
+
+in bocca al lupo | in bocca al lupo per domani | in bocca al lupo per l'esame
+> the lime words IN BOCCA AL LUPO above a grey wolf that howls
+lime text IN BOCCA AL LUPO
+below the wolf, howling
+
+buona fortuna | tanta fortuna | buona fortuna amico mio
+> the green words BUONA FORTUNA above a long pointed red lucky horn that hangs from a golden cap
+green text BUONA FORTUNA
+below object, tall narrow red cone upside-down, gold dome top, small gold ring top of dome, tilted left
+
+ce la puoi fare | dai che ce la fai | non mollare mai
+> the yellow words CE LA PUOI FARE above a high mountain with a red flag on its top
+yellow text CE LA PUOI FARE
+below object, big grey mountain, white icing, red flag top
+
+buonanotte | buonanotte a tutti | buonanotte amore mio
+> the white word BUONANOTTE between a golden moon and a little blue house with yellow windows
+white text BUONANOTTE
+below building, wide blue gable block, indigo roof, yellow windows
+above small object, gold moon
+
+sogni d'oro | sogni doro | fai bei sogni
+> the golden words SOGNI D'ORO above a white cloud from which three golden stars hang
+gold text SOGNI D'ORO
+below object, wide white cloud, three gold star bottom
+
+buongiorno | buon giorno a tutti | buongiorno amore
+> the orange word BUONGIORNO above a cappuccino from above with a heart of white foam
+orange text BUONGIORNO
+below small object, white disc, big brown disc front, cream heart front of disc, white handle right
+
+buona domenica | buona domenica a tutti | felice domenica
+> the red words BUONA DOMENICA above a thick piece of lasagna with red sauce, melted cheese and a green leaf
+red text BUONA DOMENICA
+below object, wide yellow box, two red stripes, cream icing, small green leaf top
+
+guarisci presto | buona guarigione | rimettiti presto
+> the lime words GUARISCI PRESTO above a sick green face
+lime text GUARISCI PRESTO
+below small the sick face
+
+forza azzurri | dai azzurri | forza azzurri facciamo gol
+> the sky blue words FORZA AZZURRI above a blue football shirt with a white 10
+sky text FORZA AZZURRI
+below object, blue shirt, white text 10 front
+
+cin cin | alla salute | brindiamo
+> the yellow words CIN CIN above two tall glasses of golden sparkling wine
+yellow text CIN CIN
+below two the champagne glass
+
+buon appetito | si mangia | tutti a tavola
+> the green words BUON APPETITO above a cook with a white hat and a red apron who holds a pizza
+green text BUON APPETITO
+below person, smiling, white shirt, red apron, black hair, wearing chef hat, holding pizza
+
+benvenuti | benvenuti a tutti | benvenuti a casa nostra
+> the cyan word BENVENUTI under a row of little flags in red, yellow and green
+cyan text BENVENUTI
+above object, long thin white bar, small red triangle upside-down bottom left, small yellow triangle upside-down bottom, small lime triangle upside-down bottom right
+
+è nato leonardo | e nato leonardo | benvenuto leonardo
+> the white words E' NATO LEONARDO above a big light blue bow
+white text E' NATO LEONARDO
+below object, sky ribbon
+
+ciao a tutti | ciao ragazzi | ciao amici
+> the lime words CIAO A TUTTI above a little orange fox with a white belly that waves
+lime text CIAO A TUTTI
+below cub, waving, orange body, white belly, pointed ears, bushy tail, happy face
+
+arrivederci | a presto | ci vediamo presto
+> the violet word ARRIVEDERCI above a red steam train
+violet text ARRIVEDERCI
+below train, steam, red body, gold trim, one wagons
+
+buon viaggio | fai buon viaggio | buon viaggio amici
+> the white words BUON VIAGGIO above a colorful camper van
+white text BUON VIAGGIO
+below the camper van
+
+scusa | scusami tanto | mi dispiace tanto
+> the pink word SCUSA above a small hedgehog that holds a flower
+pink text SCUSA
+below the hedgehog with a flower
+
+ahahah | ahahahah | che ridere
+> the yellow word AHAHAH above a brown dog face with floppy ears that laughs with closed eyes
+yellow text AHAHAH
+below face, brown face, dog ears, happy eyes, dot nose, grinning mouth
+
+odio il lunedì | odio il lunedi | di nuovo lunedì
+> the grey words ODIO IL LUNEDI' above the grumpy face of an orange cat
+silver text ODIO IL LUNEDI'
+below face, orange face, cat ears, angry eyes, sad mouth, whiskers
+
+che caldo | che caldo fa oggi | fa troppo caldo
+> the red words CHE CALDO above a white thermometer with a red line up to the top
+red text CHE CALDO
+below object, tall narrow thin white pillow, big red ball bottom, huge long red pole front
+
+offro io | il caffè lo offro io | il caffe lo offro io
+> the orange words OFFRO IO above a small white cup of dark espresso on a saucer
+orange text OFFRO IO
+below object, white bowl, wide low brown oval top, white handle right, wide flat white plate bottom, white steam

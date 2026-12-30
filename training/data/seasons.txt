@@ -1,0 +1,362 @@
+# Seasons, months, days, moods of the day, hobbies, school subjects and genres.
+
+spring | springtime | spring is coming
+> a pink flower, a yellow flower and a small blue butterfly on green grass
+flower, pink petals, yellow center, long leaves
+left small flower, cup, yellow petals, long leaves
+right small flyer, thin black body, sky butterfly wings, feelers face, no tail
+below grass
+
+summer | summertime | endless summer
+> a yellow sun with orange rays over a palm tree on the beach
+tree, green palm crown, tall trunk
+left small object, yellow ball, orange rays
+right small object, red canopy, silver pole bottom
+below sand
+
+autumn | fall | autumn leaves
+> a tree with an orange crown and three orange leaves that fall down
+tree, orange round crown
+right small object, orange leaf tilted left
+left small object, red leaf tilted right
+
+winter | wintertime | cold winter
+> a white snowman with a red scarf and a black hat next to a snowy fir tree
+object, big white ball, white ball top, black hat top of ball, orange cone front of ball, two black eyes front of ball
+right the snowy tree
+below snow
+
+january | new year's morning | the first month
+> the cyan word JANUARY above a small cyan snowflake with white tips
+cyan text JANUARY
+below small object, cyan snowflake
+
+february | valentine month
+> the red word FEBRUARY above two red hearts side by side
+red text FEBRUARY
+below two object, red heart
+
+april showers | april weather | april, sun and rain
+> a yellow sun and a grey cloud with blue rain next to each other
+object, yellow ball, orange rays
+right object, wide grey cloud, blue drops
+
+may | may day | the month of may
+> a red ladybug with black spots sits next to a white daisy on green grass
+flower, white petals, yellow center, long leaves
+right bug, red round body, six black legs, black spots
+below grass
+
+october | halloween month
+> an orange pumpkin and a black cat under a big golden moon
+object, orange oval, green stem, yellow eyes, yellow teeth
+right small the black cat, sitting
+above small object, gold moon
+
+december | december evenings | christmas time
+> a green fir tree with colorful lights and a golden star in the snow
+tree, tall green pine crown, short trunk, lights
+below snow
+
+monday | back to work | it's monday again
+> an alarm clock with red bells rings next to a sad yellow face
+object, red ball, big white clock, two gold dome top, two red feet
+right face, yellow face, sleepy eyes, sad mouth
+
+friday night | friday evening
+> a smiling woman in a magenta dress dances under a silver disco ball
+person, dancing smiling, magenta dress, long black hair
+above the disco ball
+
+saturday | saturday at the football match
+> a boy in a red shirt kicks a white ball
+person, child kicking smiling, red shirt, white shorts
+right small object, white ball, black dots
+
+sunday morning | lazy sunday morning | sunday
+> a stack of golden pancakes with butter on a white plate next to a red cup of coffee
+object, wide low amber oval, wide low amber oval top, tiny yellow block top of oval, white plate bottom
+right small object, red mug, white steam
+
+weekend trip | road trip | off into the weekend
+> a sky blue van with an orange surfboard drives on a grey road under the sun
+car, van, sky body, orange surfboard
+below road
+above small object, yellow ball, orange rays
+
+sunrise | early morning | dawn
+> an orange sun with yellow rays rises out of the blue sea
+object, orange dome, yellow sparks
+below sea
+
+sunset | sunset at the sea | evening sun
+> a big red sun sinks into the blue sea and a white seagull flies above it
+object, big red dome
+below sea
+above small the seagull
+
+midnight | twelve o'clock at night | the witching hour
+> a round clock with two hands at twelve, a golden moon and a bat
+object, gold ring, clock
+right small object, gold moon
+left small the bat
+
+night | starry night | a night full of stars
+> a golden moon with six white stars around it
+object, big gold moon
+around six object, white star
+
+rainy day | bad weather | it rains all day
+> a boy with a yellow coat and a red umbrella stands in blue rain
+person, child smiling, yellow coat, holding red umbrella
+above object, wide grey cloud, blue drops
+
+snow day | first snow | it's snowing
+> a girl in a red coat catches white snow with open arms
+person, child cheering smiling, red coat, brown ponytail hair
+around eight tiny object, white ball
+
+windy day | stormy weather | so windy today
+> a child in a yellow shirt runs and flies an orange kite with a blue tail
+person, child running smiling, yellow shirt, blue trousers
+right object, orange kite, blue ribbon bottom, long white rope bottom, tilted right
+
+foggy morning | fog | misty morning
+> a small house with a red roof almost disappears behind white clouds
+the house
+front big object, wide white cloud
+left small object, wide white cloud
+
+heat wave | very hot | summer heat
+> a white thermometer with a red ball next to a big hot sun
+object, big orange ball, yellow rays, red frown, eyes
+right object, thick white pole, big red ball bottom, thick red pole front
+
+thunder and lightning | thunderstorm | storm is coming
+> a big grey cloud with two yellow lightning bolts
+object, big wide grey cloud, yellow bolt bottom left, yellow bolt bottom right
+
+gardening | my garden | i love gardening
+> a green watering can waters a small pink flower
+object, green can, green spout, green handle top, blue drops left
+left small flower, pink petals, yellow center, long leaves
+
+chess | playing chess | a game of chess
+> a white chess king and a black chess king on a board
+the chess king
+right the chess king, black
+below floor
+
+astronomy | stargazing | looking at the stars
+> a boy looks through a big telescope at a golden star
+object, long thick sky pole lying tilted left, sky block right, three long brown legs
+left small person, child smiling, orange shirt
+above object, gold star
+
+camping | camping trip | a night in the tent
+> an orange tent and a small campfire under a golden moon
+object, orange tent
+right small object, orange flame, brown pole bottom lying
+above small object, gold moon
+
+yoga | yoga class | morning yoga
+> a calm woman sits cross-legged on a violet mat
+person, meditating smiling, lime shirt, violet trousers, long black hair
+on object, long violet bar
+
+baking | baking cookies | i love to bake
+> a smiling baker with a white hat and a red apron next to a big golden loaf
+person, smiling, white shirt, red apron, wearing chef hat
+right small object, amber loaf, white steam
+
+cooking | home cooking | dinner is ready
+> a silver pot with a lid and white steam over an orange flame
+object, wide silver pot, black handle sides, silver lid, white steam
+below object, orange flame, orange flame left, orange flame right
+
+fishing | gone fishing | fishing trip
+> a man with a tan hat sits in a red boat and fishes
+person, sitting smiling, green coat, wearing tan cowboy hat, holding fishing rod
+in boat
+
+reading | a good book | bookworm
+> a girl in a blue dress holds a big red open book
+person, child reaching smiling, sky dress, long brown hair, holding red book
+
+photography | taking photos | photographer hobby
+> a black camera with a big silver lens and a small red button
+object, wide black box, big silver disc front, cyan disc front, small black box top, tiny red disc front upper right
+
+painting | art class | watercolors
+> a tan palette with colorful spots of paint next to a brush with blue paint
+object, tan oval, sprinkles
+right small object, brush
+
+knitting | grandma knits | knitting a scarf
+> two long needles stick in a big red ball of wool
+object, red ball, two silver pole top tilted left, red curve right, red stripes
+
+march | the month of march | snow melts in march
+> a white snowdrop flower with green leaves grows out of white snow
+flower, bell, white petals, long leaves
+below snow
+
+june | early summer | strawberry season
+> two big red strawberries with green leaves
+two the strawberry
+
+july | july holidays | ice cream season
+> a pink and white ice cream in a brown cone under a yellow sun
+object, long amber cone upside-down, pink ball top, cream ball top of ball
+above small object, yellow ball, orange rays
+
+august | august heat | holidays at the sea
+> a red and white beach ball next to a yellow bucket with a blue shovel
+object, red ball, white stripes
+right small object, yellow bucket, white handle top, blue spoon top
+
+september | back to school | first day of school
+> a girl in a blue shirt stands next to a big yellow pencil with a pink end
+person, child smiling, sky shirt, brown ponytail hair
+right object, thick yellow pole, pink block top, tan cone bottom upside-down
+
+november | grey november | november rain
+> a big brown umbrella under a grey cloud with blue rain
+object, wide grey cloud, blue drops
+below huge object, wide brown canopy, short silver pole bottom
+
+tuesday | taco tuesday
+> a golden taco filled with green salad and red tomatoes
+the taco
+
+hump day | wednesday, hump day | middle of the week
+> a tan camel with two humps walks under a yellow sun
+animal, walking, tan body, long legs, long neck, small head, two humps, thin tail
+above small object, yellow ball, orange rays
+
+thursday | almost friday
+> the violet word THURSDAY above a cup of coffee
+violet text THURSDAY
+below object, violet mug, white steam
+
+lunch break | lunchtime | midday
+> a big sandwich next to a glass of orange juice with a straw
+the sandwich
+right small object, white orange glass, thin red pole top
+
+dinner for two | romantic evening | candlelight dinner
+> a red candle between two glasses of red wine
+object, thick red pole, orange flame top, gold plate bottom
+left small the glass of wine
+right small the glass of wine
+
+school holidays | summer vacation | school is out
+> two laughing children in colorful shirts jump up under a big yellow sun
+person, child jumping laughing, red shirt
+right person, child jumping laughing, lime shirt, long brown hair
+above object, yellow ball, orange rays
+
+mathematics | math class | i hate math
+> the yellow numbers 1+2 above a black calculator with a cyan screen and colorful buttons
+yellow text 1+2
+below object, tall black block, cyan box front upper, three lime disc front, three orange disc front lower
+
+geography | geography class | maps of the world
+> a blue globe with green land on a golden stand
+object, big blue ball, green cloud front upper left, green cloud front lower right, gold pole bottom, wide gold bar bottom of pole
+
+biology | biology class | under the microscope
+> a microscope next to a big green leaf
+the microscope
+right small object, green leaf
+
+history class | history | ancient history
+> an old cream temple with brown columns and a brown roof
+object, wide cream box, brown bars, brown roof top, wide tan bar bottom
+
+chemistry class | chemistry | chemistry lesson
+> a green flask and a pink test tube with bubbles
+object, lime funnel upside-down, lime bubbles top
+right object, tall pink can, pink bubbles top
+
+physics | physics class | laws of physics
+> an atom with colorful rings around a red and yellow center
+the atom
+
+music lesson | music class | learning the piano
+> a girl plays on a big black piano with white keys
+object, wide black box, white keys lower, black box top, black legs
+left small person, child smiling, red dress, long black hair
+
+p.e. class | gym class | sports lesson
+> a boy hangs with both arms on a golden bar between two poles
+person, child cheering smiling, red shirt, blue shorts
+top object, wide gold bar, gold pole bottom left, gold pole bottom right
+
+horror movie | horror | scary movie
+> a big white skull with a purple bat that flies above it
+the skull
+above the bat
+
+romance | romantic movie | love story
+> a man gives a red rose to a woman in a pink dress
+person, reaching smiling, black suit, holding red flower
+right person, loving, pink dress, long yellow hair, facing left
+
+western | wild west | western movie
+> a cowboy with a tan hat next to a tall green cactus
+person, heroic, red shirt, blue trousers, wearing tan cowboy hat
+right object, green cactus
+below sand
+
+science fiction | sci-fi | aliens from space
+> a silver flying saucer with a cyan dome beams up a small green alien
+rocket, saucer, silver body, lime nose
+below small the alien
+
+fantasy | fantasy story | a magical world
+> a wizard with a violet hat stands in front of a blue dragon
+person, reaching, violet robe, long white beard, wearing purple wizard hat, holding staff
+right big the blue dragon, facing left
+
+detective story | crime novel | who is the murderer
+> a detective with a brown hat looks through a big magnifying glass
+the detective, holding magnifying glass
+
+comedy | funny movie | comedy night
+> a white clown face with a red nose and a big smile
+the clown face
+
+sad song | sad music | melancholic melody
+> a sad blue face with cyan music notes that fall like tears
+face, blue face, dot eyes, sad mouth, teardrop
+right small the music note
+
+rock music | rock concert | loud music
+> a man with long hair plays a red electric guitar under a yellow bolt
+person, smiling, black shirt, long brown hair, holding red guitar
+above object, yellow bolt
+
+jazz | jazz night | a jazz evening
+> a golden trumpet with a cyan music note above it
+the trumpet
+above small the music note
+
+sour | so sour | lemon face
+> a yellow face with crossed eyes and a wavy mouth next to a big slice of lemon
+face, yellow face, crossed eyes, zigzag mouth
+right the lemon slice
+
+sweet | sweet tooth | sugar rush
+> a colorful lollipop and a pink candy with white stripes
+object, magenta disc, white spiral front, white pole bottom
+right small the candy
+
+spicy | hot and spicy | my mouth is on fire
+> a big red chili pepper with a small orange flame
+the chili pepper
+above object, orange flame
+
+salty | too much salt | salt
+> a tall white salt shaker with a red letter S and a small silver lid
+object, tall white bucket upside-down, small silver dome top, big red text S front

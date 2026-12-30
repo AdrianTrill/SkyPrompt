@@ -1,0 +1,350 @@
+# Equipment of all sports, prizes, winter and water sports, gym
+
+football | soccer ball | a black and white soccer ball
+> a round white ball with a dark hexagon in the middle and dark patches around it
+object, white disc, black hexagon front, small black triangle front upper left, small black triangle front upper right, small black triangle front lower left upside-down, small black triangle front lower right upside-down
+
+a football on fire | burning soccer ball | fire ball in soccer
+> a white ball with dark patches flies through the air with big orange flames behind it
+object, white ball, black dots, huge orange flame back upper
+
+football goal | soccer goal with a net | goalpost
+> a wide white goal with a net stands on green grass
+object, wide white frame, white grid, wide flat green bar bottom
+
+american football | an egg shaped football | super bowl ball
+> a brown ball with two pointed ends, a white stripe near each end and white laces in the middle
+object, wide brown leaf, white band top, white band bottom, white pole front, lying, tilted left
+
+rugby ball | rugby | oval ball for rugby
+> an oval white ball with two red stripes around it, a little tilted
+object, wide white oval, two red bars, tilted left
+
+basketball | orange basketball | a ball for hoops
+> a round orange ball with dark lines, one across, one down and two curved ones
+object, orange disc, thin black band, huge black pole front, tall narrow black moon front right, tall narrow black moon front left upside-down
+
+basketball hoop | shooting hoops | basketball net and board
+> a white board with a red square, an orange ring below it and a white net
+object, wide white box, small red frame front lower, tiny orange hoop bottom, white fringe of hoop
+
+tennis ball | yellow tennis ball | a ball for tennis
+> a bright lime green ball with a white curved line across it
+object, lime ball, big white curve front
+
+tennis racket and ball | tennis | tennis racquet
+> a red racket with a white net and a red handle, with a small green ball next to it
+object, big red ring, white grid inside, long thick red pole bottom, lime ball right lower floating
+
+tennis racket with a hole | broken tennis racket | angry tennis player smashed his racket
+> a blue racket with torn white strings and a handle that is bent to the side
+object, big blue ring, white zigzag inside, white bolt inside, thick blue pole bottom tilted left
+
+shuttlecock | badminton birdie | badminton
+> a small red round tip with white feathers that open upwards like a cone
+object, white bucket, five white spikes top, two thin sky stripes, red bowl bottom, tilted left
+
+table tennis bat and ball | ping pong paddle | ping-pong
+> a round red paddle with a short brown handle and a small white ball next to it
+object, red disc, short thick brown pole bottom, small white ball right upper floating
+
+baseball | a baseball ball | white ball with red stitches
+> a round white ball with two curved red seams on its left and its right side
+object, white disc, narrow red moon front left upside-down, narrow red moon front right
+
+baseball bat and ball | home run | hitting a baseball
+> a long brown bat, thick at the top and thin at the handle, hits a white ball
+object, tall narrow brown pear upside-down, brown pole bottom, small red bar bottom of pole, small white ball right upper floating, tilted right
+
+baseball glove | catcher's mitt | baseball mitt with a ball
+> a big brown leather glove holds a white ball with red seams
+object, brown glove, white disc front, red band front of disc
+
+golf ball on a tee | golf | teeing off
+> a round white ball with small dots lies on a red wooden peg in the green grass
+object, white ball, silver dots, small tall red triangle bottom upside-down, wide flat green bar bottom of triangle
+
+golf hole with a flag | hole in one | putting green
+> a red flag on a pole stands in a hole on a green hill, with a white golf ball next to it
+object, wide green hill, black oval front upper, big red flag top, tiny white ball top left
+
+golf club | a golf iron | golf stick
+> a long silver club with a dark grip on top and a flat pointed head at the bottom
+object, silver wedge, huge long tall silver pole top right, huge thick black pole top of pole
+
+hockey stick and puck | ice hockey | hockey
+> a long brown stick with a flat blade at the bottom, and a dark round puck next to it
+object, wide low brown wedge, huge long thick brown pole top right, small low black pillow left lower
+
+ice skate | ice skating | figure skating boot
+> a white boot with pink laces stands on a long silver blade
+object, white boot, three thin pink stripes, thin silver bar bottom
+
+roller skate | roller skates | retro roller disco
+> a pink boot with white laces stands on two yellow wheels
+object, magenta boot, three thin white stripes, two yellow wheels
+
+inline skates | rollerblades | inline skating
+> a blue boot with a yellow buckle and four small green wheels in one row
+object, blue boot, yellow band, four tiny lime disc bottom
+
+crossed skis | pair of skis | skis for the winter holidays
+> a blue and a red ski with pointed tips cross each other like an X
+object, tall blue blade tilted left, red blade back tilted right
+
+volleyball net | beach volleyball | volleyball over the net
+> a yellow ball flies over a long white net between two blue poles
+object, wide low white frame, white grid, tall blue pole sides, yellow ball top floating
+
+skier | skiing down the mountain | a person on skis
+> a person in a red jacket and a blue hat glides on two skis over white snow
+person, walking smiling, red jacket, navy trousers, wearing blue beanie
+on skis
+below snow
+
+snowboard | a snowboard | board for the snow
+> a tall pink board with round ends, two dark bindings and a white star in the middle
+object, tall narrow magenta disc, two black stripes, white star front
+
+sledding | a child on a sled | sledging in the snow
+> a laughing child in a green jacket and a red hat sits on a wooden sled in the snow
+person, sitting laughing child, green jacket, wearing red beanie
+on sled
+below snow
+
+ski goggles | snow goggles | goggles for skiing
+> wide goggles with an orange frame, one big blue lens and a dark strap on both sides
+object, wide orange pillow, big wide cyan pillow front, low black box sides
+
+curling stone | curling | the stone in curling
+> a heavy grey round stone with a red stripe and a flat red handle on its top
+object, wide grey pillow, red band, tiny red block top, huge wide flat red box top of block
+
+bowling ball and pins | bowling | strike
+> a dark violet ball with three holes rolls towards three white pins with red stripes
+object, purple ball, two tiny white disc front upper, tiny white disc front
+right three object, tall white gourd, two red stripes
+
+boxing gloves | boxing | a pair of boxing gloves
+> two round red boxing gloves with white cuffs touch each other
+object, red ball, red oval left upper, white block bottom
+right object, red ball, red oval left upper, white block bottom, facing left
+
+punching bag | heavy bag for boxing | boxing bag
+> a long red bag with two dark stripes hangs on a silver chain
+object, tall narrow red can, two black stripes, silver chain top
+
+dumbbell | a dumbbell | weights for the gym
+> a silver bar with a thick dark weight and a smaller grey one on each side
+object, thick silver pole lying, tall narrow purple block sides, small tall narrow violet block sides of block
+
+kettlebell | a kettlebell | iron ball with a handle
+> a round violet iron ball with a thick handle on top and the number 20 on it
+object, purple ball, small purple arch top, small white text 20 front
+
+running on a treadmill | treadmill | cardio in the gym
+> a person in a lime shirt runs on a dark treadmill with a small bright screen
+person, running, lime shirt, black shorts
+on object, wide flat black box, tall silver pole top right, small cyan box top of pole
+
+yoga | person doing yoga | meditating on a mat
+> a calm woman in pink sits with crossed legs and hands over her head on a violet mat
+person, meditating asleep, pink shirt, purple trousers, bun brown hair
+below big object, wide flat violet box
+
+gymnastics rings | gym rings | rings for gymnastics
+> two golden rings hang side by side on long blue ropes
+object, gold ring, long blue rope top, huge gold ring right floating, long blue rope top of ring
+
+pommel horse | gymnastics horse | vaulting horse
+> a wide brown gym horse with two white handles on top and two silver legs
+object, wide brown pillow, two tiny low white arch top, two long silver legs
+
+trophy | winner's cup | golden trophy | we won the cup
+> a golden cup with two round handles and a white star on a brown foot
+object, gold bucket, gold handle sides, white star front, short gold pole bottom, wide brown box bottom of pole
+
+gold medal | first place medal | medal for the winner
+> a round golden medal with the number 1 hangs on a blue ribbon
+object, gold disc, huge amber ring front, big white text 1 front, blue triangle top upside-down
+
+winner's podium | podium with 1 2 3 | who is first
+> a high golden step with the number 1 stands between a silver step with a 2 and a brown step with a 3
+object, tall gold block, red text 1 front, silver block left lower, blue text 2 front of block, rust block right lower, white text 3 front of block
+
+chequered flag | finish flag | racing flag
+> a flag with white and dark squares in turns on a silver pole
+object, white block, huge black block sides, huge black block top, huge white block sides of block, huge black block bottom, huge white block sides of block, huge long tall silver pole left upper of block
+
+stopwatch | a stopwatch | how fast was I
+> a round silver watch with a dark dial, yellow hands and a red button on its top
+object, silver disc, white clock, small silver block top, small red box top of block
+
+whistle | referee whistle | sports whistle
+> a round red whistle with a flat mouthpiece on the right, a dark hole and a silver ring
+object, red disc, wide low red box right upper, small black disc front, small silver ring left
+
+scoreboard | final score 3 to 2 | score board in the stadium
+> a wide dark board shows the score 3:2 in bright yellow digits on two silver legs
+object, wide black box, huge yellow text 3:2 front, two silver legs
+
+red card | referee shows the red card | sent off the pitch
+> an angry referee in a yellow shirt and dark shorts holds up a red card
+person, reaching angry, yellow shirt, black shorts, holding tall red block
+
+surfboard | a surfboard | board for riding waves
+> a tall cyan board with a white line down the middle and an orange flower, a little tilted
+object, tall narrow cyan disc, tall white pole front, orange flower front upper, tilted left
+
+surfer | surfing a wave | catching a wave
+> a surfer in orange shorts stands on a board on blue waves
+person, dancing laughing, orange shorts, yellow hair, skin shirt
+on surfboard
+below sea
+
+snorkel and mask | snorkeling | diving mask
+> a blue diving mask with a wide bright glass and an orange tube with bubbles
+object, wide blue pillow, big wide cyan pillow front, tiny blue dome bottom, tall orange pole right upper, white bubbles of pole
+
+diving fins | flippers | swim fins
+> two green rubber fins, narrow at the foot and wide at the end, with yellow lines
+object, tall green lampshade, three thin yellow bars, black box top
+right object, tall green lampshade, three thin yellow bars, black box top
+
+kayak paddle | double paddle | canoe paddle
+> a long yellow stick with a blue blade at both ends, held at a slant
+object, long yellow pole, huge tall narrow blue disc top, huge tall narrow blue disc bottom, tilted right
+
+scuba tank | diving tank | oxygen bottle for diving
+> a tall yellow diving tank with a dark valve on top and a dark hose
+object, tall narrow yellow can, black band, small black block top, black curve right upper, white bubbles
+
+rock climbing | climber on a wall | bouldering
+> a climber in an orange shirt climbs a tall grey wall with colorful holds
+person, climbing, orange shirt, navy trousers
+behind object, tall grey block, sprinkles
+
+ice axe | pickaxe for climbing | ice climbing tool
+> a long blue shaft with a wide silver pick with two sharp ends on its top, a little tilted
+object, long blue pole, huge low silver roof top, black pole bottom, tilted right
+
+bicycle helmet | bike helmet | helmet for cycling
+> a round red helmet with three dark slots and a dark strap under the chin
+object, wide red dome, three narrow tall black disc front, small low black arch bottom upside-down
+
+racing helmet | motorbike helmet | race driver helmet
+> a round red helmet with a wide bright visor, a white stripe and a red chin
+object, tall red dome, low red pillow bottom, big wide cyan pillow front lower, tall white pole front upper
+
+bicycle | my new bike | a green bicycle
+> a green bicycle with two dark wheels and a red seat
+bike, bicycle, lime frame, silver wheels, red seat
+
+archery target | bullseye | arrow in the target
+> a round red and white target with rings, and a green arrow hits it from the right
+object, red disc, big white disc front, big red disc front of disc, big white disc front of disc, long thin lime arrow right upside-down
+
+bow and arrow | archery | shooting an arrow
+> a curved brown bow with a white string shoots a golden arrow with a silver tip to the right
+object, brown arch, thin white bar bottom, tall gold pole front, small silver triangle top, lying
+
+fencing sword | foil for fencing | epee
+> a long thin silver blade with a round golden guard and a dark grip, a little tilted
+object, gold dome, huge long thin silver blade top, short black pole bottom, tilted right
+
+dart | throwing darts | a dart arrow
+> a small golden dart with a sharp silver tip and red wings flies to the right
+object, thick gold pole, silver blade top, big red triangle bottom, lying
+
+karate suit | karate uniform | black belt in karate
+> a white karate jacket with a dark belt with a knot, and white trousers below it
+object, white shirt, black band bottom, small black ribbon front lower, huge white trousers bottom
+
+skateboard | a skateboard | skate board
+> a long pink board with two yellow wheels below it
+object, long magenta bar, two small yellow wheels
+
+kick scooter | scooter | push scooter for kids
+> a long blue board on two small wheels, with a tall steering pole and a dark handle on top
+object, long sky bar, two small black wheels, tall sky pole top right, black bar top of pole
+
+skydiver | parachute jump | skydiving
+> a happy person in red hangs on white strings below a huge orange and yellow parachute
+person, cheering laughing, red shirt, navy trousers
+top huge object, orange canopy, yellow bars, long white fringe
+
+hang glider | hang gliding | flying with a delta glider
+> a person in blue flies below a wide pink wing with a yellow stripe
+person, flying, blue shirt, navy trousers
+top huge object, wide low magenta roof, yellow band
+
+cricket | cricket bat and wicket | a wicket and a bat
+> three wooden sticks with a bar on top, next to them a flat bat and a small red ball
+object, tan bar, three long tan pole bottom
+right object, tall narrow amber block, brown pole top
+left tiny object, red ball
+
+hurdles | jumping over a hurdle | hurdle race
+> a runner in red jumps over a white hurdle with two dark legs
+person, jumping, red shirt, black shorts
+below big object, wide white bar, two long black legs
+
+torch for the games | sports torch | burning torch
+> a golden torch, narrow at the bottom, burns with a big orange flame
+object, narrow gold bucket, white band, huge orange flame top
+
+sports bottle | water bottle for the gym | drinking bottle
+> a tall cyan bottle with a dark lid, a white drop on it and a small spout
+object, tall cyan can, big white drop front, small low black box top, tiny black block top of box
+
+football shirt with number 10 | soccer jersey | shirt with my number
+> a red sports shirt with a big white number 10 on it
+object, red shirt, big white text 10 front
+
+football boots | soccer cleats | shoes with studs
+> a bright green sports shoe with white spikes below its sole and a white star
+object, lime shoe, six short white spikes bottom, white star front
+
+megaphone | loudspeaker for cheering | shouting into a megaphone
+> a red megaphone with a white mouthpiece opens wide to the left
+object, tall red lampshade, white box top, black handle right, lying
+
+foam finger | number one hand | we are number one
+> a huge blue foam hand with one finger up, a thumb and the number 1 on it
+object, blue block, tall narrow blue block top left, small blue box left, big white text 1 front
+
+gym bag | sports bag | duffel bag
+> a wide red bag with two dark straps and a round handle on top
+object, wide red pillow, two black bars, black strap
+
+finish line | crossing the finish line | end of the race
+> a wide white banner with the word FINISH hangs between two red poles
+object, wide low white box, black text FINISH front, red pole bottom left, red pole bottom right
+
+ski lift | cable car | gondola up the mountain
+> a red cabin with bright windows hangs on a dark cable
+object, red block, big two cyan windows, silver pole top, long black bar top of pole
+
+billiards | pool cue and ball | playing pool
+> a long brown cue hits a white ball, and a red ball lies in front of it
+object, white ball, huge long brown pole left, huge red ball right floating
+
+running shoe with wings | fast shoes | flying sneaker
+> a red running shoe with a white sole and a white wing on its heel flies fast
+object, red shoe, white wing top left, white zigzag
+
+pool table | billiard table | snooker table
+> a wide brown table with a green top, a white and a red ball and thick legs
+object, wide brown box, huge wide green box front, small white ball front left, small red ball front right, two thick brown legs
+
+champion belt | boxing champion belt | world champion
+> a big round golden plate with a red star in the middle of a wide dark belt
+object, gold disc, big amber ring front, red star front, wide black box sides
+
+football pitch | soccer field from above | playing field
+> a wide green field from above with a white frame, a middle line and a white circle
+object, wide green box, huge wide low white frame front, tall white pole front, small white ring front
+
+weightlifter | lifting weights | strong man with a barbell
+> a strong man in red holds a heavy barbell with red and yellow plates over his head
+person, lifting strong, red shirt, black shorts, holding barbell

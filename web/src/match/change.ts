@@ -1,0 +1,98 @@
+// Follow-ups to what is in the sky: "make it blue", "add a moon", "without the hat". The small model then gets the recipe
+// of the present shape together with the wish, and writes a new one.
+import { COLORS, isColor } from '../kits/pen.ts';
+import { inPhrases, isPhrases } from '../kits/thing.ts';
+import type { Library } from './library.ts';
+
+const IT = '(?:it|him|her|them|this|that|these|those|everything|everyone|all|the|its|his|their)';
+const NEAR = '(?:on|in|under|behind|beside|next to|around|above|over|below|in front of|to|left of|right of)';
+const POLITE = "(?:(?:ok|okay|and|but|then|also|please|no(?! more)|yes|great|nice|cool|can you|could you|can we|let's|lets|i want you to|you should|maybe|just)[, ]+)*";
+const HUE = `(?:(?:light|dark|bright) )?(?:${Object.keys(COLORS).join('|')}|gray|golden)`;
+const END = '(?: (?:please|pls|now|too|instead))*';
+const NUMBER = '(?:one|two|three|four|five)';
+const DO = '(?:make|turn|paint|color|colour|give|let|put|move|add|remove|with|without|it|he|she|they|write|change|the)';
+const CHANGES = [
+  // "make it blue", "give him a hat", "without the moon"
+  `(?:make|turn|paint|color|colour|give|let|rotate|flip|tilt|lean|lay|dress|have|surround|mirror|i want|i would like) ${IT}\\b(?! all$).*`,
+  '(?:put|move|now|and|remove|erase|replace|swap|without|with|how about|what about|get rid of)\\b.+', '(?:add|delete)\\b(?! to| button| friend| icon).+',
+  `change (?:${IT}|colou?rs?|to)\\b.*`, `take (?:off|away|${IT})\\b.*`, 'look (?:left|right|the other way|at me)', 'facing (?:left|right)', `upside down${END}`,
+  'write .+ (?:above|over|below|under|next to|at the|on|instead).*',
+  `(?:he|she|it|they) (?:should|must|needs?|could|has to|have to)\\b.*`, 'can (?:he|she|it|they)\\b.*', '(?:the|his|her|its|their) .+ should\\b.*', 'can (?:the|his|her|its|their) .+ be\\b.*',
+  // "longer legs", "two of them", "a red one"
+  `(?:an? )?(?:much )?(?:bigger|smaller|larger|longer|shorter|taller|thicker|thinner|fatter|rounder|wider|flatter|narrower|higher)(?: [a-z]+)?(?: [a-z]+)?${END}(?: and .+)?`,
+  `(?:${NUMBER} |some |a few |many )?more(?: [a-z]+)?${END}`, `(?:only|just) (?:${NUMBER}|the [a-z]+(?: [a-z]+)?)${END}`, `(?:make |i want )?${NUMBER}(?: of (?:them|these|those|it))?${END}(?: and .+)?`,
+  `(?:(?:in|all|everything) )*${HUE}${END}(?: and ${DO}\\b.+)?`, `(?:an?|the) ${HUE} (?:one|version)${END}(?: and .+)?`,
+  // "a moon above it", "a bear instead of the cat", "on the beach"
+  `(?!.* (?:with|that|and) )(?:an?|some|two|three|four|five|[a-z]+s) (?:[a-z]+ ){0,3}(?:${NEAR} (?:it|him|her|them)|all around|everywhere|in the (?:background|front|back))${END}`,
+  `(?!.* (?:with|that) )(?:an? )?(?:[a-z]+ ){1,3}instead(?: of (?:the|it|him|her|this|that)\\b.*)?(?: and .+)?`,
+  `(?:in the (?:rain|snow|sun|city|forest|woods|garden|mountains|desert|sea|sky|dark|night)|at (?:night|sunset|the beach)|on (?:the |an? )?(?:beach|moon|street|road|grass|snow|sand|water|ocean|sea|meadow|cloud|skateboard|surfboard|skis|sled|swing|rocket|ball|broom|ice)|under (?:the |an? )?(?:rainbow|moon|stars|sun|tree|umbrella))${END}(?: and .+)?`,
+];
+const CHANGE = new RegExp(`^${POLITE}(?:${CHANGES.join('|')})$`);
+const AGAIN = new RegExp(`^${POLITE}(?:(?:try |do (?:it|that) )?(?:again|once more)|another (?:one|idea|try|version|design|way)|(?:something|try something) (?:else|different|new)|different(?:ly)?|(?:a )?new idea|not like that)(?: please)?$`);
+const BACK = /^(?:please )?(?:undo(?: it| that)?|(?:go |no go )?back|(?:the )?(?:previous|last|old) one|revert)(?: please)?$/;
+const PART = new RegExp(`^${POLITE}(?:${HUE}) ([a-z]+)${END}(?: and .+)?$`);
+
+const plainText = (wish: string) => wish.toLowerCase().replace(/[^a-z0-9' -]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+/** What a wish means for the shape that is in the sky: change it, design it anew, or go back to the one before. */
+export function followUp(wish: string, recipe = ''): 'change' | 'again' | 'back' | undefined {
+  const text = plainText(wish);
+  if (BACK.test(text)) return 'back';
+  if (AGAIN.test(text)) return 'again';
+  // "Red shoes" is about the shoes that somebody in the sky wears, or about nothing that is there.
+  const part = PART.exec(text)?.[1]?.replace(/^(letters|words)$/, 'text');
+  return CHANGE.test(text) || (part && recipe.split(/[^a-z]+/).includes(part)) ? 'change' : undefined;
+}
+
+const COLORED = new RegExp(`^${POLITE}(?:(?:make|paint|turn|color|colour) (?:it|him|her|them) |in )?(${Object.keys(COLORS).join('|')})${END}$`);
+const SEATED = new RegExp(`^${POLITE}(?:put|let|set) (?:it|him|her|them) (?:(?:ride|stand|sit|fly|surf|balance) )?((?:on|in) .+?)${END}$`);
+const GIVEN = new RegExp(`^${POLITE}(?:add|with|put|give (?:it|him|her|them)|let (?:it|him|her|them) (?:wear|hold)) (an? [a-z ]+?)(?: (?:on|in) (?:it|him|her|them|(?:its|his|her|the) (?:head|hand|paw)))?${END}$`);
+
+/** A simple change as one wish, which needs no language model: "cat" and "give it a crown" become "cat with a crown". */
+export function inOne(title: string, wish: string): string | undefined {
+  const text = plainText(wish);
+  const color = COLORED.exec(text)?.[1];
+  if (color) return `${color} ${title.replace(new RegExp(`^(?:${Object.keys(COLORS).join('|')}) `), '')}`;
+  const seat = SEATED.exec(text)?.[1];
+  if (seat) return `${title} ${seat}`;
+  const given = GIVEN.exec(text)?.[1];
+  return given && `${title} with ${given}`;
+}
+
+const PLACED = /^(on|in|with|right|left|close|leash|above|top|below|behind|front|around|carrying) (.*)$/s;
+/** "top hat red" is how the short notation says "red top hat". */
+const colorFirst = (thing: string): string => {
+  const words = thing.split(' ');
+  return words.length > 1 && thing !== 'ice cream' && isColor(words.at(-1)!) ? `${words.at(-1)} ${words.slice(0, -1).join(' ')}` : thing;
+};
+
+/** Any recipe in phrases, so that it can be changed. What was drawn without words is used by its name. */
+export function readable(title: string, recipe: string, library: Library): string | undefined {
+  const thing = (said: string, name = ''): string | undefined => {
+    if (isPhrases(said) || /^(\S+ )?text /.test(said)) return said;
+    const words = inPhrases(said);
+    if (words) return words;
+    const entry = library.entries.find((entry) => entry.recipe === said);
+    if (entry) return `the ${entry.names[0]!}`;
+    // A shape of the library in another color.
+    const [color, ...rest] = name.split(' ');
+    const plain = color && isColor(color) ? library.named(rest.join(' ')) : undefined;
+    return plain ? `the ${plain.names[0]!}, ${color}` : undefined;
+  };
+  const [first, ...rest] = recipe.split(/[;\n](?=(?:wears|holds|on|in|with|right|left|close|leash|above|top|below|behind|front|around|carrying) )/);
+  let main = thing(first!, title);
+  const others: string[] = [];
+  for (const line of rest) {
+    const worn = /^(wears|holds) (.*)$/.exec(line);
+    if (worn) main &&= `${main}, ${worn[1] === 'wears' ? 'wearing' : 'holding'} ${colorFirst(worn[2]!)}`;
+    else {
+      const [, where, what] = PLACED.exec(line)!;
+      const said = thing(what!) ?? (/^[a-z ]+$/.test(what!) ? what : undefined);
+      if (!said) return undefined;
+      others.push(`${where === 'with' ? 'right' : where} ${said}`);
+    }
+  }
+  if (main) return [main, ...others].join('\n');
+  const whole = library.named(title);
+  return whole && `the ${whole.names[0]!}`;
+}

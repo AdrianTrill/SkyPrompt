@@ -1,0 +1,530 @@
+house with a garden | my home | a little house with a tree
+> a cream house with a red roof, cyan windows and a smoking chimney stands on green grass next to a round tree
+building, wide cream gable block, red roof, cyan windows, brown door, chimney
+right tree, green round crown
+below grass
+
+log cabin | wooden cabin | hut made of logs
+> a brown cabin made of long tan logs has a big snowy white roof and a small grey chimney
+object, wide brown box, four thin tan stripes, white roof top, tiny grey block top right of roof
+
+straw hut on the beach | bungalow | hut under a palm tree
+> a tan hut with a very wide roof of yellow straw stands on the sand next to a palm tree
+object, wide tan box, huge low gold lampshade top, amber fringe of lampshade, brown door
+right tree, green palm crown, tall trunk
+below sand
+
+house on stilts | stilt house in the water | fishing hut above the lake
+> a mint green hut with a rust red roof stands high above the water on four long brown legs
+object, wide mint box, rust roof top, brown door, four long brown legs, big water of legs
+
+mushroom house | house of a gnome | tiny house in a mushroom
+> a giant red mushroom with white dots has a brown door in its thick stem and a smoking chimney
+object, big red mushroom, small brown door, silver smoke
+
+gingerbread house | candy house | lebkuchenhaus
+> a brown gingerbread house has a rust roof with white icing, colorful candy on its wall and a white door
+object, wide brown box, rust roof top, white zigzag of roof, sprinkles, white door
+
+haunted house | spooky old house | halloween house with bats
+> a dark purple house with a crooked tall tower and yellow windows stands in front of a huge yellow moon, two bats fly above
+building, tall purple gable block, left narrow towering indigo cone block, black roof, yellow windows, orange door
+behind object, yellow disc
+above two small flyer, purple body, violet bat wings, ears face
+
+igloo | house made of ice | snow house at the north pole
+> a big white dome built from ice blocks with blue lines has a small round entrance
+object, big white dome, blue grid, sky dome front lower, small navy dome front lower of dome
+
+beach hut | colorful beach cabin | changing hut at the seaside
+> a sky blue hut with white stripes and a red roof stands on yellow sand
+object, sky block, white bars, red roof top, yellow door
+below sand
+
+barn with a silo | red barn on a farm | american farm
+> a wide red barn with a white door and a grey roof stands next to a tall silver silo
+building, wide red gable block, right narrow tall silver dome block, grey roof, no windows, wide white door
+
+old windmill | dutch windmill | windmill in holland
+> a tall tan windmill with a brown roof turns four long white blades
+building, tall tan gable block, brown roof, yellow windows, white door, rotor
+
+water mill | mill at the river | old mill with a water wheel
+> a cream house with a red roof has a big brown wheel at its side that turns in the water
+object, wide cream box, red roof top, two cyan windows, big brown wheel right lower, water
+
+lighthouse | red and white lighthouse | lighthouse shining at night
+> a tall white tower with red stripes sends two yellow beams of light to the left and to the right
+object, tall narrow white lampshade, three red stripes, small yellow block top, red roof top of block, huge long yellow wedge sides of block
+
+medieval castle | knight's castle | stone castle with towers
+> a grey stone castle with two tall towers under red roofs has yellow windows, a wide brown gate and a flag
+building, wide grey crenel block, left narrow tall grey cone block, right narrow tall grey cone block, red roof, yellow windows, wide brown door, flag
+
+princess castle | pink fairytale castle | castle of my dreams
+> a pink castle with a high tower in the middle and two more towers has purple pointed roofs and yellow windows
+building, wide pink crenel block, top narrow tall rose cone block, left narrow tall rose cone block, right narrow tall rose cone block, purple roof, yellow windows, violet door
+
+ice castle | frozen palace | snow queen's castle
+> a glittering castle of cyan ice has white pointed towers and a white star on top
+building, wide cyan flat block, top tall sky spire block, left narrow tall cyan spire block, right narrow tall cyan spire block, white roof, white windows, blue door, star
+
+sandcastle | sand castle with a flag | building a sandcastle at the beach
+> a yellow sandcastle with two towers and a red flag stands next to a small cyan bucket
+building, wide amber crenel block, left narrow tall amber crenel block, right narrow tall amber crenel block, no windows, red door, flag
+right tiny object, cyan bucket, white handle top
+
+wizard tower | magic tower | tower of a sorcerer at night
+> a narrow high indigo tower with a pointed purple roof and yellow windows stands between yellow stars
+building, narrow towering indigo cone block, purple roof, yellow windows, gold door, moon
+around five tiny object, yellow star
+
+big ben | clock tower in london | famous clock tower
+> a very tall tan tower carries a big white clock near its top and ends in a pointed gold roof
+object, tall narrow tan block, amber block top, big white clock of block, huge tall gold triangle top of block, wide tan bar bottom
+
+cathedral | gothic cathedral with two towers | big old church
+> a silver cathedral with two very tall pointed towers, cyan windows and a wide brown door
+building, wide silver gable block, left narrow towering silver spire block, right narrow towering silver spire block, indigo roof, cyan windows, wide brown door
+
+village church | small white chapel | church with a cross on top
+> a white church with a tall pointed blue tower and a gold cross stands on green grass
+building, wide white gable block, left narrow tall white spire block, blue roof, yellow windows, brown door, cross
+below grass
+
+mosque | mosque with minarets | blue mosque
+> a white mosque with a big teal dome and a gold crescent stands between two thin tall towers
+building, wide white dome block, left narrow towering white cone block, right narrow towering white cone block, teal roof, gold windows, wide teal door, moon
+
+greek temple | parthenon | ancient temple with columns
+> a white greek temple with a flat triangle roof stands on five thick columns and wide stairs
+object, wide thick white bar, white roof top, five small thick silver pole bottom, wide thick white bar bottom of pole
+
+hindu temple | indian temple | colorful temple in india
+> an orange temple tower gets narrower to the top, has yellow stripes, a gold dome and a purple door
+object, tall orange lampshade, four yellow stripes, gold dome top, red flag top of dome, purple door
+
+pagoda | chinese pagoda | temple in kyoto
+> a red pagoda has three floors with curved green roofs, each one smaller than the one below
+building, wide red pagoda block, top red pagoda block, top narrow red pagoda block, green roof, yellow windows, brown door
+
+torii gate | red gate in japan | shinto shrine gate
+> a tall red gate with two thick posts and two long bars across the top stands in the water
+object, long thick red bar, two thick red pole bottom, long black bar top, red bar bottom floating, water of pole
+
+pyramids of egypt | three pyramids in the desert | giza
+> three golden pyramids of different sizes stand on yellow sand
+object, big gold triangle, amber stripes
+left small object, gold triangle, amber stripes
+right object, gold triangle, amber stripes
+below sand
+
+mayan pyramid | aztec temple in the jungle | step pyramid
+> a green stone pyramid with three wide steps has a long tan staircase and a small temple on top
+object, wide low olive box, wide low forest box top, wide low olive box top of box, small tan block top of box, tall tan box front
+
+stonehenge | old stone circle | ancient stones in england
+> two gates of heavy grey stones, each with a flat stone on two standing stones, stand on green grass
+object, thick grey bar, two small tall narrow grey block bottom
+right object, thick grey bar, two small tall narrow grey block bottom
+below grass
+
+arc de triomphe | triumphal arch in paris | big stone arch
+> a massive tan stone arch with a cream edge and a brown band stands on two thick legs
+object, wide tan box, narrow tan block bottom left, narrow tan block bottom right, cream bar top, brown band
+
+colosseum | roman arena | the colosseum in rome
+> a long round tan arena has two rows of dark arches, and its broken upper wall rises a little to the right
+object, long tan pillow, six tall black dome front lower, six tall black dome front upper, huge flat amber wedge top
+
+leaning tower of pisa | crooked tower in italy | tower that is about to fall
+> a white round tower with six floors and a small top floor leans far to the right
+object, tall narrow white block, six grey stripes, small white block top, tilted right
+
+eiffel tower | paris tower | tour eiffel
+> a tall gold iron tower stands on a wide arch, gets thinner in the middle and ends in a thin top
+object, tall narrow gold lampshade, small gold arch bottom, small amber bar bottom, tall narrow gold triangle top, tiny amber bar top
+
+statue of liberty | new york statue with a torch
+> a mint green woman with a crown in a long gown holds up a burning torch on a tan stone block
+person, waving, mint gown, mint skin, mint hair, wearing gold crown, holding torch
+on small object, tan block, wide tan bar bottom
+
+tower bridge | bridge with two towers in london
+> two tan towers with pointed blue roofs stand in the water and carry a long sky blue bridge
+object, long thick sky bar, small tall narrow tan block top left, blue cone top of block, small tall narrow tan block top right, blue cone top of block, tiny tan block bottom left, tiny tan block bottom right, small thick sky bar top floating
+below sea
+
+golden gate bridge | red suspension bridge | bridge in san francisco
+> a long red bridge hangs on a curved cable between two high red towers over the blue water
+object, long thick red bar, tiny tall red ladder top left, tiny tall red ladder top right, small low red arch top upside-down, tiny narrow red block bottom left, tiny narrow red block bottom right
+below sea
+
+old stone bridge | bridge over a river | stone bridge with arches
+> a long grey stone bridge with three round arches crosses the blue river
+object, long thick grey bar, three small grey arch bottom, water of arch
+
+tv tower | television tower | berlin tv tower
+> a very tall silver tower with a big shining ball near the top and a long red antenna
+object, tall thick silver pole, big silver ball top, white band of ball, long red pole top of ball, wide grey dome bottom
+
+empire state building | art deco skyscraper | tall skyscraper in new york
+> a high grey skyscraper with yellow windows gets narrower in steps and ends in a pointed spire
+building, wide tall silver flat block, top tall silver flat block, top narrow silver spire block, blue roof, yellow windows, brown door
+
+sydney opera house | opera house in australia | white opera house at the harbor
+> white and silver shells like sails, each one smaller than the one before, stand on a long tan base at the water
+object, long low tan box, big white fin top left, silver fin top, small white fin top right, water
+
+taj mahal | white palace in india | white marble tomb
+> a white palace with a big onion dome and a wide dark gate stands between two thin towers
+building, wide white onion block, left narrow white dome block, left narrow tall silver dome block, right narrow white dome block, right narrow tall silver dome block, silver roof, no windows, wide navy door
+
+russian church | st basil's cathedral | colorful onion domes in moscow
+> a rust red church carries three big onion domes in green, blue and yellow
+object, wide rust box, huge green drop top, big blue drop top left, big gold drop top right, three yellow windows, white door
+
+temple of heaven | chinese temple with blue roofs | round temple in beijing
+> a red temple with two blue roofs on top of each other and a gold ball stands on a white base
+object, wide low red box, blue roof top, small low red box top of roof, blue roof top of box, small gold ball top of roof, wide white bar bottom
+
+louvre pyramid | glass pyramid in paris | museum with a glass pyramid
+> a big cyan glass pyramid with white lines stands in front of a wide tan palace with many windows
+object, cyan triangle, white grid
+behind building, huge tan flat block, left tall tan hip block, right tall tan hip block, blue roof, yellow windows, no door
+
+capitol | government building with a white dome | parliament
+> a wide white building with silver columns, a round dome in the middle and a red flag on top
+building, huge white flat block, top low white dome block, sky roof, no windows, silver columns
+top small object, silver pole, red flag right upper
+
+great wall of china | long wall over the mountains | ancient stone wall
+> a very long tan wall with teeth on top and a high watchtower in the middle runs past a green mountain
+building, narrow tall tan crenel block, left huge low tan crenel block, right huge low tan crenel block, no windows, brown door
+behind small object, wide forest mountain
+
+easter island head | moai | stone head statue
+> a tall grey stone head with a dark brow, a very long nose and a thin mouth stands on its round shoulders
+object, tall narrow grey block, thick navy bar front upper, tall narrow white triangle front, navy bar front lower, tiny tall silver box sides, big low grey dome bottom
+
+nuclear power plant | power station | cooling towers
+> two wide grey cooling towers blow big white clouds of steam into the sky
+object, big silver lampshade, white smoke
+right object, big silver lampshade, white smoke
+
+factory | factory with a smoking chimney | industry
+> an orange factory with a jagged red roof and yellow windows stands next to a tall brown chimney with grey smoke
+object, wide orange box, three red wedge top, five yellow windows
+right object, tall narrow brown block, grey smoke
+
+oil rig | oil platform in the sea | drilling platform
+> a yellow platform with a tall ladder tower and an orange flame stands on four thick legs in the sea
+object, long thick yellow bar, tiny thick red ladder top, small orange flame top right, small red block top left, four short thick silver legs
+below sea
+
+water tower | big water tank on legs | old wild west water tower
+> a big round red tank with a pointed roof stands on three long brown legs
+object, wide red barrel, grey roof top, three long brown legs
+
+wind turbine | wind power | wind farm with three wind turbines
+> three tall white wind turbines with three blades each stand on green grass
+object, long white pole, huge white propeller top
+left small object, long white pole, huge white propeller top
+right small object, long white pole, huge white propeller top
+below grass
+
+house with solar panels | green energy house | solar roof
+> a white house with blue solar panels on its roof stands under a bright yellow sun
+object, wide white box, sky roof top, wide navy box front of roof, white grid of box, green door, two cyan windows
+above tiny object, yellow ball, rays
+
+school with a clock | elementary school | back to school
+> a wide yellow school with many cyan windows has an orange tower with a red roof and a clock
+building, huge amber flat block, top orange gable block, red roof, cyan windows, brown door, clock
+
+hospital | clinic with a red cross | hospital building
+> a tall white hospital with cyan windows and two lower wings has a big red cross on its roof
+building, tall white flat block, left white flat block, right white flat block, cyan windows, wide blue door
+top small object, red plus
+
+fire station | fire department | firehouse
+> a red fire station with two white garage doors and a tall tower with a gold bell
+object, wide red block, two big white block front lower, silver bar top, tall narrow crimson block right, grey roof top of block, big gold bell front upper of block
+
+post office | mail office | place where you send letters
+> a yellow building with a blue roof and a brown door shows a big white envelope
+object, wide yellow block, blue roof top, huge white envelope front upper, brown door
+
+cinema | movie theater | going to the movies
+> a navy cinema with a red door carries the word CINEMA in yellow letters, a red bucket of popcorn stands next to it
+building, wide navy flat block, yellow windows, wide red door
+above huge yellow text CINEMA
+right small object, red bucket, white bars, white cloud top
+
+circus tent | big top | the circus is in town
+> a big tent with red and white stripes and a pointed red roof carries a small yellow flag
+object, wide white box, five red bars, big red roof top, tiny yellow flag top of roof, big gold door
+
+football stadium | soccer stadium | stadium from above
+> a wide silver stadium seen from above with a green field, a white center circle and a white line
+object, wide silver disc, big green box front, small white ring front, thin white pole front
+
+train station | railway station | main station with a clock
+> a big tan station hall with a round roof and a clock stands behind a red train on its rails
+train, bullet, red body, white trim, no wagons
+behind building, huge tan dome block, green roof, yellow windows, no door, clock
+
+airport tower | control tower | airport with a plane
+> a tall white tower with a wide cyan glass top stands next to a small airplane that takes off
+object, tall narrow white bucket upside-down, huge wide cyan bowl top, white dome top of bowl, red antenna of dome
+right small plane, jet, white body, blue wings, red details, tilted right
+
+gas station | petrol station | filling up the car
+> a blue car stands next to a yellow gas pump under a wide red roof on two white posts
+car, hatch, blue body
+left tiny object, tall yellow block, cyan box front upper, thick black curve right
+behind object, long thick red bar, two small thick white pole bottom
+
+supermarket | grocery store | shop with a striped roof
+> a white shop with a red and white striped roof and a green door carries the green word MARKET
+building, wide white flat block, red roof, cyan windows, green door, awning
+top object, big green text MARKET
+
+bakery | bread shop | bakery with a giant loaf on the roof
+> a tan shop with a red and white awning carries a giant golden loaf of bread on its roof
+building, wide tan flat block, red roof, yellow windows, brown door, awning
+top object, amber loaf
+
+coffee shop | cafe | coffee house
+> a brown cafe with a red and white awning carries a giant red cup with white steam on its roof
+building, wide brown flat block, red roof, yellow windows, cream door, awning
+top object, red mug, white steam
+
+flower shop | florist | shop full of flowers
+> a pink shop with a striped awning stands between two big flowers in red and yellow
+building, wide pink flat block, magenta roof, cyan windows, purple door, awning
+left small flower, red petals
+right small flower, yellow petals, orange center
+
+pizza restaurant | pizzeria | italian restaurant
+> a green shop with a striped awning carries a giant round pizza with red and yellow dots
+building, wide green flat block, red roof, yellow windows, brown door, awning
+top object, amber disc, big red disc front, yellow dots of disc
+
+candy shop | sweet shop | candy store
+> a rose shop with a striped awning stands between two giant round lollipops
+building, wide rose flat block, magenta roof, white windows, purple door, awning
+left small object, magenta disc, white spiral front, white pole bottom
+right small object, cyan disc, white spiral front, white pole bottom
+
+hotel | hotel at night | grand hotel
+> a tall blue hotel with many yellow windows carries the word HOTEL in red letters above its roof
+building, wide tall indigo flat block, yellow windows, wide gold door
+above big red text HOTEL
+
+princess on her tower | princess waiting in the tower | girl with golden hair in a castle tower
+> a princess with very long golden hair, a pink gown and a crown waves from the top of a grey tower
+person, waving smiling, pink gown, long yellow hair, wearing gold crown
+in small object, tall grey block, four tiny grey block top, navy windows, brown door
+
+greenhouse | glass house full of plants | gardener's greenhouse
+> a mint green glass house with white lines and a pointed roof is full of green plants and red tomatoes
+object, wide teal box, white grid, mint roof top, three green cactus front lower, four red dots
+
+dog house | dog in front of its kennel | dog kennel
+> a brown dog sits next to a small brown dog house with a red roof and a round dark door
+animal, sitting, brown body, floppy ears, white muzzle, thin tail
+left object, tan block, red roof top, big black dome front lower
+
+bird house | nesting box | birdhouse in the garden
+> a yellow bird house with a red roof and a round hole stands on a pole, a small blue bird sits on the roof
+object, yellow block, red roof top, big black disc front, long thick brown pole bottom
+top tiny bird, blue body, white belly, sky wings, orange beak
+
+beehive | honey bee and her hive | bee house
+> a yellow bee with black stripes and white wings flies above a big golden beehive with a dark entrance
+object, big amber egg, four brown stripes, black disc front lower
+above flyer, stout yellow body, white bee wings, black stripes, feelers face
+
+wishing well | old well in the village | water well
+> a round grey stone well with a red roof on two brown posts, a small bucket hangs on a rope
+object, wide grey box, white grid, two short thick brown pole top, wide red roof top of pole, short tan rope bottom of roof, small brown bucket bottom of rope
+
+fountain | fountain in the park | water fountain
+> a grey stone fountain with two bowls sprays cyan water up into the air and lets it fall down
+object, wide grey bowl, short thick silver pole top, huge wide silver bowl top of pole, cyan fringe of bowl, huge cyan sparks of bowl
+
+iron gate | palace gate | garden gate
+> a high golden gate with vertical bars and a round top stands between two grey stone posts
+object, big gold arch, five gold bars, tall narrow grey block sides, small white ball top of arch
+
+white picket fence | house with a white garden fence | american dream house
+> a sky blue house with a red roof stands behind a long white wooden fence with pointed boards
+building, wide sky gable block, red roof, yellow windows, white door
+front huge object, long white comb upside-down
+
+man in prison | jail | locked up behind bars
+> a sad man in orange clothes stands behind the thick grey bars of a prison window
+person, sad, orange shirt, orange trousers
+front huge object, grey frame, five grey bars
+
+ancient ruins | broken columns | ruins of a temple
+> an old white temple with five columns has only half of its roof left, a grey rock lies next to it
+object, wide thick white bar, big white wedge top left, five small thick silver pole bottom, wide thick white bar bottom of pole
+right tiny object, grey rock
+
+camping tent | tent with a light inside | sleeping in a tent
+> a big orange tent glows with yellow light from its open door under a small moon
+object, big orange yellow tent
+above tiny object, white moon
+
+tipi | teepee | native american tent
+> a tall tan tent with a red zigzag line and a brown door, two wooden poles cross at the top
+object, tall tan triangle, tiny thick brown pole top tilted left, tiny thick brown pole top tilted right, red zigzag, brown triangle front lower
+
+yurt | mongolian tent | round tent of the nomads
+> a round white tent with a low roof has a red zigzag pattern and an orange door
+object, wide white box, low silver dome top, red zigzag, big orange door
+
+moon base | houses on the moon | future city on the moon
+> three silver domes with cyan windows and an antenna stand on a grey moon hill, the blue earth floats above
+object, big silver dome, three cyan windows, antenna
+left small object, big silver dome, two cyan windows
+right small object, big silver dome, two cyan windows
+on small object, long grey hill
+above object, blue ball, green cloud front
+
+red phone booth | telephone box in london | phone box
+> a tall red phone booth with cyan windows, white lines and a small round top
+object, tall narrow red block, huge tall cyan box front, white grid of box, white band top, small red dome top
+
+lemonade stand | market stall | kids selling lemonade
+> a tan wooden stand with a red roof on two posts sells yellow lemons and a big glass of lemonade
+object, wide tan box, two thick brown pole top, wide red canopy top of pole, three tiny yellow ball top, big white yellow glass front
+
+merry-go-round | carousel at the fair | horse carousel
+> a white horse with a pink mane jumps on a carousel with a pointed red roof and gold poles
+animal, jumping, white body, long legs, long neck, pink horse mane, small head, long snout, flowing tail
+behind object, wide red roof, wide gold bar bottom, two thick gold pole bottom, wide magenta bar bottom of pole
+
+ferris wheel | big wheel at the fair | giant observation wheel
+> a giant silver wheel with eight round red cabins stands on two long blue legs
+object, big silver wheel, eight small red ball around, two long thick blue legs
+
+castle in the clouds | floating castle | kingdom in the sky
+> a lilac castle with two towers and purple roofs stands on a big white cloud
+building, wide lilac gable block, left narrow tall lilac cone block, right narrow tall lilac cone block, purple roof, yellow windows, gold door
+on object, wide white cloud
+
+atlantis | underwater city | city under the sea
+> a teal city with round domes and yellow windows stands under the sea between small orange fish
+building, wide teal dome block, left narrow tall teal dome block, right narrow tall teal dome block, cyan roof, yellow windows, navy door
+above three tiny fish, orange body, bubbles
+
+little village | small town | row of colorful houses
+> colorful small houses with red roofs stand close together next to a white church tower
+building, cream gable block, left low sky gable block, left narrow tall yellow gable block, right narrow tall white spire block, right low pink gable block, red roof, cyan windows, brown door
+
+outhouse | wooden toilet in the garden | toilet hut with a heart
+> a narrow brown wooden hut with a grey roof has a big yellow heart near the top
+object, tall narrow brown block, grey roof top, big yellow heart front upper, rust bar front lower
+
+tree house | house in a tree | kids' treehouse
+> a small wooden house with a red roof and a yellow ladder sits in the crown of a big green tree
+tree, wide green round crown, thick trunk, tree house
+
+sail shaped hotel in dubai | burj al arab | hotel that looks like a sail
+> a tall white tower shaped like a sail with sky blue lines stands in the sea
+object, tall white sail, five sky stripes
+below sea
+
+space needle | tower with a restaurant on top | viewing tower in seattle
+> a slim white tower carries a wide flat silver plate with a sky blue dome and a red antenna
+object, long thick white pole, huge silver plate top, small sky dome top of plate, red antenna of dome, white triangle bottom
+
+obelisk | egyptian stone needle | cleopatra's needle
+> a tall narrow golden stone with a pointed tip and dark signs stands on a wide base in the sand
+object, tall narrow amber block, gold triangle top, navy eye front upper, navy zigzag, wide tan bar bottom
+below sand
+
+lifeguard tower | lifeguard hut at the beach | rescue tower on the beach
+> a red hut with a white roof and a white cross stands on two high legs in the yellow sand
+object, wide red box, white roof top, big white plus front, two white legs, tan ladder right lower
+below sand
+
+japanese castle | samurai castle | castle in osaka
+> a white castle with three floors gets smaller to the top, each floor has a curved navy roof
+building, huge white pagoda block, top wide white pagoda block, top white pagoda block, navy roof, blue windows, brown door
+
+sagrada familia | cathedral in barcelona | church with many towers
+> a golden church has five very tall pointed towers, the highest one in the middle carries a star
+building, narrow towering tan spire block, left narrow tall amber spire block, left narrow amber spire block, right narrow tall amber spire block, right narrow amber spire block, orange roof, yellow windows, star
+
+house on fire | burning house | my house is burning
+> a cream house with a red roof and yellow windows burns, big orange flames come out of the roof
+object, wide cream box, red roof top, three yellow windows, brown door, big orange flames top of roof
+
+cozy house in winter | snowed in house | christmas cottage
+> a small red house with a thick white snow roof and yellow windows stands in the snow next to a snowy pine
+object, wide red box, white roof top, two yellow windows, brown door
+right tree, green pine crown, snow
+below snow
+
+tombstone | grave | rest in peace
+> a silver stone with a round top and the dark letters RIP stands on green grass
+object, tall silver block, silver dome top, big navy text RIP front upper
+below grass
+
+upside down house | house standing on its head | the crazy house
+> a sky blue house stands on its red roof, the door and the windows are upside down
+building, wide sky gable block, red roof, yellow windows, brown door, upside-down
+
+hut on chicken legs | baba yaga's house | walking house
+> a brown wooden hut with a gold roof and yellow windows walks on two long orange chicken legs
+object, brown block, gold roof top, two yellow windows, two long thick orange legs, two big orange feet of legs
+
+boot house | the old woman who lived in a shoe | house made from a boot
+> a giant brown boot with a yellow window and a white door has a small red roof on top
+object, big brown boot, small yellow block front upper, small white door, small red roof top left
+
+pumpkin house | house in a pumpkin | halloween cottage
+> a round orange pumpkin with a green stem has a brown door and two glowing yellow windows
+object, orange ball, tall orange oval back left, tall orange oval back right, green stem, two yellow windows, brown door
+
+city skyline | skyscrapers | downtown
+> five skyscrapers of different heights in blue, purple and grey stand side by side with many yellow windows
+building, narrow towering sky spire block, left wide tall indigo flat block, left narrow purple flat block, right tall violet flat block, right narrow tall silver flat block, blue roof, yellow windows, no door
+
+construction site | building under construction | crane builds a house
+> an orange building frame without walls stands next to a tall yellow crane that lifts a red block
+object, big orange frame, orange grid
+right big object, tall yellow ladder, big wide yellow bar top, short white rope bottom left of bar, red block bottom of rope
+
+playground slide | kids' slide | yellow slide with a ladder
+> a long yellow slide goes down to the left from a silver ladder
+object, big yellow wedge, orange band top, small silver ladder right
+
+home sweet home | i love my home | house full of love
+> a small cream house with a red roof and a smoking chimney stands under a big red heart
+building, wide cream gable block, red roof, yellow windows, green door, chimney
+above object, red heart
+
+neuschwanstein | white castle in the alps | fairy tale castle in the mountains
+> a white castle with high pointed towers and blue roofs stands in front of snowy mountains
+building, wide white gable block, left narrow towering white cone block, right narrow tall white cone block, blue roof, yellow windows, brown door
+behind object, wide indigo mountain
+
+bank | bank building with columns | place full of money
+> a cream building with a flat triangle roof and gold columns has the word BANK above it
+building, wide cream gable block, amber roof, no windows, gold columns
+above big gold text BANK
+
+wedding chapel | small church for a wedding | getting married in a white chapel
+> a small white church with a pink pointed tower stands between red hearts
+building, wide white gable block, top narrow white spire block, pink roof, rose windows, pink door
+around five tiny object, red heart
+
+trojan horse | giant wooden horse on wheels
+> a giant brown wooden horse with a rust red mane stands on a long tan board with two black wheels
+animal, standing, stout brown body, thick legs, thick neck, rust horse mane, long snout, flowing tail
+on object, long thick tan bar, two small black wheels

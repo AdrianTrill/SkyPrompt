@@ -1,214 +1,168 @@
-// A recipe describes a shape in a few words, and the kits turn it into parts. It is short enough for a
-// small language model to write, and like a shape it is data, never code.
+// A recipe describes a scene in a few lines. It is short enough for a small language model to write, and like a shape
+// it is data, never code. The first line is a thing (thing.ts explains the notations). Every other line starts with a
+// word that says how it belongs to what is there already:
 //
-//   beast legs 1.4 neck 1.1 52 mane horse tail horse color brown second cream pose run
-//   wears top hat red
-//   on surfboard
+//   animal, sitting, stout brown body, short legs, round ears, wearing gold crown
+//   on object, long magenta bar, two cyan wheels
+//   left small the mouse
+//   above three tiny object, red heart
 //
-// The first line is one kit with its options, the name of a ride, or a sketch of several lines. Then come things to
-// wear or to hold, and what it stands on (on), sits in (in), or stands next to (with). Lines can also be separated
-// by ";".
+// on, in: it is below the others, and they stand on it or sit in it
+// right, left, above, top, below, behind, front: where it is ("top" touches, "above" floats). close: right and touching. leash: right, on a leash
+// around: several of it all around. carrying: it is on the back of the first thing
+// below sea, grass, sand, snow, road or floor: the ground under everything
+// wears, holds, with: the same as "wearing", "holding" and "right", in the older notation
+//
+// Lines can also be separated by ";".
 import { parseShape, type Shape } from '../shape.ts';
-import { beast, beastDefaults } from './beast.ts';
-import { bird, birdDefaults, flyer, flyerDefaults } from './birds.ts';
-import { biped, bipedDefaults, bug, bugDefaults, cub, cubDefaults, fish, fishDefaults, octopus, octopusDefaults } from './creatures.ts';
-import { plane, planeDefaults, rocket, rocketDefaults, ship, shipDefaults } from './craft.ts';
-import { finish, hex, isColor, place, placeModel, type Model } from './pen.ts';
-import { BOTH_HANDS, HATS, PROPS, SKETCHED_PROPS, face, faceDefaults, flag, flagDefaults, person, personDefaults } from './people.ts';
-import { building, buildingDefaults, flower, flowerDefaults, tree, treeDefaults } from './places.ts';
+import { KITS, readOptions } from './kits.ts';
+import { area, finish, panel, placeModel, shade, tube, type Model, type Piece, type Point } from './pen.ts';
 import { RIDES, SEATS } from './rides.ts';
-import { RecipeError, bounds, isSketch, sketch } from './sketch.ts';
-import { car, carDefaults, cycle, cycleDefaults, train, trainDefaults } from './vehicles.ts';
+import { RecipeError, isSketch, sketch } from './sketch.ts';
+import { READ, amount, hold, isPhrases, measure, readShort, readThing, wear, works, type Known } from './thing.ts';
 
-type Option = string | number | number[] | string[][];
-type Options = Record<string, Option>;
-interface Kit {
-  defaults: Options;
-  words: Record<string, readonly string[]>; // what an option may say
-  lists: readonly string[]; // options that take any number of values
-  build(options: never): Model;
-}
-const kit = <T extends Options>(defaults: T, build: (options: T) => Model, words: Record<string, string> = {}, lists: readonly string[] = []): Kit => ({
-  defaults,
-  lists,
-  build,
-  words: Object.fromEntries(Object.entries(words).map(([key, list]) => [key, list.split(' ')])),
-});
+export { KITS } from './kits.ts';
+export { inPhrases, type Known } from './thing.ts';
 
-export const KITS: Record<string, Kit> = {
-  beast: kit(beastDefaults, beast, {
-    ears: 'pointed round floppy long big small none',
-    tail: 'thin bushy plume horse curly tuft stub up long flat none',
-    horns: 'none cow goat ram antlers unicorn rhino spear',
-    mane: 'none horse lion',
-    coat: 'plain stripes spots patches',
-    extra: 'none hump humps trunk shell spikes plates wings',
-    pose: 'stand walk run jump sit lie sleep',
-  }),
-  cub: kit(cubDefaults, cub, {
-    ears: 'round pointed long big floppy small side none',
-    coat: 'plain belly patches stripes',
-    nose: 'muzzle dot pig big beak none',
-    tail: 'none thin bushy curl',
-    pose: 'sit wave hug stand',
-  }),
-  biped: kit(bipedDefaults, biped, { mouth: 'open closed', extra: 'none spikes sail pouch crest ears' }),
-  bird: kit(birdDefaults, bird, {
-    beak: 'cone hook long flat huge pouch down',
-    tail: 'short long fan rooster fork none',
-    crest: 'none comb plume tuft',
-  }),
-  flyer: kit(flyerDefaults, flyer, {
-    wings: 'feather bat dragon butterfly moth bee dragonfly angel',
-    face: 'beak bird ears horns feelers none',
-    tail: 'fan none long spade fork',
-    coat: 'plain stripes spots',
-  }),
-  fish: kit(fishDefaults, fish, {
-    tail: 'fork fan whale round',
-    fin: 'small shark long spiky none',
-    nose: 'none sword bottle horn hammer',
-    coat: 'plain stripes spots belly',
-    pose: 'swim jump',
-    extra: 'none spout water bubbles lantern',
-  }),
-  bug: kit(bugDefaults, bug, { claws: 'none crab small', tail: 'none sting fan', coat: 'plain spots stripes split' }, ['body']),
-  octopus: kit(octopusDefaults, octopus, { form: 'round bell arrow', eyes: 'big small none' }),
-  person: kit(personDefaults, person, {
-    pose: 'stand wave dance run jump sit yoga kick cheer walk bow hero swim hold',
-    outfit: 'plain dress gown suit robe armor coat apron tutu shorts spacesuit cape tail skirt kimono bones',
-    haircut: 'short long bun ponytail bald afro curly beard bigbeard',
-    look: 'plain smile mask skull visor clown zombie ghost',
-  }),
-  face: kit(faceDefaults, face, {
-    ears: 'none cat bear bunny dog mouse pig horse fox elephant',
-    eyes: 'dot big happy sleepy wink heart star angry cross wide sun',
-    mouth: 'smile grin sad open flat tongue cat beak kiss teeth zigzag none',
-    nose: 'none dot pig long triangle muzzle trunk',
-    extra: 'none tears blush whiskers mane patches stripes horns glasses mustache halo teardrop antlers sweat hearts fire',
-  }),
-  car: kit(carDefaults, car, {
-    style: 'sedan sports race convertible hatch suv van bus pickup truck limo vintage buggy',
-    extra: 'none siren sign ladder stripe luggage cross mixer cone dump tank crane logs bed wing doubledecker tree surfboard',
-  }),
-  train: kit(trainDefaults, train, { style: 'steam bullet tram' }),
-  cycle: kit(cycleDefaults, cycle, { style: 'bicycle motorcycle moped unicycle trike', extra: 'none basket' }),
-  ship: kit(shipDefaults, ship, { style: 'sail junk viking steam cruise cargo tug yacht speed sub carrier row gondola', extra: 'none skull cannons' }),
-  plane: kit(planeDefaults, plane, { style: 'jet prop fighter glider biplane shuttle' }),
-  rocket: kit(rocketDefaults, rocket, { style: 'rocket capsule saucer satellite station' }),
-  building: kit(buildingDefaults, building, { extra: 'none chimney cross redcross moon star flag clock rotor bell columns awning' }),
-  tree: kit(treeDefaults, tree, {
-    crown: 'round pine palm willow bare tall cloud umbrella heart bush',
-    extra: 'none fruit blossom snow lights swing nest house island',
-  }),
-  flower: kit(flowerDefaults, flower, { form: 'open cup bell spiral puff spike', leaves: 'wide long none pads' }),
-  flag: kit(flagDefaults, flag, { stripes: 'across down cross plain bend', sign: 'none disc star stars moon sun leaf triangle corner plus ring' }),
-};
+const CONNECTORS = ['wears', 'holds', 'on', 'in', 'with', 'right', 'left', 'close', 'leash', 'above', 'top', 'below', 'behind', 'front', 'around', 'carrying'] as const;
 
-const isNumber = (word: string) => /^-?(\d+\.?\d*|\.\d+)$/.test(word);
-const COLOR_OPTIONS = new Set(['color', 'second', 'accent', 'third', 'skin', 'hair', 'roof', 'mark']);
+/** How large something is, compared with the first thing, if nobody says it. */
+const USUAL: Readonly<Record<string, number>> = { right: 1, left: 1, close: 1, leash: 0.6, above: 0.6, top: 0.6, below: 0.6, behind: 1.5, front: 0.45, around: 0.26, carrying: 0.5 };
+const GROUPED = /^(bird|flyer|plane|fish)\b/;
 
-function readOptions(name: string, words: string[]): Options {
-  const { defaults, words: allowed, lists } = KITS[name]!;
-  const options: Options = structuredClone(defaults);
-  const repeated = new Set<string>();
-  while (words.length > 0) {
-    const key = words.shift()!;
-    if (!Object.hasOwn(defaults, key)) throw new RecipeError(`"${key}" is not an option of ${name}`);
-    const values: string[] = [];
-    while (words.length > 0 && !Object.hasOwn(defaults, words[0]!)) values.push(words.shift()!);
-    const before = defaults[key]!;
-    if (values.length === 0) throw new RecipeError(`${name} ${key} has no value`);
-    if (Array.isArray(before) && (before.length === 0 || Array.isArray(before[0]))) {
-      // An option that can be given several times, like the blocks of a building.
-      if (!repeated.has(key)) options[key] = [];
-      repeated.add(key);
-      (options[key] as string[][]).push(values);
-      continue;
-    }
-    if (typeof before === 'string') {
-      const word = values.join(' ');
-      if (COLOR_OPTIONS.has(key) ? !isColor(word) : allowed[key] && !allowed[key].includes(word)) throw new RecipeError(`${name} ${key} can't be "${word}"`);
-      options[key] = word;
-      continue;
-    }
-    if (!values.every(isNumber) || values.some((v) => Math.abs(Number(v)) > 400)) throw new RecipeError(`${name} ${key} needs numbers`);
-    const numbers = values.map(Number);
-    if (lists.includes(key)) options[key] = numbers;
-    else options[key] = Array.isArray(before) ? (before as number[]).map((v, i) => numbers[i] ?? v) : numbers[0]!;
-  }
-  return options;
+/** One thing, or several of the same side by side. */
+function readGroup(thing: string, count: number, known: Known): Model {
+  const one = isPhrases(thing) ? readThing(thing, known) : readShort([thing]);
+  if (count === 1) return one;
+  const { left, right, low, high } = measure(one);
+  const [wide, tall] = [right - left, high - low];
+  // Birds fly in a V, and more than five of anything stand in two rows.
+  const flying = GROUPED.test(thing) || /^the .*(bird|bat|butterfly|bee|plane|fish|dove|gull|goose)/.test(thing);
+  const rows = count > (flying ? 3 : 5) ? 2 : 1;
+  const pieces = Array.from({ length: count }, (_, i): Piece[] => {
+    const row = rows === 2 && i >= Math.ceil(count / 2) ? 1 : 0;
+    const inRow = rows === 1 ? count : row === 0 ? Math.ceil(count / 2) : Math.floor(count / 2);
+    const k = row === 0 ? i : i - Math.ceil(count / 2);
+    const x = (k - (inRow - 1) / 2) * 1.08 * wide;
+    const y = flying ? Math.abs(k - (inRow - 1) / 2) * -0.42 * tall - row * 1.15 * tall : row * 1.06 * tall;
+    return placeModel(one, 1, x, y, row * -0.2).pieces;
+  }).flat();
+  const all = measure({ pieces });
+  return { ...one, pieces, back: [0, all.high, 0], hand: [all.right, (all.low + all.high) / 2, 0], ground: flying ? all.low : one.ground };
 }
 
-/** A model is a ride, a sketch or a kit with its options. */
-function readModel(lines: readonly string[], below = false): Model {
-  // "rocket" is a kit, but whoever is "on rocket" rides one that lies on its side.
-  const ride = lines.length === 1 && Object.hasOwn(RIDES, lines[0]!) && (below || !Object.hasOwn(KITS, lines[0]!));
-  if (ride) return sketch(RIDES[lines[0]!]!.split(';'));
-  if (isSketch(lines[0]!)) return sketch(lines);
-  const words = lines[0]!.trim().split(/\s+/);
-  const name = words.shift()!;
-  if (!Object.hasOwn(KITS, name)) throw new RecipeError(`there is no kit called "${name}"`);
-  if (lines.length > 1) throw new RecipeError(`only a sketch has several lines`);
-  return KITS[name]!.build(readOptions(name, words) as never);
+/** A scene, and how large its first thing is in it. */
+interface Scene extends Model {
+  unit: number;
 }
 
-const CONNECTORS = ['wears', 'holds', 'on', 'in', 'with'] as const;
-
-
-/** Splits "top hat red" into a name of the list and a color. */
-function named(list: Record<string, unknown>, words: string, what: string): [name: string, color: string] {
-  const last = words.split(' ').at(-1)!;
-  const color = !Object.hasOwn(list, words) && words.includes(' ') && isColor(last) ? last : ''; // "ice cream" has none
-  const name = color ? words.slice(0, -last.length - 1) : words;
-  if (!Object.hasOwn(list, name)) throw new RecipeError(`there is no ${what} called "${name}"`);
-  return [name, color];
+/** What everything stands on, or swims in: a strip that is as wide as the scene. */
+export const GROUNDS: Readonly<Record<string, readonly [color: string, second: string]>> = { sea: ['blue', 'cyan'], grass: ['green', 'lime'], sand: ['amber', 'cream'], snow: ['white', 'silver'], road: ['grey', 'white'], floor: ['brown', 'gold'] };
+function ground(first: Scene, what: string): Scene {
+  const [color, second] = GROUNDS[what]!;
+  const { left, right } = measure(first);
+  const [middle, wide, deep] = [(left + right) / 2, 1.18 * (right - left) + 0.1 * first.unit, 0.13 * first.unit];
+  const top = first.ground + (what === 'sea' ? 0.05 : 0) * first.unit;
+  const at = (k: number, y: number, z = 0): Point => [middle + (k - 0.5) * wide, y, z];
+  const wave = (y: number, name: string, tint: string, slide: number) => tube(name, tint, Array.from({ length: 11 }, (_, i) => at(i / 10, y + (i % 2 ? 0.03 : -0.03) * first.unit, 0.1)), 0, 0, { weight: 1.6, move: { type: 'slide', axis: [1, 0, 0], distance: slide * first.unit } });
+  const strip = panel(what, color, [at(0, top), at(1, top), at(what === 'sea' ? 0.97 : 1, top - deep), at(what === 'sea' ? 0.03 : 0, top - deep)], { weight: 0.8 });
+  const more =
+    what === 'sea' ? [wave(top, 'wave', second, 0.03), wave(top - 0.55 * deep, 'wave', 'white', -0.03)]
+    : what === 'road' ? [0.1, 0.3, 0.5, 0.7, 0.9].map((k) => tube('line', second, [at(k - 0.05, top - deep / 2, 0.08), at(k + 0.05, top - deep / 2, 0.08)], 0, 0, { weight: 1.8 }))
+    : what === 'grass' ? Array.from({ length: 9 }, (_, i) => panel('blades', second, [at((i + 0.3) / 9, top - 0.02), at((i + 0.5) / 9, top + 0.45 * deep), at((i + 0.7) / 9, top - 0.02)], { weight: 1.5 }))
+    : [tube('edge', second, [at(0, top, 0.08), at(1, top, 0.08)], 0, 0, { weight: 1.6 })];
+  return { ...first, pieces: [strip, ...more, ...first.pieces], ground: top - deep };
 }
 
-function propPieces(words: string): [name: string, pieces: Model['pieces']] {
-  const [name, color] = named({ ...PROPS, ...SKETCHED_PROPS }, words, 'thing to hold');
-  if (Object.hasOwn(PROPS, name)) return [name, PROPS[name]!(color)];
-  const lines = SKETCHED_PROPS[name]!.split(';');
-  const pieces = sketch(lines).pieces;
-  const main = pieces[0]!.color;
-  return [name, color ? pieces.map((piece) => (piece.color === main ? { ...piece, color: hex(color) } : piece)) : pieces];
-}
+const isText = (thing: string) => /^(\S+ )?text /.test(thing);
+/** How much larger the letters above or below something have to be. One letter is as high as 1. */
+const lettering = (words: string, { left, right }: { left: number; right: number }, wide: number, unit: number): number =>
+  Math.min((words.length <= 8 ? 0.22 : 0.18) * Math.max(unit, 0.62 * wide), (1.5 * wide) / (right - left));
 
-const measure = (m: Model) => {
-  const { left, right, low, high } = bounds(m.pieces);
-  return { left, right, low, high, size: Math.max(right - left, high - low) };
-};
-
-/** Adds one more line to a model: something to wear or hold, or a second model. */
-function combine(first: Model, connector: string, lines: readonly string[]): Model {
-  const words = lines[0]!;
-  if (connector === 'wears') {
-    const { at, size, slim = 1 } = first.head;
-    const [name, color] = named(HATS, words, 'hat');
-    const wide = ['headphones', 'sunglasses', 'halo'].includes(name) ? size : size * slim;
-    return { ...first, pieces: [...first.pieces, ...place(HATS[name]!(color), wide, at[0], at[1] + size * 0.42, at[2])] };
-  }
-  if (connector === 'holds') {
-    const [name, pieces] = propPieces(words);
-    const [x, y, z] = first.hand;
-    const scale = Math.min(1.1, measure(first).size / 3.6);
-    return { ...first, pieces: [...first.pieces, ...place(pieces, scale, BOTH_HANDS.has(name) ? first.head.at[0] : x, y, z + 0.15)] };
-  }
-  const second = readModel(lines, connector !== 'with');
-  const [a, b] = [measure(first), measure(second)];
-  if (connector === 'with') {
+/** Adds one more line to a scene. */
+function combine(first: Scene, connector: string, lines: readonly string[], known: Known): Scene {
+  const { unit } = first;
+  // "above left small the moon" is above, but not in the middle.
+  const aside = connector === 'above' ? /^(left|right) /.exec(lines[0]!)?.[1] : undefined;
+  const words = aside ? lines[0]!.slice(aside.length + 1) : lines[0]!;
+  if (connector === 'wears') return { ...wear(first, words), unit };
+  if (connector === 'holds') return { ...hold(first, words, known), unit };
+  const { count, size, thing } = amount(words);
+  if (connector === 'below' && Object.hasOwn(GROUNDS, thing)) return ground(first, thing);
+  const phrases = isPhrases(thing) || count > 1 || size !== 1;
+  const ride = Object.hasOwn(RIDES, thing) && count === 1;
+  const a = measure(first);
+  if (connector === 'with' && !phrases) {
     // Side by side, and equally large.
+    const second = readShort(lines);
+    const b = measure(second);
     const scale = Math.min(1.2, Math.max(0.35, a.size / b.size));
     const moved = placeModel(second, scale, a.right + 0.15 * a.size - b.left * scale, first.ground - second.ground * scale);
     return { ...first, pieces: [...first.pieces, ...moved.pieces] };
   }
-  const inside = connector === 'in';
-  const [seatX, seatY, share] = (Object.hasOwn(RIDES, words) && SEATS[words]) || [second.back[0], inside && Object.hasOwn(RIDES, words) ? 0.1 : second.back[1], inside ? 0.62 : 0.78];
-  const scale = (share * b.size) / a.size;
-  const deep = inside ? 0.34 * (a.high - first.ground) * scale : 0.04 * b.size;
-  // Whoever sits in something is behind its front.
-  const rider = placeModel(first, scale, seatX - ((a.left + a.right) / 2) * scale, seatY - first.ground * scale - deep, inside ? -0.24 * b.size * scale : 0);
-  return { ...rider, pieces: inside ? [...rider.pieces, ...second.pieces] : [...second.pieces, ...rider.pieces], ground: second.ground };
+  if (connector === 'on' || connector === 'in') {
+    const inside = connector === 'in';
+    const second = ride ? readShort([thing], true) : phrases ? readGroup(thing, count, known) : readShort(lines, true);
+    const b = measure(second);
+    const [seatX, seatY, share] = (ride && SEATS[thing]) || [second.back[0], inside && ride ? 0.1 : second.back[1], inside ? 0.62 : 0.78];
+    const scale = (share * b.size) / a.size / size;
+    const deep = inside ? 0.34 * (a.high - first.ground) * scale : 0.04 * b.size;
+    // Whoever sits in something is behind its front.
+    const rider = placeModel(first, scale, seatX - ((a.left + a.right) / 2) * scale, seatY - first.ground * scale - deep, inside ? -0.24 * b.size * scale : 0);
+    return { ...rider, pieces: inside ? [...rider.pieces, ...second.pieces] : [...second.pieces, ...rider.pieces], ground: second.ground, unit: unit * scale };
+  }
+  const place = connector === 'with' ? 'right' : connector;
+  const many = place === 'around' ? 1 : count;
+  const read = phrases ? readGroup(thing, many, known) : readShort(lines);
+  // Letters need many drones, or nobody can read them next to a large figure.
+  const second = isText(thing) ? { ...read, pieces: read.pieces.map((piece) => ({ ...piece, share: piece.share * 2 })) } : read;
+  const b = measure(second);
+  // Three small birds are as wide as one large one, so what counts is the size of one of them.
+  const one = many > 1 ? measure(readGroup(thing, 1, known)).size : b.size;
+  const text = ['above', 'below', 'top'].includes(place) ? /^(?:\S+ )?text (.+)$/.exec(thing)?.[1] : undefined;
+  const scale = text ? size * lettering(text, b, Math.max(unit, a.right - a.left), unit) : (USUAL[place]! * (place === 'around' ? Math.max(0.6, size) : size) * unit) / one;
+  const [w, h] = [(b.right - b.left) * scale, (b.high - b.low) * scale];
+  const middle = (b.left + b.right) / 2;
+  const put = (x: number, low: number, z = 0) => placeModel(second, scale, x - middle * scale, low - b.low * scale, z);
+  const base = first.ground - (second.ground - b.low) * scale;
+  const gap = 0.1 * unit;
+  let added: Piece[];
+  switch (place) {
+    case 'right': added = put(a.right + gap + w / 2, base).pieces; break;
+    case 'leash': {
+      const pet = put(a.right + 0.12 * unit + w / 2, base);
+      const [hand, neck] = [first.hand, pet.head.at];
+      const middle: Point = [(hand[0] + neck[0]) / 2, Math.min(hand[1], neck[1]) + 0.25 * Math.abs(hand[1] - neck[1]) - 0.03 * unit, 0.15];
+      added = [...pet.pieces, tube('leash', 'red', [[hand[0], hand[1], 0.15], middle, [neck[0], neck[1] - 0.3 * pet.head.size, 0.15]], 0, 0, { weight: 2 })];
+      break;
+    }
+    // Two people who hug: their arms overlap, and their bodies nearly touch.
+    case 'close': added = put(a.right + w / 2 - (/hugging/.test(thing) ? 0.4 : 0.04) * unit, base, 0.02 * unit).pieces; break;
+    case 'left': added = put(a.left - gap - w / 2, base).pieces; break;
+    case 'above': {
+      // Something small at the side may be a little lower, where there is room.
+      const out = Math.max((a.right - a.left) / 2 - 0.1 * w, 0.58 * w);
+      const x = (a.left + a.right) / 2 + (aside === 'left' ? -out : aside === 'right' ? out : 0);
+      added = put(x, a.high + (aside ? -0.35 * h : gap)).pieces;
+      break;
+    }
+    case 'top': added = put((a.left + a.right) / 2, a.high - 0.04 * h).pieces; break;
+    case 'carrying': added = put(first.back[0], (Math.abs(first.back[0] - first.head.at[0]) < 0.2 * first.head.size ? first.head.at[1] + 0.45 * first.head.size : first.back[1]) - 0.04 * h, first.back[2]).pieces; break;
+    case 'below': return { ...first, pieces: [...first.pieces, ...put((a.left + a.right) / 2, a.low - gap - h).pieces], ground: a.low - gap - h };
+    // What is behind is a little darker, so that it doesn't get mixed up with what is in front of it.
+    case 'behind': added = put((a.left + a.right) / 2, base, -0.4 * unit).pieces.map((piece) => ({ ...piece, color: shade(piece.color, 0.72), share: piece.share * 0.8 })); return { ...first, pieces: [...added, ...first.pieces] };
+    case 'front': added = put(0.35 * a.left + 0.65 * a.right - 0.15 * w, base - 0.03 * unit, 0.3 * unit).pieces; break;
+    default: {
+      const n = Math.min(12, count > 1 ? count : 6);
+      const [cx, cy] = [(a.left + a.right) / 2, (a.low + a.high) / 2];
+      const [rx, ry] = [(a.right - a.left) / 2 + 0.75 * w, (a.high - a.low) / 2 + 0.75 * h];
+      added = Array.from({ length: n }, (_, k) => {
+        const angle = n < 6 ? ((20 + (140 * k) / Math.max(1, n - 1)) * Math.PI) / 180 : Math.PI / 2 + (2 * Math.PI * k) / n;
+        return put(cx + rx * Math.cos(angle), cy + ry * Math.sin(angle) - h / 2, (k % 2) * 0.1).pieces;
+      }).flat();
+    }
+  }
+  return { ...first, pieces: [...first.pieces, ...added] };
 }
 
 /** The same recipe in its shortest form: every option once, in a fixed order, and none that says what is clear anyway. */
@@ -220,7 +174,7 @@ export function shortest(recipe: string): string {
       const connector = (CONNECTORS as readonly string[]).includes(words[0]!) ? words.shift()! : '';
       const name = words[0]!;
       const thing = connector === 'wears' || connector === 'holds'; // "wears flower crown" has nothing to do with the kit "flower"
-      if (thing || !Object.hasOwn(KITS, name) || words.length === 1 || isSketch(words.join(' '))) return line.trim();
+      if (thing || isPhrases(words.join(' ')) || !Object.hasOwn(KITS, name) || words.length === 1 || isSketch(words.join(' '))) return line.trim();
       const { defaults } = KITS[name]!;
       const said = new Map<string, string[]>();
       for (let i = 1; i < words.length; ) {
@@ -254,18 +208,17 @@ function readBlocks(recipe: string): Block[] {
   return blocks;
 }
 
-const works = (attempt: () => unknown): boolean => {
-  try {
-    attempt();
-    return true;
-  } catch {
-    return false;
-  }
-};
-
 /** Leaves out what a small language model made up, like "color barber", and keeps the rest. Throws if too little is left. */
-export function mend(recipe: string): string {
+export function mend(recipe: string, known: Known = unknown): string {
   const mendLine = (line: string): string => {
+    if (isPhrases(line)) {
+      const { thing } = amount(line);
+      const start = line.slice(0, line.length - thing.length);
+      const [kind, ...phrases] = thing.split(',').map((phrase) => phrase.trim()).filter(Boolean) as [string, ...string[]];
+      const good: string[] = [];
+      for (const phrase of phrases) if (works(() => readThing([kind, ...good, phrase].join(', '), known))) good.push(phrase);
+      return start + [kind, ...good].join(', ');
+    }
     const [name, ...words] = line.split(' ') as [string, ...string[]];
     if (isSketch(line)) return works(() => sketch([line])) ? line : '';
     if (!Object.hasOwn(KITS, name)) return line; // a ride, or nothing that can be saved
@@ -276,26 +229,44 @@ export function mend(recipe: string): string {
     }
     return [name, ...said.filter((option) => works(() => readOptions(name, [...option]))).flat()].join(' ');
   };
-  const mendBlock = ({ connector, lines }: Block): Block[] => {
-    if (connector === 'wears') return works(() => named(HATS, lines[0]!, 'hat')) ? [{ connector, lines: [lines[0]!] }] : [];
-    if (connector === 'holds') return works(() => propPieces(lines[0]!)) ? [{ connector, lines: [lines[0]!] }] : [];
-    const good = isSketch(lines[0] ?? '') ? lines.map(mendLine).filter(Boolean) : lines.slice(0, 1).map(mendLine);
-    return works(() => readModel(good, connector !== 'with')) ? [{ connector, lines: good }] : [];
-  };
-  const [first, ...others] = readBlocks(recipe);
-  const blocks = [...mendBlock(first!), ...others.flatMap(mendBlock).slice(0, 3)];
-  if (blocks[0]?.connector !== '') throw new RecipeError('nothing in this recipe says what to build');
+  const [first, ...others] = readBlocks(recipe).map(({ connector, lines }): Block => ({ connector, lines: ['wears', 'holds'].includes(connector) ? lines.slice(0, 1) : isSketch(lines[0] ?? '') ? lines.map(mendLine).filter(Boolean) : lines.slice(0, 1).map(mendLine) }));
+  if (!first?.lines.length) throw new RecipeError('nothing in this recipe says what to build');
+  const scene = readFirst(first, known);
+  const blocks = [first, ...others.filter((block) => block.lines.length > 0 && works(() => combine(scene, block.connector, block.lines, known))).slice(0, MOST - 1)];
   const mended = blocks.map(({ connector, lines }) => `${connector} ${lines.join('\n')}`.trim()).join('\n');
-  cook('mended', mended);
+  cook('mended', mended, known);
   return mended;
 }
 
+const MOST = 6;
+const unknown: Known = () => undefined;
+const readFirst = ({ lines }: Block, known: Known): Scene => {
+  const { count, size, thing } = amount(lines[0]!);
+  const phrases = isPhrases(thing) || count > 1 || size !== 1;
+  const model = phrases ? readGroup(thing, count, known) : readShort(lines);
+  return { ...model, unit: measure(count > 1 ? readGroup(thing, 1, known) : model).size };
+};
+
+function readScene(recipe: string, known: Known): Model {
+  const [first, ...others] = readBlocks(recipe) as [Block, ...Block[]];
+  if (first.lines.length === 0) throw new RecipeError('a recipe starts with a kit or a sketch');
+  if (others.length >= MOST) throw new RecipeError(`a recipe can combine up to ${MOST} things`);
+  return others.reduce((scene, { connector, lines }) => combine(scene, connector, lines, known), readFirst(first, known));
+}
+READ.scene = readScene;
+
+/** A shape has room for 64 entries and 128 parts. The smallest pieces of a large scene stay on the ground. */
+function fit(pieces: readonly Piece[]): Piece[] {
+  const parts = (piece: Piece) => (piece.copies?.count ?? 1) * (piece.mirror ? 2 : 1);
+  const kept = [...pieces];
+  const worth = (piece: Piece) => (piece.share * area(piece)) / Math.sqrt(parts(piece));
+  while (kept.length > 64 || kept.reduce((sum, piece) => sum + parts(piece), 0) > 128) kept.splice(kept.indexOf(kept.reduce((least, piece) => (worth(piece) < worth(least) ? piece : least))), 1);
+  return kept;
+}
+
 /** Turns a recipe into a shape. Throws a RecipeError or a ShapeError that says what is wrong. */
-export function cook(name: string, recipe: string): Shape {
-  const blocks = readBlocks(recipe);
-  if (blocks[0]!.lines.length === 0) throw new RecipeError('a recipe starts with a kit or a sketch');
-  if (blocks.length > 4) throw new RecipeError('a recipe can combine up to four things');
-  const model = blocks.slice(1).reduce((m, block) => combine(m, block.connector, block.lines), readModel(blocks[0]!.lines));
+export function cook(name: string, recipe: string, known: Known = unknown): Shape {
+  const model = readScene(recipe, known);
   // The core moves every shape to its place, so only the size matters here: 4 units keep two decimals precise enough.
-  return parseShape(finish(name, placeModel(model, 4 / measure(model).size).pieces));
+  return parseShape(finish(name, fit(placeModel(model, 4 / measure(model).size).pieces)));
 }

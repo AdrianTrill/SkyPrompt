@@ -1,0 +1,531 @@
+# Symbols and icons
+
+wifi symbol | free wifi | wifi signal | good internet connection
+> three cyan arcs above a small dot, each one wider than the one below it
+object, tiny cyan disc, big flat cyan arch top floating, big flat cyan arch top of arch, big flat cyan arch top of arch
+
+battery full | fully charged | 100% battery icon
+> a lying battery with a white outline and a small tip, filled with three bright green blocks
+object, wide white frame, three green block inside, tiny tall white block right
+
+low battery | battery almost dead | my phone is at 5%
+> a lying battery with a white outline is empty except for one narrow red block on the left
+object, wide white frame, tall narrow red block inside left, tiny tall white block right
+
+play button | press play | start the video
+> a round red button with a big white triangle that points to the right
+object, red disc, big white triangle front, lying
+
+pause button | pause symbol | take a break sign
+> a blue square button with two thick white upright bars in the middle
+object, blue block, tall narrow white block front left, tall narrow white block front right
+
+fast forward | skip button | next song icon
+> two bright lime triangles behind each other, both pointing to the right
+object, lime triangle, huge lime triangle top, lying
+
+record button | rec | recording now
+> a white ring with a big red dot in the middle
+object, white ring, big red disc inside
+
+download icon | download | save file symbol
+> a thick green arrow points down at a flat white line
+object, green arrow, tall thick white pole right, lying
+
+upload to the cloud | cloud upload icon | cloud storage
+> a green arrow points up at a big white cloud
+object, white cloud
+below object, green arrow, facing left, lying
+
+home icon | home button | house symbol
+> a simple white house with a wide red roof and a blue door
+object, white block, red roof top, blue door
+
+search icon | magnifying glass | looking for something
+> a magnifying glass with a silver rim, light blue glass and a thick brown handle, slightly tilted
+object, silver ring, huge sky disc inside, thick brown pole bottom, tilted left
+
+padlock | lock icon | locked | security
+> a closed golden padlock with a silver shackle and a dark keyhole
+object, gold block, silver arch top, black disc front, small thick black pole front lower
+
+open lock | unlocked padlock | unlock symbol
+> a golden padlock with a dark keyhole, its silver shackle is swung open to the right
+object, gold block, small silver arch top right, black disc front, small thick black pole front lower
+
+warning sign | danger | caution triangle
+> a yellow triangle with a big red exclamation mark in the middle
+object, yellow triangle, red drop front upside-down, tiny red disc front lower
+
+no smoking sign | smoking forbidden | no cigarettes please
+> a red ring with a slash across a white cigarette with a glowing orange tip
+object, crimson ring, big thick white bar front, tiny orange block front right, long red bar front tilted left
+
+recycling bin | recycle | waste separation
+> a green bin with a wide lid and two white arrows that point in opposite directions
+object, green bucket, green bar top, white arrow front upper, white arrow front lower upside-down
+
+power button | on off switch | shut down symbol
+> a green ring with a short white line that sticks out at the top
+object, green ring, long thick white pole front upper
+
+trash can | delete icon | garbage bin
+> a silver trash can with dark upright stripes and a round lid with a knob
+object, silver bucket, silver lid, black bars
+
+shopping cart icon | add to cart | online shopping
+> a silver shopping cart with a blue grid, two wheels and a red handle on the left
+object, wide silver bucket, blue grid, small red pole left upper, two black wheels
+
+bell with a notification | new notification | notification bell
+> a golden bell with a red dot that says 1 on its upper right
+object, gold bell, red disc right upper, white text 1 front of disc
+
+yield sign | give way sign
+> a white triangle with a thick red border that points down
+object, red triangle upside-down, big white triangle front upside-down
+
+no entry sign | do not enter | wrong way
+> a round red sign with one thick white bar across the middle
+object, red disc, small thick white bar front
+
+speed limit 50 | 50 km/h sign | slow down to 50
+> a thick red ring with the big white number 50 in the middle
+object, white text 50, big red ring back
+
+yin yang | ying yang symbol | balance
+> a circle of a white and a blue half that flow into each other, each with a dot of the other color
+object, navy disc, huge white dome front upper, white disc front left, blue disc front right, tiny navy disc front left, tiny white disc front right
+
+infinity symbol | infinity | forever sign
+> a lying figure eight in bright cyan
+object, cyan text 8, lying
+
+peace sign | peace symbol | hippie sign
+> a green ring with a white line down the middle and two short lines that branch off to the bottom
+object, white text Y upside-down, big lime ring back, big cream pole back
+
+christian cross | golden cross | church cross
+> a tall golden cross with a short crossbar near the top
+object, thick gold bar, long thick gold pole bottom, thick gold pole top
+
+check mark | tick | done | correct
+> a big green check mark with a short left and a long right stroke
+object, green text L tilted left, facing left, tilted right
+
+approved | verified badge | yes, that's right
+> a round green button with a white check mark
+object, white text L tilted left, big green disc back, facing left, tilted right
+
+red x | wrong | cancel | false answer
+> a big red X made of two crossed bars
+object, red text X
+
+radioactive sign | radiation warning | nuclear danger
+> a yellow disc with three dark blades around a dark center
+object, yellow disc, huge black black propeller front upside-down
+
+compass | compass pointing north | which way is north
+> a golden compass with a needle that is red at the top and white at the bottom, and a red N above it
+object, gold ring, tall narrow red triangle inside upper, tall narrow white triangle inside lower upside-down, small red text N top
+
+bullseye | arrow hitting the target | goal reached
+> a golden arrow flies into a round target with red and white rings
+object, red disc, big white disc front, big red disc front of disc, big white disc front of disc, big red disc front of disc, long gold arrow left upside-down
+
+speech bubble | chat icon | someone is typing
+> a white speech bubble with a small tip at the lower left and three blue dots
+object, white pillow, small white triangle bottom left upside-down, three blue disc front
+
+thumbs up | like | good job | well done
+> a hand with a blue sleeve makes a fist and holds its thumb up
+object, skin pillow, tall narrow skin pillow top left, two thin brown stripes, blue block left
+
+crossed swords | two swords | battle icon
+> a silver and a golden sword cross each other in the shape of an X
+object, silver sword tilted left, gold sword back tilted right
+
+skull and crossbones | poison | deadly danger
+> a big white skull with dark eyes in front of two crossed bones
+object, white skull, long cream bone back lower tilted left, long cream bone back lower tilted right
+
+laurel wreath | winner's wreath | award symbol
+> a big golden star inside a circle of twelve green leaves
+object, gold star, twelve small green leaf around
+
+pink ribbon | breast cancer awareness | awareness ribbon
+> a pink ribbon that is folded into a loop, its two ends cross at the bottom
+object, narrow pink arch, long thick pink pole bottom tilted left, long thick pink pole bottom tilted right
+
+dna | double helix | genetics | dna strand
+> two curved strands in cyan and magenta twist around a thin white line from top to bottom
+object, long white rope, huge long cyan spring left, huge long magenta spring right
+
+clubs | club card suit | ace of clubs symbol
+> a green club from a card game, made of three round leaves on a short stem
+object, two green disc, huge green disc top, forest disc front upper, small forest triangle back lower
+
+ace of spades | spade | poker card symbol
+> a big blue spade with a pointed top and a small triangular foot
+object, blue heart upside-down, small navy triangle back lower
+
+diamonds card suit | red diamond from a card game
+> a tall red diamond with a pointed top and bottom
+object, red triangle, huge red triangle bottom upside-down
+
+music notes | two eighth notes | music icon
+> two magenta notes with round heads are joined by a thick bar at the top
+object, thick magenta bar, magenta pole bottom left, huge magenta oval bottom of pole, magenta pole bottom right, huge magenta oval bottom of pole
+
+music note | single note | la la la
+> one cyan note with an oval head, a tall stem and a small flag at the top
+object, cyan oval, huge cyan pole top right, big cyan fin right upper of pole
+
+dollar sign | money | make money
+> a big green S with a line through it from top to bottom
+object, green text S, big green pole back
+
+euro coin | euro | 1 euro
+> a round golden coin with a big blue euro sign on it
+object, gold disc, small blue text C front, tiny blue bar front left
+
+percent sign | 50% off | discount
+> a long red slash with a red ring at the upper left and another one at the lower right
+object, red pole tilted right, red ring left upper, red ring right lower
+
+male symbol | man sign | boys
+> a blue ring with a blue arrow that points up to the right
+object, blue ring, blue arrow right upper tilted left
+
+female symbol | girl power | venus sign
+> a pink ring that stands on a small pink cross
+object, pink ring, big pink plus bottom
+
+toilet sign | wc | restrooms men and women
+> a man in blue and a woman in a red dress stand next to each other under the white letters WC
+person, blue shirt, navy trousers
+right person, red dress, long brown hair
+above big white text WC
+
+medical cross | red cross symbol | hospital icon
+> one thick bright red cross with four arms of the same length
+object, red plus
+
+first aid kit | first aid box | emergency kit
+> a white case with a black handle and a big red cross on the front
+object, wide white box, big red plus front, black handle top
+
+hospital sign | hospital this way
+> a blue square sign with a big white H on a silver pole
+object, blue block, white text H front, silver pole bottom
+
+hanukkah candles | menorah | jewish candle holder
+> a golden stand with nine white candles in a row, each with a small flame
+object, wide gold bar, nine white pole top, nine tiny orange flame top of pole, gold pole bottom, gold bar bottom of pole
+
+star of david | jewish star
+> a six-pointed star made of two blue triangles, one points up and one points down
+object, sky triangle, blue triangle back lower upside-down
+
+crescent moon and star | islam symbol | ramadan
+> a big golden crescent that is open to the right with a small golden star in front of it
+object, gold moon, small gold star right
+
+ship's wheel | captain's steering wheel | sailor wheel
+> a round wooden steering wheel with eight golden spokes and a small knob at the end of each one
+object, brown gold wheel, eight tiny brown ball around
+
+ankh | egyptian symbol of life
+> a golden ring on top of a cross with a wide bar and a long foot
+object, gold ring, thick gold bar bottom, long thick gold pole bottom of bar
+
+all-seeing eye | eye in a pyramid | illuminati
+> a golden triangle with a blue eye in the middle, golden rays all around
+object, gold triangle, sky eye front, rays
+
+evil eye | nazar amulet | turkish eye bead
+> a round blue glass bead with a white ring, a light blue ring and a dark dot in the middle
+object, blue disc, big white disc front, sky disc front of disc, black disc front of disc
+
+hamsa | hand with an eye | protection symbol
+> a blue open hand with a white and light blue eye on the palm
+object, blue hand, sky eye front lower
+
+peace fingers | victory sign | two fingers up
+> a hand with a green sleeve and a folded thumb holds up two long fingers in the shape of a V
+object, skin pillow, huge thick skin blade top left tilted left, huge thick skin blade top right tilted right, tan pillow front lower, green block bottom
+
+rock hand | rock and roll fingers | metal horns
+> a fist with the first and the last finger stretched up, and a purple sleeve
+object, skin pillow, huge thick skin blade top left, huge thick skin blade top right, tan pillow front lower, purple block bottom
+
+high five | open hand | hi there hand
+> a big open hand with five fingers and yellow sparks above it
+object, skin hand, sparks
+
+stop hand | halt | do not touch
+> a red stop sign with a white open hand in the middle
+object, red hexagon, white hand front
+
+volume icon | loud speaker | sound on
+> a blue loudspeaker with two cyan sound waves on its right side
+object, small blue block, huge blue bucket top, flat cyan arch top of bucket floating, big flat cyan arch top of arch floating, lying
+
+video camera icon | camcorder | start filming
+> a rounded blue camera body with a light blue lens hood on the right and a red dot
+object, tall narrow blue pillow, sky bucket top, tiny red disc front upper, lying
+
+podcast microphone | mic icon | on air
+> a silver microphone in a golden holder on a stand
+object, tall silver pillow, gold arch back lower upside-down, gold pole bottom, gold bar bottom of pole
+
+growth chart | profit is going up | statistics | sales chart
+> a red, a yellow and a green bar next to each other, each one taller than the one before, with a green arrow above
+building, narrow yellow flat block, left narrow low red flat block, right narrow tall green flat block, no windows, no door
+above object, green arrow, tilted left
+
+exit sign | way out | emergency exit
+> a green sign with the white word EXIT and a white arrow to the right
+object, wide green box, white text EXIT front, white arrow right
+
+elevator buttons | lift going up or down
+> a silver panel with a green triangle that points up and a red triangle that points down
+object, tall silver block, green triangle front upper, red triangle front lower upside-down
+
+gas station | fuel pump | need gas
+> a red fuel pump with a white display and a black hose on its right side
+object, tall red block, white box front upper, black hook right, wide silver bar bottom
+
+railroad crossing | train crossing sign
+> two crossed white boards on a pole with two round red lights
+object, long white bar tilted left, cream bar back tilted right, two small red disc bottom, long silver pole bottom
+
+u-turn | turn around | go back
+> a white arrow that goes up, makes a round turn and points down again
+object, white arch, white triangle bottom left upside-down
+
+signpost | which way to go | crossroads
+> a tall wooden post with a yellow arrow to the right and a green arrow to the left
+object, long thick brown pole, amber arrow right upper, green arrow left
+
+traffic light | stoplight | red yellow green
+> a dark box on a pole with a red, a yellow and a green light
+object, tall black block, red disc front upper, yellow disc front, green disc front lower, silver pole bottom
+
+stop sign
+> a red sign with six corners and the white word STOP on a silver pole
+object, red hexagon, small white text STOP front, silver pole bottom
+
+one way street | one way sign
+> a wide blue sign with a big white arrow that points to the right
+object, wide blue box, big white arrow front
+
+parking sign | parking lot | where can i park
+> a blue square sign with a big white P
+object, blue block, white text P front
+
+traffic cone | road works | construction ahead
+> an orange cone with two white stripes on a flat orange base
+object, tall narrow orange triangle, two white stripes, thick orange bar bottom
+
+zebra crossing | crosswalk | pedestrian crossing
+> a man walks over a dark road with wide white stripes
+person, walking, red shirt, blue trousers
+on object, wide flat black box, eight white bars
+
+bus stop | where does the bus stop
+> a blue square sign with the white word BUS on a tall silver pole
+object, blue block, white text BUS front, long silver pole bottom
+
+aries | zodiac sign ram | star sign aries
+> a white ram with big curled golden horns stands in a circle of small yellow stars
+animal, stout white body, short legs, big head, gold ram horns, stubby tail
+around ten tiny object, yellow star
+
+taurus | zodiac sign bull | i am a taurus
+> a strong brown bull with long white horns stands in a circle of small yellow stars
+animal, stout brown body, short thick legs, big head, white cow horns, tufted tail
+around ten tiny object, yellow star
+
+gemini | zodiac twins | star sign gemini
+> two twins in the same blue shirts wave next to each other, a big yellow star between them above
+two person, waving, blue shirt, purple trousers, short yellow hair
+above small object, yellow star
+
+cancer zodiac | crab star sign | zodiac sign cancer
+> a wide red crab with two big claws inside a circle of small yellow stars
+bug, wide red body, eight legs, crab claws, no feelers
+around ten tiny object, yellow star
+
+leo | zodiac sign lion | star sign leo
+> a golden lion with a big orange mane inside a circle of small white stars
+animal, gold body, orange lion mane, tufted tail
+around ten tiny object, white star
+
+virgo | zodiac sign virgin | star sign virgo
+> a young woman with long yellow hair in a white gown holds a flower, stars shine around her
+person, smiling, white gown, long yellow hair, holding pink flower
+around eight tiny object, yellow star
+
+libra | scales of justice | zodiac sign libra | fair and balanced
+> a golden pair of scales, two bowls hang from a long bar on a tall stand
+object, long gold pole, huge gold bar top, tan rope bottom left of bar, big gold bowl bottom of rope, tan rope bottom right of bar, big gold bowl bottom of rope, gold bar bottom
+
+scorpio | zodiac scorpion | star sign scorpio
+> an orange scorpion with two claws and a raised sting inside a circle of small yellow stars
+bug, slim orange body, eight legs, crab claws, no feelers, sting
+around ten tiny object, yellow star
+
+sagittarius | zodiac archer | bow and arrow sign
+> a big brown bow with a tight white string and a golden arrow that is ready to fly
+object, brown bow
+
+capricorn | zodiac sign goat | star sign capricorn
+> a silver goat with long bent horns stands in a circle of small yellow stars
+animal, slim silver body, long thin legs, gold goat horns, white muzzle, stubby tail
+around ten tiny object, yellow star
+
+aquarius | zodiac water bearer | star sign aquarius
+> a tilted blue jug pours out big drops of water, small stars around it
+object, blue jug tilted left, big drops
+around eight tiny object, yellow star
+
+pisces | zodiac fish | star sign pisces
+> a cyan and a pink fish swim in opposite directions, one above the other
+fish, cyan body, blue fins
+below big fish, pink body, magenta fins, facing left
+
+chess pawn | pawn | small chess piece
+> a white pawn with a round head on a cone-shaped body and a wide foot
+object, white lampshade, big white ball top, wide thick silver bar bottom
+
+chess rook | rook | tower from chess
+> a silver tower with three battlements on top and a wide foot
+object, tall silver block, wide low silver box top, tiny silver block top left of box, tiny silver block top of box, tiny silver block top right of box, wide thick silver bar bottom
+
+chess queen | queen chess piece | checkmate
+> a tall white chess piece with a golden crown on top and a wide foot
+object, tall white lampshade, big gold crown top, wide thick white bar bottom
+
+chess king | king chess piece | game of chess
+> a tall blue chess piece with a round collar, a golden cross on top and a wide foot
+object, tall blue lampshade, wide blue plate top, big gold plus top of plate, wide thick blue bar bottom
+
+poker | card suits | casino night | las vegas
+> a red heart, a blue spade, a red diamond and a green club side by side
+object, red heart
+right object, blue heart upside-down, small navy triangle back lower
+right object, red triangle, huge red triangle bottom upside-down
+right object, two green disc, huge green disc top, small forest triangle back lower
+
+ace of hearts | playing card | lucky card
+> a tall white playing card with a big red heart in the middle and a red A in the corner
+object, tall white block, crimson heart front lower, tiny crimson text A front upper left
+
+settings icon | gears | cog wheels
+> a big silver gear and a smaller golden gear that turn next to each other
+object, silver gear, big gold gear right lower
+
+puzzle piece | missing piece | jigsaw
+> a big cyan puzzle piece with two round knobs, next to an orange one
+object, cyan puzzle, huge orange puzzle right floating
+
+idea | light bulb icon | i have an idea | eureka
+> a glowing yellow light bulb with a silver socket and yellow rays all around
+object, yellow pear upside-down, small silver block bottom, rays
+
+trophy icon | winner cup | we won the cup
+> a big golden cup with two round handles on a brown base
+object, tall gold bowl, gold handle sides, small thick gold pole bottom, wide brown box bottom of pole
+
+gold medal | first place medal | olympic winner
+> a round golden medal with a white 1 hangs on a red ribbon in the shape of a V
+object, gold disc, small white text 1 front, long thick red pole top left tilted left, long thick red pole top right tilted right
+
+golden key | password | key icon
+> a golden key with a round grip on the left and two teeth on the right
+object, gold ring, huge thick gold pole right, small gold block bottom right of pole, small gold block bottom of pole
+
+crosshair | sniper view | aim | target lock
+> a red ring crossed by a long upright and a long flat red line, a small dot in the middle
+object, red ring, big red pole back, big red pole back lying, tiny white disc front
+
+lucky horseshoe | horseshoe | good luck charm
+> a thick golden horseshoe that is open at the top
+object, gold arch upside-down, tiny gold block top left, tiny gold block top right
+
+heart with an arrow | cupid's arrow | love struck
+> a long golden arrow goes through a big red heart, from the lower left to the upper right
+object, red heart, gold arrow right upper tilted left, thick gold pole left lower tilted right
+
+broken heart | heartbreak | breakup
+> a big red heart is split by a dark crack that looks like a lightning bolt
+object, red heart, big black bolt front
+
+heartbeat | heart rate | ecg | health icon
+> a big red heart with a white zigzag line across the middle
+object, red heart, white zigzag
+
+map pin | location icon | you are here | where are you
+> a red pin that ends in a sharp tip at the bottom, with a round white hole
+object, red drop upside-down, white disc front upper
+
+high voltage | danger electricity | electric shock warning
+> a yellow triangle with a dark lightning bolt in the middle
+object, yellow triangle, black bolt front
+
+five stars | 5 star rating | best review ever
+> five golden stars in a row
+five object, gold star
+
+no photos | camera forbidden | no pictures allowed
+> a red ring with a slash across a dark camera with a silver lens
+object, crimson ring, big black box inside, silver disc front of box, long red bar front tilted left
+
+anchor | anchor symbol | harbour | sailor tattoo
+> a big silver anchor with a ring at the top, two waves of blue water at the bottom
+object, silver anchor, blue water
+
+camera icon | photo app | smile, picture time
+> a dark camera with a big silver and cyan lens, a red dot and a small block on top
+object, wide black box, big silver disc front, cyan disc front of disc, tiny red disc front upper right, small black box top
+
+calendar | save the date | what day is it
+> a white calendar page with a red band at the top and a big red number 24
+object, white block, wide low red box top, crimson text 24 front
+
+email icon | new mail | you got mail | inbox
+> a white envelope with a red flap line and a round red dot with a 1 at the upper right
+object, white envelope, red disc right upper, white text 1 front of disc
+
+hashtag | hash sign | trending topic
+> a blue square with two upright and two flat white lines that cross each other
+object, blue block, two white bars, two white stripes
+
+mute | sound off | silent mode
+> a grey loudspeaker with a red X on its right side
+object, small silver block, huge silver bucket top, big red text X top of bucket floating, lying
+
+snowflake icon | frozen | freezer symbol
+> a cyan snowflake with six long arms that branch at the ends
+object, cyan snowflake
+
+add button | plus sign | add friend | new
+> a round green button with a thick white plus
+object, green disc, big white plus front
+
+help button | question mark icon | faq | i don't know
+> a round purple button with a big white question mark
+object, purple disc, small white text ? front
+
+organic | eco label | vegan symbol | bio
+> a green ring with a big green leaf inside, slightly tilted
+object, forest ring, big lime leaf inside tilted right
+
+water molecule | h2o | chemistry
+> a big red ball with two smaller white balls at its lower left and lower right
+object, red ball, white ball left lower, white ball right lower
+
+hourglass icon | time is running out | please wait
+> a cyan hourglass with golden sand between two golden plates
+object, cyan hourglass

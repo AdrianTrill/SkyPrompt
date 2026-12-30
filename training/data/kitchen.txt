@@ -1,0 +1,386 @@
+# Kitchen tools
+
+a chef's knife | kitchen knife | a big sharp knife
+> a big kitchen knife with a wide silver blade and a brown handle, tilted to the left
+object, silver brown knife, tilted left
+
+meat cleaver | cleaver | butcher's knife
+> a wide silver blade like a box with a round hole in its corner and a long brown handle
+object, wide silver box, brown bar right, small black disc front upper left
+
+wooden spoon | a cooking spoon made of wood
+> a brown wooden spoon with a round head on a long straight handle
+object, brown spoon
+
+fork with a piece of broccoli | broccoli on a fork | eat your greens
+> a silver fork with four prongs, and a bushy green piece of broccoli sticks on it
+object, silver fork, green cloud top
+
+knife, fork and spoon | cutlery | silverware
+> a silver fork, a silver knife with a brown handle and a silver spoon side by side
+object, silver fork
+left object, silver spoon
+right object, silver brown knife
+
+spatula | a turner for the pan | kitchen spatula
+> a dark spatula with a square head, three silver slots and a long thin handle
+object, black block, three silver bars, long black pole bottom
+
+whisk | egg beater | a wire whisk
+> a silver whisk with a round head of thin white wires and a thick dark handle
+object, silver egg upside-down, white strings, thick black pole bottom
+
+soup ladle | ladle
+> a round silver bowl with a long upright handle at its right side and a small hook on top
+object, silver bowl, long tall silver pole right upper, silver hook upside-down top of pole
+
+kitchen tongs | tongs
+> long silver tongs, closed at the top and open below, with two flat round ends
+object, tall narrow silver arch, two small silver oval bottom
+
+rolling pin | a wooden rolling pin | dough roller
+> a thick light brown roller with a short brown handle at each end, a little tilted
+object, long low tan box, short thick brown pole sides, tilted left
+
+cheese grater | grater | a grater with a piece of cheese
+> a silver grater, wider at the bottom, with dark holes and a handle, and a yellow piece of cheese
+object, tall silver lampshade, black dots, silver handle top, yellow wedge bottom right
+
+corkscrew | wine opener
+> a thick brown wooden bar with a silver spiral of metal under it
+object, thick brown bar, silver spring bottom
+
+pizza cutter | pizza wheel | a pizza slicer
+> a round silver blade with a dark hole in the middle and a thick red handle
+object, silver disc, small black disc front, long thick red pole top, tilted right
+
+colander | pasta strainer | a strainer dripping with water
+> a silver bowl with dark holes and two round handles, blue drops of water fall out of it
+object, big silver bowl, black dots, silver handle sides, cyan drops
+
+sieve | flour sifter | a fine sieve
+> a round silver ring with a fine grid of wires inside and a long brown handle
+object, silver ring, silver grid inside, long brown pole right
+
+measuring jug | measuring cup | a jug for measuring milk
+> a white jug with a spout, a big round handle and two red lines around it
+object, white jug, two red stripes
+
+kitchen scale | a scale with a bowl | old kitchen scales
+> a red scale with a round white dial and dark hands, and a wide silver bowl on top
+object, red lampshade, white disc front, black hands front of disc, big wide silver bowl top
+
+egg timer | sand timer for eggs | little hourglass for the kitchen
+> a light blue glass, narrow in the middle, with golden sand and golden plates at both ends
+object, sky hourglass
+
+mortar and pestle | mortar | stone mortar for spices
+> a heavy grey stone bowl on a thick foot, and a silver stick leans in it
+object, grey bowl, grey block bottom, thick silver pole tilted right top right
+
+cutting board | a chopping board with a tomato and a knife
+> a wide brown board with a short handle, a red tomato and a small knife lie on it
+object, wide brown box, small brown box right, red disc front left, huge silver black knife front right
+
+mixing bowl | a big bowl for cake batter | bowl with a wooden spoon
+> a wide light blue bowl with a white stripe, and a brown wooden spoon leans in it
+object, big sky bowl, white band, brown spoon tilted right top right
+
+piping bag | pastry bag | icing bag with pink cream
+> a white pointed bag with a silver tip, and a little cloud of pink cream comes out below
+object, white triangle upside-down, small silver cone upside-down bottom, pink cloud bottom of cone
+
+oven mitt | oven glove | a red glove for hot pans
+> a thick red glove with white dots and a white band at the wrist
+object, red glove, white dots, white band bottom
+
+knife block | knives in a wooden block
+> a tilted brown wooden block with the thick dark handles of three knives
+object, brown block tilted left, three thick black pole tilted left top
+
+funnel | a kitchen funnel | pouring oil through a funnel
+> a light blue funnel, wide on top and narrow below, with yellow drops of oil under it
+object, sky funnel, three yellow drops
+
+ice cream scoop | scooping ice cream | a scoop of strawberry ice cream
+> a round pink ball of ice cream sits in a silver scoop with a long thick handle
+object, silver bowl, big pink ball top, long thick silver pole right upper
+
+meat thermometer | cooking thermometer
+> a small round dark dial with a yellow hand on top of a long thin silver needle
+object, black disc, white clock, long silver pole bottom
+
+pepper mill | pepper grinder | big wooden pepper mill
+> a tall brown wooden mill, narrow in the middle, with a silver band and a silver ball on top
+object, tall brown gourd, small silver ball top, silver band
+
+hand mixer | electric mixer | a mixer for whipped cream
+> a red box with a dark handle on top and two silver whisks below
+object, wide red pillow, black handle top, two silver egg upside-down bottom
+
+chef hat | a cook's hat | tall white chef's hat
+> a tall white hat with a big puffy top and a silver band at the bottom
+object, white box, huge white cloud top, silver band bottom
+
+cook book | cookbook | a book of recipes
+> a closed red book with a pale spine and a white chef hat on its cover
+object, red cream book, chef hat front
+
+cocktail shaker | shaker | a bartender's shaker
+> a tall silver cup, wider at the top, with a round lid, a small cap and a dark band
+object, tall silver bucket, small silver dome top, tiny silver block top of dome, black band
+
+# Tableware
+
+dinner is ready | a plate with knife and fork | table setting | place setting
+> a round white plate with a blue ring lies between a silver fork and a silver knife
+object, white disc, big sky ring front, big tall silver fork left, big tall silver knife right
+
+salt and pepper | salt and pepper shakers
+> two shakers with round silver tops, the white one has the letter S and the dark one the letter P
+object, tall white pillow, silver dome top, black text S front
+right object, tall black pillow, silver dome top, white text P front
+
+grandma's tea cup | a fancy tea cup with roses | porcelain cup and saucer
+> a pink tea cup with red flowers, a golden rim and a small handle on a white saucer
+object, big rose bowl, gold band top, rose handle right, red dots, white plate bottom
+
+cake stand | a cake under a glass dome
+> a pink cake under a light blue glass dome with a knob, on a white stand with a foot
+object, sky dome, small sky ball top, big pink box front, wide white bar bottom, short white pole bottom of bar, white plate bottom of pole
+
+a jug of water | water pitcher with ice | pitcher
+> a light blue glass jug with a spout and a big handle, two white ice cubes float in it
+object, sky jug, small white block tilted left front upper, small white block tilted right front
+
+tray with drinks | a waiter's tray | three glasses of juice on a tray
+> three glasses of orange juice stand side by side on a flat silver tray
+object, wide silver plate, three white orange glass top
+
+champagne bucket | wine cooler | champagne on ice
+> a silver bucket with two round handles, white ice and a green bottle that leans to the right
+object, silver bucket, silver handle sides, small white block top left, small white block top right, huge green gold bottle tilted right top
+
+silver serving dome | cloche | what is under the lid? | dinner is served
+> a shiny silver dome with a golden knob covers a wide silver plate
+object, big silver dome, small gold ball top, wide silver plate bottom
+
+stack of plates | dirty dishes | a tower of plates and a cup
+> white and blue plates of different size are piled up high with a red cup on top
+object, white plate, sky plate top, small white plate top of plate, sky plate top of plate, small white plate top of plate, small red mug top of plate
+
+# Pots and pans
+
+flipping a pancake | pancake in the air | a pan that throws a pancake
+> a flat black pan with a long handle, and a round golden pancake flies above it
+object, wide low black bowl, long black pole right, flat big amber oval tilted left top floating
+
+saucepan | a small pot with a long handle
+> a silver pot with a long dark handle at its right side, a lid and white steam
+object, silver box, long black pole right, silver lid, steam
+
+cooking pot | a pot of soup on the stove | big pot
+> a wide silver pot with two dark handles and a red lid, white steam rises from it
+object, wide silver pot, black handle sides, red lid, steam
+
+boiling over | a pot that boils over | the milk is boiling over
+> white foam swells out of a wide silver pot with two handles, three flames burn under it
+object, wide silver pot, black handle sides, huge flat white cloud top, three small flame bottom
+
+wok | stir fry in a wok | vegetables in a hot wok
+> a flat black wok full of green, red and orange vegetables, three flames burn under it
+object, wide low black bowl, black pole right, green cloud top, small red ball top left, small orange ball top right, three small flame bottom
+
+pot on a gas flame | gas stove | blue gas flames
+> a silver pot with a lid and two dark handles stands over four small blue flames
+object, silver pot, black handle sides, silver lid, four small blue cyan flame bottom
+
+bread in a baking tin | baking bread | loaf tin
+> a big golden bread with pale cuts rises out of a silver baking tin
+object, silver hull, huge amber loaf top
+
+muffin tray | muffin tin | baking tray with muffins
+> a wide silver baking tray with six round brown muffins in it
+object, wide silver pillow, huge brown dots
+
+cookies on a baking tray | baking cookies | christmas cookies in the making
+> a wide silver tray with three golden stars and three golden hearts of dough
+object, wide silver box, three amber star front upper, three amber heart front lower
+
+tagine | moroccan clay pot
+> an orange clay lid like a wide pointed hat with a small knob, on a flat brown bowl
+object, wide low orange funnel upside-down, tiny brown ball top, huge low brown bowl bottom, white zigzag
+
+heart shaped steak in a grill pan | grill pan | valentine steak
+> a square black pan with silver lines and a long handle, a red steak shaped like a heart lies in it
+object, black block, long black pole right, thin silver bars, big crimson heart front of bars
+
+waffle iron | making waffles | a waffle in the iron
+> a round black iron with a long handle and a golden waffle with a brown grid in it
+object, black disc, big amber disc front, brown grid front of disc, black pole right
+
+washing the dishes | dirty dishes in the sink | dishes and soap bubbles
+> two round white plates stand in a silver sink with a tap between them and blue soap bubbles
+object, wide silver hull, white disc top left, white disc top right, big silver hook upside-down top, cyan bubbles
+
+kitchen sink | a dripping tap | sink with a faucet
+> a wide silver sink with a high bent tap at its left side, two blue drops fall from it
+object, wide silver bowl, huge silver hook upside-down top left, two cyan drop top
+
+# Kitchen machines
+
+toaster | a toaster with two slices of toast | the toast is ready
+> a wide silver toaster with a dark lever, two golden slices of toast jump out on top
+object, wide silver box, two amber toast top, small black pole right upper, black band, black feet
+
+burnt toast | a smoking toaster | I burned the toast
+> a red toaster with two dark burnt slices of toast, and grey smoke rises from it
+object, wide red box, two black brown toast top, silver smoke top, black feet
+
+microwave | microwave oven
+> a wide silver box with a dark window on the left and two round red buttons on the right
+object, wide silver box, big black box front left, small red disc front upper right, small red disc front lower right, black feet
+
+oven | kitchen stove | an oven with a fire inside
+> a white oven with four red knobs, and an orange flame burns behind its dark window
+object, white block, four small red disc front upper, big black box front lower, orange flame front of box
+
+fridge | refrigerator | an old blue fridge
+> a tall light blue fridge with a small door above, a big door below and white handles
+object, tall sky block, white bar front upper, white pole front upper left, white pole front lower left
+
+fridge with a drawing on it | my kid's drawing on the refrigerator
+> a tall green fridge with a white line between its doors, a white picture of a yellow sun sticks on it
+object, tall mint block, white bar front upper, silver pole front lower left, small white block front lower right, small yellow disc front of block
+
+blender | smoothie maker | green smoothie in a blender
+> a tall glass with a green drink on a silver base with a red button, and a dark lid on top
+object, tall white lime glass, huge silver block bottom, big black dome top, small red disc front of block
+
+stand mixer | a red kitchen machine | food mixer
+> a red machine with a long head on a thick stand, a silver bowl hangs under its left end
+object, long red pillow, red block bottom right, silver bowl bottom left, huge red bar bottom left of block
+
+coffee machine | coffee maker | filter coffee
+> a tall dark machine with a red light and a jug of brown coffee in front
+object, tall black block, big brown jug front lower, small red disc front upper right
+
+electric kettle | kettle | the water is boiling
+> a silver kettle, wide at the bottom, with a long spout, a dark handle, a dark lid and steam
+object, silver bucket upside-down, silver spout, black handle right, black dome top, steam
+
+rice cooker | electric rice cooker
+> a wide white cooker with a silver lid and one red light, white steam rises from it
+object, wide white pillow, silver lid, small red disc front, steam, black feet
+
+popcorn machine | popcorn cart | popcorn stand at the fair
+> a red cart with a pointed roof and two wheels, white popcorn lies in its glass box
+object, red frame, big cream cloud inside lower, red roof top, red box bottom, black wheels
+
+water dispenser | water cooler | office water cooler
+> a white box with a big light blue water bottle on top and a red and a blue button
+object, tall white block, big sky can top, small red disc front upper left, small blue disc front upper right
+
+# Storage
+
+cookie jar | a jar full of cookies | who stole the cookies
+> a light blue glass jar with a red lid, full of round brown cookies
+object, sky red jar, big brown dots
+
+lunch box with an apple | lunchbox | packed lunch for school
+> a wide red lunch box with a dark handle, a white band and a silver lock, beside it a red apple
+object, wide red box, black handle top, white band, small silver block front
+right small object, red ball, brown stem, green leaf top right
+
+spice rack | jars of spices on a shelf | spices
+> three small jars, red, green and yellow, stand on a brown wooden shelf
+object, wide brown bar, small red jar top left, small green jar top, small amber jar top right
+
+kitchen shelf | a shelf with a cup and a bottle
+> a brown shelf with a blue jar, a red cup and a small golden bottle on it
+object, wide brown bar, small blue jar top left, small red mug top, small amber bottle top right
+
+a can of soup | tin can | canned food
+> a silver tin can with a wide red band and the white word SOUP on it
+object, silver can, huge red band, white text SOUP front
+
+a carton of eggs | egg carton | six eggs in a box
+> six white eggs stand in a row in a low grey box
+object, wide low grey box, six white egg top
+
+paper towels | kitchen roll | a roll of paper towels
+> a thick white roll of paper on a brown stand with a knob, one sheet hangs out at the side
+object, tall narrow white box, brown pole top, small brown ball top of pole, brown bar bottom, white box right lower
+
+wine barrel | a barrel of wine | wooden barrel with a tap
+> a big brown wooden barrel with two silver hoops, a golden tap and a red drop of wine
+object, brown barrel, small gold disc front lower, crimson drop bottom
+
+dish rack | drying rack with clean plates
+> three round white plates stand side by side in a low silver rack with dark bars
+object, wide low silver box, black bars, three white disc top
+
+bread box | bread bin
+> a wide brown box with a round golden lid and the white word BREAD on it
+object, wide brown box, amber dome top, big white text BREAD front
+
+kitchen bin | trash can with a lid | waste bin
+> a tall silver bin with a round dark lid, two dark feet and a green arrow on it
+object, tall silver can, small black dome top, black feet, green arrow front
+
+# Barbecue
+
+barbecue | kettle grill | a smoking grill in the garden
+> a round black grill with a silver rim on three silver legs, and grey smoke rises from its lid
+object, black bowl, black dome top, silver band top, three long silver legs, silver smoke top of dome
+
+sausages on the grill | grilling sausages | bbq party
+> three brown sausages lie on a black grill on two legs, and orange flames burn in it
+object, wide silver bar, three small rust oval top, big wide black bowl bottom, three small flame front of bowl, two long black legs
+
+gas bottle | propane tank | gas for the grill
+> a round red bottle with a white band, a silver valve on top and an orange flame on it
+object, tall red pillow, silver block top, white band, orange flame front lower
+
+# Coffee and tea
+
+moka pot | italian coffee maker | espresso on the stove
+> a silver coffee pot, narrow in the middle, with a pointed lid, a dark handle and steam
+object, silver lampshade, big silver bucket top, black handle right of bucket, silver roof top of bucket, small black ball top of roof, white steam top of roof
+
+french press | coffee press
+> a glass of brown coffee with a dark handle, a silver lid and a thin rod with a dark knob
+object, sky brown glass, silver bar top, thin silver pole top, small black ball top of pole, black handle right
+
+coffee grinder | old coffee mill | grinding coffee by hand
+> a brown wooden box with a small drawer, a silver dome on top and a rod with a red knob
+object, brown block, silver dome top, silver pole top of dome, small red ball top of pole, amber box front lower
+
+coffee bean | a roasted coffee bean
+> a big brown bean with a dark bent line across its middle
+object, brown oval, black curve front, tilted left
+
+a bag of coffee | coffee beans in a bag | coffee package
+> a tall brown bag with a pale top, the white word COFFEE and a white cup on it
+object, tall brown block, small thick cream bar top, big white text COFFEE front upper, white mug front lower
+
+teapot | a pink teapot with flowers | time for tea
+> a round pink teapot with red flowers, a bent spout, a handle, a white lid and steam
+object, rose oval, rose spout, rose handle right, white lid, red dots, steam
+
+whistling kettle | tea kettle on the stove | red kettle on blue flames
+> a red kettle with a bent spout and a high dark handle stands on three small blue flames
+object, red dome, red spout, black handle top, small black ball top, three small blue flame bottom
+
+tea bag | a bag of tea on a string
+> a white tea bag with brown tea in it hangs on a long string with a yellow label
+object, white bucket upside-down, brown box front lower, long white rope top, yellow block top of rope
+
+tea set | teapot and cup | a pot of tea and a cup
+> a round blue teapot with white dots and a white lid stands beside a small steaming blue cup
+object, blue ball, blue spout, blue handle right, white lid, white dots
+right small object, blue bowl, blue handle right, steam
+
+turkish coffee pot | cezve | turkish coffee
+> a copper pot with a narrow neck, a long wooden handle and foam on top, over a small flame
+object, rust vase, long thick brown pole right upper, small tan cloud top, small orange flame bottom

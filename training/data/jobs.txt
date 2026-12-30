@@ -1,0 +1,872 @@
+# Professions and roles: clothes, hat, tool, pose, and what stands next to the person.
+
+a plumber | plumber fixing a sink | the guy who repairs my tap
+> a plumber with a red cap and a blue apron holds a big wrench next to a white sink with a dripping tap
+person, reaching, red shirt, blue apron, navy trousers, wearing red baseball cap, holding the wrench
+right small object, wide white bowl, thick white pole bottom, big silver hook upside-down top, three cyan drops bottom of hook
+
+a waiter | waiter with a tray of drinks | waiter bringing wine
+> a smiling waiter in a black suit with a red tie carries a silver tray with two glasses of red wine over his head
+person, lifting smiling, black suit, red tie, short black hair, brown skin
+top small object, wide silver plate, two big white goblet top
+
+a judge | order in the court
+> an angry judge with a white curly wig and a black robe raises a wooden hammer behind a wide brown bench
+person, reaching angry, black robe, red belt, curly white hair, holding hammer
+front huge object, wide low brown box, gold band top
+
+a beekeeper | beekeeper with his bees | man collecting honey
+> a beekeeper in white with a tan hat holds a jar of honey next to an amber beehive, a big bee flies above
+person, reaching, white shirt, white trousers, wearing tan cowboy hat, holding the honey jar
+right small object, big amber dome, rust stripes, black door
+above small flyer, stout yellow body, white bee wings, black stripes, feelers face
+
+a lifeguard | lifeguard at the beach | beach rescue guy
+> a tanned lifeguard in red shorts with sunglasses holds a red life ring, he stands on the yellow sand
+person, reaching smiling, tan shirt, red shorts, tan skin, short yellow hair, wearing sunglasses, holding thick red ring
+below sand
+
+a conductor | man conducting an orchestra
+> a conductor in a black suit with wild white hair raises a thin white stick next to a big cyan music note
+person, waving, black suit, curly white hair, holding white rope
+right small the music note
+
+a mad scientist | scientist with a flask | crazy professor in the lab
+> a laughing scientist with wild white hair and a white coat holds up a flask with bubbling green liquid
+person, reaching laughing, white coat, blue trousers, curly white hair, holding the test tube
+
+a farmer with a sheep | farmer with a pitchfork | old farmer and his sheep
+> a farmer with a wide tan hat, a red shirt and blue trousers holds a pitchfork, a white sheep stands next to him
+person, reaching, red shirt, blue apron, blue trousers, short brown beard, wearing tan cowboy hat, holding trident
+right small the sheep
+
+a DJ | dj playing music | disc jockey at a party
+> a cheering DJ with cyan headphones stands behind a wide black desk with two turning silver records
+person, cheering smiling, magenta shirt, curly black hair, brown skin, wearing cyan headphones
+front huge object, wide low black box, big silver disc front left, big silver disc front right, tiny magenta disc front
+
+a photographer | photographer with a tripod | man taking a photo
+> a photographer in a brown coat stands behind a big black camera with a round lens on three brown legs
+person, reaching, brown coat, navy trousers, short black beard
+right small object, wide black box, big silver disc front, cyan disc front, small black box top, three long brown legs
+
+a gardener | gardener watering flowers | woman watering her plants
+> a gardener with a tan hat and a green apron holds a cyan watering can, three red tulips grow next to her
+person, reaching smiling, white shirt, green apron, long brown hair, wearing tan cowboy hat, holding the kettle
+right three small the red tulip
+
+a cook | chef in the kitchen | cook frying an egg
+> a smiling cook with a high white hat and a white apron holds a frying pan with an egg next to a steaming pot
+person, reaching smiling, red shirt, white apron, black trousers, short black hair, brown skin, wearing chef hat, holding frying pan
+right small the cooking pot
+
+a pizza baker | pizza chef | italian pizzaiolo
+> a pizza baker with a black beard, a white hat and a red apron holds a big round pizza
+person, reaching smiling, white shirt, red apron, short black beard, wearing chef hat, holding the pizza
+
+a butcher | butcher with a knife | man selling meat
+> a strong bald butcher with a red apron holds a big knife next to a large ham with a white bone
+person, strong reaching, white shirt, red apron, black trousers, bald, holding knife
+right small object, big rose oval, crimson disc front, big white bone left
+
+a barista | girl making coffee | barista with a cup of coffee
+> a barista with a brown bun and a green apron holds a steaming blue cup next to a silver coffee machine
+person, reaching smiling, cream shirt, green apron, brown bun hair, holding the blue coffee cup
+right small object, silver block, black box front upper, small red mug front lower, steam
+
+a bartender | barman mixing a cocktail | barkeeper
+> a bartender with a white shirt holds a pink cocktail behind a brown bar with two bottles on it
+person, reaching smiling, white shirt, black trousers, short black beard, holding the cocktail
+front huge object, wide low brown box, gold band top, green bottle top left, amber bottle top right
+
+an ice cream man | ice cream seller | gelato vendor
+> an ice cream man in white with a white cap holds out a cone next to his pink cart with a red umbrella
+person, reaching smiling, white shirt, sky trousers, wearing white baseball cap, holding ice cream
+right object, wide pink box, two black wheels, silver pole top, huge red canopy top of pole
+
+a florist | florist with a bouquet | woman selling flowers
+> a florist with long red hair and a green apron holds a colorful bouquet next to a vase with big flowers
+person, reaching smiling, pink shirt, green apron, long red hair, holding bouquet
+right small the vase with flowers
+
+a hairdresser | hair stylist | woman who cuts hair
+> a hairdresser with a purple apron and pink hair holds big red scissors next to a large cyan comb
+person, reaching smiling, black shirt, purple apron, short pink hair, holding red scissors
+right small object, thick cyan comb
+
+a barber | barbershop | barber next to his pole
+> a barber with a black beard and a white coat holds scissors next to a red and white striped barber pole
+person, reaching, white coat, black trousers, short black beard, holding cyan scissors
+right object, tall narrow white can, thick red stripes, silver dome top, silver dome upside-down bottom
+
+a tailor | tailor making a dress | dressmaker
+> a tailor with a grey beard holds a needle with red thread next to a pink dress on a stand
+person, reaching, brown shirt, navy trousers, short grey beard, holding the needle and thread
+right small object, big magenta dress, short thick brown pole bottom, brown bar bottom of pole
+
+a shoemaker | cobbler | old man repairing shoes
+> an old shoemaker with a white beard and a brown apron holds a hammer next to a very large brown boot
+person, reaching, green shirt, brown apron, long white beard, holding hammer
+right small object, brown boot, gold band top
+
+a jeweler | jeweller selling rings | diamond seller
+> a jeweler in a black suit holds up a golden ring next to a huge cyan diamond that sparkles
+person, reaching smiling, black suit, grey hair, holding the diamond ring
+right small object, cyan gem, yellow sparks
+
+a watchmaker | clock repairman | man fixing old clocks
+> an old watchmaker with a grey beard looks through a magnifying glass at a large gold pocket watch
+person, reaching, brown suit, short grey beard, holding magnifying glass
+right small the pocket watch
+
+a locksmith | locksmith with a big key | man opening locks
+> a locksmith with a blue cap and blue clothes holds a giant golden key next to a golden padlock
+person, reaching smiling, blue shirt, navy trousers, wearing blue baseball cap, holding key
+right small the padlock
+
+a carpenter | carpenter with a saw | man sawing wood
+> a carpenter with a yellow helmet holds a saw next to a brown wooden table
+person, reaching, orange shirt, brown trousers, short brown beard, wearing yellow helmet, holding the saw
+right small object, wide brown bar, two long thick brown legs
+
+a lumberjack | lumberjack with an axe | man chopping down a tree
+> a lumberjack with a red shirt, a big brown beard and a blue beanie holds an axe next to a pine tree
+person, strong reaching, red shirt, blue trousers, long rust beard, wearing navy beanie, holding axe
+right the pine tree
+
+a bricklayer | bricklayer building a wall | mason
+> a bricklayer with a yellow helmet holds an orange brick next to a wall of orange bricks with white joints
+person, reaching, sky shirt, navy trousers, short black hair, brown skin, wearing yellow helmet, holding orange box
+right small object, orange block, white grid
+
+an electrician | electrician repairing a lamp | man fixing the power
+> an electrician with a yellow helmet and blue clothes holds a yellow lightning bolt next to a glowing light bulb
+person, reaching, blue shirt, navy trousers, wearing yellow helmet, holding yellow bolt
+right small object, big yellow pear upside-down, small silver block bottom, yellow rays
+
+a house painter | man painting a wall | painter with a roller
+> a house painter in white clothes with a blue cap holds a paint roller next to a tall yellow ladder
+person, reaching smiling, white shirt, white trousers, wearing blue baseball cap, holding the paint roller
+right the ladder
+right tiny the bucket
+
+a welder | welder with flying sparks | man welding metal
+> a welder with a grey helmet and dark goggles kneels in front of a glowing steel block, bright yellow sparks fly up
+person, kneeling, navy shirt, navy trousers, wearing grey helmet, wearing sunglasses
+right small object, silver block, orange band top, huge yellow sparks
+
+an architect | architect with a plan | woman designing a house
+> an architect with a white helmet and a black suit holds a blue plan next to a house with a red roof
+person, reaching smiling, black suit, long black hair, brown skin, wearing white helmet, holding blue white paper
+right small the house
+
+a mechanic | car mechanic | guy repairing a car
+> a car mechanic in blue clothes with a red cap holds a big wrench next to a red car
+person, reaching, blue shirt, blue trousers, short black hair, tan skin, wearing red baseball cap, holding the wrench
+right the red car
+
+a miner | miner with a pickaxe | gold miner
+> a miner with a yellow helmet and a black beard holds a pickaxe next to a grey rock with gold in it
+person, reaching, brown shirt, navy trousers, short black beard, wearing yellow helmet, holding the pickaxe
+right small object, big grey rock, gold dots
+
+a blacksmith | blacksmith with an anvil | man forging a sword
+> a strong bald blacksmith with a brown apron swings a hammer over a grey anvil, yellow sparks fly
+person, strong waving, tan shirt, brown apron, bald, long brown beard, holding hammer
+right small object, wide low silver box, silver block bottom, wide low silver box bottom of block, big yellow sparks
+
+a potter | woman making a vase | pottery class
+> a potter with a brown bun and a teal shirt sits in front of a turning wheel and forms a big orange vase
+person, riding, teal shirt, navy trousers, brown bun hair
+right small object, big orange vase, silver plate bottom, short thick brown pole bottom of plate
+
+a painter at the easel | artist painting a picture | woman painting on a canvas
+> a painter with a red beret and a blue shirt holds a brush, on her easel is a picture of a yellow sun
+person, reaching, blue shirt, white apron, long brown hair, wearing red beret, holding brush
+right object, sky block, yellow disc front, three long brown legs
+
+a graffiti artist | street artist spraying a wall | kid tagging a wall
+> a graffiti artist with a cyan cap and a purple sweater sprays the big pink letters YO on a grey wall
+person, pointing, purple sweater, black trousers, wearing cyan baseball cap, holding red can
+right object, wide grey box, big magenta text YO front
+
+a janitor | cleaner with a mop | man mopping the floor
+> a janitor in blue clothes holds a mop next to a cyan bucket with bubbles
+person, reaching, blue shirt, blue trousers, grey hair, holding broom
+right tiny object, cyan bucket, white bubbles
+
+a garbage man | bin man | man taking out the trash
+> a garbage man in orange clothes with a green cap carries a bag to a big green bin
+person, pushing, orange shirt, orange trousers, brown skin, black hair, wearing lime baseball cap
+right small object, green bucket, green lid, two black wheels
+
+a mailman | postman bringing a letter | mail carrier with a letter
+> a mailman with a blue cap and a blue coat holds a white letter next to a yellow mailbox
+person, walking smiling, blue coat, navy trousers, wearing blue baseball cap, holding envelope
+right small object, yellow dome, yellow block bottom, white envelope front of block, thick silver pole bottom of block
+
+a delivery man | courier with a package | the parcel guy
+> a delivery man with a brown cap and brown clothes carries a big box to a white van
+person, reaching smiling, brown shirt, brown trousers, wearing brown baseball cap, holding tan box
+right big the white van
+
+a taxi driver | cab driver | cabbie waving next to his taxi
+> a taxi driver with a grey cap and a black beard waves next to his yellow taxi
+person, waving smiling, green shirt, navy trousers, short black beard, brown skin, wearing grey baseball cap
+right big the taxi
+
+a pilot | airline pilot | captain of the plane
+> a pilot in a navy suit with a white cap salutes, behind him a white airplane with blue wings
+person, saluting smiling, navy suit, gold details, short black hair, brown skin, wearing white baseball cap
+right big the jet
+
+a bus driver | school bus driver | man who drives the bus
+> a bus driver with a navy cap and a light blue shirt waves next to a long yellow school bus
+person, waving smiling, sky shirt, navy trousers, grey hair, wearing navy baseball cap
+right big the school bus
+
+a truck driver | trucker | lorry driver
+> a strong truck driver with a long brown beard and a red cap stands proudly next to his big white truck
+person, strong heroic, green shirt, blue trousers, long brown beard, wearing red baseball cap
+right big the truck
+
+a train driver | engine driver | man driving a steam train
+> a train driver with a blue cap and a grey beard waves next to a red steam engine
+person, waving smiling, blue shirt, navy trousers, short grey beard, wearing blue baseball cap
+right big train, steam, red body, no wagons
+
+a flight attendant | stewardess | air hostess with her suitcase
+> a stewardess in a blue dress with a blue hat waves next to a small suitcase, a white airplane flies above her
+person, waving smiling, blue dress, black bun hair, tan skin, wearing blue beanie
+right tiny the suitcase
+above the jet
+
+a ship captain | old sea captain | captain at the steering wheel
+> an old captain with a long white beard, a white cap and a navy suit stands next to a big brown ship wheel
+person, reaching smiling, navy suit, gold details, long white beard, wearing white baseball cap
+right small object, brown wheel, eight amber spikes
+
+a fisherman with a huge fish | guy who caught a big fish | proud angler
+> a proud laughing fisherman with a green shirt and a grey beard holds a giant blue fish over his head
+person, lifting laughing, olive shirt, brown trousers, short grey beard
+top the tuna
+
+a firefighter putting out a fire | fireman with a hose | fire fighter in action
+> a firefighter with a red helmet and a red jacket holds a long hose, blue drops of water fall on a big orange fire
+person, pushing, red shirt, navy trousers, gold shoes, short black hair, brown skin, wearing red helmet, holding thick cyan curve
+right object, big orange flame, cyan drops top
+
+a traffic cop | policeman stopping a car | officer with a stop sign
+> a policeman in blue with a navy cap holds up a red stop sign in front of a green car
+person, waving, blue shirt, navy trousers, short black hair, tan skin, wearing navy baseball cap, holding the stop sign
+right big the green car, facing left
+
+a police officer next to her car | cop with a police car | policewoman
+> a policewoman with a blond ponytail and a navy cap stands next to a white police car with a blue light
+person, heroic smiling, blue shirt, navy trousers, yellow ponytail hair, wearing navy baseball cap
+right big the police car
+
+a soldier saluting | army man | soldier with a tank
+> a soldier in green clothes with a green helmet salutes next to a big green tank
+person, saluting, olive shirt, forest trousers, brown shoes, brown skin, wearing forest helmet
+right big the army tank
+
+a bodyguard | bodyguard protecting a singer | security guy in a black suit
+> a huge bald bodyguard in a black suit with sunglasses stands next to a small singer in a golden dress
+person, strong heroic, black suit, bald, brown skin, wearing sunglasses
+right small person, waving smiling, gold gown, long yellow hair
+
+a night watchman | night guard with a lantern | man on night shift
+> a night watchman with a navy cap and a dark coat walks with a shining lantern under a golden moon
+person, reaching, navy coat, black trousers, short grey beard, wearing navy baseball cap, holding lantern
+above small object, gold moon
+
+a spy | secret agent | man in a trench coat with a newspaper
+> a secret agent in a tan trench coat with a brown hat and dark sunglasses holds a big newspaper
+person, reaching, tan coat, black trousers, wearing sunglasses, wearing brown cowboy hat, holding the newspaper
+
+a burglar | thief running away with the money | bank robber
+> a burglar with a black mask and a black beanie runs away with a brown bag full of money
+person, running masked, grey sweater, navy trousers, black shoes, wearing black beanie, holding the money bag
+
+a prisoner behind bars | man in jail | convict in prison
+> a sad prisoner in orange clothes stands behind thick silver prison bars
+person, sad, orange shirt, orange trousers, short brown hair
+front huge object, silver frame, five silver bars
+
+a lawyer | lawyer with the scales of justice | attorney
+> a lawyer in a navy suit with a black bun holds a red book next to big golden scales
+person, reaching smiling, navy suit, red tie, black bun hair, tan skin, holding red book
+right small object, thick gold pole, wide gold bar top, gold triangle bottom left of bar, gold bowl bottom of triangle, gold triangle bottom right of bar, gold bowl bottom of triangle, gold plate bottom
+
+a politician | president at the podium
+> a politician in a navy suit with a red tie raises his arm behind a brown podium with a white star
+person, waving, navy suit, red tie, short grey hair
+front big object, tall brown block, wide amber bar top, white star front, silver microphone top
+
+a news anchor | newsreader on tv | woman reading the evening news
+> a news anchor with blond hair and a red suit sits behind a wide blue desk, above her is the word NEWS
+person, smiling, red suit, navy trousers, navy tie, short yellow hair
+front huge object, wide low blue box, cyan band top
+above big white text NEWS
+
+a reporter | tv reporter with a microphone | journalist live on air
+> a reporter with long black hair and a red coat speaks into a microphone in front of a film camera
+person, reaching, red coat, navy trousers, long black hair, brown skin, holding microphone
+right small the film camera, facing left
+
+a film director | movie director on set | director shouting action
+> a film director with a grey beard and a red cap holds a film clapper next to a big film camera
+person, reaching, black sweater, blue trousers, short grey beard, wearing red baseball cap, holding the film clapper
+right small the film camera
+
+an opera singer | fat lady singing | soprano on stage
+> a fat opera singer in a long red gown with yellow hair stretches out her arms and sings next to pink notes
+person, fat bowing laughing, red gown, gold belt, long yellow hair
+right small the two notes
+
+a magician | magician pulling a rabbit out of a hat
+> a magician in a black suit with a top hat waves his wand, a white rabbit looks out of a black hat
+person, reaching smiling, black suit, red tie, wearing black top hat, holding wand
+right small object, big black hat upside-down, white ball top, two long white leaf top of ball, black eyes front of ball
+
+a juggler | juggling man | circus artist juggling five balls
+> a smiling juggler with a green shirt and orange trousers throws five red balls in a high arc
+person, cheering smiling, green shirt, orange trousers, red shoes, curly red hair
+around five tiny object, red ball
+
+a tightrope walker | acrobat on a rope | walking on a high wire
+> an acrobat in red with outstretched arms balances on a thin white rope between two brown poles
+person, bowing smiling, red shirt, red trousers, gold shoes
+on object, long thin white bar, brown pole bottom left, brown pole bottom right
+
+a lion tamer | circus lion tamer | man taming a lion
+> a lion tamer in a red coat with a black top hat holds a golden ring in front of a sitting lion
+person, reaching, red coat, white trousers, black shoes, wearing black top hat, holding big gold ring
+right the sitting lion, facing left
+
+a circus ringmaster | circus director
+> a ringmaster in a red coat with a black top hat lifts his arm next to a red and white circus tent
+person, waving smiling, red coat, white trousers, black shoes, short black beard, wearing black top hat
+right the circus tent
+
+a teacher | teacher at the blackboard
+> a teacher in a purple dress with a black bun points at a big green blackboard with ABC on it
+person, pointing smiling, purple dress, black bun hair, brown skin
+right object, wide forest box, white text ABC front, two long brown legs
+
+a math professor | maths teacher | professor explaining numbers
+> an old professor with wild white hair and a brown suit points at a blackboard with 2+2
+person, pointing, brown suit, curly white hair
+right object, wide navy box, yellow text 2+2 front, two long brown legs
+
+a librarian | librarian with books | lady in the library
+> a librarian in a purple dress with a grey bun holds an open red book next to a high stack of books
+person, reaching smiling, purple dress, grey bun hair, holding red book
+right small the stack of books
+
+a doctor | doctor with a stethoscope | physician
+> a doctor in a white coat holds a blue stethoscope next to a big red cross
+person, reaching smiling, white coat, blue trousers, short black hair, brown skin, holding the stethoscope
+right small object, red plus
+
+a nurse | kind nurse with a heart | nurse in the hospital
+> a nurse in a white dress with a white cap and black hair holds a red heart next to a first aid kit
+person, reaching smiling, white dress, black bun hair, brown skin, wearing white beanie, holding heart
+right small the first aid kit
+
+a dentist | dentist with a big tooth | tooth doctor
+> a dentist in light blue clothes holds a big toothbrush next to a huge white tooth
+person, reaching smiling, sky shirt, sky trousers, long black hair, tan skin, holding the toothbrush
+right small object, white tooth
+
+a vet | veterinarian with a dog | animal doctor
+> a vet in green clothes kneels in front of a brown sitting dog, a green cross floats above them
+person, kneeling smiling, mint shirt, teal trousers, brown ponytail hair
+right small the sitting dog, facing left
+above tiny object, green plus
+
+a pharmacist | pharmacist with pills | woman at the drugstore
+> a pharmacist with a white coat and a red bun holds a red and white pill next to a green cross
+person, reaching smiling, white coat, navy trousers, red bun hair, holding the pill
+right small object, green plus
+
+an eye doctor | optician | eye specialist checking an eye
+> an eye doctor in a white coat with blue glasses holds a magnifying glass next to a giant blue eye
+person, reaching, white coat, black trousers, short grey hair, wearing sunglasses, holding magnifying glass
+right small object, blue eye
+
+a paramedic | paramedic with an ambulance | emergency doctor
+> a paramedic in orange clothes holds a white first aid kit next to a white ambulance with a red cross
+person, reaching, orange shirt, orange trousers, short brown hair, holding the first aid kit
+right big the ambulance
+
+a midwife | nurse with a newborn baby | midwife holding a baby
+> a midwife in pink clothes with a brown bun lifts up a newborn baby
+person, reaching smiling, pink dress, white shoes, brown bun hair, holding the baby
+
+a babysitter | nanny feeding a baby | babysitting my little sister
+> a smiling babysitter with a red ponytail holds a milk bottle next to a small sitting baby
+person, reaching smiling, yellow shirt, blue trousers, red ponytail hair, holding the baby bottle
+right small the baby
+
+a kindergarten teacher | preschool teacher with children | teacher and her little kids
+> a teacher in a green dress waves, next to her three small children in yellow raise their arms
+person, waving smiling, green dress, curly black hair, brown skin
+right three small person, child cheering smiling, yellow shirt, red trousers
+
+an astronomer | astronomer with a telescope | man looking at the stars
+> an astronomer with a white beard and a purple coat points at a telescope, three yellow stars shine above
+person, pointing, purple coat, navy trousers, short white beard
+right small the telescope
+above three tiny object, yellow star
+
+a biologist | biologist with a microscope | lab assistant
+> a biologist in a white shirt with black hair sits in front of a big blue microscope
+person, riding, white shirt, teal trousers, black ponytail hair, brown skin
+right small the microscope
+
+an archaeologist | archaeologist in egypt | man digging at the pyramids
+> an archaeologist with a brown hat and a tan shirt stands between a big shovel and a golden pyramid
+person, heroic, tan shirt, brown trousers, short brown beard, wearing brown cowboy hat
+left small the shovel
+right the pyramid
+
+a paleontologist | scientist digging out dinosaur bones | fossil hunter
+> a paleontologist with a tan hat kneels and cleans a giant white bone with a brush
+person, kneeling smiling, olive shirt, brown trousers, long red hair, wearing tan cowboy hat, holding brush
+right small object, big thick cream bone
+
+a geologist | rock scientist | man looking for crystals
+> a geologist with an orange helmet and a brown shirt holds a hammer next to sharp cyan and pink crystals
+person, reaching, brown shirt, blue trousers, short black hair, wearing orange helmet, holding hammer
+right small the crystals
+
+a weather presenter | weatherman | weather girl on tv
+> a weather presenter in a red dress with long black hair points at a yellow sun behind a white cloud
+person, pointing smiling, red dress, red shoes, long black hair
+right small the sun behind a cloud
+
+a hacker | hacker at night | computer hacker with a hoodie
+> a hacker in a black sweater with a laptop sits next to a black screen with big green numbers
+person, sitting, black sweater, black trousers, wearing black beanie, holding laptop
+right object, black box, big lime text 010 front
+
+an office worker | man at his desk | working at the computer
+> a man in a light blue shirt sits in front of a brown desk with a computer screen on it
+person, riding, sky shirt, navy trousers, black shoes, short brown hair
+right small object, wide brown bar, two long brown legs, the computer monitor top
+
+a hotel receptionist | receptionist at the front desk | hotel reception
+> a hotel receptionist in a red suit with a brown bun stands behind a wide brown desk with a golden bell
+person, waving smiling, red suit, navy trousers, navy tie, brown bun hair
+front huge object, wide low brown box, gold band top, small gold bell top right
+
+a bellboy | hotel porter carrying luggage | bellhop with suitcases
+> a bellboy in a red uniform with golden buttons and a red cap carries a big brown suitcase
+person, walking smiling, red suit, red trousers, gold tie, black hair, brown skin, wearing red beanie, holding the suitcase
+right small object, wide brown box, black handle top, two gold bars
+
+a call center agent | customer support | lady with a headset
+> a smiling woman with a purple shirt wears a cyan headset, next to her is a big red telephone
+person, reaching smiling, purple shirt, navy trousers, long yellow hair, wearing cyan headphones
+right small the old telephone
+
+an accountant | bookkeeper | tax guy with a calculator
+> an accountant in a grey suit with blue glasses stands next to a huge calculator with a green screen and round buttons
+person, reaching, grey suit, red tie, short brown hair, wearing sunglasses, holding envelope
+right small object, tall silver block, wide lime box front upper, three small red ball front, three small navy ball front lower
+
+a banker | bank manager with money | rich man from the bank
+> a banker in a black suit with a top hat holds a bag of money in front of a bank with columns
+person, reaching smiling, black suit, gold tie, short grey beard, wearing black top hat, holding the money bag
+right the bank
+
+a real estate agent | realtor selling a house | woman with the key to a new home
+> a real estate agent in a pink dress holds up a big golden key next to a small house with a red roof
+person, reaching smiling, magenta dress, long brown hair, holding key
+right small the house
+
+a stockbroker | trader at the stock market | man whose stocks go up
+> a cheering stockbroker in a navy suit with a red tie stands next to a chart with a rising white arrow
+person, cheering laughing, navy suit, red tie, short yellow hair
+right small the growth chart
+
+a tour guide | tour guide with a group of tourists | city tour with a guide
+> a tour guide with a high yellow flag walks ahead, three small tourists in blue follow her
+person, walking smiling, red shirt, navy trousers, yellow ponytail hair, holding yellow flag
+left three small person, walking, sky shirt, brown trousers, wearing white baseball cap
+
+a park ranger | forest ranger with a bear | ranger in the national park
+> a park ranger with a brown hat and an olive shirt salutes between a green pine tree and a brown bear
+person, saluting smiling, olive shirt, brown trousers, wearing brown cowboy hat
+left the pine tree
+right small the bear, facing left
+
+a zookeeper | zookeeper feeding a seal | man feeding the sea lions
+> a zookeeper in green clothes with a tan hat holds a blue fish over a grey seal
+person, reaching smiling, lime shirt, olive trousers, wearing tan cowboy hat, holding fish
+right small the seal, facing left
+
+a dog trainer | dog jumping through a hoop | dog show
+> a dog trainer in a yellow shirt holds a big red ring, a brown dog jumps towards it
+person, reaching smiling, yellow shirt, blue trousers, brown ponytail hair, holding thick red ring
+right small the jumping dog, facing left
+
+a dog walker | man walking two dogs | professional dog walker
+> a dog walker in a green shirt walks behind two small brown dogs on green grass
+person, walking smiling, green shirt, navy trousers, short black hair, brown skin
+leash the dog, walking
+right small the dog, walking
+below grass
+
+a jockey | horse race | jockey on a racing horse
+> a jockey with a yellow helmet and a pink shirt rides a brown galloping horse
+person, riding, magenta shirt, white trousers, black shoes, tan skin, wearing yellow helmet
+on the running horse
+
+a shepherd | shepherd with his flock | man guarding sheep
+> an old shepherd with a brown robe and a long white beard holds a long staff next to three white sheep
+person, reaching, brown robe, long white beard, wearing tan cowboy hat, holding brown staff
+right three small the sheep
+
+a cattle rancher | cowboy with a cow | rancher
+> a rancher with a tan cowboy hat and a red shirt rides a brown horse next to a black and white cow
+person, riding, red shirt, blue trousers, brown shoes, wearing tan cowboy hat
+on the horse
+right big the cow
+
+a milkmaid | woman milking a cow | dairy farmer
+> a milkmaid in blue with a blond ponytail sits behind a big black and white cow, a cyan bucket stands between them
+person, riding smiling, blue shirt, sky skirt, yellow ponytail hair
+right tiny the bucket
+right big the cow
+
+a winemaker | wine grower with grapes | man at the vineyard
+> a winemaker with a tan hat holds purple grapes next to a big brown barrel
+person, reaching smiling, white shirt, brown trousers, short grey beard, wearing tan cowboy hat, holding the grapes
+right small object, brown barrel, small gold ball front
+
+a rice farmer | rice field worker | man with a pointed straw hat
+> a rice farmer with a wide pointed straw hat and a blue shirt stands in blue water next to three green plants
+person, reaching, blue shirt, navy trousers, black hair, tan skin, wearing tan straw hat
+right three tiny object, thick green pole, three long green leaves
+below sea
+
+a fruit picker | man picking apples
+> a fruit picker in a yellow shirt stands on a ladder and holds a red apple next to a big apple tree
+person, reaching, yellow shirt, blue trousers, short black hair, tan skin, holding red ball
+on small the ladder
+right big the apple tree
+
+a farmer on his tractor | tractor driver | farmer driving a tractor
+> a farmer with a yellow cap waves next to a big green tractor on the grass
+person, waving smiling, red shirt, blue trousers, short grey beard, wearing yellow baseball cap
+right big the tractor
+below grass
+
+a fitness trainer | personal trainer | gym coach
+> a strong fitness trainer in a black shirt lifts a heavy blue dumbbell with one arm
+person, strong waving smiling, black shirt, red shorts, tan skin, short yellow hair, holding the dumbbell
+
+a referee | referee showing a red card | football referee
+> an angry referee with a yellow shirt and black shorts holds up a red card
+person, waving angry, yellow shirt, black shorts, black shoes, short black hair, brown skin, holding narrow red block
+
+a race car driver | racing driver who won | winner of the car race
+> a cheering racing driver in red with a white helmet stands next to a red race car
+person, cheering, red shirt, red trousers, black hair, tan skin, wearing white helmet
+right big the race car
+
+a stuntman | stuntman jumping through fire | motorbike stunt
+> a stuntman with a red helmet jumps with his motorcycle towards a burning golden ring
+person, riding, white shirt, white trousers, wearing red helmet
+on the motorcycle
+right object, big gold ring, orange flames top
+
+a priest | catholic priest | priest in front of a church
+> a priest in a long black robe holds a golden cross in front of a church with a blue tower
+person, reaching, black robe, white belt, short grey hair, holding the cross
+right the church
+
+a nun | praying nun | sister from the monastery
+> a nun in a long black robe with a black veil folds her hands under a golden cross
+person, praying smiling, black robe, white belt, wearing black headscarf
+above tiny object, gold plus
+
+a pope | the pope waving | bishop with a golden staff
+> an old man in a long white robe with a high golden hat raises his arm and holds a staff
+person, reaching smiling, white robe, gold belt, holding gold staff, carrying small gold shield upside-down
+
+a gravedigger | gravedigger at the cemetery | man with a shovel at a grave
+> a gravedigger in a dark coat stands between a big shovel and a dark gravestone with a white cross
+person, heroic sad, black coat, navy trousers, short grey hair
+left small the shovel
+right small object, black block, black dome top, big white plus front
+
+a fortune teller | woman with a crystal ball | psychic
+> a fortune teller with a purple dress and flowers in her hair reaches out to a big cyan crystal ball on a pink table
+person, reaching smiling, purple dress, gold details, long black hair, wearing flower crown
+right small object, big cyan ball, wide magenta box bottom
+
+a chimney sweep | chimney sweeper on the roof | lucky chimney sweep
+> a chimney sweep in black with a top hat holds a broom and stands on the red roof of a small house
+person, reaching smiling, black shirt, black trousers, black shoes, wearing black top hat, holding broom
+on the house
+
+a lighthouse keeper | old man at the lighthouse | keeper of the light
+> a lighthouse keeper with a yellow raincoat and a white beard holds a lantern next to a striped lighthouse
+person, reaching, yellow coat, navy trousers, short white beard, holding lantern
+right object, tall white bucket upside-down, three red stripes, small yellow block top, small red roof top of block
+
+a poet | writer with a feather | author writing a book
+> a poet with a brown beard and a green coat holds an open book next to a big white feather in an ink pot
+person, reaching, forest coat, brown trousers, short brown beard, holding brown book
+right small the quill and ink
+
+an influencer | vlogger with a ring light | girl making a video
+> an influencer with long pink hair smiles into her phone in front of a bright ring light
+person, reaching smiling, white shirt, sky skirt, long pink hair, holding the smartphone
+right object, big thick white ring, silver pole bottom
+
+a drone pilot | man flying a drone | boy with a drone
+> a man with a red cap holds a remote control, a white drone with pink propellers flies above him
+person, reaching smiling, sky shirt, navy trousers, black hair, brown skin, wearing red baseball cap, holding the game controller
+above the quadcopter
+
+a robot engineer | engineer building a robot | robotics student
+> an engineer with blue glasses and a white coat holds a red screwdriver next to a silver robot
+person, reaching smiling, white coat, blue trousers, short red hair, wearing sunglasses, holding the screwdriver
+right small the robot
+
+a fire juggler | man juggling fire | fire show artist
+> a man with a bare chest and black trousers throws five burning orange flames in a high arc
+person, cheering laughing, tan shirt, black trousers, tan skin, long black hair
+around five tiny object, orange flame
+
+a bullfighter | matador | torero with a bull
+> a bullfighter in a golden suit with black hair holds a red cloth in front of a big brown bull
+person, reaching, gold suit, red tie, gold trousers, short black hair, holding red flag
+right the bull, facing left
+
+a snake charmer | man playing the flute for a snake | indian snake charmer
+> a snake charmer with an orange turban plays a silver flute, a green snake rises out of a brown basket
+person, sitting, orange shirt, white trousers, brown skin, black hair, wearing orange turban, holding the flute
+right small object, brown bucket, the snake top
+
+a gondolier | gondolier in venice | man rowing a gondola
+> a gondolier with a white shirt and a tan hat stands in a purple gondola and holds a long pole
+person, reaching smiling, white shirt, navy trousers, red belt, wearing tan cowboy hat, holding brown pole
+on the gondola
+
+a roofer | man fixing the roof | roofer with a hammer
+> a roofer with an orange shirt and a yellow helmet kneels on a red roof and holds a hammer
+person, kneeling, orange shirt, blue trousers, wearing yellow helmet, holding hammer
+on object, wide cream box, red roof top, two cyan windows
+
+a forklift driver | warehouse worker with a forklift | man in the warehouse
+> a warehouse worker with a yellow helmet and an orange vest waves next to an orange forklift with a box
+person, waving smiling, orange shirt, navy trousers, brown skin, wearing yellow helmet
+right big the forklift
+
+a sommelier | wine expert | wine tasting
+> a sommelier in a black suit with a red tie holds a glass of red wine next to a big green bottle
+person, reaching smiling, black suit, red tie, short black hair, tan skin, holding the glass of wine
+right small the bottle of wine
+
+a cheesemaker | man selling cheese | cheese seller
+> a cheesemaker with a white hat and a sky blue apron holds a knife next to a huge yellow cheese with holes
+person, reaching smiling, white shirt, sky apron, white trousers, wearing chef hat, holding knife
+right small the cheese
+
+a pastry chef | confectioner with a wedding cake | cake baker
+> a pastry chef with a high white hat and a pink apron holds a spoon next to a big white wedding cake
+person, reaching smiling, white shirt, pink apron, brown bun hair, wearing chef hat, holding spoon
+right small the wedding cake
+
+a sushi chef | japanese cook | sushi master
+> a sushi chef with a blue shirt and a white cap holds a sharp knife next to a giant piece of sushi
+person, reaching, navy shirt, white apron, short black hair, wearing white beanie, holding knife
+right small the sushi
+
+a baker | baker with fresh bread
+> a baker with a white hat and a brown apron holds a long bread next to a big steaming loaf
+person, reaching smiling, white shirt, brown apron, short brown beard, wearing chef hat, holding the baguette
+right small object, big amber loaf, steam
+
+a hot dog vendor | hot dog stand | man selling hot dogs
+> a hot dog vendor with a red cap holds up a big hot dog next to a yellow cart with a blue umbrella
+person, reaching smiling, white shirt, red apron, wearing red baseball cap, holding the hot dog
+right object, wide yellow box, two black wheels, silver pole top, huge blue canopy top of pole
+
+a popcorn seller | popcorn guy at the cinema | cinema snack seller
+> a smiling man with a red vest and a red cap stands next to a giant striped bag of popcorn
+person, waving smiling, red shirt, black trousers, red shoes, black hair, brown skin, wearing red baseball cap
+right small the popcorn
+
+a balloon seller | balloon man in the park | man selling balloons to a kid
+> a balloon seller with a black hat holds many colorful balloons, a small happy child stands next to him
+person, reaching smiling, purple coat, navy trousers, short grey beard, wearing black top hat, holding balloons
+right small person, child cheering smiling, orange shirt, blue trousers
+
+a newspaper boy | paper boy | extra extra read all about it
+> a boy with a brown cap and an old brown vest holds up a newspaper under the big word EXTRA!
+person, child waving laughing, tan shirt, brown trousers, brown shoes, wearing brown baseball cap, holding the newspaper
+above big white text EXTRA!
+
+a hypnotist | man hypnotizing people | you are getting sleepy
+> a hypnotist in a black suit with a black beard holds a golden pocket watch next to a big pink spiral
+person, reaching, black suit, red tie, short black beard, holding the pocket watch
+right small object, thick magenta spiral
+
+an inventor | crazy inventor | inventor with an idea
+> an inventor with wild white hair and a white coat raises his arms under a glowing light bulb next to a big silver gear
+person, cheering laughing, white coat, brown trousers, curly white hair
+above big object, yellow pear upside-down, small silver block bottom, yellow rays
+right small the gears
+
+a deep sea diver | old diving suit | diver on the sea floor
+> a deep sea diver in a heavy brown suit with a round cyan window stands on yellow sand next to a blue fish
+person, standing, brown spacesuit, brown trousers, cyan details
+right small the blue fish, facing left
+below sand
+
+a street sweeper | man sweeping leaves | street cleaner
+> a street sweeper in orange clothes with an orange cap sweeps colorful autumn leaves with a broom
+person, reaching, orange shirt, orange trousers, tan skin, wearing orange baseball cap, holding broom
+right two tiny the leaf
+below road
+
+a human cannonball | man shot out of a cannon
+> a laughing man in a red suit with a blue helmet flies out of a big black cannon with a golden wheel
+person, flying laughing, red shirt, red trousers, gold shoes, wearing blue helmet
+left small object, wide low black box, big gold wheel bottom, orange flame right
+
+an exterminator | pest control | man fighting insects
+> a man in white clothes with a green cap holds a green spray can next to a giant brown ant
+person, reaching angry, white shirt, white trousers, wearing green baseball cap, holding green can
+right small bug, rust jointed body, six brown legs
+
+a woman planting a tree | tree planter | planting a tree for the future
+> a woman with a brown ponytail kneels with a shovel next to a small green tree
+person, kneeling smiling, lime shirt, brown trousers, brown ponytail hair, tan skin, holding the shovel
+right small tree, green round crown, thin trunk
+below grass
+
+a toy maker | old man building toys | toymaker with a teddy bear
+> an old toy maker with a long white beard and a red apron holds a brush next to a brown teddy bear
+person, reaching smiling, green shirt, red apron, long white beard, holding brush
+right small the teddy bear
+
+a construction worker with a crane | builder at the construction site
+> a construction worker with a yellow helmet and an orange vest stands next to a truck with a long yellow crane
+person, heroic smiling, orange shirt, blue trousers, tan skin, wearing yellow helmet
+right big the crane truck
+
+an actor | actor on stage | theater actor with a skull
+> an actor in a black shirt and a red cape holds a white skull, two theater masks float above him
+person, reaching sad, black shirt, black trousers, red cape, long yellow hair, holding the skull
+above small the masks
+
+a crossing guard | school crossing guard | lollipop lady helping kids
+> a crossing guard in a bright yellow coat holds a red stop sign, two small children walk next to her
+person, reaching smiling, yellow coat, navy trousers, grey bun hair, holding the stop sign
+right two small person, child walking smiling, red shirt, blue trousers
+
+a paratrooper | soldier with a parachute | parachute jumper
+> a soldier in green clothes with a green helmet hangs under a wide olive parachute with white strings
+person, cheering, olive shirt, forest trousers, brown shoes, wearing forest helmet
+above huge object, wide olive canopy, white strings bottom
+
+an auctioneer | auction with a hammer | going going gone
+> an auctioneer in a grey suit raises a wooden hammer behind a brown podium under the big word SOLD
+person, waving laughing, grey suit, red tie, short brown hair, holding hammer
+front big object, tall brown block, wide amber bar top
+above big yellow text SOLD
+
+a car salesman | car dealer | guy selling a sports car
+> a car salesman in a blue suit points at a red sports car, the word SALE shines above it
+person, pointing smiling, blue suit, yellow tie, short black hair
+right big the sports car
+above big yellow text SALE
+
+a fashion model | supermodel on the catwalk | model on the red carpet
+> a tall model with a long golden gown and long black hair stands on a red carpet, white flashes shine around her
+person, tall heroic, gold gown, long black hair, brown skin
+on object, wide flat red box
+around five tiny object, white star
+
+a window cleaner | man washing windows | window washer on a ladder
+> a window cleaner with a blue cap stands on a ladder and holds a yellow sponge next to a window with red curtains
+person, reaching, sky shirt, navy trousers, black hair, brown skin, wearing blue baseball cap, holding yellow pillow
+on small the ladder
+right the window
+
+a fishmonger | fish seller at the market | woman selling fish
+> a fish seller with a sky blue apron holds up a fish next to a white box with a big pink salmon
+person, waving smiling, white shirt, sky apron, red bun hair, holding fish
+right object, wide low white box, big the salmon top
+
+a greengrocer | fruit seller at the market | man selling oranges
+> a fruit seller with a green apron holds up a yellow banana behind a brown box with five oranges
+person, waving smiling, white shirt, green apron, short grey hair, holding banana
+front huge object, wide low brown box, five tiny orange ball top
+
+a street musician | man playing guitar for coins
+> a street musician with a brown hat plays a red guitar next to a dark bowl with three golden coins
+person, reaching smiling, green coat, navy trousers, short brown beard, wearing brown cowboy hat, holding guitar
+right tiny object, black bowl, three small gold ball top
+
+a clown on a unicycle | clown riding a one-wheeled bike
+> a clown with a white face, a red nose and an orange party hat rides on a high unicycle
+person, clown cheering, yellow shirt, green trousers, red shoes, wearing orange party hat
+on the unicycle
+
+a sculptor | sculptor making a statue | artist carving stone
+> a sculptor with a brown beard and a white shirt holds a hammer next to a grey stone statue
+person, reaching, white shirt, brown trousers, long brown beard, holding hammer
+right the statue
+
+a station master | train conductor with a flag | man at the train station
+> a station master with a red cap and a navy coat waves a green flag next to a white train
+person, waving, navy coat, navy trousers, short grey beard, wearing red baseball cap, holding green flag
+right big the bullet train
+
+a judge in a talent show | jury member giving a ten | ten out of ten
+> a smiling jury member with a pink shirt lifts up a white sign with a red number 10
+person, lifting smiling, magenta shirt, black trousers, curly black hair, brown skin
+top small object, white box, big red text 10 front
+
+an astronaut next to the earth | spacewalk | spaceman floating in space
+> an astronaut in a white suit with an orange visor floats with raised arms next to the blue and green earth
+person, jumping, white spacesuit, white trousers, orange details
+right the earth
+
+a surgeon | surgeon with a patient | operation in the hospital
+> a surgeon in green clothes with a green cap holds a knife next to a sleeping patient on a blue table
+person, lying asleep, white shirt, white trousers, short brown hair
+on object, wide low sky box, four silver legs
+left person, reaching, mint shirt, mint trousers, wearing mint beanie, holding knife
+
+a butler | butler serving tea | your tea is served sir
+> a butler in a black suit with grey hair holds a cup of steaming tea on a light blue plate
+person, reaching, black suit, black trousers, short grey hair, holding the cup of tea
+
+a sheriff | sheriff with a star | wild west sheriff
+> a sheriff with a brown cowboy hat, a brown beard and a tan shirt holds a big golden star
+person, reaching, tan shirt, brown trousers, short brown beard, wearing brown cowboy hat, holding gold star
+
+a chauffeur | private driver | chauffeur with a limousine
+> a chauffeur in a black suit with a black cap salutes next to a very long black car
+person, saluting smiling, black suit, black trousers, brown skin, wearing black baseball cap
+right big the black limousine
+
+an engineer | woman engineer | engineer with a plan
+> an engineer with a white helmet and an orange shirt holds a blue plan next to a big silver gear
+person, reaching smiling, orange shirt, navy trousers, brown bun hair, wearing white helmet, holding blue white paper
+right small the gear
+
+a polar explorer | explorer at the north pole | first man at the pole
+> an explorer in an orange coat with a red beanie stands on a blue iceberg and raises a blue flag
+person, waving smiling, orange coat, navy trousers, brown shoes, wearing red beanie, holding blue flag
+on iceberg

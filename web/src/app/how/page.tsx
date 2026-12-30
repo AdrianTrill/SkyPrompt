@@ -22,7 +22,7 @@ const number = (value: number) => Math.round(value).toLocaleString('en');
 export default function Page() {
   const flights = read<{ flights: Flight[] }>('../results/planner.json').flights.filter(({ drones }) => drones === 2000);
   const shapes = read<[string[], string, string][]>('public/library/shapes.json');
-  const example = shapes.findIndex(([names]) => names[0] === 'cat on a skateboard');
+  const example = shapes.findIndex(([names]) => names[0] === 'wizard fighting a dragon');
   const slowest = Math.max(...flights.map((flight) => flight.browser_ms));
   const closest = Math.min(...flights.map((flight) => flight.closest_m));
   const random = Math.min(...flights.map((flight) => flight.near_crashes_random_spots));
@@ -34,19 +34,28 @@ export default function Page() {
         <p className="lead">You type something. A moment later 2,000 simulated drones form it, and no two of them collide. Everything runs in your browser, there is no server.</p>
 
         <h2>1. Words become a recipe</h2>
-        <p>Every shape is a short recipe, not a picture. It says which kit to use, how long the legs are, what somebody wears and what they stand on.</p>
+        <p>Every shape is a short recipe in plain words, not a picture. It says what is there, what it looks like, and where it is.</p>
         <div className="example">
-          <pre>{shapes[example]?.[2].replaceAll(';', '\n').replace(/(.{1,34})(\s|$)/g, '$1\n').trim()}</pre>
+          <pre>{shapes[example]?.[2].replace(/(.{1,36})(\s|$)/g, '$1\n').trim()}</pre>
           {example >= 0 && <Picture index={example} />}
         </div>
         <p>
-          The page knows {number(shapes.length)} recipes and puts them together: “a red fox with a top hat on a sled” needs no language model. If a word is new, a small text model on your device finds the shape whose name means nearly the same, and the page says so.
+          The page knows {number(shapes.length)} recipes and puts them together: “a red fox with a top hat on a sled” needs no AI. If a wish is new, a small text model on your device finds the shape whose name means nearly the same, and the page says so.
         </p>
 
-        <h2>2. A recipe becomes 2,000 places</h2>
+        <h2>2. A small AI thinks of the rest</h2>
+        <p>
+          For everything else there is a small language model. It says in one sentence what it has in mind, then it writes the recipe, and you can watch its sketch grow. While the drones fly, it tries a few more ideas, looks at a picture of each, and changes the show if one of them is clearly better.
+        </p>
+        <p>You can also talk to it. “Make it blue”, “he looks too happy”, “add a moon”: it knows what is in the sky, and changes only what you asked for.</p>
+        <p>
+          It has 0.6 billion numbers, about a thousandth of a large model, and was trained on a MacBook in two hours. A large model wrote the 6,500 examples that it learned from, looked at every picture, and fixed what nobody would recognize. It runs on your own graphics card, so what you type stays with you. It still gets things wrong, above all what a rare thing looks like.
+        </p>
+
+        <h2>3. A recipe becomes 2,000 places</h2>
         <p>Kits turn the recipe into simple parts such as balls, tubes and flat outlines. C++ code spreads the drones evenly over them, at least 2.2 m apart, also while wings flap and wheels turn. The same code runs in your browser as WebAssembly.</p>
 
-        <h2>3. Nobody collides</h2>
+        <h2>4. Nobody collides</h2>
         <p>
           Which drone flies where? The planner finds the choice with the smallest possible total of squared distances. Then straight flights at the same pace can never cross at the same moment. That is a proven theorem (
           <a href="https://doi.org/10.1177/0278364913515307">Turpin, Michael and Kumar, 2014</a>). The page still measures it: the smallest distance below the text box is live.
@@ -64,7 +73,7 @@ export default function Page() {
         </ul>
         <p>Speed and acceleration stay within what real show drones can do. The page plays it 5 times faster, because a real flight takes a minute. You can switch that off below the text box.</p>
 
-        <h2>4. How it got better</h2>
+        <h2>5. How it got better</h2>
         <p>These are the original pictures from every stage. Nothing was made again later to look worse.</p>
         <ol className="stages">
           <li>
@@ -82,10 +91,6 @@ export default function Page() {
             </figure>
           </li>
         </ol>
-
-        <h2>5. A small model of our own</h2>
-        <p>Recipes are so short that a very small language model can learn to write them. This one has 0.6 billion numbers, about a thousandth of a large one, and was trained on a MacBook. It runs when you start the project on your own computer, and designs what the library doesn&apos;t have.</p>
-        <p>It can&apos;t see, so it makes five tries. Each is photographed on this very page, and a small vision model picks the best one.</p>
 
         <h2>Look inside</h2>
         <p>

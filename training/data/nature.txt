@@ -1,0 +1,428 @@
+oak tree | big old tree | a tree
+> a big round green tree stands on a thick brown trunk
+tree, wide green round crown, thick trunk
+
+birch tree | birch in spring | white tree
+> a slim tree with a white trunk and a light lime green crown stands on green grass
+tree, lime round crown, tall white trunk
+below grass
+
+autumn tree | tree in fall | tree with orange leaves losing its leaves
+> a tree with an orange crown stands on a brown trunk, a red leaf and a gold leaf fall down next to it
+tree, wide orange round crown
+left tiny object, red leaf tilted left
+right tiny object, gold leaf tilted right
+
+apple tree | tree full of apples | apple harvest
+> a round green tree full of red apples stands next to a brown basket with red apples
+tree, wide green round crown, red fruit
+right small object, brown bucket, three red ball top
+
+lemon tree | tree with lemons | lemon tree in a pot
+> a small round tree with many yellow lemons grows in a blue pot
+object, forest ball, yellow dots, thick brown pole bottom, big blue bucket bottom of pole
+
+cherry blossom | sakura tree | pink tree in japan
+> a wide tree full of pink and rose blossoms stands on a brown trunk in green grass
+tree, wide pink round crown, rose blossom
+below grass
+
+palm tree | tall palm with coconuts | tropical tree
+> a tall palm tree with long green leaves and three brown coconuts bends to the right
+tree, green palm crown, tall trunk, brown fruit
+
+weeping willow | willow at the lake | tree with hanging branches
+> a wide green willow lets its long thin branches hang down to the blue water
+tree, wide green willow crown, tall trunk
+below sea
+
+baobab | african baobab tree | tree with a very fat trunk
+> an african tree with a very thick tan trunk, short bare branches and a flat green crown
+object, tall narrow tan pillow, big tan hair, wide low green cloud top floating
+
+acacia in the savanna | african tree at sunset | umbrella tree
+> a tree with a flat green crown like an umbrella stands in front of a huge orange sun
+tree, wide green umbrella crown, tall trunk
+behind object, orange disc
+
+bonsai | bonsai tree | little japanese tree in a bowl
+> a small bent tree with three flat green clouds of leaves grows in a red bowl
+tree, green cloud crown
+
+pine tree | fir tree | tall spruce in the forest
+> a tall dark green pine tree with three layers of branches stands on a short brown trunk
+tree, tall forest pine crown, short trunk
+
+snowy pine tree | fir covered with snow | winter tree
+> a green pine tree is covered with thick white snow, white snowflakes fall around it
+tree, tall green pine crown, short trunk, snow
+around ten tiny object, white disc
+
+bare tree in winter | dead tree | creepy leafless tree
+> a dark brown tree without leaves spreads its bare branches under a white moon
+tree, bare crown, thick trunk
+above tiny object, white moon
+
+heart tree | tree of love | tree shaped like a heart
+> a tree with a big red crown shaped like a heart stands on a brown trunk
+tree, red heart crown
+
+tree with a swing | rope swing on a tree | childhood summer under the tree
+> a big green tree has a red swing that hangs on two ropes from its branch
+tree, wide green round crown, tall trunk, swing
+
+tree of life | tree with deep roots | the roots of the tree
+> a green tree with a round crown shows its long brown roots spreading out in the ground
+object, big green cloud, thick brown pole bottom, big brown roots of pole
+
+tree stump | cut down tree | old tree trunk with rings
+> a thick brown tree stump with a cream top and a brown ring has roots and one small green leaf
+object, wide brown box, huge wide low cream oval front upper, brown hoop front of oval, brown roots, small green leaf top right
+
+seedling | new life | little plant growing
+> a small green plant with two big leaves grows out of a pile of brown earth
+object, thick green pole, two huge green leaves, brown hill bottom
+
+plant in a flower pot | houseplant | potted plant
+> a green plant with five long leaves grows in an orange pot
+object, orange bucket, thick rust bar top, five huge green leaves
+
+cactus | green cactus | saguaro
+> a tall green cactus with two arms and a pink flower on top stands on a yellow sand hill
+object, wide amber hill, huge green cactus top, small pink star top of cactus
+
+cactus in the desert | desert with cacti | wild west desert
+> a big green cactus and a small one stand on yellow sand under a hot yellow sun
+object, long amber hill, huge green cactus top left, big green cactus top right
+above small object, yellow ball, rays
+
+aloe vera | succulent | spiky green plant in a pot
+> a plant with seven long pointed mint green leaves grows in a white pot
+object, white bucket, seven huge mint leaves
+
+venus flytrap | carnivorous plant | plant that eats flies
+> a green plant on a long stem opens its big mouth with white teeth and waits for a fly
+object, lime bowl, five white spikes top, lime dome top floating, long thick green pole bottom, big green leaf right lower tilted right of pole
+
+sunflower | big yellow sunflower | flower that turns to the sun
+> a huge sunflower with many yellow petals and a big brown center stands on a green stem
+flower, eighteen yellow petals, huge brown center, long stem
+
+field of sunflowers | sunflower field | sunflowers in summer
+> three tall sunflowers with yellow petals and brown centers stand in a row on green grass
+three flower, twelve yellow petals, big brown center, long stem
+below grass
+
+red rose | rose for you | a romantic rose
+> a red rose with curled petals stands on a long green stem with two leaves
+flower, spiral, red petals, crimson center, long stem
+
+tulips in holland | tulip field | red yellow and pink tulips
+> a red, a yellow and a pink tulip with long green leaves stand on green grass
+flower, cup, yellow petals, long leaves
+left flower, cup, red petals, long leaves
+right flower, cup, pink petals, long leaves
+below grass
+
+daisy | margarite | he loves me he loves me not
+> a daisy with many narrow white petals and a yellow center stands on a green stem
+flower, twelve narrow white petals, yellow center
+
+lily | pink lily | elegant flower
+> a pink lily with six long wide petals and a yellow center stands on a long green stem
+flower, six long wide pink petals, small yellow center, long stem, long leaves
+
+poppy | red poppy | poppy field
+> a red poppy with four wide petals and a black center stands on a thin green stem
+flower, four wide red petals, black center, long stem
+
+lotus flower | water lily on the pond | pink lotus
+> a pink lotus with many petals in three layers floats on a green leaf on the water
+flower, twelve pink petals, three layers, yellow center, no stem, pad leaves
+
+lavender | lavender in provence | purple flowers that smell good
+> three violet lavender flowers with long green stems stand side by side
+three flower, spike, violet petals, long stem, long leaves
+
+dandelion | make a wish and blow | blowball
+> a round white dandelion with many fine white seeds stands on a long green stem with leaves
+flower, puff, white petals, long stem, long leaves
+
+snowdrop | first flowers of spring | snowdrops in the snow
+> white flowers like little bells hang on a green stem that comes out of the white snow
+flower, bell, white petals, long leaves
+below snow
+
+bluebell | bellflower | blue flowers like bells
+> four blue flowers like bells hang on a green stem with two leaves
+flower, bell, wide blue petals
+
+orchid | purple orchid | orchid in a pot
+> a violet orchid with five wide petals and a magenta center grows in a white pot
+flower, five wide violet petals, small magenta center, no leaves
+on tiny object, white bucket
+
+hibiscus | flower from hawaii | tropical red flower
+> a big red flower with five very wide petals and a small yellow middle
+flower, five long wide red petals, small yellow center, no stem
+
+flower bouquet | bunch of flowers | flowers for mom
+> a red, a yellow and a violet flower are wrapped in pink paper with a magenta ribbon
+flower, yellow petals, orange center, no leaves
+left flower, red petals, no leaves
+right flower, violet petals, no leaves
+in small object, big pink triangle upside-down, big magenta ribbon front
+
+clover | four-leaf clover | good luck
+> a green clover with four wide leaves on a thin stem brings luck
+flower, four wide green petals, small lime center, no leaves
+
+red mushroom | fly agaric | toadstool
+> a red mushroom with white dots stands on a thick cream stem in green grass
+object, big red mushroom
+below grass
+
+mushrooms in the forest | brown mushrooms | picking mushrooms
+> a big brown mushroom stands between two small ones on green grass
+object, brown tan mushroom
+left small object, rust tan mushroom
+right small object, amber brown mushroom
+below grass
+
+acorn | oak nut
+> a round tan acorn with a brown cap and a short stem
+object, big tan egg upside-down, brown dome top, thick short brown pole top of dome
+
+autumn leaf | orange leaf | fallen leaf
+> a big orange leaf with a brown stem lies tilted to the left
+object, big wide orange leaf, short thick brown pole bottom, tilted left
+
+water drop on a leaf | dew drop | morning dew
+> a big green leaf bends to the right, a shining cyan drop hangs at it
+object, big wide green leaf, big cyan drop front, short thick green pole bottom, tilted right
+
+ladybug on a leaf | ladybird | lucky beetle
+> a red ladybug with black spots sits on a big green leaf
+bug, round red body, short black legs, black spots
+behind big object, wide green leaf
+
+tall grass | grass in the wind | blades of grass
+> many pointed green and lime blades of grass grow out of brown earth
+object, long brown bar, five huge lime spikes top, twelve huge green spikes top
+
+reeds at the pond | cattails | bulrush
+> three green reeds with thick brown tips stand in the blue water, the middle one is the tallest
+object, long thick green pole, huge tall narrow brown pillow top
+left small object, long thick green pole, huge tall narrow brown pillow top
+right small object, long thick green pole, huge tall narrow brown pillow top
+below sea
+
+wheat | ears of wheat | wheat field ready for harvest
+> three golden ears of wheat on long stems stand side by side
+three flower, spike, gold petals, long gold stem, no leaves
+
+bamboo | bamboo forest | green bamboo sticks
+> three tall thick green bamboo sticks with lime rings have small pointed leaves
+three object, long thick green pole, five lime stripes, small green leaf right upper tilted right, small green leaf left tilted left
+
+berry bush | bush with red berries | raspberry bush
+> a wide green bush is full of red berries
+tree, wide green bush crown, red fruit
+
+hydrangea | flowering bush | rhododendron in the garden
+> a wide green bush is covered with big pink flowers
+tree, wide green bush crown, pink blossom
+
+pumpkin patch | pumpkins in the field | pumpkin harvest
+> three orange pumpkins with green stems lie on green grass, the middle one is the biggest
+object, orange oval, four rust bars, green stem
+left small object, orange oval, four rust bars, green stem
+right small object, orange oval, four rust bars, green stem
+below grass
+
+carrots growing in the garden | vegetable garden | carrot field
+> three orange carrots with green leaves grow side by side in brown earth
+three object, orange cone upside-down, five big green leaves
+behind object, wide low brown box
+
+snowy mountain | mountain peak | big mountain
+> a big indigo mountain with a white snowy peak
+object, big indigo mountain
+
+mountain range | the alps | mountains
+> an indigo mountain with a white snowy peak stands in front of a blue and a purple one
+object, big indigo mountain, small blue mountain back left, small purple mountain back right
+
+mount fuji | japanese volcano with the red sun | fujiyama
+> a wide blue mountain with a white snow cap lies under a big round red sun
+object, wide blue lampshade, big white icing
+above object, red disc
+
+on top of the mountain | climber on the summit | i made it to the top
+> a cheering climber with a red jacket stands on the snowy peak of a high indigo mountain
+person, cheering smiling, red jacket, wearing orange beanie
+on huge object, indigo mountain
+
+volcano | erupting volcano | volcano spitting fire
+> a brown volcano throws huge red and yellow flames into the air, orange lava runs down
+object, big brown lampshade, big red flames top, orange zigzag, orange drop front upper
+
+volcano with smoke | ash cloud | sleeping volcano
+> orange lava runs from the top of a wide brown volcano, a huge silver cloud of smoke rises into the sky
+object, wide brown lampshade, big orange icing, big silver smoke
+
+waterfall | big waterfall | niagara falls
+> cyan water with white lines falls down between two high grey rocks into white foam
+object, tall cyan block, five white bars, big narrow tall grey block left, big narrow tall grey block right, big wide white cloud bottom
+
+desert island | palm tree on an island | lonely island
+> a tall palm tree with coconuts stands on a small yellow island in the blue sea
+tree, green palm crown, tall trunk, island
+
+sand dunes | desert | sahara
+> wide golden sand dunes lie under a hot yellow sun
+object, long gold hill, long amber hill bottom left, long orange hill bottom right
+above small object, yellow ball, rays
+
+rocks in the desert | monument valley | red rock towers
+> two high rust red rocks with orange stripes stand on the desert ground
+object, tall rust block, four orange stripes, big wide rust lampshade bottom
+right small object, tall rust block, three orange stripes, big wide rust lampshade bottom
+below sand
+
+dark cave | cave with eyes in the dark | something lives in this cave
+> two yellow eyes look out of the dark entrance of a cave in a grey rock
+object, big grey rock, huge navy dome front lower, two big yellow eyes of dome
+
+stalactites | dripstone cave | inside a cave
+> long grey stones hang down from the ceiling of a cave, others grow up from the floor
+object, long thick grey bar, seven huge silver spikes bottom
+below huge object, long thick grey bar, seven silver spikes top
+
+iceberg | tip of the iceberg | ice under the water
+> the white tip of an iceberg looks out of the water, its big blue part is hidden below
+object, big blue bowl, small white mountain top, cyan band top
+
+beach umbrella | day at the beach | chilling at the beach
+> a big red beach umbrella and a blue beach chair stand on yellow sand under the sun
+object, big red canopy, thin white pole bottom
+right small object, blue chair
+above small object, yellow ball, rays
+below sand
+
+coral reef | corals with fish | under the sea
+> pink and orange corals like small trees grow under water, two blue fish swim above them
+tree, bare crown, thick pink trunk
+right small tree, bare crown, thick orange trunk
+above two tiny fish, sky body, yellow fins
+
+seaweed | algae under water | kelp with fish
+> long green seaweed waves on a yellow sand hill, two orange fish swim above it
+object, wide amber hill, six huge green steam
+above two tiny fish, orange body
+
+forest | pine forest | in the woods
+> green pine trees stand close together in two rows on the grass, the trees behind are taller and darker
+two tree, green pine crown, short trunk
+behind three tree, tall forest pine crown, short trunk
+below grass
+
+zen stones | stacked stones | balance
+> four smooth grey stones are stacked on each other, each one smaller than the one below
+object, wide low grey oval, big low silver oval top, big low grey oval top of oval, big low silver oval top of oval
+
+crystals | crystal cluster | magic gemstones
+> three tall pointed crystals in violet, magenta and cyan grow out of a grey rock
+object, tall narrow violet hexagon, tall narrow magenta hexagon left lower tilted left, tall narrow cyan hexagon right lower tilted right, wide grey rock bottom
+
+geyser | geyser in iceland | hot water shooting out of the ground
+> a high white column of hot water shoots out of a grey hill, gets wider and ends in a white cloud of steam
+object, wide grey hill, huge tall narrow white lampshade upside-down top, white cloud top of lampshade, cyan strings of lampshade
+
+forest fire | burning forest | wildfire
+> big orange flames rise behind three dark green pine trees
+three tree, forest pine crown
+behind object, wide low rust box, four huge orange flames top
+
+bird nest | nest with eggs | three eggs in a nest
+> three sky blue eggs lie in a brown nest made of thin golden twigs
+object, wide brown bowl, three small sky egg top, big gold zigzag, rust stripes
+
+flower meadow with a butterfly | spring meadow | butterfly and flowers
+> an orange butterfly flies above a red, a yellow and a violet flower on green grass
+flower, yellow petals, orange center
+left flower, red petals
+right flower, violet petals
+above big flyer, thin brown body, orange butterfly wings, feelers face
+below grass
+
+four seasons | spring summer autumn winter | the seasons as trees
+> four trees stand in a row: a pink one, a green one, an orange one and a bare one
+tree, pink round crown, rose blossom
+right tree, green round crown
+right tree, orange round crown
+right tree, bare crown
+
+giant redwood | sequoia | the biggest tree in the world
+> a gigantic narrow pine tree with a thick rust red trunk stands behind a tiny waving man
+tree, narrow tall forest pine crown, tall thick rust trunk
+front tiny person, waving, cyan shirt
+below grass
+
+cypress trees in tuscany | italian landscape trees | poplars
+> three tall slim dark green cypress trees stand in a row on a green hill
+three tree, tall forest pillar crown, short trunk
+on object, long lime hill
+
+topiary | tree cut into balls | fancy garden tree
+> three round green balls, each smaller than the one below, sit on a stem in a big white pot
+object, big green ball, green ball top, small green ball top of ball, thick short brown pole bottom, huge white bucket bottom of pole
+
+watering the flowers | watering can | gardening
+> a blue watering can pours cyan drops of water from its spout on a small red flower
+object, wide blue box, big blue handle top, blue spout right, huge cyan drops of spout
+right small flower, red petals
+
+daffodil | easter flower | narcissus
+> a yellow daffodil with six petals and a big orange center stands on a long green stem
+flower, six wide yellow petals, big orange center, long stem, long leaves
+
+dahlia | orange dahlia | flower with many petals
+> a big orange dahlia with three layers of narrow petals and a red center
+flower, eighteen narrow orange petals, three layers, red center
+
+rock | big stone | boulder
+> a big grey rock with dark cracks lies on green grass
+object, big grey rock
+below grass
+
+lightning hits a tree | tree struck by lightning
+> a big yellow lightning bolt from a dark cloud hits a small green tree
+tree, green round crown
+above object, wide grey cloud, huge yellow bolt bottom
+
+save the planet | plant growing on the earth | ecology
+> two big green leaves grow out of the blue and green planet earth
+object, big blue ball, green cloud front upper left, green cloud front lower right, two big lime leaves
+
+jungle | rainforest | deep in the jungle
+> a palm tree and a dark green tree stand next to a bush with huge leaves, a red parrot with blue wings flies above
+tree, green palm crown, tall trunk
+left tree, forest willow crown
+right small object, brown hill, seven huge lime leaves
+above small flyer, red body, blue feather wings, beak face
+
+tree trunk with a mushroom | fallen log in the forest | mossy log
+> a long brown log with a cream end and a brown ring carries a red mushroom and lies on green grass
+object, long low brown pillow, cream disc front right, brown ring front of disc, big red mushroom top left
+below grass
+
+hay bales | straw bales on the field | harvest time
+> three round golden bales of straw lie on a green field
+three object, gold disc, amber spiral front
+below grass
+
+surfer on a giant wave | surfing a huge wave | surfing
+> a man in orange shorts surfs on a giant blue wave with white foam
+person, dancing smiling, peach shirt, orange shorts
+on wave

@@ -493,28 +493,42 @@ class Sampler {
   }
 
   // The drones make up only the surface of things, so one would see right through them. As in a real
-  // show, the lights are set for the audience: the far side of a solid part, and what is behind
-  // another part, is dim.
+  // show, the lights are set for the audience: the far side of a solid part is dim, and what is
+  // behind another part is nearly dark.
   float light(Vec3 p, int me, float step) const {
-    constexpr float kDim = 0.13f;
+    constexpr float kFarSide = 0.13f, kHidden = 0.03f;
     const Vec3 audience = normalize({0, -0.22f, 1});  // in front, and a little lower
     const Vec3 normal = skins[me].surface->normal(p);
     const float facing = normal == Vec3{} ? 1 : std::clamp((dot(normal, audience) + 0.3f) / 0.5f, 0.f, 1.f);
-    if (facing == 0) return kDim;
+    if (facing == 0) return kFarSide;
+    const Motion& mine = motions[skins[me].motion];
     for (int other = 0; other < int(skins.size()); other++) {
       const Skin& it = skins[other];
-      if (other == me || it.motion != skins[me].motion) continue;  // what moves differently hides it only at times
-      const Vec3 to_middle = it.middle - p;
-      const float ahead = dot(to_middle, audience);
-      if (ahead < -it.around || length(to_middle - audience * ahead) > it.around) continue;
-      // Walk towards the audience, always as far as nothing can be in the way.
-      for (float s = 0.6f * step; s < ahead + it.around;) {
-        const float gap = look(it, p + audience * s);
-        if (gap < 0.05f * step || too_much()) return kDim;
-        s += std::max(gap, 0.05f * step);
+      if (other == me) continue;
+      if (it.motion == skins[me].motion) {
+        if (hides(it, p, audience, step)) return kHidden;
+      } else if (it.motion == 0) {
+        // Legs that walk behind a table are only hidden if the table is in the way all the time.
+        bool always = true;
+        for (double phase = 0; phase < 1 && always; phase += 0.25) always = hides(it, mine.moved(p, phase), audience, step);
+        if (always) return kHidden;
       }
     }
-    return kDim + (1 - kDim) * facing;
+    return kFarSide + (1 - kFarSide) * facing;
+  }
+
+  // Is this part between p and the audience?
+  bool hides(const Skin& it, Vec3 p, Vec3 audience, float step) const {
+    const Vec3 to_middle = it.middle - p;
+    const float ahead = dot(to_middle, audience);
+    if (ahead < -it.around || length(to_middle - audience * ahead) > it.around) return false;
+    // Walk towards the audience, always as far as nothing can be in the way.
+    for (float s = 0.6f * step; s < ahead + it.around;) {
+      const float gap = look(it, p + audience * s);
+      if (gap < 0.05f * step || too_much()) return true;
+      s += std::max(gap, 0.05f * step);
+    }
+    return false;
   }
 
   // `calm` is the shortest time in seconds that a cycle of the movement may take.

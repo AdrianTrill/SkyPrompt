@@ -1,0 +1,443 @@
+# The sea: fish, whales, animals with tentacles, shells, and what people do with fish
+
+a goldfish | my goldfish | little orange fish
+> a short round orange goldfish with a wide flowing tail and long golden fins blows bubbles
+fish, short orange body, fan tail, long amber fins, bubbles
+
+a clownfish | orange fish with white stripes | clown fish
+> a small orange clownfish with three wide white stripes, a round tail and golden fins
+fish, short orange body, white stripes, round tail, amber fins
+
+an angelfish | tropical fish | fish from the aquarium
+> a very tall flat yellow fish with dark stripes and long pointed fins above and below
+fish, short tall yellow body, black stripes, round tail, long gold fins
+
+a blue tang | blue fish with a yellow tail | reef fish
+> a tall bright blue fish with dark stripes and a shining yellow tail
+fish, short tall blue body, navy stripes, yellow fins
+
+a pufferfish | blowfish | spiky ball fish
+> a blue green fish as round as a ball with short white spikes all around, big eyes, pink lips and side fins
+object, teal ball, twelve small cream spikes, two big white eyes, small pink lips front lower, teal fin sides
+
+a jumping salmon | salmon jumping out of the water | salmon run
+> a slim pink salmon with dark red spots and red fins jumps high above the blue waves
+fish, jumping, long slim rose body, crimson spots, forked tail
+
+a koi | koi fish | japanese carp
+> a long white koi with big orange spots, orange fins and a wide fan tail
+fish, long slim white body, orange spots, fan tail
+
+two koi swimming in a circle | koi pond | yin yang fish
+> a white koi with orange spots swims to the right, and an orange koi swims to the left below it
+fish, long slim white body, orange spots, fan tail
+below big fish, long slim orange body, white stripes, fan tail, facing left
+
+a piranha | angry piranha | fish with sharp teeth
+> a round red piranha from the front with wild yellow eyes, huge sharp white teeth and teal fins
+object, red ball, two yellow eyes, huge white teeth, teal fin top, small teal fin sides
+
+a swordfish | fish with a long sword | sword fish
+> a long slim indigo swordfish with a silver belly, a tall fin and a very long pointed sword as its nose
+fish, long slim indigo body, silver belly, forked tail, cyan shark fins, sword nose
+
+a jumping marlin | marlin fishing | big game fish
+> a blue marlin with a long sharp nose and a tall long fin jumps out of the waves
+fish, jumping, long slim blue body, silver belly, forked tail, long cyan fins, sword nose
+
+an anglerfish | deep sea fish with a lamp | angler fish
+> a round purple deep sea fish with spiky fins carries a glowing yellow light in front of its face
+fish, short tall purple body, round tail, spiky violet fins, lantern
+
+an anglerfish from the front | scary deep sea fish | monster fish with a light
+> a round dark blue fish with small yellow eyes, huge white teeth and a glowing yellow light on its head
+object, indigo ball, two small yellow eyes, huge white teeth, indigo yellow antenna, indigo fin sides
+
+a barracuda | long thin predator fish
+> a very long slim silver fish with small dark fins and a forked tail
+fish, long slim silver body, forked tail, grey fins
+
+a seahorse | sea horse | cute seahorse
+> an orange seahorse with a round head, a long snout, a small fin on its back and a curled tail
+object, tall orange drop upside-down, orange oval top, thick orange pole right of oval, small white ball front of oval, gold spikes top of oval, orange spiral bottom of drop, yellow fan left of drop
+
+a great white shark | shark | make a big scary shark
+> a big grey shark with a white belly and a tall pointed fin on its back
+fish, long grey body, white belly, forked tail, grey shark fins
+
+a hammerhead shark | hammer shark
+> a long grey shark with a white belly and a wide flat head like a hammer
+fish, long slim grey body, white belly, forked tail, grey shark fins, hammer nose
+
+a whale shark | biggest fish in the world | spotted shark
+> a huge blue shark with light spots all over its back and a tall fin
+fish, long tall blue body, sky spots, forked tail, shark fins
+
+a tiger shark | shark with stripes
+> a long silver shark with dark stripes on its side and a tall pointed fin
+fish, long silver body, black stripes, forked tail, grey shark fins
+
+a shark fin in the water | fin above the waves | a shark is coming
+> a big grey shark fin cuts through blue waves
+object, grey fin
+below sea
+
+a shark chasing a small fish | shark hunting | fish running away from a shark
+> a huge grey shark with a white belly swims behind a tiny orange fish
+fish, long grey body, white belly, forked tail, grey shark fins
+right tiny fish, orange body, amber fins
+
+a school of fish | many small fish | swarm of fish
+> seven small silver fish with blue fins swim together in the same direction
+seven fish, slim silver body, blue fins
+
+an orca | killer whale | black and white whale
+> a black orca with a white belly, a tall pointed fin and a whale tail
+fish, long black body, white belly, whale tail, navy shark fins
+
+a jumping orca | orca jumping out of the sea | free the orca
+> a black and white orca with a tall fin jumps high out of the blue waves
+fish, jumping, long black body, white belly, whale tail, navy shark fins
+
+a blue whale | whale | the biggest animal in the world
+> a gigantic blue whale with a light belly and a wide tail blows a fountain of water
+fish, long tall blue body, sky belly, whale tail, no fins, spout
+
+a humpback whale | whale jumping out of the water | whale breaching
+> a huge navy whale with a silver belly and a wide tail jumps out of the waves
+fish, jumping, long tall navy body, silver belly, whale tail, no fins
+
+a beluga | white whale | beluga whale
+> a smooth round white whale with a wide tail and no back fin blows bubbles
+fish, white body, whale tail, no fins, bubbles
+
+a narwhal | unicorn of the sea | whale with a horn
+> a silver whale with a very long golden horn on its forehead and a wide tail
+fish, silver body, white belly, whale tail, no fins, horn nose
+
+a dolphin | delfin | please show me a dolphin
+> a slim light blue dolphin with a white belly and a long nose jumps over the waves
+fish, jumping, slim sky body, white belly, whale tail, blue shark fins, bottle nose
+
+two dolphins making a heart | dolphins in love | dolphin couple
+> two light blue dolphins jump towards each other, and a red heart floats above them
+fish, jumping, slim sky body, white belly, whale tail, blue shark fins, bottle nose
+right fish, jumping, slim sky body, white belly, whale tail, blue shark fins, bottle nose, facing left
+above small object, red heart
+
+a whale tail | tail of a whale diving into the sea | whale fluke
+> the wide dark blue tail of a whale sticks out of the water while it dives
+object, narrow blue triangle, big wide low blue heart top
+below sea
+
+a manta ray | flying ray | ray in the ocean
+> a wide dark blue manta ray with two huge pointed wings, two white eyes and a long thin tail
+object, wide navy roof, navy roof upside-down bottom, two white eyes, tiny blue pole bottom of roof
+
+a stingray | ray fish | smiling sting ray
+> a flat cream stingray shaped like a wide diamond, with small dark eyes, a smile and a thin short tail
+object, wide cream roof, cream roof upside-down bottom, two black eyes, small smile, tiny tan pole bottom of roof
+
+a jellyfish | pink jellyfish | a jelly fish glowing in the dark
+> a pink jellyfish with a round bell and many long thin tentacles hanging down
+octopus, bell, wide flat pink head, long thin hanging straight violet arms, no eyes
+
+three jellyfish | glowing jellyfish | jellyfish in the deep sea
+> a big cyan jellyfish floats between a violet one and a pink one, all with long thin tentacles
+octopus, bell, wide flat cyan head, long thin hanging straight sky arms, no eyes
+left small octopus, bell, wide flat violet head, long thin hanging straight lilac arms, no eyes
+right small octopus, bell, wide flat pink head, long thin hanging straight rose arms, no eyes
+
+an octopus | purple octopus | octopuss with eight arms
+> a purple octopus with a big round head, large white eyes and eight curled arms
+octopus, purple head, curled violet arms, big white eyes
+
+a giant octopus | red octopus | octopus with long arms
+> a big red octopus with a tall head and ten very long arms that spread out and curl
+octopus, tall red head, ten long spread curled orange arms, big yellow eyes
+
+a squid | calamari | pink squid
+> a pink squid with a pointed arrow head, big eyes and short hanging tentacles
+octopus, arrow, narrow tall pink head, short thin hanging rose arms, big white eyes
+
+a cuttlefish | sepia | ink fish
+> an orange cuttlefish with a wide pointed body, big eyes and six short thick arms
+octopus, arrow, wide orange head, six short thick hanging amber arms, big white eyes
+
+a crab | red crab | crab on the beach
+> a wide red crab with eight legs and two big claws raised in the air stands on yellow sand
+bug, wide red body, eight orange legs, crab claws, no feelers
+below sand
+
+a lobster | red lobster | homard
+> a long dark red lobster from above with two huge claws, long feelers and a fan tail
+bug, long crimson body, six short red legs, crab claws, long feelers, fan tail
+
+a shrimp | prawn | pink shrimp
+> a long pink shrimp from above with many short legs, very long feelers and a fan tail
+bug, long rose body, ten short pink legs, long feelers, fan tail
+
+a shark from the front | hungry shark showing its teeth | funny round shark
+> a round grey shark from the front with small eyes, huge sharp white teeth and a tall fin on its head
+object, grey ball, two small white eyes, huge white teeth, big grey fin top, small grey fin sides
+
+a hammerhead shark from above | hammerhead seen from the top
+> a long grey shark from above with a very wide flat head like the letter T and two side fins
+object, tall narrow grey egg upside-down, huge wide grey bar top, two white eyes of bar, grey fin sides of egg, grey triangle bottom of egg
+
+a sea turtle | turtle swimming in the ocean | tutle from above
+> a green sea turtle from above with a big patterned shell, a round lime head and four lime flippers
+object, green egg, lime grid, small lime ball top, big lime leaf sides upper tilted left, small lime leaf sides lower
+
+a turtle from the side swimming | swimming turtle | turtle in the water
+> a green turtle with a big round brown shell and a long neck swims through blue water
+animal, green body, tiny legs, short neck, brown shell, short broad snout, no ears, stubby tail
+below sea
+
+a seal | grey seal | seal lying on the ice
+> a fat grey seal without ears lies on white snow and lifts its round head
+animal, lying, stout grey body, tiny legs, raised thick neck, short broad snout, no ears, flat tail
+below snow
+
+a baby seal | cute white seal | seal pup
+> a chubby white baby seal with a big round head, dark eyes and a black nose lies on the snow
+animal, lying, short stout white body, tiny legs, no neck, huge head, short broad snout, no ears, flat tail, black eyes
+below snow
+
+a walrus | walrus with big tusks | morsa
+> a fat brown walrus with two very long white tusks, a tan mustache and small black eyes
+object, brown egg, two small black eyes, tan pillow front, white blade front lower left upside-down, white blade front lower right upside-down, small brown fin sides
+
+a sea lion with a ball | seal balancing a ball on its nose | trained seal
+> a slim grey sea lion without ears sits up straight and balances a red ball on its nose
+animal, sitting, long slim grey body, short legs, upright neck, no ears, flat tail, holding red ball
+
+a sea otter | otter floating on its back | otter in the water
+> a brown sea otter with a cream belly and small round ears lies on its back on blue waves
+cub, brown body, cream belly, small ears, lying
+below sea
+
+a manatee | sea cow | gentle manatee eating
+> a fat round grey manatee with a round flat tail holds a green leaf in its mouth
+fish, tall grey body, round tail, no fins, holding green leaf
+
+an electric eel | eel | eel that makes lightning
+> a long slim blue eel with a light belly makes three yellow lightning bolts above its back
+fish, long slim blue body, sky belly, round tail, no fins
+above three tiny object, yellow bolt
+
+a sunfish | mola mola | big round fish
+> a gigantic flat silver fish that is as tall as long, with one high fin above and one below
+fish, short tall silver body, round tail, long grey fins
+
+a lionfish | poisonous fish with spikes
+> an orange fish with white stripes and long red spikes standing up on its back
+fish, short orange body, white stripes, fan tail, spiky red fins
+
+a fish skeleton | fish bone | fishbone
+> the white bones of a fish, with a long spine, thin ribs up and down, a round head and a tail
+object, long white pole lying, six thin white pole top, six small thin white pole bottom, big white oval right, black disc front of oval, white moon left
+
+an aquarium | aquarium with a goldfish | fish in a tank
+> an orange fish swims in a wide blue fish tank with golden sand at the bottom and bubbles
+fish, short orange body, fan tail, long amber fins, bubbles
+behind object, wide cyan box, amber band bottom, white bar top
+
+a fishbowl | goldfish in a bowl | goldfish bowl
+> a round cyan glass bowl full of water with a small orange goldfish inside
+object, cyan pot, the goldfish front
+
+a fish on a hook | caught fish | i caught a fish
+> a blue fish with cyan fins hangs head up on a big silver fishing hook
+fish, blue body, cyan fins, forked tail, lying, upside-down
+top big object, silver hook
+
+a worm on a hook | fishing bait | bait
+> a pink worm hangs on a big silver fishing hook with a thin line above it
+object, silver hook, big pink curve front, tan rope top
+
+a goldfish jumping out of its bowl | fish escaping | freedom fish
+> an orange goldfish jumps high out of a round cyan bowl
+fish, jumping, short orange body, fan tail, long amber fins
+below object, cyan pot
+
+an axolotl | cute axolotl face | axolotl that smiles
+> a pink axolotl with a wide round head, small black eyes, a smile and six magenta feather gills
+object, pink oval, two black eyes, smile, three small magenta leaf left lying, three small magenta leaf right lying
+
+a blobfish | ugliest fish in the world | sad blob fish
+> a pink wobbly fish like a pudding with tiny eyes, a big hanging nose and a wide sad mouth
+object, wide pink egg, two small white eyes, small rose pear front, big frown
+
+a sea urchin | sea hedgehog | spiky sea ball
+> a round purple ball with many very long thin spikes pointing in all directions
+object, purple ball, twelve long violet spikes
+
+a starfish | sea star | cute starfish with a face
+> an orange starfish with five arms and a happy smiling face
+object, orange star, two small white eyes, smile
+
+a clam with a pearl | oyster | pearl in a shell
+> an open pink shell with a big shining white pearl inside
+object, pink shell, big white ball front lower, wide violet bowl bottom of shell
+
+a seashell | shell from the beach | scallop
+> a wide peach seashell with white lines like a fan lies on yellow sand
+object, peach shell
+below sand
+
+a hermit crab | crab living in a shell
+> a small orange crab with two claws carries a big round brown shell with a spiral on it
+bug, wide orange body, eight orange legs, crab claws, no feelers
+carrying big object, tan disc, brown spiral front
+
+a nautilus | shell with tentacles | nautilus shell
+> a round cream shell with a brown spiral and three wavy orange tentacles on the right side
+object, cream disc, big brown spiral front, three small orange curve right
+
+a coral | pink coral | branch coral
+> a pink coral with many thick branches like a small tree without leaves stands on the sand
+tree, wide pink bare crown, short thick pink trunk
+below sand
+
+a coral reef | reef with a fish | colorful corals under the sea
+> a pink coral and an orange coral grow on yellow sand, and a small blue fish swims above them
+tree, wide pink bare crown, short thick pink trunk
+right small tree, wide orange bare crown, short thick orange trunk
+above fish, short blue body, yellow fins
+below sand
+
+a sea anemone | anemone with waving arms
+> a pink sea anemone with a thick short body and ten long curled arms that reach up
+octopus, wide flat magenta head, ten long curled pink arms, no eyes, upside-down
+
+a clownfish in an anemone | fish hiding in an anemone
+> an orange clownfish with white stripes swims above the long pink arms of a sea anemone
+fish, short orange body, white stripes, round tail, amber fins
+below big octopus, wide flat magenta head, ten long curled pink arms, no eyes, upside-down
+
+a happy crab | cartoon crab | crab waving its claws
+> a wide red crab from the front with big eyes, a smile, six legs and two raised claws like hearts
+object, red oval, two big white eyes, white smile, six orange legs, red heart sides upper
+
+a king crab | alaskan crab | crab with long legs
+> a round dark red crab with eight very long thin legs and two claws
+bug, round crimson body, eight long red legs, crab claws, no feelers
+
+a crab with a cowboy hat | cowboy crab
+> a wide orange crab with two big claws and eight legs wears a brown cowboy hat
+bug, wide orange body, eight amber legs, crab claws, no feelers, wearing cowboy hat
+
+a crab with a knife | dangerous crab | angry crab holding a knife
+> a wide red crab with two raised claws holds a big silver kitchen knife above its head
+bug, wide red body, eight orange legs, crab claws, no feelers, holding silver knife
+
+a lobster chef | lobster cooking
+> a red lobster with two huge claws and long feelers wears a tall white chef hat
+bug, long crimson body, six short red legs, crab claws, long feelers, fan tail, wearing chef hat
+
+a giant isopod | deep sea bug | woodlouse from the sea
+> a long pale grey sea bug with many body rings, ten short legs and two long feelers
+bug, oval silver body, grey stripes, ten short grey legs, long feelers, fan tail
+
+big fish eat small fish | food chain | fish eating fish
+> a huge green fish follows a smaller orange fish, and that one follows a tiny yellow fish
+fish, tall green body, lime fins
+right small fish, orange body, amber fins
+right tiny fish, yellow body, gold fins
+
+a flying whale | whale in the sky | whale swimming through the clouds
+> a big blue whale with a light belly floats high above a white cloud
+fish, long tall blue body, sky belly, whale tail, no fins
+below object, wide white cloud
+
+save the ocean | save the whales | protect our seas
+> the cyan words SAVE THE OCEAN above a big blue whale with a light belly that blows water
+fish, long tall blue body, sky belly, whale tail, no fins, spout
+above big cyan text SAVE THE OCEAN
+
+the king of the sea | fish with a crown | royal fish
+> a round golden fish with long fins wears a big golden crown with red stones
+fish, short tall orange body, yellow stripes, fan tail, long amber fins, wearing gold crown
+
+an octopus with a top hat | gentleman octopus | fancy octopus
+> a purple octopus with big white eyes and curled arms wears a tall black top hat
+octopus, purple head, curled violet arms, big white eyes, wearing top hat
+
+an octopus playing guitar | octopus musician | octopus rock star
+> an orange octopus with big white eyes and curled arms holds a red guitar
+octopus, orange head, curled amber arms, big white eyes, holding guitar
+
+a goldfish riding a bike | fish cycling | fish with a bicycle
+> a round orange fish with big fins rides on a red bicycle with silver wheels
+fish, short orange body, fan tail, long amber fins
+on bike, bicycle, red frame, silver wheels
+
+a cat looking at a fishbowl | cat wants to eat the fish | hungry cat and a fish
+> an orange cat with a raised tail sits in front of a round cyan glass bowl with a small orange fish inside
+object, cyan pot, the goldfish front
+left big animal, sitting, orange body, short legs, short snout, pointed ears, raised tail
+
+a small boat above a giant fish | giant fish under a boat | something big in the water
+> a gigantic dark blue fish swims below a tiny red boat
+fish, tall navy body, sky belly, indigo fins
+above small ship, row, red hull
+
+a fish on a plate | fish for dinner | grilled fish
+> a silver fish with an orange tail lies on a long white plate
+fish, silver body, orange fins
+on object, wide white plate
+
+a goldfish with a shark fin | goldfish pretending to be a shark | be a shark
+> a small round orange goldfish wears a tall grey shark fin on its back
+fish, short orange body, fan tail, grey shark fins
+
+a dumbo octopus | cute deep sea octopus | octopus with ears
+> a small round pink octopus with two big ears like fins, black eyes and short arms
+object, pink ball, rose leaf sides upper tilted left, two black white eyes, smile, six short rose legs
+
+a lion's mane jellyfish | giant orange jellyfish
+> a big orange jellyfish with a flat red bell and ten long wavy golden arms
+octopus, bell, wide flat red head, ten long thin spread amber arms, no eyes
+
+a jellyfish with a face | kawaii jellyfish | happy jellyfish
+> a small blue jellyfish with a round bell, two big eyes and short hanging arms
+octopus, bell, sky head, short thin hanging straight cyan arms, big white eyes
+
+two seahorses under a heart | seahorse pair | seahorses in love
+> an orange and a pink seahorse with curled tails look at each other under a red heart
+object, tall orange drop upside-down, orange oval top, thick orange pole right of oval, small white ball front of oval, orange spiral bottom of drop
+right object, tall pink drop upside-down, pink oval top, thick pink pole right of oval, small white ball front of oval, pink spiral bottom of drop, facing left
+above small object, red heart
+
+two fish kissing | fish in love | kissing fish
+> a red fish and a blue fish look at each other mouth to mouth under a red heart
+fish, short red body, round tail, orange fins
+right fish, short blue body, round tail, cyan fins, facing left
+above tiny object, red heart
+
+a party shark | shark at a birthday party | shark in a party hat
+> a grey shark with a white belly and a tall fin wears a colorful pink party hat
+fish, long grey body, white belly, forked tail, grey shark fins, wearing party hat
+
+a shark in a bathtub | shark taking a bath
+> a grey shark with a white belly and a tall fin lies in a white bathtub full of bubbles
+fish, short grey body, white belly, forked tail, grey shark fins
+in small bathtub
+
+a whale carrying a city | city on the back of a whale | whale island
+> a huge blue whale carries tall colorful houses with yellow windows on its back
+fish, long tall blue body, sky belly, whale tail, no fins
+top small building, tall orange gable block, left narrow pink flat block, right narrow tall lime spire block, red roof, yellow windows
+
+a tadpole | frog larva | little tadpole
+> a round green tadpole with one white eye and a long thin wavy tail
+object, green ball, big green tail left, small white ball front upper right
+
+a perch | striped river fish | freshwater fish
+> a green river fish with dark stripes, a spiky fin on its back and red fins
+fish, tall olive body, black stripes, forked tail, spiky red fins
+
+a trout | brown river fish with spots
+> a slim golden brown trout with small dark spots and brown fins
+fish, slim amber body, brown spots, forked tail

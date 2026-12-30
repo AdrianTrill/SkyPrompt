@@ -1,0 +1,626 @@
+# Greetings and messages: the words in letters, and one picture that goes with them.
+
+happy birthday anna | happy bday anna | anna's birthday
+> the golden words HAPPY BIRTHDAY ANNA above a cream cake with pink icing and red candles
+gold text HAPPY BIRTHDAY ANNA
+below object, wide cream box, pink icing, five thin red pole top, five tiny yellow flame top of pole
+
+happy birthday tom | tom is turning 10 today
+> the cyan words HAPPY BIRTHDAY TOM next to a big red balloon on a white string
+cyan text HAPPY BIRTHDAY TOM
+right small object, red ball, white rope bottom
+
+happy birthday grandma | birthday wishes for grandma
+> the pink words HAPPY BIRTHDAY GRANDMA above a vase with red flowers
+pink text HAPPY BIRTHDAY GRANDMA
+below the vase with flowers
+
+good morning | morning everyone | good morning world
+> the yellow words GOOD MORNING above a sun that rises with orange rays
+yellow text GOOD MORNING
+below object, orange dome, yellow sparks
+
+good night | night night | good night everyone
+> the white words GOOD NIGHT under a big golden moon
+white text GOOD NIGHT
+above object, big gold moon
+
+i love you | love you | i love you so much
+> the red words I LOVE YOU above a big red heart
+red text I LOVE YOU
+below object, red heart
+
+te iubesc | i love you in romanian
+> the pink words TE IUBESC with a red rose under them
+pink text TE IUBESC
+below the rose
+
+merry christmas | merry xmas | christmas greetings
+> the red words MERRY CHRISTMAS above a tall green fir tree with colorful lights
+red text MERRY CHRISTMAS
+below tree, tall green pine crown, short trunk, lights
+
+feliz navidad | merry christmas in spanish
+> the green words FELIZ NAVIDAD above a smiling santa claus
+green text FELIZ NAVIDAD
+below the santa claus
+
+joyeux noel | merry christmas in french
+> the golden words JOYEUX NOEL above a red gift with a golden ribbon
+gold text JOYEUX NOEL
+below object, big red block, gold bars, gold band, gold ribbon top
+
+frohe weihnachten | german christmas greeting
+> the white words FROHE WEIHNACHTEN above a green christmas wreath
+white text FROHE WEIHNACHTEN
+below the christmas wreath
+
+happy new year 2027 | new year 2027 | welcome 2027
+> the golden words HAPPY NEW YEAR 2027 under colorful fireworks
+gold text HAPPY NEW YEAR 2027
+above the fireworks
+
+2027 | the year 2027
+> the big golden numbers 2027 above two champagne glasses that touch each other
+gold text 2027
+below the clinking glasses
+
+thank you | thanks a lot | many thanks
+> the pink words THANK YOU above a bouquet of colorful flowers in white paper
+pink text THANK YOU
+below object, bouquet
+
+danke | thank you in german | danke schön
+> the yellow word DANKE above a big red heart with a white smile
+yellow text DANKE
+below object, red heart, white smile
+
+merci | thank you in french
+> the blue word MERCI next to a big pink flower with a yellow center
+blue text MERCI
+right small flower, pink petals, yellow center, short stem
+
+multumesc | thank you in romanian
+> the gold word MULTUMESC above a yellow tulip with long green leaves
+gold text MULTUMESC
+below flower, cup, yellow petals, long leaves
+
+congratulations class of 2027 | class of 2027 | graduation 2027
+> the golden words CLASS OF 2027 below a dark graduation cap
+gold text CLASS OF 2027
+above object, graduation cap
+
+congratulations | congrats | well done
+> the lime word CONGRATULATIONS above a golden trophy with a white star
+lime text CONGRATULATIONS
+below object, gold bucket, gold handle sides, gold triangle bottom, white star front
+
+get well soon | feel better soon | get better soon
+> the lime words GET WELL SOON above a teddy bear that holds a red heart
+lime text GET WELL SOON
+below cub, sitting, tan body, cream belly, happy face, holding red heart
+
+welcome home | welcome back home | you are back home
+> the green words WELCOME HOME above a little house with a red roof
+green text WELCOME HOME
+below the house
+
+sorry | i'm sorry | please forgive me
+> the white word SORRY above a sad brown dog with floppy ears
+white text SORRY
+below cub, sitting, brown body, tan belly, floppy ears, sad face
+
+good luck | wish you luck | fingers crossed for you
+> the green words GOOD LUCK above a big four-leaf clover
+green text GOOD LUCK
+below the clover
+
+maria | the name maria | maria's name
+> the pink name MARIA above a crown with red jewels
+pink text MARIA
+below object, gold crown
+
+alex | the name alex
+> the cyan name ALEX above a yellow lightning bolt
+cyan text ALEX
+below object, yellow bolt
+
+hello world | hello, world
+> the cyan words HELLO WORLD above the blue and green earth
+cyan text HELLO WORLD
+below object, big blue ball, green cloud front upper left, green cloud front lower right
+
+just married | newlyweds | we just got married
+> the white words JUST MARRIED above two golden rings, one with a cyan diamond
+white text JUST MARRIED
+below object, gold ring, huge gold ring right, big cyan gem top
+
+sale | big sale | everything on sale
+> the red word SALE above a yellow price tag with a percent sign
+red text SALE
+below object, yellow block, big the percent sign front, small white ring top
+
+50 percent off | half price | 50 off
+> the red letters 50 above a big golden percent sign
+red text 50
+right the percent sign, gold
+
+open | we are open | open sign
+> the green word OPEN above a tall brown door with a small golden knob
+green text OPEN
+below object, tall brown block, tiny gold ball front right
+
+closed | sorry we are closed | closed sign
+> the red word CLOSED above a golden padlock
+red text CLOSED
+below the padlock
+
+game over | you lost | the end of the game
+> the green words GAME OVER above a black game controller with colorful buttons
+green text GAME OVER
+below object, wide black pillow, white plus front left, three red buttons right, black oval bottom left, black oval bottom right
+
+you win | winner | you won
+> the golden words YOU WIN above a golden medal on a blue ribbon
+gold text YOU WIN
+below object, gold disc, red star front, blue ribbon top
+
+bonjour | hello in french | bonjour paris
+> the blue word BONJOUR above a golden brown croissant
+blue text BONJOUR
+below the croissant
+
+la multi ani | happy birthday in romanian | la multi ani andrei
+> the golden words LA MULTI ANI above a cake with pink icing and candles
+gold text LA MULTI ANI
+below object, wide cream box, pink icing, three thin blue pole top, three tiny yellow flame top of pole
+
+cheers | to our health | santé
+> the golden word CHEERS above two clinking glasses of champagne
+gold text CHEERS
+below the clinking glasses
+
+i miss you | miss you | missing you
+> the blue words I MISS YOU above a red heart that is broken in two
+blue text I MISS YOU
+below the broken heart
+
+marry me | will you marry me | marry me laura
+> the pink words MARRY ME LAURA above a golden ring with a big diamond
+pink text MARRY ME LAURA
+below object, gold ring, cyan gem top
+
+happy valentine's day | be my valentine
+> the red words BE MY VALENTINE above a red heart with a golden arrow
+red text BE MY VALENTINE
+below the heart with an arrow
+
+happy birthday luca | luca's 5th birthday | birthday boy luca
+> the orange words HAPPY BIRTHDAY LUCA above a smiling green dinosaur
+orange text HAPPY BIRTHDAY LUCA
+below the baby dinosaur
+
+happy birthday sofia | happy bday sofia
+> the purple words HAPPY BIRTHDAY SOFIA under a white unicorn
+violet text HAPPY BIRTHDAY SOFIA
+above the unicorn
+
+happy 50th birthday | 50 years old | 50th birthday dad
+> the big golden number 50 under a bunch of colorful balloons
+gold text 50
+above the balloons
+
+30 | turning 30 | happy 30th
+> the magenta number 30 with a colorful party popper next to it
+magenta text 30
+right the party popper
+
+sweet 16 | sweet sixteen
+> the pink words SWEET 16 above a pink donut with colorful sprinkles
+pink text SWEET 16
+below object, tan ring, big pink ring front, white sprinkles
+
+happy anniversary | happy anniversary my love | 10 years together
+> the red words HAPPY ANNIVERSARY above a man and a woman who dance
+red text HAPPY ANNIVERSARY
+below the couple dancing
+
+happy mother's day | mother's day | happy mothers day mom
+> the pink words HAPPY MOTHERS DAY above a red heart with white flowers
+pink text HAPPY MOTHERS DAY
+below object, red heart, white flower front
+
+happy father's day | father's day | happy fathers day dad
+> the blue words HAPPY FATHERS DAY above a white shirt with a red tie
+blue text HAPPY FATHERS DAY
+below object, white shirt, red tie front
+
+i love you mom | love you mom | best mom ever
+> the red words I LOVE MOM above a big pink heart
+red text I LOVE MOM
+below object, pink heart
+
+best dad ever | world's best dad
+> the golden words BEST DAD EVER above a golden medal with a red star
+gold text BEST DAD EVER
+below object, gold disc, big red star front, blue ribbon top
+
+emma | the name emma
+> the lilac name EMMA under a pink butterfly
+lilac text EMMA
+above flyer, thin black body, pink butterfly wings, feelers face, no tail
+
+noah | noah's name in lights
+> the blue name NOAH above a small brown boat on blue waves
+blue text NOAH
+below object, brown hull, brown pole top, white sail top right, cyan water
+
+ioana | the name ioana
+> the yellow name IOANA above a big yellow sunflower
+yellow text IOANA
+below flower, eighteen yellow petals, brown center, long leaves
+
+andrei | the name andrei
+> the red name ANDREI above a white soccer ball with black dots
+red text ANDREI
+below small object, white ball, black dots
+
+mateo | my son mateo
+> the green name MATEO above a green frog
+green text MATEO
+below the frog
+
+happy halloween | halloween party
+> the orange words HAPPY HALLOWEEN above a grinning orange pumpkin
+orange text HAPPY HALLOWEEN
+below object, orange oval, green stem, yellow eyes, yellow teeth
+
+trick or treat | halloween candy
+> the violet words TRICK OR TREAT above a white ghost
+violet text TRICK OR TREAT
+below the ghost
+
+happy easter | easter greetings
+> the lime words HAPPY EASTER above a white rabbit with long pink ears
+lime text HAPPY EASTER
+below cub, sitting, white body, pink belly, long ears, happy face
+
+welcome | welcome everybody | you are welcome here
+> the golden word WELCOME above two open hands
+gold text WELCOME
+below two object, skin hand
+
+hello | hi there | hello everybody
+> the cyan word HELLO next to a waving yellow hand
+cyan text HELLO
+right object, yellow hand, tilted right
+
+hola | hello in spanish
+> the orange word HOLA above a green cactus with a golden sombrero
+orange text HOLA
+below object, green cactus, big sombrero top
+
+ciao | hello in italian | ciao bella
+> the green word CIAO above a slice of pizza with red salami
+green text CIAO
+below object, yellow triangle upside-down, amber bar top, three red ball front
+
+goodbye | bye bye | see you soon
+> the blue word BYE next to a white paper plane
+blue text BYE
+right small the paper plane
+
+happy holidays | season's greetings
+> the red words HAPPY HOLIDAYS above a brown reindeer with a red nose
+red text HAPPY HOLIDAYS
+below the reindeer
+
+make peace not war | write peace in the sky
+> the white word PEACE above a round peace sign
+white text PEACE
+below the peace sign
+
+let it snow | snow day
+> the white words LET IT SNOW above a round white snowman with a black hat
+white text LET IT SNOW
+below object, big white ball, white ball top, black hat top of ball, orange cone front of ball
+
+free hugs | hugs for free
+> the pink words FREE HUGS above a brown bear with open arms
+pink text FREE HUGS
+below cub, cheering, brown body, tan belly, happy face
+
+no smoking | smoking is not allowed
+> the red words NO SMOKING above a white cigarette in a red ring with a bar across it
+red text NO SMOKING
+below object, big red ring, long thick white pole inside lying, small orange block left, long thick red pole front tilted left
+
+coffee shop | coffee time | the word coffee
+> the brown word COFFEE above a red cup of coffee with white steam
+brown text COFFEE
+below object, red mug, white steam
+
+pizza place | we sell pizza | pizza sign
+> the red word PIZZA above a round pizza with red salami
+red text PIZZA
+below object, amber disc, big yellow disc front, six red dots
+
+music festival | the word music
+> the violet word MUSIC under a big cyan music note
+violet text MUSIC
+above the music note
+
+champions | we won the cup | the winners
+> the gold word CHAMPIONS above a golden cup with a white star on a brown foot
+gold text CHAMPIONS
+below object, gold gold goblet, white star front upper, brown box bottom
+
+super | super hero | you are super
+> the red word SUPER above a hero with a red cape
+red text SUPER
+below the masked hero
+
+go team | go team go | come on team
+> the green words GO TEAM GO above a ball in the net
+green text GO TEAM GO
+below object, white frame, white grid, small white ball front, black dots of ball
+
+i did it | we did it | finally done
+> the yellow words I DID IT above a green check mark
+yellow text I DID IT
+below the check mark
+
+yes | yes yes yes | she said yes
+> the green word YES next to a golden ring with a cyan diamond
+green text YES
+right small object, gold ring, cyan gem top
+
+no | no way | absolutely not
+> the red word NO next to a big red stop hand
+red text NO
+right object, red hand
+
+love is love | write love in the sky | pride
+> the red word LOVE above a big colorful rainbow
+red text LOVE
+below object, rainbow
+
+happy birthday mia | mia is 7 | happy birthday mia 7
+> the pink words HAPPY BIRTHDAY MIA above a brown cupcake with pink cream and a red cherry
+pink text HAPPY BIRTHDAY MIA
+below object, brown bucket, pink cloud top, red ball top of cloud
+
+happy birthday max | max turns 40
+> the green words HAPPY BIRTHDAY MAX above a blue gift with a red ribbon
+lime text HAPPY BIRTHDAY MAX
+below object, big blue block, red bars, red band, red ribbon top
+
+happy birthday grandpa | grandpa's birthday | grandpa is 80
+> the blue words HAPPY BIRTHDAY GRANDPA above a smiling old man with a white beard
+blue text HAPPY BIRTHDAY GRANDPA
+below person, smiling, green sweater, bald, short white beard, holding balloon
+
+happy new year | new year party | happy new year everyone
+> the cyan words HAPPY NEW YEAR above a green champagne bottle with white bubbles
+cyan text HAPPY NEW YEAR
+below object, green bottle, gold label, white bubbles top
+
+j+l | jonas and lena | jonas loves lena
+> the red letters J+L above a big pink heart
+red text J+L
+below object, pink heart
+
+save the date | save the date 12.06
+> the golden words SAVE THE DATE above a calendar with a red heart
+gold text SAVE THE DATE
+below object, white block, red band top, red heart front lower
+
+you are invited | invitation | party invitation
+> the violet words YOU ARE INVITED above a white envelope with a red heart
+violet text YOU ARE INVITED
+below object, white envelope, red heart front
+
+it's a boy | baby boy | a boy is born
+> the sky blue words ITS A BOY above a blue baby bottle
+sky text IT'S A BOY
+below object, white can, sky dome top, tan ball top of dome, sky stripes
+
+it's a girl | baby girl | a girl is born
+> the pink words ITS A GIRL above a pink baby stroller
+pink text IT'S A GIRL
+below object, pink dome, silver wheels, white handle right
+
+welcome baby leo | baby leo is here | leo is born
+> the golden words WELCOME LEO above a yellow duck
+gold text WELCOME LEO
+below the rubber duck
+
+you are my sunshine | my sunshine
+> the yellow words MY SUNSHINE above a smiling yellow sun with orange rays
+yellow text MY SUNSHINE
+below object, yellow ball, orange rays, eyes, smile
+
+you rock | you are awesome | awesome
+> the red words YOU ROCK above a red electric guitar
+red text YOU ROCK
+below object, red gourd, long brown pole top, black box top of pole, white strings
+
+keep calm | keep calm and carry on
+> the red words KEEP CALM below a golden crown
+red text KEEP CALM
+above object, gold crown
+
+you can do it | you got this | believe in yourself
+> the lime words YOU CAN DO IT above a strong arm
+lime text YOU CAN DO IT
+below the strong arm
+
+happy friday | thank god it's friday | friday feeling
+> the magenta words HAPPY FRIDAY above a cocktail with an orange slice
+magenta text HAPPY FRIDAY
+below object, silver goblet, orange disc front upper right, lime umbrella top
+
+weekend | happy weekend | have a nice weekend
+> the cyan word WEEKEND above a yellow sun with blue sunglasses
+cyan text WEEKEND
+below object, yellow ball, orange rays, sunglasses front upper
+
+happy sunday | lazy sunday
+> the orange words HAPPY SUNDAY above a stack of golden pancakes
+orange text HAPPY SUNDAY
+below object, wide low amber oval, wide low amber oval top, wide low amber oval top of oval, small yellow block top of oval
+
+hello summer | summer is here | summer time
+> the orange words HELLO SUMMER above a slice of red watermelon
+orange text HELLO SUMMER
+below object, red dome upside-down, green band bottom, black dots
+
+hello winter | winter is coming
+> the white words HELLO WINTER above a cyan snowflake
+white text HELLO WINTER
+below small object, cyan snowflake
+
+hello spring | spring is here | welcome spring
+> the pink words HELLO SPRING above three red tulips
+pink text HELLO SPRING
+below three flower, cup, red petals, long leaves
+
+rio | see you in rio | trip to rio
+> the green word RIO above a red, blue and yellow parrot
+green text RIO
+below the parrot
+
+paris | trip to paris | city of love paris
+> the violet word PARIS above the big stone arch of triumph
+violet text PARIS
+below the arc de triomphe
+
+london | visit london
+> the red word LONDON above a big red double-decker bus
+red text LONDON
+below the double-decker bus
+
+tokyo | tokyo 2027 | trip to tokyo
+> the red word TOKYO above a white and pink cherry tree
+red text TOKYO
+below the cherry blossom
+
+new york | nyc | i love new york
+> the white word NEW YORK above tall sky blue towers with yellow windows
+white text NEW YORK
+below building, narrow towering sky block, left tall blue block, right tall cyan block, yellow windows, no door
+
+roma | rome | ciao roma
+> the red word ROMA above the round stone walls of the arena
+red text ROMA
+below the colosseum
+
+amsterdam | i am in amsterdam
+> the orange word AMSTERDAM above a red tulip
+orange text AMSTERDAM
+below flower, cup, red petals, long leaves
+
+egypt | trip to egypt | cairo
+> the gold word EGYPT above three pyramids of sand
+gold text EGYPT
+below three object, amber triangle
+
+party time | party tonight | let's party
+> the magenta word PARTY above a golden disco ball that hangs on a white pole
+magenta text PARTY
+below object, gold ball, white grid, white pole top
+
+dance | dance with me | dance party
+> the pink word DANCE above a woman who dances in a red dress
+pink text DANCE
+below person, dancing laughing, red dress, long black hair
+
+run | marathon | keep running
+> the green word RUN above a man in red shorts who runs fast
+green text RUN
+below person, running smiling, red shorts, white shirt
+
+vote | go vote | please vote
+> the blue word VOTE above a white ballot with a green check mark
+blue text VOTE
+below object, white block, the check mark front
+
+sos | help me | we need help
+> the red letters SOS above a small green rowing boat on blue waves
+red text SOS
+below the rowing boat
+
+taxi | we need a taxi
+> the yellow word TAXI above a yellow taxi car
+yellow text TAXI
+below the taxi
+
+exit | way out
+> the green word EXIT next to a big green arrow
+green text EXIT
+right small object, green arrow
+
+wow | oh wow | amazing
+> the magenta word WOW above a yellow face with star eyes
+magenta text WOW
+below face, yellow face, star eyes, open mouth
+
+omg | oh my god
+> the cyan letters OMG above a yellow face with wide eyes and an open mouth
+cyan text OMG
+below face, yellow face, wide eyes, open mouth
+
+lol | laughing out loud
+> the yellow letters LOL above a yellow laughing face with tears
+yellow text LOL
+below face, yellow face, happy eyes, grinning mouth, tears
+
+bye bye 2026 | goodbye 2026
+> the white words BYE 2026 above a white paper plane that flies away
+white text BYE 2026
+below the paper plane
+
+the end | finito | that's the end
+> the golden words THE END above a red theatre curtain
+gold text THE END
+below object, wide red box, crimson bars, gold band top
+
+buon compleanno | happy birthday in italian | buon compleanno giulia
+> the green words BUON COMPLEANNO above a pink ice cream in a brown cone
+green text BUON COMPLEANNO
+below object, long amber cone upside-down, pink ball top, cream ball top of ball
+
+feliz cumpleanos | happy birthday in spanish
+> the magenta words FELIZ CUMPLEANOS above a colorful horse with a party hat
+magenta text FELIZ CUMPLEANOS
+below animal, standing, magenta body, cyan stripes, yellow horse mane, flowing tail, wearing yellow party hat
+
+craciun fericit | merry christmas in romanian | craciun fericit tuturor
+> the red words CRACIUN FERICIT above a golden bell with a red bow
+red text CRACIUN FERICIT
+below object, gold bell, red ribbon top
+
+obrigado | thank you in portuguese
+> the green word OBRIGADO above a yellow smiling face with red cheeks
+green text OBRIGADO
+below face, yellow face, happy eyes, smiling mouth, blush
+
+arigato | thank you in japanese
+> the red word ARIGATO above a pink cherry blossom
+red text ARIGATO
+below flower, five wide pink petals, yellow center, no stem
+
+gute besserung | get well soon in german
+> the lime words GUTE BESSERUNG above a cup of hot tea with white steam
+lime text GUTE BESSERUNG
+below object, sky mug, white steam, white dots
+
+happy diwali | diwali
+> the orange words HAPPY DIWALI above a small clay lamp with an orange flame
+orange text HAPPY DIWALI
+below object, wide amber bowl, orange flame top, purple dots
+
+eid mubarak | happy eid
+> the gold words EID MUBARAK above a golden moon and a white star
+gold text EID MUBARAK
+below object, gold moon, white star right

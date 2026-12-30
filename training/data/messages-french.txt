@@ -1,0 +1,228 @@
+# Greetings and messages in French: the words in letters without accents, and one picture that goes with them.
+
+bonjour tout le monde | bonjour à tous | bonjour a tous
+> the yellow words BONJOUR A TOUS above a smiling orange sun that rises out of blue waves
+yellow text BONJOUR A TOUS
+below object, orange dome, yellow sparks, eyes, smile, blue water
+
+salut les amis | salut ça va | salut ca va
+> the lime words SALUT CA VA? above a happy green frog
+lime text SALUT CA VA?
+below the happy frog
+
+coucou | coucou toi | coucou c'est moi
+> the orange word COUCOU above a brown cuckoo clock with a green roof and a golden pendulum
+orange text COUCOU
+below object, brown block, white disc front, black hands front of disc, green roof top, short gold pole bottom, gold disc bottom of pole
+
+bonsoir | bonsoir à tous | bonsoir a tous
+> the white word BONSOIR under a golden crescent moon, and a small blue house with bright yellow windows below
+white text BONSOIR
+above small object, gold moon
+below building, blue gable block, red roof, yellow windows, brown door
+
+bienvenue chez nous | bienvenue à la maison | bienvenue a la maison
+> the green words BIENVENUE CHEZ NOUS above an open hand with a red heart on it
+green text BIENVENUE CHEZ NOUS
+below object, skin hand, red heart front
+
+à bientôt | a bientot | à très vite
+> the sky blue words A BIENTOT above a red hot air balloon with yellow stripes that flies away
+sky text A BIENTOT
+below object, big red ball, yellow bars, two short white rope bottom, tan block bottom of rope
+
+joyeux anniversaire louis | bon anniversaire louis | c'est l'anniversaire de louis
+> the cyan words BON ANNIVERSAIRE LOUIS above a blue toy robot with yellow eyes and a red ball on its antenna
+cyan text BON ANNIVERSAIRE LOUIS
+below the robot toy
+
+joyeux anniversaire chloé | joyeux anniversaire chloe | bon anniversaire chloé
+> the pink words BON ANNIVERSAIRE CHLOE above a cream cake with pink layers and a red strawberry on top
+pink text BON ANNIVERSAIRE CHLOE
+below small the strawberry cake
+
+hugo a 6 ans | hugo fête ses 6 ans | hugo fete ses 6 ans
+> the red words HUGO A 6 ANS above a red fire truck with a white ladder on its roof
+red text HUGO A 6 ANS
+below big car, truck, red body, white ladder
+
+manon a 18 ans | manon fête ses 18 ans | manon fete ses 18 ans
+> the magenta words MANON A 18 ANS above a mint green motor scooter with a brown seat
+magenta text MANON A 18 ANS
+below bike, moped, mint frame, black wheels, brown seat
+
+joyeux anniversaire mamie | mamie fête ses 80 ans | mamie fete ses 80 ans
+> the violet words BON ANNIVERSAIRE MAMIE above a small pink teapot with a white lid and steam
+violet text BON ANNIVERSAIRE MAMIE
+below small object, rose oval, rose spout, rose handle right, white lid, steam
+
+joyeux anniversaire papa | bon anniversaire papa | papa a 40 ans aujourd'hui
+> the golden words BON ANNIVERSAIRE PAPA above a green bottle of wine next to a glass of red wine
+gold text BON ANNIVERSAIRE PAPA
+below the bottle of wine and a glass
+
+joyeux anniversaire mon amour | bon anniversaire mon amour | joyeux aniversaire mon amour
+> the pink words MON AMOUR under the golden words JOYEUX ANNIVERSAIRE, and a red heart with an arrow below
+pink text MON AMOUR
+above huge gold text JOYEUX ANNIVERSAIRE
+below the heart with an arrow
+
+jules a 1 an | jules a un an déjà | jules a un an deja
+> the sky blue words JULES A 1 AN above a brown teddy bear with a yellow party hat
+sky text JULES A 1 AN
+below cub, sitting, brown body, tan belly, round ears, happy face, wearing yellow party hat
+
+merci beaucoup | merci infiniment | un grand merci
+> the pink words MERCI BEAUCOUP above three mint green macarons with white cream in the middle
+pink text MERCI BEAUCOUP
+below three small object, low mint dome, white bar bottom, huge low mint bowl bottom of bar
+
+merci maîtresse | merci maitresse | merci pour cette belle année maîtresse
+> the white words MERCI MAITRESSE above a red apple with a green leaf on two thick books
+white text MERCI MAITRESSE
+below object, wide low blue box, wide low orange box top, big red ball top of box, green leaf top of ball
+
+je t'aime | je taime | je t'aime mon amour
+> the red words JE T'AIME above two white swans that swim towards each other under a small red heart
+red text JE T'AIME
+below big the two swans making a heart
+
+je t'aime maman | maman je t'aime | je t'aime ma petite maman
+> the red words JE T'AIME MAMAN above a smiling mother in a pink dress next to her son in a teal shirt
+red text JE T'AIME MAMAN
+below the mother and child
+
+tu me manques | tu me manques trop | tu me manques mon coeur
+> the blue words TU ME MANQUES above a sad tan dog with floppy ears that sits all alone
+blue text TU ME MANQUES
+below cub, sitting, tan body, cream belly, floppy ears, sad face
+
+veux-tu m'épouser | veux tu m'epouser | épouse-moi
+> the red words VEUX-TU M'EPOUSER? above a man in a blue suit who kneels and holds up a golden ring
+red text VEUX-TU M'EPOUSER?
+below person, kneeling smiling, blue suit, blue trousers, brown hair, holding gold ring
+
+joyeuse saint valentin | bonne saint valentin | joyeuse saint-valentin mon amour
+> the red words SAINT VALENTIN above a white love letter with a red heart that flies on pink wings
+red text SAINT VALENTIN
+below object, white envelope, red heart front, big pink wings
+
+félicitations | felicitations | toutes mes félicitations
+> the golden word FELICITATIONS above a green champagne bottle that pops with white bubbles
+gold text FELICITATIONS
+below the champagne bottle that pops
+
+bravo | bravo à tous | bravo a tous
+> the lime word BRAVO above a big golden medal with a red star and a blue bow
+lime text BRAVO
+below object, gold disc, big red star front, blue ribbon top
+
+j'ai mon bac | bac en poche | j'ai eu mon bac
+> a girl in a long blue robe with a square cap cheers under the yellow words J'AI MON BAC
+person, cheering laughing, blue robe, long brown hair, wearing black graduation cap
+above huge yellow text J'AI MON BAC
+
+vive les mariés | vive les maries | vive les jeunes mariés
+> the white words VIVE LES MARIES above a wedding cake with a bride and a groom on top
+white text VIVE LES MARIES
+below the wedding couple on a cake
+
+bienvenue jules | jules est né | jules est ne
+> the cyan words BIENVENUE JULES above a baby in a brown cradle under a golden moon
+cyan text BIENVENUE JULES
+below the baby in a cradle under the moon
+
+joyeux noël à tous | joyeux noel a tous | joyeux noël les enfants
+> the red words JOYEUX NOEL A TOUS above a chocolate log cake with green leaves and red berries
+red text JOYEUX NOEL A TOUS
+below object, long brown can lying, cream spiral right, green leaves top, three tiny red ball top
+
+bonne année 2027 | bonne annee 2027 | bonne et heureuse année 2027
+> the golden words BONNE ANNEE 2027 under colorful fireworks
+gold text BONNE ANNEE 2027
+above the fireworks
+
+meilleurs vœux | meilleurs voeux | tous mes voeux
+> the white words MEILLEURS VOEUX above a yellow shooting star with a long tail
+white text MEILLEURS VOEUX
+below the falling star
+
+joyeuses pâques | joyeuses paques | joyeuses pâques les enfants
+> the yellow words JOYEUSES PAQUES above a golden easter bell that flies on white wings with a pink bow
+yellow text JOYEUSES PAQUES
+below object, gold bell, big white wings, pink ribbon top
+
+bonne fête maman | bonne fete maman | bonne fête des mères
+> the pink words BONNE FETE MAMAN above a big pink flower with a yellow center
+pink text BONNE FETE MAMAN
+below flower, twelve wide pink petals, big yellow center, long leaves
+
+14 juillet | bonne fête nationale | bonne fete nationale
+> the white words 14 JUILLET under a blue, a white and a red firework in a row
+white text 14 JUILLET
+above object, white firework, huge blue firework left, huge red firework right
+
+poisson d'avril | poisson davril | 1er avril
+> the orange words POISSON D'AVRIL above a tall blue fish with yellow stripes
+orange text POISSON D'AVRIL
+below fish, short tall blue body, yellow stripes, fan tail
+
+j'ai la fève | j'ai la feve | c'est moi le roi
+> the golden words J'AI LA FEVE above a round golden brown cake with a paper crown on top
+gold text J'AI LA FEVE
+below object, wide low rust dome, amber bars, gold crown top
+
+bonne chance | bonne chance à tous | bonne chance pour demain
+> the green words BONNE CHANCE above a golden horseshoe with a green four-leaf clover in it
+green text BONNE CHANCE
+below object, big gold arch upside-down, the clover inside
+
+bon courage | allez courage | courage mon ami
+> the orange words BON COURAGE above a red ant that lifts a heavy barbell
+orange text BON COURAGE
+below the ant lifting weights
+
+bonne nuit | bonne nuit mon ange | bonne nuit mon coeur
+> the lilac words BONNE NUIT above a violet owl in front of a pale full moon
+lilac text BONNE NUIT
+below the owl at midnight
+
+fais de beaux rêves | fais de beaux reves | fais de beaux rêves mon ange
+> the white words FAIS DE BEAUX REVES above three yellow stars over a soft blue cloud
+white text FAIS DE BEAUX REVES
+below object, wide sky cloud, three yellow star top floating
+
+bon rétablissement | bon retablissement | rétablis-toi vite
+> the lime words BON RETABLISSEMENT above a sky blue cup of hot tea with a slice of lemon
+lime text BON RETABLISSEMENT
+below small object, sky mug, yellow disc left upper, white steam
+
+tchin tchin | à ta santé | a ta sante
+> the red words TCHIN TCHIN above two glasses of red wine next to each other
+red text TCHIN TCHIN
+below two the glass of wine
+
+allez les bleus | allez la france | on est les champions
+> the blue words ALLEZ LES BLEUS above a proud blue rooster with a red comb and a colorful tail
+blue text ALLEZ LES BLEUS
+below bird, upright blue body, white belly, red wings, comb crest, yellow pointed beak, rooster tail
+
+j'ai la pêche | j'ai la peche | ça va j'ai la pêche
+> the orange words J'AI LA PECHE above a round ripe peach with a green leaf
+orange text J'AI LA PECHE
+below the peach
+
+oh la la | oh là là | ouh la la
+> the magenta words OH LA LA above a surprised yellow face with a red beret
+magenta text OH LA LA
+below face, yellow face, wide eyes, open mouth, wearing red beret
+
+c'est l'apéro | c'est l'apero | apéro ce soir
+> the yellow words C'EST L'APERO above a tall orange drink with a red straw and a slice of lemon
+yellow text C'EST L'APERO
+below object, sky orange glass, yellow disc right upper, thin red pole top tilted right
+
+bon week-end | bon weekend | vivement le week-end
+> the cyan words BON WEEK-END above a red bicycle with a brown basket
+cyan text BON WEEK-END
+below bike, bicycle, red frame, white wheels, brown seat, basket

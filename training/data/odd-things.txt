@@ -1,0 +1,555 @@
+# Objects that are alive, or that can't exist.
+
+a banana with sunglasses | cool banana | draw me a banana wearing sunglasses
+> a big curved yellow banana with a brown tip wears blue sunglasses
+object, big yellow banana, sunglasses front upper right
+
+a cactus hugging a balloon | cactus with a balloon | a cactus and its best friend, the balloon
+> a green cactus with white eyes and a smile in an orange pot holds a red balloon
+object, green cactus, orange bucket bottom, eyes, smile, holding red balloon
+
+a coffee cup with wings | flying coffee mug | winged cup of coffee
+> a red coffee mug with big white wings, two eyes and white steam flies through the air
+object, red mug, big white wings, eyes, smile, steam
+
+a house on chicken legs | hut with chicken legs | house walking on two chicken legs
+> a brown hut with a big red roof and yellow windows stands on two long yellow chicken legs
+object, wide brown box, big red roof top, two yellow windows, two long amber legs, two orange feet of legs
+
+a flying pizza | pizza with wings | a slice of pizza flies away
+> a yellow slice of pizza with red salami dots flies on two white wings
+object, big yellow triangle upside-down, amber bar top, red dots, white wings of bar
+
+a clock running away | time is running | alarm clock with legs | a clock that runs away from me
+> a round white clock with a blue rim runs away on two long red legs and swings its red arms
+object, the clock, two long red legs, red arms, two white feet of legs, tilted right
+
+a burger wearing a crown | his majesty the hamburger | royal burger with a golden crown
+> a big burger with an amber bun, a green salad leaf and a brown patty wears a golden crown
+object, wide amber dome, green bar bottom, thick brown bar bottom of bar, huge low amber pillow bottom of bar, eyes, wearing crown
+
+a tree made of ice cream | ice cream tree | a tree with ice cream instead of leaves
+> three big ice cream cones float around a tree with a pink crown and a brown trunk
+tree, pink round crown, tall trunk
+around three big object, amber cone upside-down, big cream ball top
+
+a snail with a rocket | rocket snail | the fastest snail in the world | snail with a jet engine
+> a lime green snail with a round brown shell races ahead with a big orange flame behind it
+object, long flat lime oval, big brown disc top, amber spiral front of disc, lime ball right, two lime antenna top of ball, big orange flame left
+
+a fish bowl on wheels | goldfish in a rolling fish bowl | mobile fish tank
+> an orange goldfish swims in a round light blue bowl that rolls on two black wheels
+object, big sky pot, orange the goldfish front, black wheels
+
+an egg with arms and legs | walking egg | egg going for a walk
+> a white egg with big eyes and a red smile walks on two orange legs and waves
+object, cream egg, eyes, smile, two orange legs, two orange feet of legs, orange arms
+
+an avocado with a face | happy avocado | avocado with arms and legs doing a dance
+> a green avocado with a brown stone as a belly dances with arms and legs
+object, green pear, big lime pear front, brown ball front lower, eyes, two green legs, green arms
+
+a carrot with legs | dancing carrot | carrot man
+> an orange carrot with green leaves as hair, big eyes and a smile dances on two legs
+object, tall orange egg upside-down, five green leaves, eyes, smile, orange arms, two orange legs
+
+a toaster with a face | happy toaster | toaster that comes alive in the morning
+> a silver toaster with eyes, a smile and little arms has two slices of toast in it
+object, wide silver box, two amber toast top, eyes, smile, two black legs, silver arms
+
+the sun with sunglasses | cool sun | sun wearing shades
+> a round yellow sun with bright rays and a smile wears blue sunglasses
+object, big yellow ball, rays, smile, wearing sunglasses
+
+the moon with a nightcap | sleepy moon | the moon is going to sleep
+> a golden crescent moon with two eyes wears a blue nightcap with a white pompom
+object, gold moon, eyes, cyan beanie top left
+
+a book with wings | flying book | a book that can fly
+> a red book with a golden spine flies through the night on two big white wings
+object, red book, big white wings
+
+crying onion | an onion that cries | sad onion
+> a violet onion with green leaves and sad eyes cries big blue tears
+object, violet drop, three green leaves, eyes, frown, two drops
+
+couch potato | a potato on the sofa | lazy potato watching tv on the couch
+> a brown potato with eyes and a smile sits on a red sofa
+object, tan oval, eyes, smile, brown arms, brown dots
+on small object, wide low red box, wide red box back upper, small red block sides, two black legs
+
+singing pineapple | a pineapple with a microphone | pineapple pop star
+> an amber pineapple with green leaves and sunglasses holds a silver microphone
+object, amber egg, brown grid, five green leaves top, smile, wearing sunglasses, holding microphone
+
+a tooth with a crown | king tooth | tooth wearing a golden crown
+> a big white tooth with eyes and a smile wears a golden crown
+object, white tooth, eyes, smile, gold crown top
+
+a cloud with legs | a cloud going for a walk | walking rain cloud
+> a big white cloud walks on two long blue legs with big feet
+object, big white cloud, two long sky legs, two sky feet of legs
+
+a brain lifting weights | brain training | strong brain at the gym
+> a pink brain with arms and legs lifts a heavy barbell with red and yellow plates
+object, the brain, two pink legs, pink arms
+top object, barbell
+
+a heart with boxing gloves | fighting heart | a heart that fights
+> a red heart with an angry face raises two orange boxing gloves
+object, red heart, eyes, frown, orange ball sides
+
+a cupcake with a face | cute cupcake | happy muffin with a cherry on top
+> a smiling cupcake in an orange paper cup with pink cream and a red cherry on top
+object, orange bucket, big pink cloud top, red ball top of cloud, eyes, smile
+
+a car with donut wheels | car driving on donuts | donuts instead of wheels
+> a red car with a blue roof rolls on two huge pink donuts instead of wheels
+object, wide low red box, sky dome top, two huge thick pink ring bottom
+
+a flying bathtub | bathtub with wings | bathtub flying through the sky
+> a light blue bathtub with golden feet, white wings and round bubbles flies through the sky
+object, wide sky bowl, white bar top, two gold feet, bubbles, small white wings
+
+piano with wings | flying piano | a piano that flies away
+> a black piano with white keys flies through the sky on two white wings
+object, wide black box, white keys lower, black box top, two black legs, small white wings
+
+a rubber duck as a captain | rubber duck with a captain's hat | giant rubber duck on the sea
+> a giant yellow rubber duck with an orange beak and a pirate hat swims on the blue sea
+bird, swimming, short stout yellow body, amber wings, no neck, big head, short orange flat beak, short tail, wearing pirate hat
+below sea
+
+light bulb hot air balloon | a light bulb as a hot air balloon | bright idea takes off
+> a big yellow light bulb with a white wire inside carries a small brown basket on two ropes
+object, big yellow ball, white spring front, small silver block bottom, two tan rope bottom of block, brown bucket bottom of rope
+
+a shoe on wheels | shoe car | a sneaker that drives like a car
+> a big red sneaker with a white sole rolls on two black wheels
+object, red shoe, black wheels, white zigzag
+
+teapot elephant | an elephant that is a teapot | elephant teapot
+> a blue teapot with big ears and a long trunk as its spout
+object, sky ball, long sky spout, eyes, sky disc sides, sky lid, two sky feet
+
+a mushroom house | house in a mushroom | tiny house made of a red mushroom
+> a red mushroom with white dots has a brown door and yellow windows in its white stem
+object, big red dome, white dots, white block bottom, brown door of block, yellow windows of block
+
+key with wings | flying key | a golden key that can fly
+> a golden key with two white wings flies through the night
+object, gold ring, long gold pole bottom, small gold box right of pole, white wings
+
+money with wings | flying money | my money flies away
+> a green banknote with a white circle flies away on two white wings
+object, wide green box, white disc front, small white wings
+
+house with a rocket | rocket house | a house that flies into space
+> a white house with a red roof and yellow windows takes off with big orange flames
+object, white block, big red roof top, two yellow windows, brown door, big orange flames bottom
+
+hourglass with legs | time is running out | hourglass running away
+> a cyan hourglass with golden sand runs away on two long legs
+object, cyan hourglass, gold arms, two gold legs, two gold feet of legs
+
+a pencil with a face | happy pencil | a pencil that is alive
+> a thick yellow pencil with a sharp tip, eyes and arms waves happily
+object, tall yellow block, orange cone top, pink box bottom, eyes, smile, yellow arms
+
+angry chili | a hot chili pepper breathing fire | spicy pepper with flames
+> a red chili pepper with a green stem and an angry mouth stands next to a big orange flame
+object, tall red drop upside-down, green stem, eyes, frown, big flame right
+
+spoon and fork in love | a fork and a spoon holding hands | fork and spoon getting married
+> a silver fork and a silver spoon stand close together under a red heart
+object, silver fork, eyes
+right object, silver spoon, eyes
+above small object, red heart
+
+a watermelon boat | sailing in a watermelon | boat made of half a watermelon
+> half a red watermelon with black seeds and a white sail swims on blue waves
+object, red bowl, thick green band bottom, black dots, brown pole top, white sail right of pole, water
+
+an egg on a skateboard | egg skateboarding | brave egg doing sports
+> a white egg with a red helmet, big eyes and a smile rolls on a pink skateboard
+object, cream egg, eyes, smile, orange arms, wearing red helmet
+on skateboard
+
+dancing french fries | fries with a face | a bag of fries that dances
+> a red box of golden fries with eyes, a smile and arms dances on two legs
+object, red bucket, five thick yellow pole top, eyes, white smile, red arms, two red legs
+
+a fridge running away | fridge with arms and legs | my fridge is alive
+> a tall white fridge with big blue eyes and a red smile runs away on two legs and waves
+object, tall white block, thin black bar front upper, sky eyes, smile, silver arms, two silver legs, two silver feet of legs
+
+angry computer | a computer with a bad mood | my computer hates me
+> a black computer with an angry face on its bright blue screen raises its arms
+object, wide black box, big cyan screen, eyes, frown, short thick silver pole bottom, wide silver bar bottom of pole, black arms
+
+a phone crying because its battery is empty | sad phone | low battery phone
+> a black phone with a sad face on its bright blue screen cries under a red battery
+object, tall black block, big cyan screen, eyes, frown, two drops
+above small object, wide red box, small red block right
+
+a tree with a face | talking tree | old tree with arms and legs that walks through the forest
+> a tree with a big green crown has a friendly face in its brown trunk and walks on two legs
+object, brown block, huge green cloud top, eyes, smile, brown arms, two brown legs
+
+daisy with sunglasses | cool flower | flower wearing sunglasses in summer
+> a white daisy with a smiling yellow middle and a long green stem wears blue sunglasses
+object, amber ball, white petals, smile, wearing sunglasses, long green pole bottom
+
+mexican cactus | a cactus with a sombrero and a guitar | cactus playing mariachi music
+> a green cactus with a golden sombrero and a big smile plays a red guitar
+object, green cactus, orange bucket bottom, eyes, smile, wearing sombrero, big guitar right
+
+a cactus in the snow | cactus with a beanie in winter | freezing cactus
+> a green cactus with a sad face and a red beanie stands in an orange pot on white snow
+object, green cactus, orange bucket bottom, eyes, frown, wearing red beanie
+below snow
+
+love volcano | a volcano erupting hearts | volcano that spits hearts instead of lava
+> a big brown volcano with orange flames throws three red hearts into the sky
+object, big brown lampshade, red zigzag, flames top
+above three tiny object, red heart
+
+iceberg with sunglasses | cool iceberg | an iceberg on holiday
+> a light blue iceberg with sunglasses and a smile swims in the dark blue sea
+object, big cyan triangle, white triangle top, smile, big sunglasses front
+below sea
+
+snowman on the beach | snowman on holiday | a snowman under a parasol, will he melt?
+> a white snowman with a carrot nose and a black hat stands next to a parasol on yellow sand
+object, big white ball, white ball top, orange cone front of ball, black buttons, brown arms, black hat top of ball
+right the beach umbrella
+below sand
+
+jellyfish umbrella | an umbrella that is a jellyfish | umbrella with tentacles
+> a pink umbrella with big eyes has many long tentacles like a jellyfish
+object, magenta canopy, eyes, six long pink rope bottom
+
+the moon in a jar | i caught the moon in a jar | jar with a moon and stars
+> a golden moon and two white stars shine inside a blue glass jar with an amber lid
+object, tall cyan frame, wide low amber box top, big gold moon inside, tiny white star inside upper right, tiny white star inside right
+
+storm in a teacup | a ship in a cup of tea | tiny ship sailing in a teacup
+> a small ship with white sails fights its way through a blue teacup under a cloud with lightning
+the pirate ship
+in small teacup
+above object, wide grey cloud, big yellow bolt bottom
+
+flying bed | a bed with wings | bed flying in my dreams
+> a brown bed with a blue blanket and a white pillow flies on two white wings over a cloud
+object, the bed, small white wings
+below object, wide white cloud
+
+rocket armchair | an armchair with a rocket engine | my chair is flying to space
+> a red armchair takes off with three big orange flames under its seat
+object, the armchair, big orange flames bottom
+
+flying toilet | rocket toilet | a toilet that flies to the moon
+> a white toilet flies up with big orange flames under its foot
+object, the toilet, big orange flames bottom
+
+a dancing guitar | guitar with legs | guitar that plays itself
+> an amber guitar with a long neck dances on two legs and swings its arms
+object, amber gourd, black disc front, long brown pole top, brown box top of pole, brown arms, two brown legs, two brown feet of legs
+
+dice with legs | a dice that runs away | walking dice
+> a white dice with black dots walks on two red legs and waves its arms
+object, white block, black dots, two red legs, two red feet of legs, red arms
+
+dancing traffic light | a traffic light at a party | traffic light with a party hat
+> a traffic light with red, yellow and green lights wears a party hat and dances on two legs
+object, tall black block, red disc front upper, yellow disc front, green disc front lower, black arms, two black legs, wearing party hat
+
+trash can monster | a monster that lives in a garbage can | hungry trash can
+> a green trash can with a silver lid, yellow eyes, sharp white teeth and long arms
+object, forest bucket, silver lid, yellow eyes, white teeth, big lime arms
+
+a candle with a face | dancing candle | happy candle
+> a white candle with a face, little arms and an orange flame dances on a golden plate
+object, tall cream block, orange flame top, eyes, smile, cream arms, gold plate bottom
+
+a ladder to the moon | climbing up to the moon | ladder leading to the moon
+> a very long brown ladder leads up to a golden crescent moon
+object, tall tan ladder
+top object, gold moon
+
+a swing hanging from the moon | moon swing | swing on the moon
+> a red swing hangs on two long ropes from a big golden moon
+object, big gold moon, two long thin white rope bottom, huge red bar bottom of rope
+
+a car with legs | car walking on four legs | car that has feet instead of wheels
+> a red car with a blue roof walks on four long brown legs
+object, wide low red box, sky dome top, tiny yellow disc right, four long amber legs, four amber feet of legs
+
+a car with a face | smiling car | cute car with eyes
+> a yellow car with big eyes and a red smile rolls on two black wheels
+object, wide yellow box, sky dome top, eyes, smile, black wheels
+
+car with square wheels | a car with squares instead of wheels | the worst car in the world
+> a lime green car with a blue roof stands on two square brown wheels
+object, wide low lime box, sky dome top, small brown block bottom left, small brown block bottom right
+
+pirate ship on wheels | a ship driving on the road | ship with wheels
+> a pirate ship with white sails and red flags rolls over the road on black wheels
+object, the pirate ship, black wheels
+below road
+
+boot house | a house in a boot | the old woman who lives in a shoe
+> a big brown boot with a red roof, a yellow window and a blue door is a house
+object, big brown boot, red roof top left, yellow block front upper, blue door
+
+dancing skyscraper | a building that dances | skyscraper with arms and legs
+> a tall blue skyscraper with yellow windows dances on two legs and waves
+object, tall blue block, yellow windows, smile, blue arms, two blue legs, two blue feet of legs
+
+castle in the clouds | a castle on a cloud | flying castle
+> a pink castle with two towers and purple roofs floats on a big white cloud
+building, wide pink crenel block, left narrow tall pink cone block, right narrow tall pink cone block, purple roof, yellow windows, purple door
+on small object, wide white cloud
+
+earth with headphones | the earth listening to music | planet earth wearing headphones
+> the blue earth with green continents wears big orange headphones
+object, big blue ball, green cloud front upper left, green cloud front lower right, wearing orange headphones
+
+earth ice cream | the earth as an ice cream | planet earth melting in an ice cream cone
+> the blue and green earth sits in an amber ice cream cone like a big scoop
+object, amber cone upside-down, huge blue ball top, green cloud front upper left of ball, green cloud front lower right of ball
+
+saturn doing hula hoop | planet with a hula hoop | saturn dancing with its ring
+> an amber planet with a face and thin arms spins a golden ring around its belly
+object, amber ball, gold hoop around, eyes, smile, amber arms
+
+dancing star | a star with feet and a party hat | happy little star
+> a yellow star with big eyes, a smile and a party hat stands on two orange feet
+object, yellow star, eyes, smile, two orange feet, magenta party hat top
+
+dancing disco ball | a disco ball with legs | disco ball going to a party
+> a silver disco ball with a white grid and sunglasses dances on two long pink legs
+object, silver ball, white grid, two long magenta legs, two magenta feet of legs, magenta arms, wearing sunglasses
+
+surfing water drop | a drop of water on a surfboard | water drop having fun
+> a big blue water drop with eyes and a smile rides a surfboard over the waves
+object, big cyan drop, eyes, smile, cyan arms
+on surfboard
+
+ice cube in the sun | a melting ice cube | sweating ice cube on a hot day
+> a light blue ice cube with a sad face melts under a yellow sun and drips
+object, big sky block, eyes, frown, drops
+above small object, yellow ball, rays
+
+crying ice cream | melting ice cream | sad ice cream on a hot day
+> a pink ice cream in an amber cone looks sad and melts, pink drops fall down
+object, amber cone upside-down, big pink ball top, eyes of ball, frown of ball, two pink drops
+
+a present that delivers itself | gift with legs | walking gift box
+> a red present with a golden bow walks on two legs and waves its arms
+object, red block, gold bars, gold ribbon top, eyes, red arms, two red legs, two gold feet of legs
+
+christmas tree on skis | a christmas tree going skiing | skiing christmas tree
+> a green christmas tree with colorful balls and a golden star slides down the snow on red skis
+the christmas tree
+on skis
+
+a balloon that is afraid of a cactus | balloon meets cactus | scared balloon next to a cactus
+> a red balloon with a sad face floats next to a green cactus in an orange pot
+object, big red ball, eyes, white frown, white rope bottom
+right small object, green cactus, orange bucket bottom
+
+paper running away from scissors | scissors chasing a sheet of paper | scissors and paper
+> red scissors chase a white sheet of paper that runs away on two legs
+object, big red scissors
+right small object, white paper, eyes, frown, two blue legs, blue arms
+
+toast and butter in love | a toast and a piece of butter | breakfast love story
+> a slice of toast and a yellow piece of butter smile at each other under a red heart
+object, amber toast, eyes, smile, amber arms, two brown legs
+right small object, wide yellow box, eyes, smile, two brown legs
+above small object, red heart
+
+milk and cookies are best friends | cookie and a glass of milk holding hands | happy cookie and milk
+> a glass of milk and a brown cookie with chocolate dots smile and wave
+object, tall white bucket, sky band top, eyes, smile, white arms, two white legs
+right small object, tan ball, brown dots, eyes, smile, tan arms, two tan legs
+
+strong broccoli | a broccoli lifting weights | broccoli bodybuilder
+> a green broccoli with a face and big arms lifts a barbell over its head
+object, lime block, huge green cloud top, eyes, smile, big lime arms, two lime legs
+top object, barbell
+
+lightning on a skateboard | fast lightning bolt | a flash that rides a skateboard
+> a yellow lightning bolt with big eyes races along on a pink skateboard
+object, big yellow bolt, eyes
+on skateboard
+
+happy sushi | sushi with a face | sushi under a blanket of salmon
+> a white piece of rice with a smile lies under an orange salmon blanket with white stripes
+object, wide white pillow, wide orange pillow top, eyes, smile, white bars of pillow
+
+a pumpkin with legs | halloween pumpkin going for a walk | walking jack-o'-lantern
+> an orange pumpkin with a glowing yellow face walks on two long purple legs
+object, big orange oval, green stem, yellow eyes, yellow teeth, two long purple legs, two purple feet of legs, purple arms
+
+burger ufo | a flying saucer that is a burger | hamburger from outer space
+> a flying burger with an amber bun and a green salad leaf sends a yellow light down
+object, wide amber dome, lime bar bottom, thick brown bar bottom of bar, white dots
+below object, tall yellow lampshade
+
+a strawberry on a swing | strawberry swinging | happy strawberry
+> a red strawberry with yellow dots and green leaves sits on a red swing under a branch
+object, big red drop upside-down, five green leaves, yellow dots
+on swing
+
+two cherries in love | cherry couple | cherries holding hands under a heart
+> two red cherries with faces and green stems smile next to each other under a pink heart
+object, big red ball, green stem, eyes, white smile
+right object, big red ball, green stem, eyes, white smile
+above small object, pink heart
+
+sneaker with wings | flying shoe | a shoe that can fly
+> a blue sneaker with a white sole flies on a big white wing at its heel
+object, big blue shoe, white zigzag, small white wing left upper
+
+walking top hat | a hat with legs | top hat going for a walk alone
+> a black top hat with a red band and two eyes walks on two legs with white shoes
+object, big black hat, eyes, two long black legs, two white feet of legs
+
+pants walking alone | trousers without a person | a pair of jeans going for a walk
+> blue jeans with a brown belt and two red shoes walk alone through the night
+object, tall blue trousers, brown band top, two red shoe bottom
+
+cactus in a snow globe | a snow globe with a cactus inside | desert snow globe
+> a green cactus stands inside a round glass ball on a brown base while white snow falls
+object, big cyan ring, wide brown box bottom, green cactus inside, white snow inside
+
+an aquarium in an old tv | goldfish living in a television | fish tv
+> an old television with two antennas shows an orange goldfish swimming in blue water
+object, wide brown box, big sky screen, orange the goldfish front, two silver antenna, two brown legs
+
+pencil rocket | a rocket made of a pencil | a pencil flying into space
+> a yellow pencil with a sharp tip and red fins takes off with orange flames
+object, tall yellow block, orange cone top, red fin sides lower, black windows, big orange flames bottom
+
+banana car | a banana on wheels | driving a banana
+> a big yellow banana rolls on two black wheels like a car
+object, the banana, black wheels
+
+hot dog car | a hot dog on wheels | hot dog mobile
+> an amber hot dog with a long red sausage and yellow mustard rolls on black wheels
+object, long amber pillow, long red pillow top, yellow zigzag of pillow, black wheels
+
+strawberry hot air balloon | hot air balloon that looks like a strawberry | flying strawberry
+> a giant red strawberry with white dots and green leaves carries a small brown basket
+object, big red egg upside-down, five green leaves, white dots, two short tan rope bottom, big brown bucket bottom of rope
+
+heart hot air balloon | a flying heart with a basket | love balloon
+> a big red heart floats in the sky and carries a brown basket on two ropes
+object, big red heart, two tan rope bottom, big brown bucket bottom of rope
+
+mountain with a face | friendly mountain wearing a beanie | a mountain that feels cold
+> a wide purple mountain with two eyes and a red smile wears a blue beanie on its top
+object, big wide indigo triangle, eyes, smile, cyan beanie top
+
+money tree | money grows on trees | a tree full of gold coins
+> a green tree with a brown trunk is full of shiny golden coins
+tree, forest crown, gold fruit
+
+lollipop forest | a forest made of candy | trees made of lollipops
+> three giant lollipops with white spirals stand on green grass like trees
+three object, big magenta disc, white spiral front, long white pole bottom
+below grass
+
+an eyeball with legs | walking eye | eye monster going for a walk
+> a big white eyeball with a blue iris walks on two legs and waves its arms
+object, big white ball, sky disc front, small black disc front, white arms, two white legs, two red feet of legs
+
+a chair wearing shoes | chair with sneakers | my chair has legs so it needs shoes
+> a brown wooden chair wears two red sneakers on its legs
+object, big brown chair, two red shoe bottom
+
+flying island | an island in the sky with a tree | floating island
+> a green island with a tree and brown rocks below floats high above a white cloud
+object, wide green hill, wide brown triangle bottom upside-down, the tree top
+below object, wide white cloud
+
+upside down house | a house standing on its roof | the house is upside down
+> a white house with a red roof and a chimney stands on its head
+the house, upside-down
+
+a rainbow coming out of a coffee cup | rainbow in a cup | magic coffee
+> a colorful rainbow jumps out of a white coffee cup
+object, white mug, big rainbow top, eyes, smile
+
+a star in a shopping cart | buying a star in the supermarket | star going shopping
+> a yellow star with a happy face sits in a silver shopping cart
+object, big yellow star, eyes, smile
+in small shopping cart
+
+flying anchor | an anchor lifted by balloons | balloons carrying a heavy anchor
+> a heavy blue anchor floats up under a bunch of colorful balloons
+object, big sky anchor
+top the balloons
+
+milk carton that looks like a cow | cow milk carton | a milk box with cow spots and horns
+> a white milk carton with black spots, horns, eyes and a pink mouth looks like a cow
+object, tall white block, cream horns, small black disc front upper left, eyes, big pink oval front lower
+
+cat car | a car with cat ears and a tail | car that looks like a cat
+> an orange car with cat ears, green eyes and a tail rolls on two black wheels
+object, wide orange box, big orange ears, lime eyes, smile, orange tail, black wheels
+
+a house that looks like a cat | cat house | house with cat ears and a tail
+> an orange house with pointed cat ears, big yellow eyes and a tail has a brown door
+object, big orange block, big orange ears, yellow eyes, brown door, orange tail
+
+caterpillar bus | a caterpillar on wheels | bus shaped like a caterpillar
+> a long green caterpillar with a yellow head rolls on two black wheels like a bus
+object, the caterpillar, black wheels
+
+a house in a teacup | tiny house living in a cup | teacup with a little house inside
+> a small white house with a red roof and a round yellow window stands in a blue teacup
+object, tall white block, red roof top, yellow disc front upper
+in small teacup
+
+vase with a face | flower vase that is alive | a vase with a flower on its head
+> a blue vase with eyes, a smile and arms has a big red flower on its head
+object, sky vase, eyes, smile, sky arms, big red flower top
+
+salt and pepper dancing | salt and pepper shakers in love | dancing salt shaker
+> a white salt shaker and a black pepper shaker dance under a red heart
+object, tall white can, eyes, smile, white arms, two white legs
+right object, tall black can, eyes, smile, black arms, two black legs
+above small object, red heart
+
+a flower pot running away | flower in a pot with legs | walking flower
+> an orange flower pot with eyes runs on two legs and carries a big pink flower
+object, orange bucket, long green stem, big pink flower top, eyes, smile, orange arms, two orange legs
+
+happy fire hydrant | a fire hydrant with arms | fire hydrant that is alive
+> a red fire hydrant with a round top, a white smile and arms waves next to a big water drop
+object, tall red can, red dome top, eyes, white smile, red arms, red bar bottom
+right tiny object, cyan drop
+
+a bottle wearing a hat | bottle with a face and arms | happy green bottle
+> a tall green bottle with eyes and a smile wears a tan cowboy hat and waves
+object, green bottle, eyes, smile, green arms, big tan cowboy hat top
+
+half cat half pizza | pizza cat | a cat made of pizza
+> a yellow slice of pizza with red salami has orange cat ears, a tail and big eyes
+object, big yellow triangle upside-down, amber bar top, red dots, orange ears of bar, eyes, orange tail right
+
+a teacup with legs | walking cup of tea | tea that brings itself to my bed
+> a white teacup with pink dots walks on two legs and brings hot tea
+object, wide white mug, pink dots, steam, two white legs, two pink feet of legs
+
+a fish on wheels | fish car | fish driving on the road
+> a big silver fish with red spiky fins rolls over a grey road on two black wheels
+object, the piranha, black wheels
+below road
+
+a guitar made of pizza | pizza guitar | rock and roll pizza
+> a yellow slice of pizza with red salami dots is the body of a guitar with a long brown neck
+object, yellow triangle, red dots, amber bar bottom, long brown pole top, brown box top of pole

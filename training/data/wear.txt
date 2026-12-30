@@ -1,0 +1,421 @@
+# Clothes, shoes, hats, bags, jewelry, glasses, make-up, costumes and uniforms
+
+t-shirt | a plain blue shirt | tee
+> a blue shirt with short sleeves, a round collar and a yellow star on the chest
+object, blue shirt, gold star front upper
+
+striped sailor shirt | striped shirt | shirt with stripes
+> a white shirt with short sleeves and five thin blue stripes across it
+object, white shirt, five thin blue stripes
+
+hawaiian shirt | flower shirt for the beach | tropical shirt
+> a bright orange shirt with two pink flowers, a green leaf and a line of white buttons
+object, orange shirt, magenta flower front upper left, magenta flower front lower right, green leaf front lower left, tall white pole front
+
+hoodie | a hooded sweater | sweater with a hood
+> a purple sweater with a violet hood, a big pocket and white laces with a bow
+object, purple shirt, small violet dome top, wide violet box front lower, small white ribbon front upper
+
+knitted christmas sweater | ugly sweater | ugly christmas jumper
+> a red sweater with a green christmas tree with a golden star on the chest and a white edge
+object, red shirt, big green triangle front, tiny gold star top of triangle, white band bottom
+
+suit jacket with a tie | business suit | a man's suit
+> a dark jacket with a white shirt under it and a long red tie
+object, indigo shirt, white triangle front upper upside-down, tall red tie front
+
+winter coat | a warm coat | long coat with buttons
+> a long red coat with a white fur collar, a white hem, a dark belt and two golden buttons
+object, tall red shirt, small low white pillow top, thin black band, white band bottom, tiny gold disc front upper, tiny gold disc front lower
+
+raincoat | yellow rain jacket | rain coat with a hood
+> a bright yellow raincoat with a hood and three blue buttons, and rain drops fall below it
+object, tall yellow shirt, small amber dome top, tiny blue disc front upper, tiny blue disc front, tiny blue disc front lower, cyan drops
+
+jeans | blue jeans | a pair of jeans
+> blue trousers with a brown belt, a golden buckle and two bright pockets
+object, blue trousers, brown band top, gold block front of band, tiny sky block front upper left, tiny sky block front upper right
+
+ripped jeans | jeans with holes at the knees | old torn trousers
+> blue trousers with white holes at both knees and a yellow belt
+object, blue trousers, gold band top, small white oval front left lower, small white oval front right lower
+
+shorts | summer shorts | short trousers for the beach
+> short orange trousers with white flowers and a white band at the top
+object, wide low orange trousers, white band top, white dots
+
+plaid skirt | checked skirt | scottish skirt
+> a wide red skirt with dark and yellow lines that cross, and a dark band on top
+object, red lampshade, yellow grid, black band top
+
+red evening dress | elegant long dress | red dress for a party
+> a long red dress with a narrow waist, a golden belt and a wide bottom
+object, tall red dress, small gold bar front upper
+
+polka dot dress | dress with dots | summer dress
+> a yellow dress with white dots, a red belt and a wide bottom
+object, yellow dress, small white dots, red band
+
+kimono | japanese kimono | robe from japan
+> a long purple robe with wide hanging sleeves, a white collar, a yellow belt and a pink flower
+object, purple shirt, small tall purple block sides upper, big purple box bottom, yellow band bottom, white triangle front upper upside-down, small pink disc front left
+
+poncho | mexican poncho | colorful blanket coat
+> a wide red poncho with a yellow zigzag, white stripes and golden fringes at its edge
+object, wide red triangle, yellow zigzag, two thin white stripes, gold fringe
+
+dungarees | overalls | blue work trousers with a bib
+> blue trousers with a bib in front, two golden buttons and two straps
+object, blue trousers, blue block top, two small gold disc front upper of block, two tall tiny blue block top of block
+
+pajamas | pyjamas for the night | sleepwear
+> a light blue shirt with a yellow moon and matching long trousers with white dots
+object, sky shirt, small gold moon front, huge sky trousers bottom, white dots of trousers
+
+bikini | a bikini for the beach | two piece swimsuit
+> a pink bikini with two triangles on a white string and one more triangle below
+object, wide thin white bar, two magenta triangle top, magenta triangle bottom floating upside-down
+
+boxer shorts with hearts | funny underpants | underwear with hearts
+> white boxer shorts with a red heart on each leg and a red band at the top
+object, wide low white trousers, red band top, small red heart front left, small red heart front right
+
+sock with a hole | an old sock | holey sock
+> a green sock with yellow stripes, and a pink toe looks out of a hole
+object, green sock, two yellow stripes, small rose disc front lower right
+
+warm winter socks | pair of socks | wool socks
+> two red socks with white cuffs and white hearts hang side by side
+object, red sock, white heart front
+right object, red sock, white heart front
+
+sneakers | a running shoe | cool sneaker
+> a bright cyan sports shoe with a white sole, pink laces and a yellow star
+object, cyan shoe, gold star front left, small magenta ribbon top
+
+red high heel | high heels | stiletto shoe
+> a red lady's shoe with a pointed toe and a thin high heel, seen from the side
+object, red shoe, tiny thick red pole bottom left, tilted right
+
+pink high heel with a bow | elegant pumps with a ribbon | party shoe with a bow
+> a pink high heel shoe with a big golden bow at its front stands tilted on its thin heel
+object, magenta shoe, tiny thick magenta pole bottom left, gold ribbon front right, tilted right
+
+flip flops | beach sandals | thong sandals
+> two cyan rubber sandals with yellow straps lie side by side
+object, tall narrow cyan disc, big yellow arch front upper
+right object, tall narrow cyan disc, big yellow arch front upper
+
+bunny slippers | fluffy house shoes | slippers with rabbit ears
+> a soft pink slipper that looks like a rabbit, with two long ears, an eye and a white tail
+object, wide pink dome, two small tall narrow rose egg top, tiny black disc front right, small white ball left lower
+
+cowboy boot | western boots | boots for a cowboy
+> a tall brown boot with a golden star and a silver spur at the heel
+object, tall brown boot, gold star front upper, tiny silver gear left lower
+
+rain boots | rubber boots | wellies in a puddle
+> a shiny yellow rubber boot with a white edge stands in blue water
+object, yellow boot, white band top, cyan water
+
+winter boot | snow boots | warm boots with fur
+> a purple boot with white fur at the top and a white snowflake on it
+object, purple boot, small white cloud top, small white snowflake front
+
+top hat | a magician's hat | black cylinder hat
+> a tall dark hat with a wide flat brim and a red band
+object, black block, red band bottom, wide black plate bottom
+
+baseball cap | a red cap | cap with a visor
+> a round red cap with a long visor to the right, a white letter A and a white button
+object, red dome, wide low crimson oval right lower, white text A front, tiny white ball top
+
+beanie with a pompom | knit cap | wool hat for winter
+> a round cyan wool hat with a white fold at the bottom, a zigzag and a big white pompom
+object, tall cyan dome, white zigzag, white bar bottom, white ball top
+
+straw hat | sun hat | summer hat with a ribbon
+> a yellow straw hat with a very wide brim, a red ribbon and a pink flower
+object, yellow dome, red band bottom, huge wide flat yellow oval bottom, small magenta disc front lower right
+
+sombrero | mexican hat | big hat from mexico
+> a huge golden hat with a pointed top, a very wide brim and a red zigzag
+object, wide low amber cone, huge wide flat gold oval bottom, red zigzag of oval, green band
+
+beret | french beret | artist's cap
+> a flat round red cap with a tiny stem on top and a dark edge, worn at a slant
+object, wide low red oval, tiny red pole top, low black pillow bottom, tilted left
+
+fez | red fez hat | moroccan hat with a tassel
+> a low red hat, narrower at the top, with a golden tassel that hangs down on its side
+object, low red bucket upside-down, tiny gold ball top, tall gold rope right, tiny gold triangle right lower
+
+viking helmet | helmet with horns | norse helmet
+> a round silver helmet with a golden edge, a nose guard and two big cream horns
+object, silver dome, gold band bottom, big cream horns, gold pole front
+
+knight's helmet | knight helmet | medieval armor helmet
+> a silver helmet with a dark slit for the eyes, dark bars below and a red feather on top
+object, tall silver dome, big silver block bottom, wide flat black box front lower, thin black bars of block, big red leaf top
+
+hard hat | construction helmet | safety helmet
+> a yellow helmet with a stripe over the middle and a wide brim
+object, yellow dome, wide yellow bar bottom, thick amber pole front
+
+police cap | police hat | policeman's hat
+> a wide blue cap with a dark visor and a golden star in front
+object, wide low blue pillow, big flat navy box bottom, big wide flat black oval bottom of box, gold star front
+
+firefighter helmet | fireman's helmet | red fire helmet
+> a round red helmet with a wide brim and a golden shield in front
+object, red dome, huge wide flat red oval bottom, big gold shield front
+
+fur hat with ear flaps | russian winter hat | ushanka
+> a warm brown fur hat with a light front and two long flaps over the ears
+object, wide brown pillow, big wide low tan pillow front, small tall brown block bottom left, small tall brown block bottom right
+
+turban | orange turban | turban with a jewel
+> a round orange turban with two bright stripes, a red jewel in front and a white feather
+object, wide orange dome, two thin yellow stripes, small red gem front, white leaf top
+
+royal crown on a cushion | the king's crown | crown jewels
+> a golden crown with red stones lies on a wide purple cushion
+object, big gold crown, huge wide low purple pillow bottom, white band bottom
+
+tiara | princess crown | small silver crown
+> a bright silver bow with a pink stone in the middle and a small blue one on each side
+object, low silver arch, magenta gem top, small cyan gem top left, small cyan gem top right
+
+earmuffs | ear warmers | fluffy ear protectors
+> two big round pink fluffy balls at the ends of a dark curved band
+object, black arch, big pink ball bottom left, big pink ball bottom right
+
+astronaut helmet | space helmet | helmet of a spaceman
+> a round white space helmet with a wide dark blue window on a silver collar
+object, white ball, big wide blue pillow front, small silver disc sides, wide low silver box bottom
+
+headscarf with dots | bandana | red neckerchief
+> a red scarf with a knot and white dots, folded to a triangle that points down
+object, wide red triangle upside-down, red ribbon top, five tiny white disc front upper, three tiny white disc front, tiny white disc front lower
+
+handbag | a lady's purse | pink handbag
+> a pink handbag, wider at the bottom, with a round handle and a golden lock
+object, magenta lampshade, magenta handle top, gold band upper, small gold block front upper
+
+shopping bag | paper bag from the shop | going shopping
+> a tall orange paper bag with a white handle and a white heart on it
+object, tall orange block, white handle top, big white heart front
+
+backpack | school bag | rucksack
+> a blue backpack with a round top, a big light pocket, an orange stripe and an orange handle
+object, blue block, big blue dome top, big sky pillow front lower, orange band, small orange handle top of dome
+
+suitcase on wheels | trolley case | packing for holidays
+> a tall orange suitcase with a dark handle, two wheels and stickers on it
+object, tall orange block, black handle top, two small black wheels, small red heart front upper left, small cyan star front lower right
+
+briefcase | business case | leather case for work
+> a wide brown leather case with a handle on top and a golden lock
+object, wide brown box, brown handle top, thin gold band, small gold block front
+
+wallet with money | full wallet | purse with banknotes
+> a wide green banknote looks out of a brown wallet with a golden button
+object, wide brown box, small wide green box back upper, small lime disc front upper of box, small gold disc front right
+
+coin purse | little purse for coins | granny purse
+> a round pink purse with a golden rim and a golden clasp of two small balls
+object, tall magenta bowl, wide gold bar top, two tiny gold ball top of bar, gold star front
+
+diamond ring | engagement ring | ring with a big stone
+> a silver ring with a huge bright diamond that sparkles
+object, silver ring, big cyan gem top, white sparks top of gem
+
+heart necklace | necklace with a heart | gold chain with a pendant
+> a golden chain in the shape of a U with a big red heart at its lowest point
+object, gold arch upside-down, big red heart bottom
+
+earrings | a pair of earrings | drop earrings
+> two golden hooks with long cyan drops hang side by side
+object, cyan drop, small gold ring top, white dots
+right object, cyan drop, small gold ring top, white dots
+
+pocket watch | grandpa's watch | watch on a chain
+> a round golden watch with a dark dial and yellow hands hangs on a golden chain
+object, gold disc, white clock, small gold ring top, huge long gold chain top of ring
+
+wrist watch | a watch | my new wristwatch
+> a round silver watch with a dark dial and a brown leather strap above and below
+object, silver disc, white clock, tall brown block top, tall brown block bottom
+
+digital watch | plastic watch with numbers | retro digital watch
+> a square watch shows 12:30 on a bright green screen, with a dark strap above and below
+object, purple block, huge lime box front, big navy text 12:30 front of box, tall black block top, tall black block bottom
+
+round glasses | glasses | spectacles
+> two round golden rings side by side with clear blue lenses
+object, gold ring, big sky disc inside, huge gold ring right, big sky disc inside of ring
+
+sunglasses | cool shades | dark sunglasses
+> two big dark blue lenses hang on a straight yellow frame
+object, long gold bar, two blue bowl bottom
+
+heart shaped sunglasses | heart glasses | love glasses
+> two pink hearts hang side by side on a straight golden frame
+object, long gold bar, two magenta heart bottom
+
+3d glasses | cinema glasses | glasses for a 3d movie
+> white paper glasses with one red and one blue lens and a gap for the nose
+object, wide white box, red block front left, cyan block front right, small white box sides upper
+
+glasses with fake nose | funny disguise | groucho glasses
+> round dark glasses with a big nose and a thick brown mustache below
+object, peach egg, huge black ring left upper, huge black ring right upper, wide low brown canopy bottom
+
+lipstick | red lipstick | make-up
+> a red lipstick with a slanted tip looks out of a golden and dark case
+object, black block, big gold block top, big tall red block top of block, big red wedge top of block
+
+nail polish | bottle of nail varnish | pink nail polish
+> a small pink bottle with a long dark cap and a white shine
+object, tall magenta pillow, tall narrow black block top, small white leaf front left
+
+perfume bottle | perfume | fragrance spray
+> a violet bottle with a white heart and a round golden cap sprays small blue drops to the left
+object, tall violet pillow, white heart front, small gold block top, big gold ball top of block, three tiny cyan disc left upper floating
+
+compact mirror | powder box with mirror | face powder
+> an open round golden box with pink powder below and a mirror above
+object, gold disc, big pink disc front, huge gold disc top, big sky disc front of disc
+
+makeup brush | powder brush | brush for blush
+> a soft pink brush with a silver ring and a long dark handle
+object, tall pink dome, small silver block bottom, huge long thick black pole bottom of block
+
+hairbrush | brush for my hair | hair brush
+> an oval purple brush with white bristles and a thick handle
+object, tall narrow purple disc, white dots, thick purple pole bottom
+
+hair dryer | blow dryer | blow-drying hair
+> a pink hair dryer with a wide nozzle to the left, a dark handle and waves of warm air
+object, magenta ball, big low magenta box left, tall narrow black block bottom, yellow stripes of box
+
+hand mirror | a magic mirror | mirror with a handle
+> a round golden mirror with a bright blue glass and a golden handle
+object, gold ring, big sky disc inside, thick gold pole bottom, small gold ball bottom of pole
+
+eyeshadow palette | make-up palette | makeup colors
+> a dark flat box with six round make-up colors in two rows
+object, wide black box, small pink disc front upper left, small violet disc front upper, small gold disc front upper right, small teal disc front lower left, small rose disc front lower, small orange disc front lower right
+
+hair bow | pink bow | ribbon for the hair
+> a big pink bow with white dots and two short ends
+object, magenta ribbon, small white dots
+
+striped tie | necktie | tie for the office
+> a long red tie with yellow stripes and a knot on top
+object, red tie, four thin yellow stripes
+
+pearl bracelet | string of pearls | bracelet with pearls
+> a bracelet of round white pearls, seen from the side
+object, white hoop, twelve small white ball around
+
+charm bracelet | bracelet with a heart and a star | friendship bracelet
+> a golden bracelet with a red heart, a blue star and a green leaf that hang below it
+object, gold hoop, small red heart bottom left, small green leaf bottom upside-down, small cyan star bottom right
+
+tuxedo | black suit with a bow tie | dinner jacket
+> a dark jacket with a white shirt front and a red bow tie
+object, black shirt, big white triangle front upper upside-down, small red ribbon front upper
+
+belt with a buckle | leather belt | brown belt
+> a wide brown belt with a big square golden buckle in the middle
+object, gold frame, huge wide low brown box sides, brown block inside, thin gold bar front
+
+woolen scarf | warm scarf | winter scarf
+> a red scarf lies around the neck, and its two ends with white stripes and fringes hang down
+object, wide low red pillow, tall narrow red block bottom left, two white stripes of block, white fringe of block, small tall narrow red block bottom right
+
+leather gloves | a pair of gloves | brown gloves
+> two brown gloves with white fur at the wrist, with the thumbs to the outside
+object, brown glove, low white pillow bottom
+right object, brown glove, low white pillow bottom, facing left
+
+mittens | red mittens | warm mitten with a snowflake
+> a thick red mitten with a thumb, a white cuff and a white snowflake on it
+object, tall narrow red pillow, small tall red oval right, wide low white box bottom, small white snowflake front
+
+umbrella turned inside out | broken umbrella | umbrella in a storm
+> a pink umbrella that the wind has turned inside out, with blue rain drops above it
+object, wide magenta canopy upside-down, short silver pole bottom, small brown hook bottom of pole, cyan drops top
+
+hand fan | folding fan | japanese fan
+> an open red fan with golden ribs and a white flower in the middle
+object, red fan, white flower front
+
+superhero with a cape | superhero costume | a hero in a red cape
+> a strong hero in a blue suit with a red cape and a mask puts his hands on his hips
+person, heroic masked strong, blue shirt, blue trousers, red cape
+
+fairy costume | girl dressed as a fairy | little fairy for the costume party
+> a smiling girl with long yellow hair in a pink tutu holds a magic wand with a star
+person, child smiling, magenta shirt, pink tutu, long yellow hair, wearing flower crown, holding wand
+
+pirate costume | kid dressed as a pirate | child in a pirate costume
+> a laughing child with a dark pirate hat, a red shirt and a sword
+person, reaching child laughing, red shirt, black trousers, wearing pirate hat, holding sword
+
+clown shoes | big funny shoes | huge red clown shoe
+> a very long red shoe with yellow dots and a big green bow
+object, wide red shoe, yellow dots, big lime ribbon front left
+
+police uniform | policeman's shirt | cop uniform
+> a blue uniform shirt with a dark tie, a golden star badge and a white belt
+object, blue shirt, tall navy tie front, small gold star front upper left, white band bottom
+
+soldier's jacket with medals | general's uniform | military uniform
+> a green uniform jacket with golden shoulders, a golden line of buttons and three medals
+object, forest shirt, tiny flat gold box top left, tiny flat gold box top right, three tiny gold disc front upper left, thin gold pole front, brown band bottom
+
+doctor's coat | white coat with a stethoscope | doctor uniform
+> a long white coat with a dark stethoscope around the neck, a red cross and a pocket
+object, tall white shirt, big navy arch front upper upside-down, tiny red plus front lower left, tiny sky box front lower right
+
+chef's outfit | cook uniform | chef jacket and hat
+> a white cook's jacket with two rows of buttons and a red scarf, and a tall white hat above it
+object, white shirt, big chef hat top floating, red ribbon front upper, two tiny blue disc front, two tiny blue disc front lower
+
+sailor suit | sailor uniform | navy sailor shirt
+> a white shirt with a wide blue collar, a red bow and two blue stripes at the bottom
+object, white shirt, big blue triangle front upper upside-down, small red ribbon front, blue band bottom
+
+sheriff's star | sheriff badge | police badge
+> a golden star with five round tips and a silver circle in the middle
+object, gold star, small silver disc front, five tiny gold ball around
+
+name tag | hello name badge | visitor badge
+> a red name badge with rounded corners says HELLO on a white field
+object, wide red pillow, huge wide low white box front lower, big red text HELLO front of box
+
+sewing mannequin | dress form | dressmaker's dummy
+> a beige body without arms on a brown stand, with a yellow measuring tape
+object, tan vase, yellow band, tiny brown ball top, short brown pole bottom, small brown bar bottom of pole
+
+clothes hanger | coat hanger | empty hanger
+> a wide brown hanger with a silver hook on top
+object, wide flat brown roof, big silver hook top upside-down
+
+clothesline | laundry day | clothes drying on a line
+> a red shirt, blue trousers and a yellow sock hang on a white line
+object, wide thin white bar, red shirt bottom left, blue trousers bottom, yellow sock bottom right
+
+apron | cooking apron | kitchen apron
+> a red apron with a loop for the neck, a white pocket and a white edge
+object, red block, small red block top, red strap of block, big white pillow front lower, white band top
+
+leather jacket | biker jacket | rocker jacket
+> a dark jacket with a silver zipper, silver zigzag lines and red flames on the chest
+object, black shirt, huge silver pole front, red flame front upper left, silver band bottom
+
+life jacket | life vest | swimming vest
+> a bright orange vest with two dark belts and a white stripe in the middle
+object, orange block, two black stripes, huge white pole front, tall tiny orange block top left, tall tiny orange block top right

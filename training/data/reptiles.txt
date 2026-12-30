@@ -1,0 +1,343 @@
+# Reptiles and amphibians, dinosaurs and other extinct animals
+
+snake | a snake | a green snake | coiled snake
+> a green snake lies rolled up in a thick spiral, with an oval head and big white eyes
+object, tiny green spiral, small green oval bottom, white eyes of oval
+
+slithering snake | a snake crawling | little snake
+> a thick green snake crawls in waves to the right, with an oval head and big white eyes
+object, tiny green curve, green oval right upper, white eyes of oval
+
+funny snake | cartoon snake | a snake standing up
+> a green snake winds up in a zigzag, with a wide oval head and huge white eyes on top
+object, tiny green spring, green oval top, white eyes of oval
+
+cobra | a cobra | king cobra | dangerous cobra
+> a golden cobra winds up in a zigzag, with a wide flat hood at the top, dark eyes and brown stripes
+object, tiny gold spring, big gold shield top, black eyes of shield, brown stripes of shield
+
+rattlesnake | a rattlesnake | desert snake with a rattle
+> a tan rattlesnake lies in a spiral, with yellow eyes and a golden rattle at the end of its tail
+object, tiny tan spiral, tan oval bottom, yellow eyes of oval, gold chain top
+
+coral snake | a red snake | poisonous red snake
+> a thick bright red snake crawls in waves, with a white head and dark eyes
+object, tiny red curve, white oval right upper, black eyes of oval
+
+python | a python | python on a tree | snake around a tree
+> a thick yellow python winds up around a brown tree trunk, with its head at the top
+object, tiny yellow spring, yellow oval top, red eyes of oval
+behind object, thick long brown pole
+
+viper | a viper | snake with its tongue out
+> a purple viper lies in a spiral, with an oval head, yellow eyes and a red forked tongue
+object, tiny purple spiral, purple oval bottom, yellow eyes of oval, red ribbon bottom of oval
+
+sea snake | a water snake | snake swimming in the sea
+> a cyan snake with yellow eyes swims in waves over the blue sea
+object, tiny cyan curve, cyan oval right upper, yellow eyes of oval
+below sea
+
+turtle | a turtle | tortoise | a cute turtle
+> a turtle with a high brown shell with a golden pattern, a round green head, small green feet and a tail
+object, big brown dome, amber grid, green ball right lower, black eyes of ball, green feet, small green tail
+
+turtle from above | a green turtle | little turtle
+> a turtle seen from above, with a round green shell with lime lines, a round head and four pointed legs
+object, green disc, lime grid, green ball top, green fin sides upper, green fin sides lower
+
+sea turtle | a sea turtle | green sea turtle swimming
+> a sea turtle seen from above, with an oval green shell, a teal head and long teal front flippers
+object, green egg, lime grid, small teal ball top, long teal leaf sides upper tilted right, small teal leaf sides lower
+
+giant tortoise | galapagos tortoise | old giant turtle
+> a giant olive tortoise with a huge brown shell stretches its long neck up, with thick short legs
+animal, walking, stout olive body, short massive legs, long raised thin neck, small head, short snout, no ears, brown shell, stubby tail
+
+walking turtle | a turtle walking slowly | slow turtle
+> a green turtle walks slowly on thick short legs, with a big round brown shell and a small head
+animal, walking, green body, short thick legs, small head, short snout, no ears, brown shell, stubby tail
+
+snapping turtle | an angry turtle | turtle with spikes
+> a dark green snapping turtle with a spiky brown shell, a big head and red eyes
+object, big brown dome, brown spikes top, forest ball right lower, red eyes of ball, forest feet, forest tail
+
+baby turtle | a small baby turtle | turtle hatchling running to the sea
+> a tiny green turtle with a brown shell and big eyes crawls over the sand
+object, brown dome, amber grid, big lime ball right lower, big white eyes of ball, lime feet, small lime tail
+below sand
+
+frog | a frog | green frog | cute frog face
+> a green frog looks at you with two huge round eyes on top of its head, a wide red smile and big feet
+object, green oval, two green disc top, big white eyes of disc, wide red smile, big green feet
+
+happy frog | a frog waving | dancing frog
+> a round green frog with a lime belly, big eyes on top of its head and its arms in the air
+object, big green egg, lime oval front lower, two green disc top, white eyes of disc, green feet, green arms
+
+sitting frog | a fat frog | froggy
+> a wide green frog with small eyes on top, a big red smile and a round lime belly
+object, wide green oval, two small green disc top, white eyes of disc, big red smile, lime oval bottom, green feet of oval
+
+toad | a brown toad | ugly toad with warts
+> a wide brown toad with tan warts, two huge bulging eyes with yellow rings and brown feet
+object, wide brown dome, tan dots, two brown disc top, yellow eyes of disc, brown feet
+
+tree frog | red eyed tree frog | frog from the rainforest
+> a bright green tree frog with huge red eyes, a smile, orange feet and orange arms
+object, green oval, two green disc top, big red eyes of disc, yellow smile, orange feet, orange arms
+
+poison dart frog | a blue frog | poisonous frog
+> a bright blue frog with dark dots, two round eyes on top of its head and blue feet
+object, blue oval, black dots, two blue disc top, yellow eyes of disc, big blue feet
+
+frog on a lily pad | a frog sitting on a leaf | frog in a pond
+> a green frog with big eyes and a red smile sits on a wide lily pad in the water
+object, green oval, two green disc top, big white eyes of disc, wide red smile
+on object, wide lime plate, cyan water
+
+tadpole | a tadpole | baby frog
+> a dark round tadpole with big white eyes, a red smile and a long thick wavy tail
+object, tiny indigo ball, big white eyes, long indigo curve left, smile
+
+axolotl | an axolotl | pink axolotl | mexican walking fish
+> a pink axolotl with a wide smiling head, small dark eyes and three feathery magenta gills on each side
+object, wide pink oval, magenta leaf sides upper tilted left, magenta leaf sides, magenta leaf sides lower tilted right, black eyes, red smile, pink egg bottom
+
+salamander | fire salamander | a black and yellow salamander | newt
+> a long dark salamander with bright yellow spots, tiny legs, a flat head and a long thick tail
+animal, walking, long slim indigo body, yellow spots, tiny legs, no neck, flat broad snout, no ears, long tail
+
+gecko | a gecko | gecko on the wall | little gecko
+> a lime gecko seen from above, with a round head, big eyes, four small hands and a wavy tail
+object, tall lime egg, lime ball top, black eyes of ball, small lime hand sides upper, small lime hand sides lower, lime curve bottom
+
+leopard gecko | a spotted gecko | gecko with dots
+> a yellow gecko seen from above, with black dots, red eyes, four small feet and a wavy tail
+object, tall yellow egg, black dots, yellow ball top, red eyes of ball, small yellow hand sides upper, small yellow hand sides lower, yellow curve bottom
+
+lizard | a lizard | green lizard | small lizard
+> a slim green lizard with lime stripes walks on short thin legs, with a long thin tail
+animal, walking, slim green body, lime stripes, short thin legs, short broad snout, no ears, long tail
+
+chameleon | a chameleon on a branch | colorful chameleon | chamelion
+> a green chameleon with lime stripes sits on a branch, with a pointed head, a big yellow eye and a curled tail
+object, green oval, lime bars, green triangle right, yellow disc front of triangle, green spiral left, green feet, long brown pole bottom lying
+
+pink chameleon | chameleon with a curly tail | rainbow chameleon
+> a lime chameleon with magenta stripes, a big head, yellow eyes and a huge tail rolled up in a spiral
+animal, stout lime body, magenta stripes, short thin legs, no neck, big head, no ears, no tail, yellow eyes
+left small object, small lime spiral
+
+iguana | a green iguana | big lizard from the galapagos
+> a stout green iguana with lime plates along its back, a raised head, orange eyes and a long tail
+animal, stout green body, short thick legs, raised thick neck, short broad snout, no ears, lime plates, long tail, orange eyes
+
+bearded dragon | my bearded dragon | spiky pet lizard
+> an amber lizard with orange spikes on its back, a big head, short legs and a long tail
+animal, amber body, short thin legs, no neck, big head, no ears, orange spikes, long tail
+
+komodo dragon | the biggest lizard | giant lizard from indonesia
+> a long heavy olive lizard walks on short thick legs, with a small head, a yellow snout and a long thick tail
+animal, walking, long stout olive body, short thick legs, level thick neck, small head, long broad straight snout, yellow muzzle, no ears, long tail
+
+frilled lizard | frill necked lizard | lizard with a collar
+> an orange lizard with a huge round red frill open around its neck, thin legs and a long tail
+animal, running, slim orange body, thin legs, short neck, red lion mane, no ears, long tail
+
+crocodile | a crocodile | croc | a green crocodile
+> a green crocodile with a very long broad snout, lime spikes on its back, tiny legs and a long tail
+animal, stout green body, tiny thick legs, no neck, big head, endless broad straight snout, no ears, lime spikes, long tail, yellow eyes
+
+alligator | aligator | gator in the swamp | alligator in the water
+> a dark green alligator with a very long massive snout, lime spikes, tiny legs and a long tail swims in the blue water
+animal, walking, long stout forest body, tiny legs, no neck, big head, endless massive straight snout, no ears, lime spikes, long tail, yellow eyes
+below sea
+
+gharial | a gharial | crocodile with a thin snout
+> a slim olive crocodile with an extremely long thin snout, short legs and a long tail
+animal, walking, olive body, short legs, no neck, small head, endless thin straight snout, yellow muzzle, no ears, long tail
+
+tyrannosaurus rex | t-rex | trex | the most dangerous dinosaur
+> a green tyrannosaurus with a big head, a long open mouth full of teeth, tiny arms and strong thick legs
+biped, green body, lime belly, thick legs, tiny arms, big head, long broad snout, open mouth, long tail
+
+red t-rex | an angry red dinosaur | roaring dinosaur
+> a red dinosaur with orange spikes on its back opens its mouth full of teeth, with tiny arms and a raised tail
+biped, stout red body, orange belly, thick legs, tiny arms, big head, long broad snout, open mouth, raised tail, spikes
+
+velociraptor | a raptor | velociraptor hunting | fast dinosaur
+> a slim amber raptor runs forward with long thin legs, long arms, a small head and a long raised tail
+biped, slim level amber body, rust belly, long thin legs, long arms, small head, long thin snout, open mouth, long raised tail
+
+triceratops | a triceratops | dinosaur with three horns
+> a green triceratops with a huge round orange neck frill, long white horns, thick legs and a long tail
+animal, stout green body, short thick legs, no neck, orange lion mane, big head, broad drooping snout, no ears, white spear horns, long tail
+
+styracosaurus | horned dinosaur | dinosaur with a horn on its nose
+> a massive amber dinosaur with a huge orange frill, a white horn on its nose, short legs and a thick tail
+animal, long huge amber body, short thick legs, no neck, orange lion mane, huge head, no ears, white rhino horns, long tail
+
+stegosaurus | a stegosaurus | dinosaur with plates on its back
+> a green stegosaurus with big orange plates on its back, a tiny head held low, thick legs and a long tail
+animal, stout green body, short thick legs, short level neck, tiny head, no ears, orange plates, long tail
+
+brachiosaurus | long neck dinosaur | a longneck | dinosaur with a long neck
+> a huge lime dinosaur with an endless thick neck that rises steeply, a small head, massive legs and a long tail
+animal, stout lime body, massive legs, endless upright thick neck, small head, no ears, long tail
+
+diplodocus | brontosaurus | the longest dinosaur
+> a huge teal dinosaur walks, with an endless thick neck, a small head, thick legs and a long tail
+animal, walking, long huge teal body, thick legs, endless raised thick neck, small head, no ears, long tail
+
+ankylosaurus | an ankylosaurus | armored dinosaur
+> a wide tan dinosaur with a rust colored armored shell, short thick legs, a small head and a long tail
+animal, long stout tan body, short thick legs, no neck, small head, no ears, rust shell, long tail
+
+spinosaurus | a spinosaurus | dinosaur with a sail
+> a teal spinosaurus with a tall orange sail on its back, a long thin snout with teeth and a long tail
+biped, level teal body, long thin snout, open mouth, long tail, orange sail
+
+dimetrodon | a dimetrodon | lizard with a sail on its back
+> a low rust colored dimetrodon with a big amber sail on its back, short legs and an open mouth
+biped, long level rust body, short legs, tiny arms, short neck, big head, short broad snout, open mouth, amber sail
+
+pterodactyl | a pterodactyl | pteranodon | flying dinosaur
+> an orange pterodactyl spreads huge brown skin wings, with a huge head, a pointed beak and a long tail
+flyer, slim short orange body, wide brown bat wings, huge head, beak face, long tail
+
+parasaurolophus | a duckbill dinosaur | dinosaur with a crest
+> a cyan dinosaur with a long magenta crest that points back from its head, a duck snout and a long tail
+biped, cyan body, long legs, long neck, small head, broad drooping snout, closed mouth, long tail, magenta crest
+
+dilophosaurus | a dinosaur with a red crest | jungle dinosaur
+> a slim green dinosaur with a red crest on its head, a long neck, an open mouth and a long raised tail
+biped, slim green body, long legs, long neck, small head, open mouth, long raised tail, red crest
+
+pachycephalosaurus | dinosaur with a thick skull | headbutting dinosaur
+> a tan dinosaur with an amber belly and a huge round head like a helmet, tiny arms and a short snout
+biped, tan body, amber belly, thick legs, tiny arms, big head, short broad snout, closed mouth
+
+therizinosaurus | dinosaur with long arms | giant claw dinosaur
+> an upright violet dinosaur with a pink belly, a long thin neck, a small head and long thick arms
+biped, stout upright violet body, pink belly, long thick arms, long thin neck, small head, short snout, closed mouth, short tail
+
+iguanodon | an iguanodon | plant eating dinosaur
+> a stout olive dinosaur with a yellow belly, strong legs, long arms, a closed blunt snout and a long tail
+biped, long stout olive body, yellow belly, thick legs, long arms, broad drooping snout, closed mouth, long hanging tail
+
+compsognathus | tiny dinosaur | small fast dinosaur
+> a tiny slim lime dinosaur runs on long thin legs, with a small head and a very long thin tail
+biped, short slim level lime body, yellow belly, long thin legs, small head, short thin snout, closed mouth, long tail
+
+baby dinosaur | a baby dino | cute little dinosaur | dino baby
+> a small round lime baby dinosaur with a yellow belly, a very big head, short legs and a short tail
+biped, short stout lime body, yellow belly, short legs, tiny arms, short neck, big head, short broad snout, closed mouth, short tail
+
+baby long neck | a baby brachiosaurus | little longneck dinosaur
+> a small round pink dinosaur with a long thick neck, a big head, short thick legs and a long tail
+animal, short stout pink body, short thick legs, long upright thick neck, big head, flat broad snout, rose muzzle, no ears, long tail
+
+dinosaur egg | a dino egg | egg with green dots
+> a big white egg with green dots and a yellow zigzag crack across the middle
+object, white egg, green dots, zigzag
+
+dinosaur hatching from an egg | baby dinosaur in an egg | hatching dino
+> a lime baby dinosaur with big white eyes looks out of a broken cream egg shell with green dots
+object, cream bowl, cream spikes top, lime ball top, big white eyes of ball, green dots
+
+dinosaur family | dinosaur mom with her baby | big and small dinosaur
+> a big green dinosaur with a long neck stands next to a tiny lime dinosaur that looks up at it
+animal, stout green body, massive legs, endless upright thick neck, small head, no ears, long tail
+right small animal, stout lime body, long upright thick neck, no ears, long tail, facing left
+
+dinosaur eating leaves | long neck dinosaur eating from a tree | hungry brachiosaurus
+> a lime dinosaur with an endless neck eats from the green crown of a palm tree
+animal, stout lime body, massive legs, endless upright thick neck, small head, no ears, long tail
+right big tree, green palm crown
+
+meteor and dinosaur | the end of the dinosaurs | dinosaur extinction
+> a green dinosaur stands in the grass and a grey burning rock with orange flames falls from the sky
+biped, green body, lime belly, thick legs, tiny arms, big head, open mouth, long tail
+above small object, grey ball, orange flames top, tilted left
+below grass
+
+plesiosaur | a sea monster with a long neck | nessie | loch ness monster
+> a blue sea monster with an endless neck and a small head swims in the waves of the sea
+animal, long stout blue body, tiny thick legs, endless upright thick neck, small head, no ears, long tail
+below sea
+
+ichthyosaur | sea reptile with a long beak | sea dinosaur like a dolphin
+> a slim teal sea reptile with a long pointed beak like a sword, a fin on its back and a forked tail
+fish, slim teal body, lime belly, forked tail, teal shark fins, sword nose
+
+trilobite | a trilobite | trilobite fossil
+> an oval brown trilobite seen from above, with tan stripes across its body, many short legs and two feelers
+bug, oval brown body, ten short rust legs, long feelers, tan stripes
+
+mammoth | a mammoth | woolly mammoth | ice age elephant
+> a huge shaggy rust colored mammoth with a long trunk, big white tusks, small ears and massive legs
+animal, huge rust body, massive legs, short thick neck, huge head, small ears, trunk, tufted tail
+
+baby mammoth | a little mammoth | mammoth in the snow
+> a small round brown mammoth with a big head, a trunk and white tusks walks through the snow
+animal, walking, short huge brown body, short thick legs, no neck, huge head, small ears, trunk, thin tail
+below snow
+
+sabre-tooth tiger | a sabertooth tiger | saber tooth cat | smilodon
+> the head of an amber wild cat with pointed ears, dark eyes and two long white fangs that hang from its mouth
+object, amber ball, amber ears, black eyes, wide cream oval front lower, two short white blade bottom of oval upside-down
+
+giant sloth | giant ground sloth | megatherium
+> a giant brown sloth without ears stands up on its hind legs to eat from a big green tree
+animal, rearing, stout brown body, thick legs, tan muzzle, no ears, stubby tail
+right big tree, green crown
+
+woolly rhino | a woolly rhinoceros | rhino with fur
+> a massive shaggy rust colored rhino with a very big white horn on its long snout and short thick legs
+animal, long huge rust body, short massive legs, short level massive neck, brown lion mane, big head, long massive snout, small ears, white rhino horns, tufted tail
+
+irish elk | giant deer | giant elk with huge antlers
+> a giant brown deer with a cream muzzle, a thick neck and enormous golden antlers on its head
+animal, stout brown body, long legs, long thick neck, big head, short snout, cream muzzle, small ears, gold antlers, stubby tail
+
+tasmanian tiger | thylacine | extinct striped wolf
+> a slim tan animal like a wolf, with dark brown stripes on its back, a long snout, round ears and a long tail
+animal, walking, long tan body, brown stripes, long snout, round ears, long tail
+
+quagga | half striped zebra | brown zebra
+> a brown zebra with cream stripes, a cream mane, a long neck and a cream tufted tail
+animal, brown body, cream stripes, long legs, long neck, horse mane, small head, long drooping snout, small ears, tufted tail
+
+glyptodon | giant armadillo from the ice age | glyptodont
+> a giant round tan armadillo with a huge high silver shell, tiny thick legs, a small head and a long tail
+animal, huge tan body, tiny thick legs, short level neck, small head, small ears, silver shell, long tail
+
+aurochs | ancient wild bull | bull from a cave painting
+> a huge rust colored wild bull with a low massive neck, a big head, long legs and white horns
+animal, long huge rust body, long legs, level massive neck, big head, long drooping snout, small ears, white cow horns, tufted tail
+
+dodo | a dodo bird | extinct bird | the dodo
+> a fat grey dodo with a white belly, small silver wings, a big hooked yellow beak and short yellow legs
+bird, stout grey body, white belly, silver wings, short thick neck, big head, yellow hooked beak, no tail, short legs
+
+thorny devil | a thorny devil | spiky desert lizard
+> a round amber lizard with brown spikes all around its body, a round head, dark eyes and a curved tail
+object, amber oval, brown spikes, amber ball right, black eyes of ball, amber feet, amber tail
+
+skink | a blue skink | lizard with blue stripes
+> a long slim brown lizard with sky blue stripes and a blue snout crawls on tiny legs, with a long tail
+animal, walking, long slim brown body, sky stripes, tiny legs, no neck, small head, no ears, long tail
+
+snake with an apple | the snake from paradise | snake and red apple
+> a green snake with big white eyes winds up next to a big red apple with a green leaf
+object, tiny green spring, green oval top, white eyes of oval
+right small object, red ball, green leaf top
+
+king snake | milk snake | red and yellow snake
+> a red snake with yellow bands winds up in a zigzag, with an oval head and big white eyes
+object, tiny red spring, red oval top, white eyes of oval, yellow stripes
+
+jumping frog | a frog jumping | leaping bullfrog
+> a fat green frog leaps through the air with long stretched legs, a wide lime mouth and yellow eyes
+animal, jumping, stout green body, long legs, no neck, big head, flat broad snout, lime muzzle, no ears, no tail, yellow eyes

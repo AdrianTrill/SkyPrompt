@@ -1,0 +1,827 @@
+# Mammals: pets, farm, forest, savanna, jungle, desert, mountains, arctic, rodents, monkeys, marsupials, rare ones
+
+dog | a dog | doggo | man's best friend
+> a friendly tan dog with brown floppy ears, a brown muzzle and a raised wagging tail
+animal, tan body, brown muzzle, floppy ears, raised tail
+
+golden retriever | my golden retriever | a golden retriever sitting
+> a golden retriever sits upright, with a cream muzzle, soft floppy ears and a long bushy tail
+animal, sitting, amber body, cream muzzle, floppy ears, bushy tail
+
+german shepherd | alsatian | police dog breed
+> a tan dog with a dark saddle on its back, tall pointed ears, a long dark snout and a bushy tail
+animal, tan body, black patches, long legs, long snout, pointed ears, bushy tail
+
+husky | siberian husky | a husky with blue eyes | sled dog
+> a silver husky with a white muzzle, pointed ears, bright blue eyes and a thick tail curled up over its back
+animal, silver body, white muzzle, pointed ears, plumed tail, cyan eyes
+
+dalmatian | dalmatians | white dog with black spots
+> a slim white dog full of black spots, with dark floppy ears and a thin tail
+animal, white body, black spots, long legs, floppy ears, thin tail
+
+poodle | a pink poodle | fancy french poodle
+> a pink poodle with a round curly head like a pompom, long thin legs, a thin snout and a pompom tail
+animal, short slim pink body, long thin legs, long neck, pink lion mane, small head, long thin snout, stubby tail
+
+pug | a pug | chubby little pug
+> a small stout tan pug with a big head, a flat black muzzle and a curly tail
+animal, short stout tan body, short thin legs, no neck, huge head, flat broad snout, black muzzle, floppy ears, curly tail
+
+bulldog | an english bulldog | british bulldog
+> a wide white bulldog with brown patches, short thick legs, a huge head and a flat massive snout
+animal, stout white body, brown patches, short massive legs, short level massive neck, huge head, flat massive snout, small ears, stubby tail
+
+chihuahua | a tiny chihuahua | small dog with big ears
+> a tiny slim tan dog with short thin legs, a big head, tall pointed ears and a thin cream snout
+animal, short slim tan body, short thin legs, big head, thin snout, cream muzzle, pointed ears, thin tail
+
+corgi | a corgi | welsh corgi | dog with very short legs
+> a long orange corgi with a white muzzle, very short legs, pointed ears and a white stubby tail
+animal, long orange body, tiny legs, white muzzle, pointed ears, stubby tail
+
+dachshund | sausage dog | wiener dog | a very long dog
+> a very long slim brown dog on tiny legs, with a long thin snout, floppy ears and a thin tail
+animal, long slim rust body, tiny legs, long thin snout, brown muzzle, floppy ears, thin tail
+
+beagle | a beagle | hunting dog with floppy ears
+> a white beagle with brown patches, long brown floppy ears and a tail that stands straight up
+animal, white body, brown patches, short legs, floppy ears, raised tail
+
+border collie | a sheepdog running | black and white collie
+> a dark dog runs fast, with a white muzzle, pointed ears and a bushy tail with a white tip
+animal, running, indigo body, white muzzle, pointed ears, bushy tail
+
+greyhound | a running greyhound | racing dog | whippet
+> a very slim silver greyhound runs with long thin legs, a long neck, a thin snout and a thin tail
+animal, running, long slim silver body, long thin legs, long thin neck, small head, long thin snout, small ears, thin tail
+
+saint bernard | st bernard with a barrel | mountain rescue dog
+> a big white and brown rescue dog with floppy ears and a bushy tail sits in front of a small brown barrel
+animal, sitting, stout white body, brown patches, thick legs, big head, short broad snout, floppy ears, bushy tail
+right tiny object, brown barrel
+
+doberman | a guard dog | doberman pinscher
+> a slim dark guard dog with a rust muzzle, long legs, sharp pointed ears and a short tail
+animal, slim indigo body, long legs, long snout, rust muzzle, pointed ears, stubby tail
+
+rottweiler | a strong rottweiler | big black dog
+> a strong dark dog with a wide rust muzzle, thick legs, a big head, floppy ears and a stubby tail
+animal, stout indigo body, thick legs, short thick neck, big head, broad snout, rust muzzle, floppy ears, stubby tail
+
+samoyed | a white fluffy dog | big white dog like a cloud
+> a big fluffy snow white dog with thick legs, small pointed ears and a thick tail curled up over its back
+animal, stout white body, thick legs, thick neck, big head, silver muzzle, pointed ears, plumed tail
+
+shiba inu | a shiba | japanese dog with a curly tail
+> a small orange dog with a cream muzzle, a thick neck, pointed ears and a curly tail
+animal, orange body, thick neck, short snout, cream muzzle, pointed ears, curly tail
+
+basset hound | a basset | sad looking dog with long ears
+> a long heavy dog, white with rust patches, on tiny thick legs, with a drooping snout and long hanging ears
+animal, long stout white body, rust patches, tiny thick legs, big head, long broad drooping snout, floppy ears, raised tail
+
+chow chow | a dog that looks like a lion | fluffy chow chow
+> a round rust colored dog with a huge orange mane like a lion, a flat snout and a plumed tail
+animal, short stout rust body, short thick legs, orange lion mane, big head, flat broad snout, round ears, plumed tail
+
+scottish terrier | scottie dog | a little black scottie
+> a small dark terrier with tiny legs, a long broad silver snout like a beard, pointed ears and a raised tail
+animal, stout indigo body, tiny thick legs, big head, long broad snout, silver muzzle, pointed ears, raised tail
+
+boxer dog | a boxer dog please | brown dog with a black snout
+> a strong rust colored dog with a short black muzzle, long legs, floppy ears and a stubby tail
+animal, rust body, long legs, thick neck, big head, short broad snout, black muzzle, floppy ears, stubby tail
+
+cat | a cat | kitty | kitty cat
+> an orange cat sits upright, with a small white muzzle, pointed ears, green eyes and a raised tail
+animal, sitting, orange body, short legs, flat snout, white muzzle, pointed ears, raised tail, lime eyes
+
+tabby cat | a striped cat | my tabby
+> an amber cat with rust stripes on its body, pointed ears, green eyes and a tail that stands up
+animal, amber body, rust stripes, flat snout, pointed ears, raised tail, lime eyes
+
+siamese cat | a siamese | cream cat with blue eyes
+> a slim cream cat sits upright, with a dark brown muzzle, pointed ears, a raised tail and bright blue eyes
+animal, sitting, slim cream body, long thin neck, flat broad snout, brown muzzle, pointed ears, raised tail, cyan eyes
+
+persian cat | a fluffy white cat | cat with a flat face
+> a fluffy white cat with a wide flat face, amber eyes, pointed ears and a thick bushy tail
+cub, white body, silver belly, big flat head, pointed ears, bushy tail, amber eyes
+
+calico cat | a white and orange cat | lucky cat
+> a white cat with big orange patches walks with its tail up, with pointed ears and green eyes
+animal, walking, white body, orange patches, flat snout, pointed ears, raised tail, green eyes
+
+tuxedo cat | a black and white cat | black cat with a white chest
+> a dark cat with a white belly and white muzzle sits and looks at you with big yellow eyes
+cub, indigo body, white belly, pointed ears, thin tail, yellow eyes
+
+maine coon | big fluffy cat | the biggest cat breed
+> a large brown cat with dark stripes, a big head, tall pointed ears, green eyes and a huge fluffy tail held high
+animal, long brown body, black stripes, thick neck, big head, flat broad snout, pointed ears, plumed tail, lime eyes
+
+sphynx cat | a hairless cat | naked cat | cat without fur
+> a thin pink cat without hair sits upright, with a long neck, huge pointed ears and a thin curved tail
+animal, sitting, slim rose body, long thin neck, big head, flat snout, pink muzzle, pointed ears, raised tail, cyan eyes
+
+bengal cat | a bengal | cat with leopard spots
+> a golden cat with dark leopard spots walks with its tail up, with pointed ears and green eyes
+animal, walking, amber body, black spots, flat snout, pointed ears, raised tail, lime eyes
+
+rabbit | a rabbit | bunny | a cute bunny
+> a white rabbit sits and looks at you, with very long ears, pink inside, and a pink belly
+cub, white body, pink belly, long ears, dot nose
+
+wild rabbit | brown rabbit | a bunny in the field
+> a small round tan rabbit with very long ears, a short snout, short legs and a white fluffy tail
+animal, sitting, short tan body, tiny legs, no neck, short snout, white muzzle, long ears, stubby tail
+
+hamster | a hamster | my hamster goldie | hampster
+> a round golden hamster sits up, with white cheeks, a huge head, small round ears and no neck
+animal, sitting, short huge amber body, tiny thin legs, no neck, huge head, flat broad snout, white muzzle, round ears, no tail
+
+guinea pig | two colored guinea pig | my guinea pig | cavy
+> a long round white guinea pig with orange patches, tiny legs, small ears and no tail
+animal, stout white body, orange patches, tiny thin legs, no neck, big head, flat broad snout, small ears, no tail
+
+mouse | a mouse | a little grey mouse
+> a small grey mouse sits and looks at you, with huge round ears, a pink belly and a curled tail
+cub, silver body, pink belly, big ears, dot nose, curled tail
+
+rat | a rat | sewer rat | big grey rat
+> a grey rat sits up, with a thin pink snout, round ears, short legs and a very long thick tail
+animal, sitting, stout grey body, short thin legs, no neck, short thin snout, pink muzzle, round ears, long tail, pink nose
+
+chinchilla | a chinchilla | fluffy rodent with big ears
+> a round silver chinchilla with a white belly, huge round ears and a big bushy tail
+cub, silver body, white belly, big ears, dot nose, bushy tail
+
+ferret | a pet ferret | long white ferret
+> a very long slim cream ferret on tiny legs, with a dark muzzle, round ears and a bushy tail
+animal, walking, long slim cream body, tiny thin legs, small head, brown muzzle, round ears, bushy tail
+
+labrador | chocolate lab | a brown labrador retriever
+> a strong brown labrador with thick legs, a big head, a broad snout, floppy ears and a thin hanging tail
+animal, stout brown body, thick legs, thick neck, big head, broad snout, floppy ears, thin tail
+
+horse | a horse | brown horse | please draw a horse
+> a brown horse with a rust mane, a long neck, long legs, a drooping snout and a flowing tail
+animal, brown body, long legs, long neck, rust horse mane, small head, long drooping snout, small ears, flowing tail
+
+white horse | a white stallion | snow white horse galloping
+> a white horse gallops with a silver mane, long legs, a long neck and a flowing silver tail
+animal, running, white body, long legs, long neck, silver horse mane, small head, long drooping snout, small ears, flowing tail
+
+black horse | a black stallion | dark horse
+> a dark horse with a sky blue mane walks proudly, with a long neck, long legs and a flowing tail
+animal, walking, indigo body, long legs, long upright neck, sky horse mane, small head, long drooping snout, small ears, flowing tail
+
+pony | little pony | shetland pony | i want a pony
+> a small round tan pony with short legs, a big cream mane and a long cream tail
+animal, stout tan body, short legs, thick neck, cream horse mane, long drooping snout, small ears, flowing tail
+
+palomino | palomino horse | golden horse with white mane
+> a golden horse with a white mane and a long white tail, a long neck and long slim legs
+animal, gold body, long legs, long neck, white horse mane, small head, long drooping snout, small ears, flowing tail
+
+draft horse | a shire horse | big strong work horse | clydesdale
+> a huge heavy brown horse with massive legs, a thick neck, a white mane and a white tail
+animal, stout rust body, massive legs, long thick neck, white horse mane, long broad drooping snout, small ears, flowing tail
+
+appaloosa | a spotted horse | horse with brown spots
+> a white horse with brown spots, a brown mane, long legs, a long neck and a brown flowing tail
+animal, white body, brown spots, long legs, long neck, horse mane, small head, long drooping snout, small ears, flowing tail
+
+donkey | a donkey | grey donkey with long ears | burro
+> a grey donkey with very long ears, a light muzzle, a short mane and a thin tail with a tuft
+animal, grey body, horse mane, long drooping snout, white muzzle, long ears, tufted tail
+
+mule | a pack mule | mule carrying a heavy load
+> a brown mule with long ears and a cream muzzle carries a red pack on its back
+animal, walking, brown body, long legs, long drooping snout, cream muzzle, long ears, tufted tail, carrying red pillow
+
+cow | a cow | milk cow | black and white cow
+> a white cow with dark patches, a wide dark muzzle, small horns and a thin tail with a tuft
+animal, long stout white body, black patches, short level neck, broad drooping snout, small ears, cow horns, tufted tail
+
+bull | a bull | big brown bull | a strong bull with horns
+> a huge brown bull with a massive neck held low, big white horns, thick legs and a tufted tail
+animal, long huge rust body, thick legs, level massive neck, big head, broad drooping snout, small ears, white cow horns, tufted tail
+
+highland cow | highland cattle | hairy scottish cow
+> a shaggy orange cow with a big amber mane over its head, long white horns and short legs
+animal, huge orange body, short thick legs, short level thick neck, amber lion mane, big head, short broad snout, white cow horns, tufted tail
+
+jersey cow | a brown cow | light brown dairy cow
+> a long tan cow with a white muzzle, small ears, small horns and a tail with a white tuft
+animal, long stout tan body, level neck, broad drooping snout, white muzzle, small ears, cow horns, tufted tail
+
+calf | a calf | baby cow | little spotted calf
+> a small white calf with brown patches, long thin legs, a short snout and small ears
+animal, slim white body, brown patches, long thin legs, short raised neck, short broad drooping snout, small ears, tufted tail
+
+water buffalo | asian buffalo | buffalo with huge horns
+> a huge dark grey buffalo with a low head and very big cream horns that bend back over its neck
+animal, long huge grey body, short thick legs, short level thick neck, big head, broad drooping snout, small ears, cream goat horns, tufted tail
+
+zebu | indian cow with a hump | holy cow
+> a white cow with a big hump on its back, golden horns, a grey muzzle and a tufted tail
+animal, stout white body, raised neck, long broad drooping snout, grey muzzle, small ears, gold cow horns, hump, tufted tail
+
+yak | a hairy yak | tibetan yak | yak from the himalaya
+> a huge shaggy brown yak with a rust mane, short legs, a low head, cream horns and a flowing tail
+animal, long huge brown body, short thick legs, short level thick neck, rust lion mane, big head, short broad drooping snout, cream cow horns, flowing tail
+
+pig | a pig | a pink pig | piggy
+> a round pink pig with short legs, a big head, a rose snout, pointed ears and a curly tail
+animal, stout pink body, short legs, no neck, big head, short broad straight snout, rose muzzle, pointed ears, curly tail, magenta nose
+
+spotted pig | a pig with spots | pig with black spots
+> a fat rose pig with dark spots, short legs, floppy ears, a flat round snout and a curly tail
+animal, huge rose body, black spots, short legs, no neck, big head, short broad straight snout, floppy ears, curly tail
+
+sheep | a sheep | woolly sheep | sheep with a black face
+> a sheep with a white woolly body like a cloud, a black face with white eyes and four black legs
+object, white cloud, black oval right, white eyes of oval, four black legs
+
+ram | a ram | male sheep with curled horns
+> a strong cream ram with big golden curled horns, thin legs, a tan muzzle and a stubby tail
+animal, stout cream body, thin legs, thick neck, short broad drooping snout, tan muzzle, small ears, gold ram horns, stubby tail
+
+goat | billy goat | white goat with horns | can you make a goat
+> a white goat with long golden horns bent back, a silver muzzle, thin legs and a stubby tail
+animal, stout white body, thin legs, small head, drooping snout, silver muzzle, small ears, gold goat horns, stubby tail
+
+llama | a funny llama | llama with a long neck | lama
+> a cream llama with a long upright neck, a small head, a tan muzzle, long ears and a stubby tail
+animal, stout cream body, long upright neck, small head, short snout, tan muzzle, long ears, stubby tail
+
+alpaca | fluffy alpaca | a white alpaca | alpacas are so cute
+> a fluffy white alpaca with a thick upright neck, a round big head, pointed ears and short legs
+animal, stout white body, short legs, long upright thick neck, big head, flat broad snout, rose muzzle, pointed ears, stubby tail
+
+camel | a camel | camel with two humps | bactrian camel
+> a sandy camel with two big humps, a long neck, long thin legs and a small head with a drooping snout
+animal, amber body, long thin legs, long raised neck, small head, broad drooping snout, small ears, two humps, tufted tail
+
+dromedary | an arabian camel | camel with one hump | ship of the desert
+> a tan camel with one tall hump walks on very long legs, with a long neck and a small head
+animal, walking, tan body, towering legs, long neck, small head, broad drooping snout, small ears, hump, tufted tail
+
+reindeer | a reindeer | santa's reindeer | caribou
+> a brown reindeer with big golden antlers, a white muzzle, long thin legs and a short white tail
+animal, brown body, long thin legs, small head, broad drooping snout, white muzzle, small ears, gold antlers, stubby tail
+
+fox | a fox | red fox | foxy
+> a slim orange fox with a white muzzle, pointed ears and a big bushy tail with a white tip
+animal, walking, slim orange body, thin legs, small head, white muzzle, pointed ears, bushy tail
+
+wolf | a wolf | grey wolf | the big bad wolf
+> a big grey wolf with a white muzzle, a long snout, pointed ears, long legs and a bushy tail
+animal, walking, long grey body, long legs, thick neck, long snout, white muzzle, pointed ears, bushy tail
+
+brown bear | a bear | a big brown bear | grizzly
+> a big round brown bear walks on thick short legs, with a tan muzzle, small round ears and a tiny tail
+animal, walking, long huge brown body, thick legs, short thick neck, big head, short broad snout, tan muzzle, round ears, stubby tail
+
+black bear | american black bear | show me a black bear
+> a huge dark bear walks, with a tan muzzle, a big head, round ears and short thick legs
+animal, walking, huge indigo body, short thick legs, short level thick neck, big head, short broad snout, tan muzzle, round ears, no tail
+
+deer | a deer | doe | a deer in the forest
+> a slender rust colored deer with long thin legs, a long neck, a white muzzle and a white tail
+animal, slim rust body, long thin legs, long upright thin neck, small head, short snout, white muzzle, pointed ears, stubby tail
+
+stag | deer with antlers | a proud stag | buck
+> a proud brown stag with huge cream antlers, a long neck, long thin legs and a short tail
+animal, brown body, long thin legs, long upright neck, small head, tan muzzle, small ears, cream antlers, stubby tail
+
+moose | a moose | bull moose | canadian moose
+> a huge brown moose on long legs, with a very long drooping snout and wide golden antlers
+animal, stout brown body, long legs, raised thick neck, big head, long massive drooping snout, tan muzzle, small ears, gold antlers, stubby tail
+
+elk | wapiti | elk with big antlers | bull elk walking
+> a large tan elk walks on long legs, with a long thick neck, a brown snout and big white antlers
+animal, walking, stout tan body, long legs, long thick neck, long drooping snout, brown muzzle, small ears, white antlers, stubby tail
+
+roe deer | a small deer | deer jumping
+> a small slim orange deer jumps high, with a white tail, thin legs, a long neck and pointed ears
+animal, jumping, slim orange body, long thin legs, long thin neck, small head, short snout, white muzzle, pointed ears, stubby tail
+
+wild boar | wild pig | angry boar | a boar from the forest
+> a heavy rust colored boar with brown bristles on its back, a very long massive snout and thin legs
+animal, huge rust body, short thin legs, no neck, big head, long massive straight snout, pointed ears, brown spikes, thin tail
+
+raccoon | a raccoon | trash panda | racoon
+> a white raccoon with a black mask around its eyes, dark paws, pointed ears and a bushy tail with a dark tip
+cub, white body, black patches, big flat head, pointed ears, bushy tail
+
+squirrel | a squirrel | red squirrel | squirrel with a huge tail
+> a small rust colored squirrel sits upright, with a cream muzzle, pointed ears and a huge curled tail
+animal, sitting, short rust body, tiny thin legs, no neck, short thin snout, cream muzzle, pointed ears, plumed tail
+
+grey squirrel | a gray squirrel in the park | squirrel with a fluffy tail
+> a grey squirrel stands on all fours, with a white muzzle, round ears and a huge fluffy tail over its back
+animal, short silver body, short thin legs, no neck, short thin snout, white muzzle, round ears, plumed tail
+
+chipmunk | a chipmunk | small striped squirrel
+> a tiny orange chipmunk sits with cream stripes on its back, round ears, full cheeks and a plumed tail
+animal, sitting, short orange body, cream stripes, tiny thin legs, no neck, big head, short thin snout, round ears, plumed tail
+
+hedgehog | a hedgehog | cute hedgehog | spiky little animal
+> a brown hedgehog with a round back full of spikes, a small round tan face with dark eyes and tan feet
+object, wide brown dome, brown spikes top, tan ball right lower, black eyes of ball, tan feet
+
+porcupine | a porcupine | animal with long quills
+> a huge round grey porcupine with long white quills all over its back, tiny legs and a small head
+animal, huge grey body, tiny legs, no neck, small head, short snout, small ears, white spikes, no tail
+
+skunk | a skunk | stinky skunk | animal that smells bad
+> a dark skunk with white stripes, short legs, a small head and a huge raised tail with a white tip
+animal, indigo body, white stripes, short thin legs, small head, short thin snout, small ears, plumed tail
+
+lynx | a lynx | wild cat with ear tufts | bobcat
+> a tan wild cat with brown spots, long legs, tall pointed ears, yellow eyes, a flat face and a stubby tail
+animal, tan body, brown spots, long legs, thick neck, big head, flat broad snout, pointed ears, stubby tail, yellow eyes
+
+weasel | a weasel | long thin weasel | least weasel
+> a very long slim orange weasel on tiny legs stretches its long neck up, with a white muzzle and round ears
+animal, walking, long slim orange body, tiny thin legs, long upright thick neck, small head, short thin snout, white muzzle, round ears, thin tail
+
+ermine | a stoat in winter | white weasel
+> a long slim white ermine on tiny legs, with a long neck, round ears and a tail with a black tip
+animal, long slim white body, tiny thin legs, long upright thick neck, small head, flat thin snout, black muzzle, round ears, bushy tail
+
+beaver | a beaver | busy beaver | beaver with a flat tail
+> a round brown beaver sits, with a big head, orange front teeth, small ears and a broad flat tail behind it
+animal, sitting, short huge brown body, tiny thick legs, no neck, big head, flat broad snout, orange muzzle, small ears, flat tail
+
+otter | river otter | a playful otter | i love otters
+> a long slim brown otter walks on tiny legs, with a flat cream snout, small ears and a long strong tail
+animal, walking, long slim brown body, tiny legs, short thick neck, flat broad snout, cream muzzle, small ears, long tail
+
+hare | a running hare | brown hare | hare with long ears
+> a slim tan hare runs fast with long legs, very long ears, a white muzzle and a short white tail
+animal, running, slim tan body, long thin legs, short neck, small head, short snout, white muzzle, long ears, stubby tail
+
+bison | american bison | a huge bison | wild west buffalo
+> a massive brown bison with a huge shaggy rust mane, a low big head, white horns and short thin legs
+animal, long huge brown body, short thin legs, level massive neck, rust lion mane, huge head, short broad drooping snout, small ears, white cow horns, tufted tail
+
+mole | a mole | the mole in my garden | blind mole
+> a round dark mole without ears, with a long thin pink snout, tiny legs and a short pink tail
+animal, stout indigo body, tiny thick legs, no neck, long thin snout, pink muzzle, no ears, stubby tail, pink nose
+
+lion | a lion | king of the jungle | the king of animals
+> a golden lion with a huge rust colored mane, thick legs, a short broad snout and a tufted tail
+animal, long amber body, thick legs, short thick neck, rust lion mane, big head, short broad snout, round ears, tufted tail
+
+lioness | a lioness | female lion hunting
+> a strong golden lioness walks, without a mane, with a big head, a cream muzzle, round ears and a tufted tail
+animal, walking, long amber body, thick legs, short thick neck, big head, flat broad snout, cream muzzle, round ears, tufted tail
+
+leopard | a leopard | big cat with black spots
+> a golden leopard with many black spots walks, with a short dark snout, round ears and a long raised tail
+animal, walking, stout gold body, black spots, thick neck, flat broad snout, round ears, raised tail
+
+cheetah | a cheetah | the fastest animal | running cheetah
+> a slim amber cheetah with black spots sprints with long thin legs, a small head and a thin tail
+animal, running, slim amber body, black spots, long thin legs, small head, short snout, round ears, thin tail
+
+elephant | an elephant | african elephant | elefant
+> a huge grey elephant with a long trunk, white tusks, very big ears and massive legs
+animal, huge grey body, massive legs, short thick neck, huge head, big ears, trunk, thin tail
+
+rhino | a rhino | rhinoceros | rinoceros
+> a massive silver rhino with a big horn on its nose, a small horn behind it, and short thick legs
+animal, long huge silver body, short massive legs, short level massive neck, big head, long massive snout, small ears, white rhino horns, thin tail
+
+hippo | a hippo | hippopotamus | fat hippo
+> a huge fat violet hippo with a massive snout, tiny ears and very short massive legs
+animal, long huge violet body, tiny massive legs, short level massive neck, huge head, massive straight snout, pink muzzle, small ears, stubby tail
+
+giraffe | a giraffe | giraf | animal with a very long neck
+> a yellow giraffe with brown spots, an extremely long neck with a brown mane, a small head and long legs
+animal, short amber body, brown spots, towering thin legs, endless upright neck, brown horse mane, small head, short snout, small ears, tufted tail
+
+zebra | a zebra | striped horse | black and white zebra
+> a white zebra with black stripes on its body, a black mane, a dark snout and a tufted tail
+animal, white body, black stripes, long thin legs, long neck, horse mane, small head, long drooping snout, small ears, tufted tail
+
+wildebeest | gnu | blue wildebeest | wildebeest in the serengeti
+> a dark grey wildebeest with a low head, a long black mane, curved horns and a flowing tail
+animal, stout grey body, long thin legs, raised thick neck, black horse mane, long broad drooping snout, small ears, silver cow horns, flowing tail
+
+gazelle | a gazelle leaping | gazelle in the savanna
+> a slim orange gazelle leaps with long thin legs, straight cream horns, a white muzzle and a short white tail
+animal, jumping, slim orange body, long thin legs, long thin neck, small head, white muzzle, small ears, cream spear horns, stubby tail
+
+warthog | african wild pig | pig with tusks | warthog with its tail up
+> a grey warthog with a massive long snout, white tusks, a rust mane and a tail that stands straight up
+animal, stout grey body, short thin legs, short thick neck, rust horse mane, big head, long massive snout, small ears, white rhino horns, raised tail
+
+hyena | a hyena | laughing hyena | spotted hyena
+> a tan hyena with dark brown spots, a long thick neck, round ears, a broad brown snout and a thin tail
+animal, tan body, brown spots, long legs, long raised thick neck, broad snout, round ears, thin tail
+
+african wild dog | painted dog | wild dog from africa
+> a slim orange wild dog with dark patches, long legs, a dark snout and very big round ears
+animal, slim orange body, black patches, long thin legs, big head, round ears, bushy tail
+
+caracal | desert lynx | red cat with long ears
+> a slim rust colored cat sits upright, with very tall pointed ears, long legs, a flat white muzzle and yellow eyes
+animal, sitting, slim rust body, long thin legs, big head, flat broad snout, white muzzle, pointed ears, thin tail, yellow eyes
+
+serval | a serval | african wild cat with long legs
+> a slim golden cat with black spots, very long thin legs, a long neck and very big pointed ears
+animal, slim gold body, black spots, towering thin legs, long neck, big head, flat snout, pointed ears, thin tail
+
+baboon | a baboon | angry baboon | monkey with a long snout
+> a grey baboon walks on all fours, with a silver mane, a long pink snout and a raised tail
+animal, walking, grey body, long legs, silver lion mane, long broad snout, small ears, raised tail, pink nose
+
+aardvark | an aardvark | animal that eats termites | first animal in the dictionary
+> a round tan aardvark with very long ears, a very long drooping snout, short thick legs and a thick tail
+animal, stout tan body, short thick legs, short level thick neck, small head, endless drooping snout, rose muzzle, long ears, long tail
+
+honey badger | a honey badger | ratel | fearless honey badger
+> a low dark honey badger with a broad white patch on its back, short thick legs, a small head and a bushy tail
+animal, long stout indigo body, white patches, short thick legs, level thick neck, small head, short broad snout, small ears, bushy tail
+
+pangolin | a pangolin | scaly anteater | animal with scales
+> a brown pangolin with a big golden back full of scales, a tiny head, a long thin snout and a long thick tail
+animal, walking, long brown body, tiny legs, no neck, tiny head, long thin drooping snout, no ears, amber shell, long tail
+
+okapi | an okapi | forest giraffe | animal with zebra legs
+> a reddish brown okapi with white stripes, long legs, a long thick neck, a long white snout and big ears
+animal, rust body, white stripes, long legs, long upright thick neck, small head, long snout, pointed ears, tufted tail
+
+cape buffalo | african buffalo | dangerous black buffalo
+> a massive dark buffalo with a low head, wide heavy silver horns, thick legs and a tufted tail
+animal, long huge indigo body, thick legs, short level massive neck, big head, broad drooping snout, small ears, silver cow horns, tufted tail
+
+jackal | a golden jackal | jackal in the desert
+> a slim golden jackal with a silver back, long thin legs, tall pointed ears and a bushy tail
+animal, walking, slim gold body, silver patches, long thin legs, long thin snout, pointed ears, bushy tail
+
+bat-eared fox | bat eared fox | grey fox with giant ears
+> a small silver fox with a huge head, very big pointed ears, a dark snout and a bushy tail with a dark tip
+animal, short slim silver body, huge head, short thin snout, black muzzle, pointed ears, bushy tail
+
+fennec fox | a fennec | desert fox | little fox with huge ears
+> a tiny cream fox sits, with a huge head, very big pointed ears, a short thin snout and a bushy tail
+animal, sitting, short slim cream body, short thin legs, huge head, short thin snout, tan muzzle, pointed ears, bushy tail
+
+kudu | a kudu | antelope with twisted horns
+> a tan antelope with thin white stripes, a long neck, long thin legs and curved cream horns
+animal, tan body, white stripes, long thin legs, long upright neck, small head, long snout, small ears, cream goat horns, tufted tail
+
+impala | an impala | antelope running
+> a slim rust colored antelope runs with long thin legs, a long neck and thin curved horns
+animal, running, slim rust body, long thin legs, long upright neck, small head, white muzzle, small ears, silver goat horns, stubby tail
+
+gerenuk | giraffe antelope | antelope with a very long neck
+> a very slim orange antelope with an extremely long thin neck, a tiny head, big ears and long thin legs
+animal, slim orange body, towering thin legs, long upright thin neck, tiny head, short thin snout, white muzzle, pointed ears, stubby tail
+
+bush baby | a bushbaby | galago | tiny monkey with huge eyes
+> the face of a silver bush baby with gigantic amber eyes, big round ears and a small pink nose
+object, silver ball, huge amber eyes, silver disc sides upper, silver egg bottom, small rose disc front lower
+
+tiger | a tiger | bengal tiger | big striped cat
+> an orange tiger with black stripes walks on thick legs, with a big head, round ears and a long tail
+animal, walking, long orange body, black stripes, thick legs, short thick neck, big head, short broad snout, round ears, raised tail
+
+white tiger | a rare white tiger | white tiger with blue eyes
+> a white tiger with black stripes and bright blue eyes, with thick legs, round ears and a long tail
+animal, long white body, black stripes, thick legs, short thick neck, big head, short broad snout, round ears, raised tail, cyan eyes
+
+snow leopard | a snow leopard | leopard in the himalaya
+> a white snow leopard with grey spots walks, with round ears, light blue eyes and a very thick raised tail
+animal, walking, stout white body, grey spots, thick neck, flat broad snout, round ears, plumed tail, cyan eyes
+
+panda | a panda | panda bear | giant panda
+> a white panda sits, with round black ears, black patches around its eyes and black arms and legs
+cub, white body, black patches
+
+panda in a bamboo forest | a panda with bamboo | panda between bamboo plants
+> a black and white panda sits between two tall green bamboo plants with leaves at the top
+cub, white body, black patches
+right object, long green pole, green leaves top
+left object, long green pole, green leaves top
+
+red panda | a red panda | lesser panda | small red bear with a bushy tail
+> a rust colored red panda sits, with a white belly, a white muzzle, pointed ears and a thick bushy tail
+cub, rust body, white belly, big flat head, pointed ears, bushy tail
+
+orangutan | an orangutan | orange ape | orang utan from borneo
+> a big orange orangutan spreads its long shaggy arms, with ears at the sides and a rust colored belly
+cub, hugging, orange body, rust belly, flat head, side ears
+
+sun bear | malayan bear | bear with a yellow chest
+> a dark bear stands upright, with a golden belly, a golden muzzle and small ears
+cub, standing, indigo body, amber belly, small ears
+
+malayan tapir | asian tapir | black and white tapir
+> a stout dark tapir with a big white patch on its back, short legs and a drooping snout like a small trunk
+animal, stout indigo body, white patches, short thick legs, thick neck, long broad drooping snout, round ears, stubby tail
+
+binturong | a binturong | bearcat | animal that smells like popcorn
+> a shaggy dark bearcat walks, with a silver snout, small round ears and a very thick raised tail
+animal, walking, long stout indigo body, short thick legs, silver muzzle, round ears, plumed tail
+
+saiga | a saiga antelope | antelope with a funny nose
+> a tan saiga antelope with a huge swollen drooping nose, amber horns, thin legs and a short tail
+animal, stout tan body, thin legs, massive drooping snout, cream muzzle, small ears, amber goat horns, stubby tail
+
+proboscis monkey | monkey with a big nose | long nosed monkey
+> an orange monkey with a huge pink hanging nose, a round cream belly and a curled tail
+cub, orange body, cream belly, side ears, big nose, curled tail, rose eyes
+
+macaque | a macaque | temple monkey | monkey from bali
+> a tan monkey sits with a pink snout, a pink belly, ears at the sides and a long curled tail
+cub, tan body, rose belly, side ears, curled tail
+
+slow loris | a slow loris | cute animal with big orange eyes
+> a round tan slow loris with gigantic orange eyes, small brown ears and a tiny pink nose
+object, big tan ball, huge orange eyes, small brown disc top left, small brown disc top right, tiny rose disc front lower, tan egg bottom
+
+pallas's cat | pallas cat | manul | grumpy fluffy cat
+> a round fluffy grey cat with a wide flat face, tiny ears, yellow eyes and a thick bushy tail
+cub, grey body, white belly, big flat head, small ears, dot nose, bushy tail, angry face, yellow eyes
+
+tarsier | a tarsier | tiny animal with gigantic eyes
+> a tiny brown tarsier with a wide head, enormous yellow eyes, small tan ears and a pink nose
+object, brown oval, huge yellow eyes, small tan disc sides upper, big brown egg bottom, tiny rose disc front lower
+
+capybara | a capybara | the biggest rodent | capibara
+> a big round brown capybara with a massive blunt snout, small ears, very short legs and no tail
+animal, huge brown body, tiny thick legs, short thick neck, big head, massive straight snout, rust muzzle, small ears, no tail
+
+giant anteater | an anteater | ant eater | anteater looking for ants
+> a grey anteater walks with an endless thin drooping snout, a tiny head, thick legs and a huge fluffy tail
+animal, walking, grey body, short thick legs, level thick neck, tiny head, endless thin drooping snout, silver muzzle, small ears, plumed tail
+
+armadillo | an armadillo | armoured animal with a shell
+> a small tan armadillo with a round silver shell on its back, pointed ears, a long thin snout and a long tail
+animal, tan body, tiny legs, short level neck, small head, long thin drooping snout, pointed ears, silver shell, long tail
+
+sloth | a sloth | sloth hanging on a tree | sloth on a branch
+> a tan sloth hangs upside down from a thick brown branch with its long legs, its head down
+animal, stout tan body, long legs, short neck, flat snout, cream muzzle, no ears, no tail, upside-down
+top big object, long brown pole lying
+
+two-toed sloth | a happy sloth | sloth stretching its arms
+> a tan sloth with a cream belly and sleepy eyes stretches both arms up to a brown branch
+cub, cheering, tan body, cream belly, no ears, dot nose, sleepy face
+top object, long brown pole lying
+
+jaguar | a jaguar | big cat from the amazon
+> a strong amber jaguar with large black spots walks, with a big head, a thick neck and a long tail
+animal, walking, stout amber body, black spots, short thick neck, big head, broad snout, round ears, raised tail
+
+puma | a puma | cougar | mountain lion
+> a tan puma walks low with thick legs, a small round head, a white muzzle and a very long thick tail
+animal, walking, long tan body, thick legs, small head, white muzzle, round ears, long tail
+
+ocelot | an ocelot | small spotted wild cat
+> a golden ocelot sits upright, with brown spots, round ears, green eyes and a raised tail
+animal, sitting, stout gold body, brown spots, short thick neck, flat broad snout, round ears, raised tail, lime eyes
+
+coyote | a coyote | desert coyote howling
+> a slim tan coyote sits and howls at the sky, with pointed ears, a cream snout and a bushy tail
+animal, howling, slim tan body, long snout, cream muzzle, pointed ears, bushy tail
+
+coati | a coati | ring tailed coati | nasenbär
+> a rust colored coati walks with its long tail straight up, with a very long thin dark snout and round ears
+animal, walking, rust body, short legs, short neck, small head, long thin straight snout, black muzzle, round ears, raised tail
+
+maned wolf | a maned wolf | fox on stilts
+> a slim orange wolf on extremely long thin legs, with a black mane, a dark snout, pointed ears and a bushy tail
+animal, slim orange body, towering thin legs, long neck, black horse mane, small head, thin snout, pointed ears, bushy tail
+
+guanaco | wild llama | vicuna | guanaco from patagonia
+> a rust colored guanaco with a long upright neck, a grey face, long ears and long thin legs
+animal, rust body, long thin legs, long upright neck, small head, short snout, grey muzzle, long ears, stubby tail
+
+mountain goat | a white mountain goat | goat on top of a mountain
+> a white mountain goat with dark horns stands on the snowy top of a blue mountain
+animal, stout white body, thick neck, long drooping snout, silver muzzle, small ears, black goat horns, stubby tail
+on object, wide blue mountain
+
+bighorn sheep | a bighorn | wild sheep with big horns
+> a brown bighorn sheep with huge golden curled horns and a white muzzle stands on a grey rock
+animal, stout brown body, thick neck, big head, short broad snout, white muzzle, small ears, amber ram horns, stubby tail
+on object, wide grey rock
+
+musk ox | a musk ox | muskox | hairy ox from the arctic
+> a massive shaggy brown musk ox with very short legs, a low head and big cream horns that curl around its face
+animal, long huge brown body, tiny thick legs, short level massive neck, big head, short broad drooping snout, tan muzzle, small ears, cream ram horns, no tail
+
+polar bear | a polar bear | big white bear | ice bear
+> a huge white polar bear walks on thick legs, with a small head, a silver snout and tiny round ears
+animal, walking, long huge white body, thick legs, raised thick neck, small head, broad snout, silver muzzle, round ears, stubby tail
+
+polar bear on an iceberg | a polar bear on ice | lonely ice bear
+> a white polar bear stands on a cyan iceberg that floats in the blue sea
+animal, walking, long stout white body, thick legs, level thick neck, small head, short broad snout, silver muzzle, round ears, stubby tail
+on iceberg
+
+arctic fox | an arctic fox | white fox in the snow | snow fox
+> a round white fox with small pointed ears, a silver muzzle and a big fluffy tail walks on snow
+animal, walking, stout white body, short thin legs, silver muzzle, pointed ears, bushy tail
+below snow
+
+arctic wolf | a white wolf | arctic wolf howling
+> a white wolf sits and howls at the sky, with a silver muzzle, pointed ears and a bushy tail
+animal, howling, stout white body, long snout, silver muzzle, pointed ears, bushy tail, sky eyes
+
+arctic hare | a white hare | snow bunny
+> a slim white arctic hare leaps with long legs, with long ears, a silver muzzle and a round silver tail
+animal, jumping, slim white body, long legs, short neck, small head, short snout, silver muzzle, long ears, stubby tail
+
+walrus | a walrus | walrus with long tusks | animal with two long teeth
+> a round brown walrus with dark eyes, a tan muzzle, two very long white tusks and brown flippers
+object, brown egg, black eyes, wide tan oval front, two long white cone front lower upside-down, brown fin sides lower
+
+kangaroo | a kangaroo | roo | kangoroo
+> a tan kangaroo stands upright on strong legs, with a cream belly, tall ears, small arms and a long thick tail
+biped, upright tan body, cream belly, long legs, thin neck, small head, short thin drooping snout, closed mouth, long hanging tail, ears
+
+red kangaroo | kangaroo with a joey | kangaroo mom with her baby
+> a rust colored kangaroo with a cream belly and a long tail stands in front of its small baby, which looks at it
+biped, upright rust body, cream belly, small head, short thin drooping snout, closed mouth, long hanging tail, ears
+right small biped, upright rust body, cream belly, big head, short thin snout, closed mouth, short tail, ears, facing left
+
+wallaby | a wallaby | small kangaroo
+> a small round grey wallaby sits up with a white belly, short arms, tall ears and a long hanging tail
+biped, short stout upright grey body, white belly, short upright neck, small head, short snout, closed mouth, long hanging tail, ears
+
+koala | a koala | koala bear | cute koala
+> a silver koala with huge fluffy round ears, a big dark nose and a white belly
+cub, silver body, white belly, big flat head, big ears, big nose
+
+koala on a tree | koala climbing a tree | a koala hugging a tree
+> a small silver koala with big ears and a big nose holds on to a tall brown tree trunk
+cub, hugging, silver body, white belly, big ears, big nose
+behind object, thick long brown pole
+
+wombat | a wombat | chubby wombat | wombats
+> a very round brown wombat with short thick legs, a big head, small round ears and no tail
+animal, huge brown body, tiny thick legs, no neck, big head, short broad snout, tan muzzle, round ears, no tail
+
+platypus | a platypus | duck billed platypus | animal with a duck beak
+> a rust colored platypus with a big flat golden duck bill, short legs, no ears and a flat golden tail
+animal, stout rust body, tiny thick legs, no neck, big head, long massive straight snout, gold muzzle, no ears, flat tail
+
+echidna | an echidna | spiny anteater
+> a round brown echidna full of golden spikes, with a tiny head and a long thin golden snout
+animal, stout brown body, tiny legs, no neck, tiny head, long thin snout, no ears, amber spikes, no tail
+
+tasmanian devil | a tasmanian devil | angry little devil from tasmania
+> a stout dark tasmanian devil with white patches, a big head, a red nose, round ears and a thin tail
+animal, stout indigo body, white patches, short thick legs, short thick neck, big head, short broad snout, round ears, thin tail, red eyes
+
+numbat | a numbat | striped anteater from australia
+> a slim rust colored numbat with white stripes on its back, a long thin snout and a bushy tail
+animal, slim rust body, white stripes, short thin legs, small head, long thin snout, pointed ears, bushy tail
+
+quoll | a quoll | spotted marsupial
+> a round brown quoll with big white spots, a pink nose, round ears and a bushy tail with a white tip
+animal, stout brown body, white spots, short thin legs, round ears, bushy tail, pink eyes
+
+bilby | a bilby | easter bilby | australian animal with rabbit ears
+> a silver bilby with very long upright ears, a long thin pink snout, thin legs and a long bushy tail
+animal, short silver body, short thin legs, no neck, long thin snout, pink muzzle, long ears, bushy tail
+
+dingo | a dingo | wild dog from australia
+> a slim amber dingo walks with a white muzzle, pointed ears, long legs and a bushy tail
+animal, walking, slim amber body, long legs, white muzzle, pointed ears, bushy tail
+
+opossum | a possum | virginia opossum | possum with a pink nose
+> a round silver opossum with a big head, a long thin pink snout, round ears and a long tail
+animal, stout silver body, short thin legs, no neck, big head, long thin snout, pink muzzle, round ears, long tail, pink nose
+
+sugar glider | flying squirrel | a small gliding squirrel
+> a grey flying squirrel spreads the silver skin between its legs like wings, with pointed ears and a long tail
+flyer, stout grey body, short silver angel wings, big head, ears face, long tail, white markings
+
+lemur | a lemur | ring tailed lemur | lemur from madagascar
+> a silver lemur walks with its huge fluffy tail held high, with a dark thin snout and orange eyes
+animal, walking, silver body, long thin legs, small head, short thin snout, black muzzle, round ears, plumed tail, orange eyes
+
+monkey | a monkey | cheeky monkey | monkey with a banana
+> a brown monkey sits and holds up a yellow banana, with big ears at the sides, a tan belly and a curled tail
+cub, waving, brown body, tan belly, side ears, curled tail, holding banana
+
+chimpanzee | a chimp | a chimpanzee waving
+> a brown chimpanzee waves with one hand, with a pink face, big ears at the sides and a light belly
+cub, waving, brown body, peach belly, flat head, side ears
+
+gorilla | a gorilla | big angry gorilla | silverback
+> a big dark gorilla stands with its strong arms spread wide, with a silver chest, a big nose and an angry face
+cub, hugging, indigo body, silver belly, flat head, side ears, big nose, angry face
+
+howler monkey | a loud monkey | red howler monkey screaming
+> a rust colored howler monkey sits with its mouth open, with an orange belly and a curled tail
+cub, rust body, orange belly, side ears, curled tail, surprised face
+
+capuchin monkey | a capuchin | monkey walking on four legs
+> a slim brown monkey walks on all fours with long thin legs, a tan face, round ears and a raised tail
+animal, walking, slim brown body, long thin legs, short neck, big head, flat broad snout, tan muzzle, round ears, raised tail
+
+golden lion tamarin | a tamarin | tiny orange monkey with a mane
+> a tiny orange monkey with a big golden mane like a lion, thin legs and a long tail
+animal, slim orange body, thin legs, short neck, amber lion mane, flat snout, no ears, long tail
+
+sea lion | a sea lion | circus seal | seal balancing a ball
+> a silver sea lion lifts its head and balances a big red ball on its nose, with flippers and a flat tail
+object, silver horn, grey fin front lower, silver leaf left lower lying, red ball top right
+
+seal | a seal | seal in the snow | a seal on the ice
+> a silver seal with a black nose lies in the snow and lifts its round head, with flippers and a small tail
+object, silver horn, grey fin front lower, silver leaf left lower lying, tiny black disc right upper
+below snow
+
+bat | a bat | vampire bat | halloween bat
+> a small brown bat with pointed ears spreads its wide dark wings
+flyer, brown body, wide indigo bat wings, big head, ears face, no tail
+
+fruit bat | flying fox | bat hanging upside down | sleeping bat
+> an orange fruit bat with pointed ears hangs upside down from a brown branch, with short dark wings
+flyer, slim orange body, short indigo bat wings, big head, ears face, no tail, upside-down
+top object, long brown pole lying
+
+black cat | a black cat | black kitty with yellow eyes
+> a dark cat stands with its tail up, with pointed ears and bright yellow eyes
+animal, indigo body, flat snout, black muzzle, pointed ears, raised tail, yellow eyes
+
+groundhog | a marmot | woodchuck | alpine marmot
+> a round brown marmot sits upright, with a tan muzzle, small ears, no neck and a short bushy tail
+animal, sitting, short huge brown body, tiny legs, no neck, short broad snout, tan muzzle, small ears, bushy tail
+
+naked mole rat | a naked mole-rat | ugly pink rodent
+> a long pink naked mole rat without ears, with white front teeth, tiny legs and a thin tail
+animal, long rose body, tiny thin legs, no neck, big head, short thin snout, white muzzle, no ears, thin tail
+
+dormouse | a sleepy dormouse | hazel dormouse | sleeping mouse
+> a round orange dormouse sleeps with its head on its paws, with round ears and a fluffy tail
+animal, sleeping, short stout orange body, tiny legs, no neck, big head, short thin snout, cream muzzle, round ears, plumed tail
+
+spectacled bear | andean bear | bear with glasses
+> a brown bear sits with cream circles around its eyes like glasses, cream paws and round ears
+cub, brown body, cream patches, round ears
+
+tapir | brazilian tapir | animal with a short trunk
+> a stout brown tapir with a long drooping cream snout like a short trunk, round ears and short legs
+animal, stout brown body, short legs, thick neck, long broad drooping snout, cream muzzle, round ears, stubby tail
+
+spider monkey | a spider monkey | monkey with long arms
+> a dark spider monkey with a small head throws its long arms up, with a tan belly and a curled tail
+cub, cheering, indigo body, tan belly, small head, side ears, curled tail
+
+colobus monkey | a colobus | monkey with a white mane
+> a dark monkey sits with a white mane around its face, long legs and a very long tail
+animal, sitting, indigo body, long legs, white lion mane, flat snout, no ears, long tail
+
+ibex | an ibex | alpine ibex | steinbock
+> a brown ibex with a long curved horn stands on a big grey rock, with a tan muzzle and a short tail
+animal, stout brown body, thick neck, small head, tan muzzle, small ears, cream goat horns, stubby tail
+on object, wide grey rock
+
+sable antelope | a black antelope | antelope with curved horns
+> a dark antelope with a white face, tall silver horns bent backwards, a long thick neck and long legs
+animal, indigo body, long legs, long thick neck, small head, long drooping snout, white muzzle, small ears, silver goat horns, tufted tail
+
+springbok | a springbok | jumping antelope
+> a golden springbok leaps high with stretched thin legs, with a long neck, brown horns and a white tail
+animal, jumping, amber body, long thin legs, long upright neck, small head, white muzzle, small ears, brown goat horns, stubby tail
+
+peccary | javelina | small wild pig from texas
+> a round grey peccary with silver bristles on its back, a long snout, thin short legs and no tail
+animal, huge grey body, short thin legs, no neck, big head, long broad straight snout, small ears, silver spikes, no tail
+
+jerboa | a jerboa | jumping desert mouse
+> a tiny tan jerboa sits, with a big head, very long ears, a white snout, long thin legs and an extremely long tail
+animal, sitting, short tan body, long thin legs, no neck, big head, short thin snout, white muzzle, long ears, long tail
+
+old english sheepdog | a bobtail dog | shaggy sheepdog
+> a fluffy white and grey sheepdog sits, with grey patches over its eyes, grey paws and floppy ears
+cub, white body, silver patches, big head, floppy ears
+
+yorkshire terrier | a yorkie | tiny yorkie with long hair
+> a tiny grey terrier with long golden hair around its face, very short legs, pointed ears and a raised tail
+animal, stout grey body, tiny thin legs, no neck, amber lion mane, short thin snout, pointed ears, raised tail
+
+shih tzu | a shih tzu | small fluffy lap dog
+> a small fluffy white dog with brown patches around its eyes, brown floppy ears and brown paws
+cub, white body, brown patches, big flat head, floppy ears
+
+cocker spaniel | a spaniel | dog with long curly ears
+> a round golden spaniel sits, with a big head, a broad rust muzzle, long floppy ears and a stubby tail
+animal, sitting, stout amber body, short legs, big head, broad snout, rust muzzle, floppy ears, stubby tail
+
+jack russell terrier | a jack russell | small dog jumping
+> a small white dog with brown patches leaps through the air, with floppy ears and its tail up
+animal, jumping, short white body, brown patches, short legs, floppy ears, raised tail

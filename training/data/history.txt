@@ -1,0 +1,486 @@
+sword in the stone | a sword stuck in a stone | legendary sword
+> a sword with a golden guard and a brown grip is stuck deep in a wide grey rock
+object, wide grey rock, thick silver pole top, thick gold bar top of pole, thick brown pole top of bar, small gold ball top of pole
+
+crossed swords | sword fight | battle
+> two silver swords with golden guards are crossed like an X
+object, long silver blade, thick gold bar bottom, thick brown pole bottom of bar, tilted left
+behind small object, long silver blade, thick gold bar bottom, thick brown pole bottom of bar, tilted right
+
+coat of arms | family crest | shield with two swords
+> a red shield with a big golden cross, two silver swords are crossed behind it
+object, red shield, big gold plus front, big long silver blade tilted left back, big long silver blade tilted right back
+
+knight's shield | medieval shield
+> a blue shield with a silver edge and a big golden crown in the middle
+object, silver shield, huge blue shield front, big gold crown front of shield
+
+morning star weapon | spiked mace | medieval mace
+> a mace with a long brown handle and a big silver ball full of sharp spikes on top
+object, long thick brown pole, big silver ball top, silver spikes of ball
+
+spear | hunting spear
+> a long brown spear with a pointed silver tip and a red band below it
+object, long thick brown pole, big silver leaf top, small red bar top, tilted right
+
+bow and arrow | archery | archer's bow
+> a brown bow with a white string, an arrow with a silver tip and red feathers points to the right
+object, wide low brown arch, white rope lying bottom, tan pole back, big silver triangle top of pole, big red triangle bottom of pole, lying
+
+quiver full of arrows | arrows in a quiver
+> a tall brown quiver with golden bands, the red feathers of three arrows stick out on top
+object, narrow tall brown bucket, gold band top, gold band bottom, three big red leaf top
+
+bomb with a fuse | round bomb | cartoon bomb
+> a round dark bomb with a burning fuse on top, yellow sparks fly up
+object, black ball, small grey box top, tan curve top of box, big yellow sparks of curve
+
+catapult | medieval catapult | siege weapon
+> a brown catapult on two wheels with a long tilted arm that throws a grey stone
+object, long thick brown bar, two brown wheels, huge thick rust pole tilted left top, big grey ball left upper of pole
+
+viking helmet | helmet with horns
+> a round silver helmet with two big cream horns and a thick golden edge
+object, silver dome, big cream horns, thick gold bar bottom, long thick gold pole front
+
+samurai helmet | japanese war helmet
+> a crimson helmet with a wide edge below and two big golden horns
+object, crimson dome, big gold horns, big wide low crimson lampshade bottom, gold band bottom, small gold disc front
+
+ninja star | shuriken | throwing star
+> a flat silver star with sharp points and a round dark hole in the middle
+object, silver star, small black disc front
+
+wild west revolver | old pistol | cowboy gun
+> a silver revolver with a long barrel, a round drum in the middle and a brown grip
+object, long low silver box, silver disc front left, thick brown box tilted right bottom left, small black ring bottom, facing left
+
+open treasure chest | treasure chest full of gold | pirate treasure
+> an open brown chest is full of shining gold and colorful jewels, yellow rays shine out of it
+object, wide brown box, gold dome top, sprinkles of dome, gold band top, small gold block front, yellow sparks of dome
+
+pile of gold | gold coins | dragon's treasure
+> a big pile of golden coins with a red and a cyan gem on it
+object, wide gold dome, amber dots, small red gem front, small cyan gem front left lower, small lime gem front right lower
+
+royal crown on a pillow | king's crown
+> a golden crown with red jewels lies on a thick purple pillow
+object, gold crown, huge low purple pillow bottom
+
+king's scepter | royal scepter
+> a long golden scepter with a red ball and a small golden cross on top
+object, long thick gold pole, big red ball top, small gold plus top of ball
+
+gold bars | stack of gold bars | gold reserve
+> three thick golden bars, two lie side by side and one lies on top
+object, wide low gold lampshade
+right object, wide low gold lampshade
+top big object, wide low amber lampshade
+
+big diamond | sparkling diamond | precious gem
+> a big cyan diamond with white edges, white rays shine all around it
+object, cyan gem, white rays
+
+treasure map | pirate map | x marks the spot
+> an old tan map with a brown path that leads to a big red X
+object, wide tan box, brown zigzag, red text X front right, small green cloud front left
+
+pirate flag | jolly roger
+> a wide dark flag with a white skull and a bone hangs from a brown pole on the left
+object, wide black box, big white skull front, big tall thick brown pole left
+
+pirate hat | captain's hat
+> a dark pirate hat with a white skull and bones
+object, pirate hat
+
+pirate hook | captain's hook hand
+> a big silver hook comes out of a red sleeve with a golden edge
+object, silver hook, big red bucket upside-down top, gold bar top
+
+ship's wheel | steering wheel of a ship
+> a round brown ship's wheel with eight handles and a golden middle
+object, brown tan wheel, eight brown spikes, small gold disc front
+
+spyglass | pirate telescope | old telescope
+> a brown and golden spyglass gets wider to the right and points up
+object, narrow tall brown bucket, gold band top, gold band bottom, small tall gold bucket bottom, lying, tilted left
+
+barrel of rum | rum barrel | pirate barrel
+> a brown wooden barrel with silver bands and the white word RUM
+object, brown barrel, white text RUM front
+
+message in a bottle | bottle post
+> a sky blue bottle with a brown cork and a paper inside floats in cyan waves
+object, sky bottle, tall white paper front lower, big cyan water
+
+anchor with a chain | ship's anchor | anchor
+> a big silver anchor hangs from a golden chain
+object, silver anchor, gold chain top
+
+crystal ball | fortune teller | see the future
+> a glowing violet crystal ball on a golden foot, a white star shines inside
+object, violet ball, gold lampshade bottom, big white star front, tiny white star front left upper
+
+spell book | book of magic | wizard's book
+> a thick purple book with golden edges and a big golden star, yellow sparks fly up
+object, purple book, big gold star front lower, yellow sparks
+
+knight's sword | a sword | long sword
+> a long silver sword with a golden guard, a brown grip and a small golden ball at its end
+object, long thick silver blade, thick gold bar bottom, narrow tall brown box bottom of bar, gold ball bottom of box
+
+double axe | battle axe | war axe
+> a battle axe with a long brown handle and two big curved silver blades on both sides
+object, long thick brown pole, big silver moon upside-down sides upper, silver box sides upper
+
+cannon | old cannon fires | pirate cannon
+> an old dark cannon on a big brown wheel fires, a bright orange flash shines at its right end
+object, long low black pillow, huge brown wheel bottom, small black ball left, big orange star right, tilted left
+
+knight's helmet | medieval helmet
+> a silver knight's helmet with a dark slit for the eyes, a golden cross and a big red feather
+object, silver block, silver dome top, thick black bar front upper, small gold plus front lower, huge red leaf tilted right top of dome
+
+spartan helmet | greek warrior helmet | roman helmet
+> a golden helmet with a dark opening for the eyes and the nose and a big red crest behind it
+object, tall gold dome, huge low gold box bottom, thick black bar front, narrow tall black box front of box, big red dome back upper
+
+katana | samurai sword | japanese sword
+> a long silver sword with a round golden guard and a long dark handle with a white zigzag
+object, long thick silver blade, small thick gold plate bottom, huge narrow tall thin black box bottom of plate, white zigzag of box, tilted right
+
+trident in the sea | trident of the sea god
+> a golden trident with three sharp points rises out of blue waves
+object, thick gold pole, thick gold bar top, three big thick gold blade top of bar
+below sea
+
+skull and crossbones | pirate skull | danger poison
+> a white skull with dark eyes in front of two crossed white bones
+object, white skull, long white bone tilted left back lower, long white bone tilted right back lower
+
+love potion | magic potion | pink potion with a heart
+> a round magenta bottle with a cork and a white heart, violet bubbles rise from it
+object, magenta ball, small tan block top, big white heart front, violet bubbles
+
+poison | bottle of poison | toxic drink
+> a round lime bottle with a dark cork and a big white skull on it, lime bubbles rise
+object, lime ball, small black block top, big white skull front, lime bubbles
+
+witch's cauldron | bubbling cauldron | magic brew
+> a dark cauldron full of lime brew with bubbles hangs over orange flames
+object, black pot, low lime dome top, lime bubbles, orange flames
+
+witch's broom in front of the moon | flying broomstick
+> a brown broom with golden straw flies past a big golden crescent moon
+object, long thick brown pole, huge gold lampshade bottom, gold fringe of lampshade, lying, tilted left
+above big object, gold moon
+
+genie lamp | magic lamp | make a wish
+> a golden oil lamp with a long spout, a round handle and a lid, violet smoke rises from it
+object, gold oval, gold spout, gold handle, gold lid, gold lampshade bottom, big violet smoke of spout
+
+wizard's staff | magic staff | glowing magic stick
+> a long brown staff with a big cyan crystal on top that shines with yellow rays
+object, long thick brown pole, big cyan gem top, yellow rays of gem
+
+dream catcher | dreamcatcher
+> a brown ring with a white net inside, three cyan feathers hang below it
+object, brown ring, white grid inside, three huge cyan leaf upside-down bottom
+
+dragon egg | hatching dragon egg | dinosaur egg
+> a big green egg with lime spots and a white crack lies in a brown nest
+object, green egg, lime dots, thick white zigzag, big low brown bowl bottom
+
+sheriff star | sheriff's badge
+> a golden star with small balls on its five points and a dark circle in the middle
+object, gold star, five tiny gold ball around, small rust disc front
+
+cowboy hat | western hat
+> a tan cowboy hat with a wide brim that bends up at both sides
+object, tan cowboy hat
+
+covered wagon | pioneer wagon | going west
+> a brown wagon with a big round white cover and two big brown wheels
+object, wide low brown box, white dome top, three tan bars of dome, big brown wheels
+
+bull skull | cow skull in the desert | skull with horns
+> a cream skull with dark eyes and two big curved horns
+object, cream skull, big tan horns
+
+totem pole | native totem
+> a colorful totem pole with a red face above a teal one and wide golden wings on top
+object, red block, big white eyes, white teeth, huge teal block bottom, big white eyes of block, big yellow smile of block, huge wide gold bar top
+
+pyramids in the desert | egyptian pyramids | ancient egypt
+> a big golden pyramid with brown lines and a smaller one stand on sand under the sun
+object, wide gold triangle, four thin brown stripes
+right small object, amber triangle, three thin brown stripes
+above tiny object, yellow ball, yellow rays
+below sand
+
+ankh | egyptian cross | symbol of life
+> a golden cross with a big round loop on top
+object, gold ring, huge tall gold plus bottom
+
+mummy | egyptian mummy | wrapped mummy
+> a tall cream mummy wrapped in bandages with yellow eyes stretches out its arms
+object, narrow tall cream pillow, nine thin grey stripes, big yellow eyes, cream arms, two thick cream legs
+
+ancient scroll | papyrus scroll | old parchment
+> an old cream paper scroll with brown lines and a tan roll above and below
+object, tall cream box, wide thick tan bar top, wide thick tan bar bottom, four thin brown stripes
+
+viking shield | round wooden shield
+> a round red shield with a thick silver edge, white stripes and a golden knob in the middle
+object, silver disc, big red disc front, three white bars of disc, small gold disc front of disc
+
+magic mirror | talking mirror on the wall
+> a round golden mirror with a crown on top, a face with dark eyes smiles in its cyan glass
+object, gold disc, big sky disc front, big gold crown top, navy eyes of disc, big red smile of disc
+
+wizard hat | magic hat | wizard's pointed hat
+> a tall pointed purple hat with a wide edge and a big golden star
+object, tall purple triangle, wide thick purple plate bottom, gold star front
+
+rabbit in a hat | magic trick | magician's hat with a rabbit
+> a white rabbit with long ears and dark eyes looks out of a black top hat with a red band
+object, black bucket, wide black bar top, big white ball top, two tall white leaf top of ball, black eyes of ball, thick red band
+
+western saloon | saloon | old bar in the wild west
+> a brown wooden house with a big red sign that says BAR and two tan swing doors
+object, wide brown box, huge flat crimson box top, yellow text BAR front of box, two small tan block front lower
+
+wanted poster | wanted dead or alive | bandit poster
+> an old cream poster with the red word WANTED above a face with a dark cowboy hat
+object, cream block, crimson text WANTED front upper, tan ball front lower, huge black cowboy hat top of ball
+
+tipi | teepee | native american tent
+> a tall tan tent with red stripes, a brown opening and two crossed sticks at its top
+object, tall tan triangle, two red stripes, brown triangle front lower, short brown pole tilted left top, short brown pole tilted right top
+
+scarab beetle | egyptian scarab
+> a wide blue scarab beetle with six golden legs holds up a golden disc
+bug, wide blue body, six gold legs, no feelers
+above small object, gold disc
+
+greek temple | ancient temple | parthenon
+> a white temple with a wide pointed roof on five columns and a white floor
+object, wide white roof, five long white legs, long white bar bottom of legs
+
+greek column | ancient ruins | old broken column
+> a white column with grey lines between two thick plates, a broken piece lies next to it
+object, narrow tall white block, three grey bars, small thick white bar top, small thick white bar bottom
+right small object, wide low white box, three grey bars
+
+laurel wreath | winner's wreath | wreath of leaves
+> a green ring with green leaves all around it and a golden ribbon below
+object, big forest ring, twelve small green leaf around, gold ribbon bottom
+
+theater masks | comedy and tragedy | drama
+> a golden mask that laughs and a blue mask that cries stand side by side
+object, gold shield, big black eyes, big red smile
+right object, sky shield, big black eyes, big red frown
+
+viking ship | dragon boat | longship on the sea
+> a brown viking ship with a curved bow and a big red sail on blue waves
+ship, viking, brown hull, red sails
+below sea
+
+thunder hammer | norse hammer | hammer with lightning
+> a silver hammer with a short brown handle, blue lightning flashes at both sides of its head
+object, short thick brown pole, huge silver box top, big cyan bolt sides of box
+
+burning torch | torch | fire torch
+> a brown torch with a golden band burns with a big orange flame
+object, narrow tall brown bucket, thick gold band top, huge orange flame top
+
+throne | king's throne | royal chair
+> a red throne with a high back, a golden crown on top, golden arms and a golden seat
+object, tall crimson box, gold crown top, huge low gold box bottom, small gold block sides lower, two thick gold legs of box
+
+royal banner | medieval flag | castle banner
+> a red banner with a golden crown hangs from a golden pole, its lower end has two points
+object, tall crimson box, wide gold bar top, big gold crown front, two crimson triangle upside-down bottom
+
+golden goblet | holy grail | king's cup
+> a golden goblet with red wine and a cyan gem shines with yellow rays
+object, gold crimson goblet, small cyan gem front upper, yellow rays
+
+wooden cross | christian cross
+> a tall brown wooden cross with a shorter bar in its upper part
+object, long thick brown pole, small thick rust bar back upper
+
+crescent moon and star | islamic crescent | ramadan
+> a golden crescent moon with a golden star in its opening
+object, gold moon, small gold star right
+
+gong | big golden gong
+> a big golden gong with an amber middle hangs in a brown wooden frame
+object, brown frame, big gold disc inside, small amber disc front, brown feet
+
+stonehenge | ancient stone circle
+> heavy grey stones stand on green grass, long stones lie across them like gates
+object, long thick grey bar, two huge thick grey legs
+right object, long thick grey bar, two huge thick grey legs
+below grass
+
+ammonite fossil | fossil | old spiral shell in a stone
+> a big tan spiral shell lies in a grey rock
+object, wide grey rock, huge tan spiral front
+
+digging for dinosaur bones | archaeology | dinosaur bone in the ground
+> a big cream bone sticks out of brown earth, a shovel with a silver blade stands next to it
+object, brown hill, huge cream bone tilted left top
+right object, thick brown pole, huge silver shield bottom, thick brown bar top
+
+aztec mask | tribal mask | ancient mask
+> a teal mask with big golden eyes, white teeth and golden ears, green feathers on its head
+object, teal shield, big gold eyes, white teeth, five green leaves, gold ring sides
+
+maya temple | aztec pyramid | step pyramid
+> a tan step pyramid with three wide steps, a small temple on top and a white staircase
+object, wide low tan box, big low gold box top, low tan box top of box, tiny gold block top of box, narrow tall white box front
+
+torii gate | japanese gate | red shrine gate
+> a red japanese gate with two thick posts and two long bars across the top
+object, long thick red bar, two huge thick red legs, small red bar bottom floating
+
+japanese fan | folding fan | hand fan
+> an open red fan with golden ribs and a white circle
+object, red fan, white disc front
+
+magic wand | magician's wand | abracadabra
+> a dark magic wand with a white end, a big golden star shines at its tip
+object, narrow tall thin black block, white block bottom, huge gold star top, big yellow sparks of star, tilted right
+
+cowboy boot | western boot with a spur
+> a brown leather boot with a high shaft, a golden star on it and a golden spur on the left
+object, brown boot, gold star front upper, small gold star left lower
+
+greek vase | amphora | ancient vase
+> a rust red vase with a handle on each side, a dark zigzag and dark bands
+object, rust vase, rust handle sides, thin black zigzag, black band top, black band bottom
+
+red paper lantern | chinese lantern | lantern festival
+> a round red lantern with golden lines, small golden caps above and below and a golden fringe
+object, red oval, five thin gold bars, tiny thick gold bar top, tiny thick gold bar bottom, gold fringe of bar
+
+clock made of gears | steampunk clock | clockwork
+> a dark gear with a golden clock in its middle, a smaller golden gear turns next to it
+object, black gear, gold clock, big gold gear right lower
+
+mechanical heart | clockwork heart | steampunk heart
+> a red heart with a golden and a silver gear inside
+object, red heart, gold gear front left upper, small silver gear front right lower
+
+steampunk hat | top hat with gears
+> a brown top hat with a red band and a golden gear on its front
+object, brown bucket upside-down, wide thick brown bar bottom, thick red band bottom, big gold gear front
+
+magic portal | portal to another world | glowing gate
+> a purple ring with a bright magenta spiral that turns inside, white sparks around it
+object, purple ring, huge magenta spiral inside, white snow
+
+flying carpet | magic carpet
+> a red carpet with a golden zigzag and a golden fringe flies above a white cloud
+object, long flat crimson box, gold zigzag, short gold fringe
+below object, white cloud
+
+sunken treasure | treasure chest under water | treasure at the bottom of the sea
+> a brown treasure chest with a golden lock lies on the sand of the sea, cyan bubbles rise from it
+object, wide brown box, brown dome top, gold band top, small gold block front, cyan bubbles of dome
+below sand
+
+slingshot | catapult for kids
+> a brown wooden slingshot shaped like a Y with a red rubber band and a grey stone
+object, brown arch upside-down, long thick brown pole bottom, thick red bar top, small grey ball top
+
+egyptian cat statue | black cat in front of a pyramid | sacred cat
+> a slim dark cat with golden eyes and pointed ears sits upright in front of a golden pyramid
+animal, sitting, slim indigo body, long neck, short snout, pointed ears, gold eyes, long tail
+behind object, gold triangle
+
+mine cart full of gold | gold mine | gold rush
+> a grey mine cart full of shining gold rolls on two dark wheels over a brown track
+object, big tall grey hull, low gold dome top, black wheels, long brown bar bottom floating
+
+dynamite | sticks of dynamite | explosive
+> three red sticks of dynamite tied with a dark band, a burning fuse with yellow sparks on top
+object, tall red block, two crimson bars, thick black band, tan curve top, big yellow sparks of curve
+
+flying key | key with wings | magic key
+> an old golden key with a big round ring flies on two white wings
+object, gold ring, long thick gold pole bottom, small gold box right lower of pole, small gold box right of pole, white wings
+
+old diving helmet | deep sea diver's helmet | diver's helmet
+> a round golden diving helmet with a big round window, small windows at the sides and a wide collar
+object, gold ball, big amber ring front, cyan disc front, small cyan disc sides, huge low amber box bottom
+
+holy bible | bible | old holy book
+> a thick dark blue book with golden edges and a golden cross on its cover
+object, navy book, gold plus front lower
+
+ancient gold coin | roman coin | old coin
+> a round golden coin with a brown edge shows a crown
+object, gold disc, huge amber ring front, big brown crown front
+
+flaming sword | sword of fire | burning sword
+> a sword whose blade is a tall orange flame, with a golden guard and a brown grip
+object, narrow tall orange flame, thick gold bar bottom, tall narrow brown box bottom of bar
+
+candle on a skull | spooky skull candle | dark magic
+> a cream candle with an orange flame burns on top of a white skull
+object, white skull, big cream candle top
+
+skull king | skull with a crown | dead king
+> a white skull with dark eyes wears a big golden crown with red jewels
+object, white skull, huge gold crown top
+
+clockwork robot | steampunk robot | robot with gears
+> a rusty robot with a round head and yellow eyes, golden gears turn in its chest
+object, rust block, rust dome top, yellow eyes of dome, big gold gear front, brown arms, two thick brown legs
+
+knight in armor | brave knight | medieval knight
+> a knight in silver armor with a helmet holds a sword and stands proudly
+person, heroic, silver armor, grey trousers, wearing silver helmet, holding sword
+
+samurai warrior | japanese warrior
+> a samurai in red armor with a helmet holds a long sword
+person, angry, crimson armor, black trousers, wearing red helmet, holding sword
+
+steampunk goggles | old aviator goggles
+> brown leather goggles with two big golden rings and cyan glass
+object, low brown pillow, big gold ring front left, big gold ring front right, small cyan disc front left, small cyan disc front right, short thick rust bar sides
+
+steampunk airship | zeppelin with a ship's hull | flying ship
+> a long rust airship with golden bands carries a small brown boat, a golden propeller turns at its left end
+object, long rust oval, five gold bars, tiny brown hull bottom, small gold propeller left
+
+pot of gold | gold at the end of the rainbow | leprechaun's gold
+> a dark pot full of shining gold stands under a big colorful rainbow
+object, black pot, gold dome top, black feet
+behind big object, rainbow
+
+eye of horus | egyptian eye | eye of ra
+> a wide blue eye with a thick golden eyebrow above, a golden tear and a golden curl below
+object, wide blue eye, wide thick gold bar top, big gold drop bottom left, big gold hook bottom right
+
+lasso | cowboy's rope
+> a tan rope with a big round loop and a long wavy end on the right
+object, tan ring, long tan curve right lower
+
+castle gate | medieval gate with an iron grid | gate of a castle
+> a wide grey castle gate with a dark arch, an iron grid and a tall silver tower on both sides
+object, wide grey box, big narrow tall silver box sides, four tiny narrow grey block top, big black dome front lower, silver grid of dome
+
+pirate captain | scary pirate | captain of the pirate ship
+> a pirate with a long dark beard, a red coat and a pirate hat holds a sword
+person, smiling, red coat, brown trousers, long black beard, wearing pirate hat, holding sword
+
+obelisk | egyptian stone pillar
+> a tall narrow golden stone pillar with a pointed top and brown signs stands on a wide base
+object, narrow tall thin gold block, small amber triangle top, brown dots, wide amber box bottom
+
+candle holder | candelabra | old candlestick with three candles
+> a golden candlestick with a long arm holds three cream candles with orange flames
+object, long gold bar, three cream candle top, thick gold pole bottom, gold dome bottom of pole

@@ -31,7 +31,7 @@ describe('recipes', () => {
     ['tube x red x999+1,0: 0,0 1,1', /./],
     ['cub;wears tinfoil', /no hat/],
     ['cub;holds __proto__', /thing to hold/],
-    ['cub;on cub;on cub;on cub;on cub', /up to four/],
+    ['cub;on cub;on cub;on cub;on cub;on cub;on cub', /up to 6/],
   ])('says what is wrong with "%s"', (recipe, problem) => expect(() => cook('x', recipe)).toThrow(problem));
 
   it.each([

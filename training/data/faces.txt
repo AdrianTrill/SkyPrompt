@@ -1,0 +1,384 @@
+# Emojis and faces
+
+happy smiley | smiley | 🙂 | be happy
+> a round yellow face with two dark eyes and a big red smile
+face, yellow face, dot eyes, smiling mouth
+
+big grin | 😁 | very happy face
+> a round yellow face laughs with closed eyes and shows its white teeth
+face, yellow face, happy eyes, grinning mouth
+
+crying with laughter | tears of joy | 😂 | that's so funny
+> a yellow face with closed eyes and a big open grin, blue tears run down both cheeks
+face, yellow face, happy eyes, grinning mouth, tears
+
+rolling on the floor laughing | rofl | 🤣
+> a laughing yellow face is tilted to the side, with tears in its eyes and a wide grin
+face, yellow face, happy eyes, grinning mouth, tears, tilted left
+
+winking smiley | wink | 😉 | just kidding
+> a yellow face winks with one eye and smiles
+face, yellow face, winking eyes, smiling mouth
+
+heart eyes | face in love | 😍 | i love it
+> a yellow face with two big red hearts as eyes and a wide white grin
+face, yellow face, heart eyes, grinning mouth
+
+in love emoji | so in love | 🥰
+> a smiling yellow face with closed happy eyes, red hearts float around its head
+face, yellow face, happy eyes, smiling mouth, hearts
+
+star struck | wow amazing face | 🤩
+> a yellow face with two red stars as eyes and a big grin
+face, yellow face, star eyes, grinning mouth
+
+cool guy with sunglasses | cool emoji | 😎 | deal with it
+> a yellow face with big blue sunglasses and a relaxed smile
+face, yellow face, sun eyes, smiling mouth
+
+sad smiley | sad face | 😞 | i am sad
+> a yellow face with dark eyes and a red mouth that bends down
+face, yellow face, dot eyes, sad mouth
+
+crying face | crying out loud | 😭
+> a yellow face with closed eyes and a sad mouth, two streams of blue tears run down
+face, yellow face, sleepy eyes, sad mouth, tears
+
+single tear | a little sad | 😢
+> a yellow face with big white eyes, a sad mouth and one big blue tear under its eye
+face, yellow face, big eyes, sad mouth, teardrop
+
+angry face | mad | 😡 | i am so angry
+> a bright red face with angry eyebrows and a mouth that bends down
+face, red face, angry eyes, sad mouth
+
+angry with steam | steaming with rage | 😤
+> a red angry face with bared white teeth, two white clouds of steam rise from its head
+face, red face, angry eyes, teeth mouth
+top object, two white cloud
+
+face on fire | rage | so mad i could explode
+> a red face with angry eyes and bared white teeth, three orange flames burn on its head
+face, red face, angry eyes, teeth mouth
+top big object, three orange flame
+
+mind blown | exploding head | 🤯
+> a yellow face with wide eyes and an open mouth, an orange and grey mushroom cloud bursts out of its head
+face, yellow face, wide eyes, open mouth
+top big object, orange cloud, big silver cloud top
+
+shocked face | surprised | 😮 | oh my god
+> a yellow face with wide open white eyes and a round open mouth
+face, yellow face, wide eyes, open mouth
+
+scared face | screaming in fear | 😱
+> a tall light blue face with huge wide eyes and an open screaming mouth
+face, narrow tall sky face, wide eyes, open mouth, sweat
+
+sleepy face | good night | 😴 | zzz
+> a yellow face sleeps with closed eyes, blue letters Z Z Z float above it
+face, yellow face, sleepy eyes, flat mouth
+above cyan text ZZZ
+
+kissing face | blowing a kiss | 😘 | kisses for you
+> a winking yellow face with red kissing lips, small red hearts fly around it
+face, yellow face, winking eyes, kissing mouth, hearts
+
+tongue out | cheeky face | 😜 | bleh
+> a yellow face winks and sticks out a big pink tongue
+face, yellow face, winking eyes, tongue mouth
+
+crazy face | gone crazy | 🤪 | silly
+> an orange face with big wide eyes sticks out its pink tongue, slightly tilted
+face, amber face, wide eyes, tongue mouth, tilted right
+
+nerd face | geek | 🤓 | smart kid with glasses
+> a yellow face with round blue glasses and a wide grin with white teeth
+face, yellow face, dot eyes, grinning mouth, glasses
+
+shy blushing face | blushing | ☺️ | so embarrassed
+> a yellow face with closed happy eyes, a small smile and pink cheeks
+face, yellow face, happy eyes, smiling mouth, blush
+
+dizzy face | knocked out | 😵 | dead tired
+> a yellow face with two crosses as eyes and a flat mouth
+face, yellow face, crossed eyes, flat mouth
+
+bored face | neutral | 😐 | whatever
+> a yellow face with dark dots as eyes and a completely flat mouth
+face, yellow face, dot eyes, flat mouth
+
+nervous face | sweating | 😅 | awkward
+> a yellow face shows its white teeth in a tense smile, a blue drop of sweat on its forehead
+face, yellow face, dot eyes, teeth mouth, sweat
+
+angel face | innocent | 😇 | i did nothing wrong
+> a smiling yellow face with closed eyes under a golden halo
+face, yellow face, happy eyes, smiling mouth, halo
+
+little devil face | devil emoji | 😈 | evil grin
+> a purple face with angry eyes, a wide white grin and two red horns
+face, purple face, angry eyes, grinning mouth, horns
+
+sick face | nausea | 🤢 | i feel sick
+> a green face with crossed eyes and a wavy red mouth
+face, green face, crossed eyes, zigzag mouth
+
+fever | flu | 🤒 | having a cold
+> a pale face with tired eyes and a sad mouth, a blue drop of sweat runs down its forehead
+face, peach face, sleepy eyes, sad mouth, sweat
+
+freezing face | so cold | 🥶 | brrr
+> a light blue face with wide eyes, chattering white teeth and a white woolen hat
+face, sky face, wide eyes, teeth mouth, wearing white beanie
+
+hot face | heat wave | 🥵 | it's way too hot
+> a red face with tired eyes and its tongue hanging out, sweat drips from its forehead
+face, red face, sleepy eyes, tongue mouth, sweat
+
+face with medical mask | stay healthy | 😷
+> a round yellow face with white eyes wears a wide light blue mask over its mouth
+object, yellow disc, eyes, wide sky box front lower
+
+clown face | clown | 🤡 | circus clown
+> a white clown face with big orange hair on both sides, a round red nose, crossed eyes and a wide grin
+face, white face, orange dog ears, red crossed eyes, dot nose, grinning mouth, blush
+
+jack o lantern face | 🎃 | halloween pumpkin | spooky pumpkin grin
+> a wide orange pumpkin with a green stem, two glowing yellow triangles as eyes and a row of teeth
+object, orange oval, green stem, small yellow triangle front upper left, small yellow triangle front upper right, big yellow teeth
+
+ghost emoji | 👻 | boo | friendly ghost
+> a white ghost with a round top, a jagged lower edge, two dark eyes and a small red smile
+object, white dome, huge low white box bottom, white spikes bottom of box, black eyes, smile
+
+alien head | 👽 | little green man face
+> a light green head that is wide at the top, with two huge slanted dark eyes and a tiny mouth
+object, lime egg upside-down, narrow black egg front left tilted left, narrow black egg front right tilted right, tiny red bar front lower
+
+robot face | 🤖 | bot | friendly machine
+> a silver square head with glowing cyan eyes, a white square mouth, red ears and an antenna
+object, silver block, big cyan eyes, low white box front lower, small red block sides, antenna
+
+skull emoji | 💀 | i'm dead
+> a big white skull with dark eye sockets and a row of teeth
+object, white skull
+
+zombie face | undead | zombie emoji
+> a sick green face with small white eyes in dark green sockets and a crooked red mouth
+face, lime face, forest patches, white dot eyes, zigzag mouth
+
+vampire face | 🧛 | bloodsucker | pale count with fangs
+> a pale violet face with red angry eyes and white teeth, a small dark bat flies above it
+face, narrow lilac face, red angry eyes, teeth mouth
+above flyer, short indigo body, purple bat wings, ears face, no tail
+
+pirate face | arrr | captain with a hat
+> a winking face with a wide white grin wears a dark pirate hat with a skull
+face, skin face, winking eyes, grinning mouth, wearing pirate hat
+
+old wizard face | 🧙 | merlin type | magician with beard
+> a friendly face with white hair and beard all around, under a tall purple hat with a star
+face, skin face, white mane, happy eyes, smiling mouth, wearing purple wizard hat
+
+ugly witch face | wicked witch | witch with a long nose
+> a green face with angry eyes, a long orange nose and a wide grin under a dark pointed hat
+face, lime face, angry eyes, long nose, grinning mouth, wearing witch hat
+
+santa face | 🎅 | ho ho ho
+> a friendly face with a white beard all around, happy closed eyes and a red santa hat
+face, skin face, white mane, happy eyes, smiling mouth, wearing santa hat
+
+snowman face | ⛄ | frosty smile
+> a round white face with dark eyes, a long orange carrot nose and a dark top hat
+face, white face, dot eyes, long nose, smiling mouth, wearing black top hat
+
+king face | 🤴 | his majesty
+> a face with a dark mustache wears a big golden crown with red jewels
+face, skin face, dot eyes, no mouth, mustache, wearing gold crown
+
+princess face | 👸 | blonde princess
+> a smiling face with golden hair all around wears a pink crown
+face, skin face, gold mane, happy eyes, smiling mouth, wearing magenta crown
+
+cowboy emoji | 🤠 | howdy partner
+> a grinning yellow face wears a wide brown cowboy hat
+face, yellow face, dot eyes, grinning mouth, wearing brown cowboy hat
+
+party face | 🥳 | birthday emoji | let's celebrate
+> a laughing yellow face with pink cheeks wears a pointed magenta party hat with a yellow ball on top
+face, yellow face, happy eyes, grinning mouth, blush, wearing magenta party hat
+
+gentleman | fancy man with mustache | very british
+> a face with a big dark curled mustache wears a tall dark top hat
+face, skin face, dot eyes, no mouth, mustache, wearing indigo top hat
+
+chef face | 👨‍🍳 | italian cook
+> a happy face with a dark mustache wears a tall white chef hat
+face, skin face, happy eyes, no mouth, mustache, wearing chef hat
+
+i passed my exam | graduate face | 🎓
+> a grinning yellow face wears a dark square graduation cap with a golden tassel
+face, yellow face, happy eyes, grinning mouth, wearing graduation cap
+
+listening to music | headphones emoji | my favourite song
+> a smiling yellow face with closed eyes wears big red headphones
+face, yellow face, happy eyes, smiling mouth, blush, wearing red headphones
+
+hippie | flower power girl | 🌼 face
+> a smiling face with pink cheeks wears a crown of colorful flowers
+face, skin face, happy eyes, smiling mouth, blush, wearing flower crown
+
+mexican with sombrero | fiesta | taco tuesday face
+> a face with a dark mustache wears a huge golden sombrero
+face, tan face, happy eyes, no mouth, mustache, wearing sombrero
+
+smiling sun | 🌞 | good morning sunshine
+> a round yellow sun with eyes, a red smile and yellow rays all around
+object, yellow ball, eyes, smile, orange rays
+
+poop emoji | 💩 | crap | pile of poo
+> a brown pile in three layers that ends in a tip, with two big eyes and a smile
+object, wide brown pillow, brown pillow top, brown cone top of pillow, eyes, smile
+
+baby face | 👶 | newborn
+> a round pink face with big blue eyes, red cheeks and one brown curl on its head
+face, peach face, big blue eyes, kissing mouth, blush
+top tiny object, brown spiral
+
+ninja face | 🥷 | masked fighter
+> a dark blue masked head, only a stripe of skin with two white eyes is visible, a red knot at the side
+object, navy ball, wide low skin box front upper, huge eyes of box, red ribbon right upper
+
+mummy face | halloween mummy | wrapped in bandages
+> a cream-colored head wrapped in bandages with two big eyes that look out
+object, cream ball, four thin brown stripes, eyes
+
+one-eyed monster | cyclops | 👾 | cute monster
+> a round purple monster with one huge eye, sharp white teeth and two horns
+object, purple ball, one huge eyes, big white teeth, horns
+
+cat face | kitty | 🐱 | meow
+> an orange cat face with pointed ears, big eyes, a small nose and white whiskers
+face, orange face, pink cat ears, big eyes, triangle nose, cat mouth, whiskers
+
+black cat face | halloween cat | bad luck kitty
+> a dark violet cat face with pointed ears, glowing yellow eyes and white whiskers
+face, indigo face, purple cat ears, yellow wide eyes, triangle nose, cat mouth, whiskers
+
+cat in love | 😻 | my cat loves me
+> a white cat face with pink ears and two red hearts as eyes, long whiskers on both sides
+face, white face, pink cat ears, heart eyes, triangle nose, cat mouth, whiskers
+
+grumpy cat | angry kitty | cat that hates mondays
+> a grey cat face with pointed ears, angry eyebrows and a mouth that bends down
+face, grey face, pink cat ears, navy angry eyes, triangle nose, sad mouth, whiskers
+
+dog face | puppy | 🐶 | good boy | woof
+> a light brown dog face with dark floppy ears, big eyes, a dark nose and a pink tongue
+face, tan face, brown dog ears, big eyes, muzzle nose, tongue mouth
+
+dog with sunglasses | cool dog | swag puppy
+> a white dog face with brown floppy ears wears big blue sunglasses and sticks out its tongue
+face, white face, brown dog ears, sun eyes, muzzle nose, tongue mouth
+
+sad puppy eyes | please please | begging dog
+> a golden puppy face with floppy ears, huge wet eyes and a big blue tear
+face, gold face, brown dog ears, big eyes, muzzle nose, sad mouth, teardrop
+
+bear face | 🐻 | brown bear head
+> a brown bear face with round ears and a light brown snout with a dark nose
+face, brown face, tan bear ears, dot eyes, muzzle nose, smiling mouth
+
+panda face | 🐼 | cute panda head
+> a round white head with two dark round ears, big dark patches around white eyes and a red smile
+object, white ball, small black ball top left, small black ball top right, big black white eyes, tiny black disc front, smile
+
+koala face | 🐨 | koala head
+> a round silver head with a big fluffy ear on each side, small eyes and a large oval dark nose
+object, silver ball, big grey ball sides upper, tall narrow black oval front lower, small eyes
+
+fox face | 🦊 | sly fox
+> an orange fox face with tall pointed ears, a white snout and a dark nose
+face, orange face, white fox ears, dot eyes, muzzle nose, smiling mouth
+
+wolf face | 🐺 | bad wolf | wolf head
+> a grey wolf face with pointed ears, yellow angry eyes and bared white teeth
+face, grey face, white cat ears, yellow angry eyes, triangle nose, teeth mouth
+
+lion face | 🦁 | lion head | king of the jungle face
+> a golden lion face in the middle of a big fluffy orange mane
+face, gold face, rust mane, dot eyes, muzzle nose, smiling mouth
+
+tiger face | 🐯 | tiger head | rawr
+> an orange tiger face with round ears and dark stripes on its forehead and cheeks
+face, orange face, black bear ears, black stripes, dot eyes, dot nose, smiling mouth
+
+mouse face | 🐭 | little mouse head | squeak
+> a grey mouse face with two huge round pink ears, a tiny nose and whiskers
+face, silver face, pink mouse ears, dot eyes, dot nose, cat mouth, whiskers
+
+pig face | 🐷 | piggy | oink oink
+> a round pink pig face with folded ears and a big snout with two nostrils
+face, pink face, rose pig ears, dot eyes, pig nose, smiling mouth
+
+cow face | 🐮 | moo | milk cow head
+> a round white cow head with two cream horns, dark ears that stick out to the sides and a pink snout
+object, tall white oval, cream horns, black leaf sides upper lying, pink oval front lower, black eyes
+
+bunny face | 🐰 | rabbit head | easter bunny face
+> a white rabbit face with two very long pink ears, a small nose and whiskers
+face, white face, pink bunny ears, dot eyes, dot nose, cat mouth, whiskers
+
+monkey face | 🐵 | monkey head | funny ape
+> a brown monkey face with big round ears, a light brown snout and a wide grin
+face, brown face, tan mouse ears, dot eyes, muzzle nose, grinning mouth
+
+elephant face | 🐘 head | elephant from the front
+> a grey elephant face with two huge ears and a long trunk that hangs down
+face, silver face, pink elephant ears, dot eyes, trunk nose, no mouth
+
+frog face | 🐸 | froggy | ribbit
+> a wide green frog face with two big round white eyes on top and a very wide smile
+object, green oval, green ball top left, big white disc front of ball, black disc front of disc, green ball top right, big white disc front of ball, black disc front of disc, big smile
+
+owl face | 🦉 | wise owl head | night owl
+> a brown owl face with pointed ears, huge round eyes and an orange beak
+face, brown face, tan cat ears, orange wide eyes, beak mouth
+
+chick face | 🐥 | baby chicken face | tweet
+> a round yellow chick face with big eyes and a small orange beak
+face, yellow face, big eyes, beak mouth, blush
+
+penguin face | 🐧 | cute penguin head
+> a round dark blue head with big eyes, a white lower half and a small orange beak in the middle
+object, indigo ball, big white disc front lower, eyes, small orange triangle front upside-down
+
+unicorn face | 🦄 | unicorn head | magic horse
+> a white head with pink ears, a pink muzzle, big blue eyes and a tall golden horn on its forehead
+object, tall white oval, pink ears, tall narrow gold cone top, big sky eyes, pink oval front lower
+
+reindeer face | red nosed reindeer | 🦌 | christmas deer
+> a smiling brown deer face with big antlers, a light brown snout and a bright red nose
+face, narrow brown face, tan horse ears, red happy eyes, muzzle nose, smiling mouth, antlers
+
+sheep face | 🐑 | lamb head | baa
+> a light brown head with ears that stick out to the sides and a fluffy white cloud of wool on top
+object, tan egg upside-down, big white cloud top, tan leaf sides upper lying, eyes, smile
+
+raccoon face | 🦝 | trash panda | bandit face
+> a round silver head with pointed dark ears, a dark stripe over the eyes like a mask and a white snout
+object, silver ball, black ears, wide low black pillow front upper, huge eyes of pillow, tiny black disc front, white oval front lower
+
+bee face | 🐝 smile | happy bumblebee
+> a round yellow face with dark stripes, two antennas, big eyes and a red smile
+object, yellow ball, two black stripes, two antenna, eyes, smile, wings
+
+upside-down smiley | 🙃 | irony | just being sarcastic
+> a yellow smiling face that is turned upside-down, with the red mouth above the eyes
+face, yellow face, dot eyes, smiling mouth, upside-down
+
+thinking face | 🤔 | hmm | let me think about it
+> a yellow face with a flat mouth thinks hard, a big magenta question mark floats above it
+face, yellow face, dot eyes, flat mouth
+above magenta text ?

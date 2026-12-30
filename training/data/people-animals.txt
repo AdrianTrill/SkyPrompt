@@ -1,0 +1,750 @@
+# People together with animals, vehicles and fantastic things.
+
+a girl feeding a duck | girl feeds the ducks | feeding ducks at the pond
+> a small girl in a yellow dress holds out bread to a brown duck on the blue water
+person, child reaching smiling, yellow dress, ponytail brown hair, holding amber loaf
+right the duck, facing left
+below sea
+
+a man running away from a bear | man chased by a bear | bear attack
+> a big brown bear runs after a screaming man in a red shirt
+person, running surprised, red shirt, brown hair
+left big the bear, running
+
+an astronaut riding a horse | astronaut ridding a horse | spaceman rides a horse
+> an astronaut in a white spacesuit sits on a brown galloping horse
+person, sitting, white spacesuit, cyan details
+on the horse, running
+
+a boy and his robot | boy with a robot friend | kid holding hands with a robot
+> a small boy in green waves next to a big silver robot with cyan eyes and a red antenna
+person, child waving smiling, green shirt, brown hair
+right big object, silver block, big silver block top, big cyan eyes front of block, antenna, silver arms, two silver legs
+
+a witch and her cat | witch with a black cat | witch and black cat at full moon
+> a witch with a purple dress and a pointed hat stands next to a black cat with green eyes
+person, reaching smiling, purple robe, long orange hair, wearing witch hat, holding broom
+right small the sitting cat, black, facing left
+
+man walking his dog | walking the dog | draw a guy walking his dog
+> a man in a green coat walks over the grass behind his brown dog
+person, walking smiling, green coat, navy trousers, brown hair
+leash the dog, walking
+below grass
+
+girl hugging her dog | a kid and a dog are best friends | child hugs a puppy
+> a small girl in a pink dress hugs a big golden dog, a red heart floats above them
+person, child hugging loving, pink dress, long brown hair
+right animal, sitting, stout gold body, short thick legs, big head, short broad snout, floppy ears, bushy tail, facing left
+above tiny object, red heart
+
+dog catches a frisbee | playing frisbee with the dog | man throws a frisbee for his dog
+> a man in blue throws a red disc and a tan dog jumps high to catch it
+person, pointing laughing, blue shirt, brown hair
+right big the dog, jumping, facing left
+above small object, long red oval
+below grass
+
+dog pulls a man on a leash | too strong dog pulling its owner | big dog drags the man
+> a big running dog pulls a surprised man in orange behind it
+person, running surprised, orange shirt, brown hair
+leash huge animal, running, stout rust body, big head, short broad snout, floppy ears, raised tail
+
+postman chased by a dog | dog bites the mailman | mailman runs from an angry dog
+> an angry brown dog runs after a postman in blue who carries a yellow parcel
+person, running surprised, blue shirt, navy trousers, wearing blue baseball cap, holding yellow gift
+left big the german shepherd, running
+
+cowboy on a wild horse | rodeo | cowboy riding a bucking bronco
+> a cowboy with a brown hat waves on a wild horse that stands on its hind legs
+person, waving laughing, red shirt, brown trousers, wearing cowboy hat
+on animal, rearing, brown body, long legs, long neck, rust horse mane, small head, long drooping snout, small ears, flowing tail
+
+girl riding a pony | a little girl on her poney | pony ride
+> a small girl with a helmet sits on a cream pony with a white mane on green grass
+person, child sitting laughing, magenta shirt, wearing blue helmet
+on the pony, walking
+below grass
+
+princess on a unicorn | girl riding a unicorn | unicorn ride over the rainbow
+> a princess in a pink dress with a golden crown rides a white unicorn under a rainbow
+person, sitting smiling, pink dress, long yellow hair, wearing crown
+on the unicorn
+above huge object, rainbow
+
+knight fighting a dragon | knight versus dragon | dragon slayer
+> a knight in silver armor with a sword and a big red dragon with open wings
+person, reaching angry, silver armor, silver trousers, wearing silver helmet, holding sword
+right huge the red dragon
+
+riding a dragon | girl flying on a dragon | dragon rider
+> a girl in blue sits on the back of a big red dragon with golden wings
+person, child sitting laughing, sky shirt, ponytail brown hair
+on big the four-legged dragon
+
+wizard and his owl | wizard with a brown owl | old magician talks to an owl
+> an old wizard with a long white beard and a purple robe looks at a brown owl on a branch
+person, reaching smiling, purple robe, long white beard, wearing purple wizard hat, holding staff
+right small the owl
+
+mermaid with a dolphin | mermaid swimming with a dolphin | mermaid and dolphin friends
+> a mermaid with long red hair and a green fish tail waves next to a jumping blue dolphin
+person, waving smiling, violet shirt, green fish tail, long red hair
+right big the jumping dolphin, facing left
+
+pirate with a parrot | pirate and his parrot | a pirate talking to a parrot
+> a pirate with a black hat, a beard and a sword stands next to a red and blue parrot
+person, smiling, red coat, brown trousers, short black beard, wearing pirate hat, holding sword
+right the parrot, facing left
+
+fisherman and a huge fish | show me a man who catches a giant fish | biggest fish ever
+> a small fisherman with a yellow hat holds a rod, a huge blue fish hangs on the line
+person, reaching surprised, yellow coat, wearing yellow beanie, holding fishing rod
+right big fish, tall blue body, cyan spiky fins, yellow belly
+
+shark chasing a swimmer | man swims away from a shark | shark attack
+> a grey shark with a white belly and sharp fins swims after a screaming man in blue waves
+person, swimming surprised, skin shirt, red shorts, brown hair
+left big fish, long grey body, white belly, long shark fins, forked tail
+below sea
+
+surfer and a shark | shark under a surfboard | surfer does not see the shark
+> a surfer with orange shorts stands on a cyan board, a huge grey shark swims right below him
+person, dancing laughing, skin shirt, orange shorts, yellow hair
+on surfboard
+below huge fish, grey body, white belly, shark fins, forked tail
+
+diver with a turtle | scuba diving with a sea turtle | diver meets turtle
+> a diver in a black suit swims above a big green turtle with a brown shell
+person, flying, indigo shirt, indigo trousers, cyan shoes, wearing yellow helmet
+below big animal, walking, huge green body, tiny legs, short neck, brown shell
+
+a boy riding a whale | child on a whale | whale carrying a little boy
+> a small boy with a red cap waves from the back of a huge blue whale in the sea
+person, child waving laughing, yellow shirt, wearing red baseball cap
+on big fish, tall blue body, sky belly, whale tail
+below sea
+
+girl with butterflies | butterflies around a girl | child in a cloud of butterflies
+> a laughing girl in a white dress stretches out her arms, five orange butterflies fly above her
+person, child bowing laughing, white dress, long brown hair
+around five flyer, thin black body, orange butterfly wings, feelers face, no tail
+
+beekeeper with bees | man chased by bees | angry bees
+> a man in white with a hat runs away from two big yellow and black bees
+person, running surprised, white shirt, white trousers, wearing cowboy hat
+above two flyer, fat yellow body, short white bee wings, black stripes, feelers face, no tail
+
+woman afraid of a spider | woman screams because of a spider | giant spider
+> a screaming woman in orange raises her arms in front of a huge brown spider with long legs
+person, cheering surprised, orange dress, long brown hair
+right big the tarantula
+
+feeding pigeons in the park | old man feeds the pigeons | grandma feeding birds
+> an old man with a white beard sits on a bench, two grey pigeons stand in front of him
+person, sitting smiling, brown coat, grey trousers, long white beard
+on object, long brown bar, long brown bar top, four black legs
+right two small the pigeon, facing left
+
+boy with a bird on his hand | bird sits on a childs hand | little bird on my hand
+> a small boy in a green shirt holds an orange bird on his open hand
+person, child reaching smiling, green shirt, brown hair, holding the robin
+
+bird poops on a mans head | seagull and angry man | unlucky man with a bird
+> an angry man in a suit looks up, a white seagull flies above him and something white falls down
+person, angry, navy suit, brown hair
+top tiny object, white drop upside-down
+above the seagull
+
+falconer with an eagle | man with a big eagle | eagle flies to the falconer
+> a man with a green hat stretches out his arm to a big brown eagle with open wings
+person, reaching smiling, olive coat, brown trousers, short brown beard, wearing green cowboy hat
+right big the flying eagle
+
+goose chasing a child | angry goose runs after a boy | goose attack
+> a white goose with an orange beak runs after a crying boy in blue shorts
+person, child running surprised, yellow shirt, blue shorts, brown hair
+left the goose
+below grass
+
+farmer with his cow | farmer and cow | milking the cow
+> a farmer with a straw hat and a silver bucket stands next to a white cow with black patches
+person, reaching smiling, red shirt, blue trousers, wearing cowboy hat, holding silver bucket
+right huge the cow, facing left
+below grass
+
+shepherd with his sheep | man guarding sheep | shepherd and his flock
+> an old shepherd in a brown robe with a long stick stands next to three white sheep
+person, reaching smiling, brown robe, long silver beard, holding brown pole
+right three small the sheep
+below grass
+
+girl with a lamb | child holding a baby sheep | little girl and her lamb
+> a small girl with a flower crown stands on green grass next to a white lamb
+person, child hugging smiling, violet dress, long brown hair, wearing flower crown
+right the lamb, facing left
+below grass
+
+riding a camel in the desert | man on a camel | camel ride at the pyramids
+> a man in a white robe sits on a tan camel with two humps in front of a golden pyramid
+person, sitting smiling, white shirt, white trousers, short black beard
+on animal, walking, tan body, long legs, long raised neck, two humps, small head, tufted tail
+right big object, gold triangle
+below sand
+
+feeding a giraffe | child gives a giraffe leaves | giraffe at the zoo
+> a small boy holds green leaves up to a very tall yellow giraffe with a long neck
+person, child waving smiling, blue shirt, brown hair, holding green leaf
+right huge animal, short slim yellow body, brown spots, long legs, endless upright thin neck, small head, tufted tail, facing left
+
+elephant splashing a man with water | elefant shower | elephant sprays water with its trunk
+> a big grey elephant with a long trunk splashes a laughing man in red shorts, cyan drops above them
+animal, huge grey body, massive legs, no neck, big head, big ears, trunk
+right small person, cheering laughing, yellow shirt, red shorts, brown hair
+above three small object, cyan drop
+
+riding an elephant | man on an elephant in india | maharaja on his elephant
+> a man in an orange robe with a golden hat sits on a huge grey elephant with white tusks
+person, sitting smiling, orange robe, short black beard, tan skin, wearing gold beanie
+on big animal, walking, huge grey body, massive legs, no neck, big head, big ears, trunk
+
+lion tamer | circus lion jumps through a ring of fire | lion in the circus
+> a circus man in a red suit with a top hat stands next to a yellow lion on a red box
+the sitting lion
+on object, low red box, gold band top, gold band bottom
+left big person, pointing smiling, red suit, black trousers, short black beard, wearing black top hat
+
+woman walking a tiger on a leash | girl and tiger are friends | tiger as a pet
+> a woman in a long green gown walks next to a big orange tiger with black stripes
+person, reaching smiling, green gown, long black hair
+leash huge the tiger, walking
+
+penguins and an explorer | man at the south pole with penguins | feeding penguins
+> an explorer in a red coat holds a fish in front of two black and white penguins on the ice
+person, reaching smiling, red coat, wearing yellow beanie, holding fish
+right two small bird, short stout upright black body, white belly, black wings, no neck, big head, short orange beak, short legs, no tail, facing left
+below snow
+
+kangaroo boxing with a man | boxing kangaroo | man fights a kangaroo
+> a tan kangaroo with a long tail stands face to face with a boxer in blue shorts with red gloves
+person, punching angry, skin shirt, blue shorts, bald, holding red ball
+right the kangaroo, facing left
+
+crocodile hunter | man wrestling a crocodile | crocodile chasing a man
+> a long green crocodile with a flat snout crawls after a running man with a hat
+person, running surprised, tan shirt, tan shorts, wearing cowboy hat
+left huge the crocodile, walking
+
+grandma and her cats | crazy cat lady | old woman with many cats
+> an old woman with a grey bun stands between an orange, a grey and a white cat
+person, reaching smiling, violet dress, silver bun hair, holding spoon
+right small the sitting cat, facing left
+left small the sitting cat, grey
+left small the sitting cat, white
+
+cat on a mans head | man with a cat on his head | cat sleeping on my head
+> a surprised man in a blue shirt has a sleeping orange cat on top of his head
+person, surprised, blue shirt, brown hair
+carrying the sleeping cat
+
+cat walks over the keyboard | cat annoys me at work | home office with cat
+> an orange cat sits on a silver laptop, an angry man next to it holds his head
+the sitting cat
+on object, wide low silver box, black keys front
+right big person, cheering angry, green shirt, brown hair, facing left
+
+washing the dog | dog in the bathtub | dog gets a bath
+> a wet tan dog sits in a white bathtub with bubbles, a woman with a brush stands next to it
+cub, tan body, cream belly, floppy ears, sad face
+in bathtub
+right person, reaching laughing, sky dress, brown bun hair, facing left, holding brush
+
+vet with a sick dog | dog at the vet | animal doctor
+> a vet in a white coat holds a syringe next to a sad brown dog with a bandage on a table
+cub, brown body, cream belly, floppy ears, sad face, holding white plus
+on object, wide silver bar, long silver legs
+left big person, reaching smiling, white coat, long brown hair, holding the syringe
+
+blind man with a guide dog | guide dog for the blind | dog helps a blind person
+> a man with dark glasses and a long white stick walks behind his golden dog
+person, walking, green coat, navy trousers, brown hair, wearing sunglasses, holding long white pole
+right small the golden retriever, walking
+below road
+
+dog sled in the snow | husky sledding | sled dogs pull a sled in alaska
+> a big grey husky runs through the snow in front of a man in a red coat on a sled
+person, sitting smiling, red coat, wearing blue beanie
+on sled
+right big the husky, running
+below snow
+
+santa claus and his reindeer | santa and a reindeer in the snow | reindeer pulling santas sleigh
+> santa claus in red sits on a red sled behind a brown reindeer with golden antlers
+person, fat sitting laughing, red coat, red trousers, long white beard, wearing santa hat
+on sled
+right huge the reindeer, running
+below snow
+
+girl gives a horse a carrot | make a girl feeding a horse | horse eats carrot out of the hand
+> a girl in a pink shirt holds an orange carrot up to a big brown horse with a dark mane
+person, child reaching smiling, pink shirt, ponytail yellow hair, holding carrot
+right huge the horse, facing left
+below grass
+
+white rabbit eating a carrot from a childs hand | feeding rabbits | child feeds a bunny
+> a small girl holds an orange carrot out to a big white rabbit with long pink ears
+person, child kneeling smiling, sky shirt, long brown hair, holding carrot
+right cub, white body, pink belly, long ears
+
+bullfighter | torero with a red cloth and a bull | bullfight in spain
+> a bullfighter in a golden suit swings a red cloth in front of a running brown bull with white horns
+person, pointing, gold suit, magenta trousers, black hair, holding red flag
+right big the bull, running, facing left
+
+running with the bulls | men chased by bulls | bull chases people through the street
+> a big brown bull with white horns runs after two screaming men in white with red scarfs
+person, running surprised, white shirt, white trousers, black hair
+left big the running bull
+right person, running surprised, white shirt, red trousers, brown hair
+below road
+
+snake charmer | man plays the flute for a snake | cobra comes out of the basket
+> a man with a white turban plays a golden flute, a green snake rises from a brown basket
+the snake
+in object, brown bucket, gold zigzag
+left huge person, sitting, orange shirt, white trousers, tan skin, wearing white turban, holding trumpet
+
+princess and the frog | princess kisses a frog | frog prince
+> a princess in a pink gown with a crown kneels in front of a green frog with a golden crown
+person, reaching smiling, pink gown, long yellow hair, wearing crown
+right small the frog, wearing gold crown
+above small object, red heart
+
+caveman hunting a mammoth | stone age hunters | prehistoric man and mammoth
+> a caveman with a long spear stands in front of a huge brown mammoth with white tusks
+person, reaching angry, brown shirt, brown shorts, long black beard, holding spear
+right huge the mammoth, facing left
+below snow
+
+boy riding a t-rex | child riding a dinosaur | kid on a tyrannosaurus
+> a laughing boy with a cowboy hat rides on a big green tyrannosaurus with sharp teeth
+person, child sitting laughing, orange shirt, brown hair, wearing cowboy hat
+on big the tyrannosaurus
+
+dinosaur chasing a car | t rex runs after a car | escape from the dinosaur
+> a huge green dinosaur with an open mouth runs after a small yellow car
+car, suv, yellow body
+left huge biped, long green body, lime belly, open mouth, long thick legs
+below road
+
+girl and her pet dinosaur | walking a dinosaur | child with a baby dinosaur
+> a girl in a pink dress walks with a small lime green baby dinosaur on a leash
+person, child walking smiling, magenta dress, ponytail brown hair
+leash big the baby dinosaur
+below grass
+
+saving a stranded whale | helping a whale on the beach | people rescue a whale
+> two people with blue buckets pour water over a huge blue whale that lies on golden sand
+fish, tall blue body, sky belly, whale tail, small fins
+left small person, reaching sad, yellow coat, long brown hair, holding cyan bucket
+right small person, reaching sad, red coat, brown hair, facing left, holding cyan bucket
+below sand
+
+whale watching | tourists see a whale from a boat | whale next to a small boat
+> two waving people in a small red boat next to the huge tail and back of a blue whale
+person, waving surprised, yellow shirt, brown hair
+right person, cheering surprised, orange dress, long black hair
+in boat
+right big the blue whale, facing left
+
+kraken attacking a ship | giant octopus sinks a pirate ship | sea monster attack
+> a huge red octopus with long curled arms grabs a brown pirate ship with white sails
+octopus, narrow crimson head, ten long spread curled red arms, yellow eyes
+top big the pirate ship
+
+seal playing with a ball | sea lion show | seal trainer at the zoo
+> a grey seal balances a red ball on its nose, a trainer in blue raises his arm
+the seal with a ball
+left person, waving laughing, blue shirt, white trousers, brown hair
+
+swimming with dolphins | child rides a dolphin | dolphin jumps over a boy
+> a laughing child holds on to a big blue dolphin that jumps out of the water
+person, child sitting laughing, skin shirt, orange shorts, yellow hair
+on big the dolphin
+below sea
+
+girl with a ladybug on her hand | ladybug on a finger | child looks at a ladybird
+> a girl in a yellow dress looks at a big red ladybug with black dots on her hand
+person, child reaching surprised, yellow dress, long brown hair, holding the ladybug
+
+riding a giant snail | gnome on a snail | man rides a snail
+> a small gnome with a red pointed hat and a white beard sits on the spiral shell of a big yellow snail
+person, dwarf sitting smiling, blue shirt, brown trousers, long white beard, wearing red party hat
+on object, big brown disc, big cream spiral front, huge long low amber pillow bottom, tall narrow amber pillow top right of pillow
+
+monkey steals a banana | cheeky monkey takes a mans banana | monkey and banana thief
+> a brown monkey with a curled tail holds a yellow banana, an angry man in green points at it
+person, pointing angry, green shirt, tan shorts, brown hair
+right cub, waving, brown body, cream belly, side ears, curled tail, holding banana
+
+organ grinder with a monkey | street musician and his monkey | monkey with a hat dances to music
+> a monkey with a red hat waves on a golden music box with wheels, an old man in a coat stands beside it
+object, gold box, red band, two big brown wheels
+top big cub, waving, brown body, cream belly, side ears, wearing red party hat
+left big person, reaching smiling, brown coat, long silver beard, wearing black top hat
+
+gorilla on a skyscraper | giant ape on a tower | huge gorilla climbs a high building
+> a huge dark gorilla spreads his arms on top of a tall blue building, two yellow planes fly above
+the gorilla
+on small building, narrow tall sky block, yellow windows
+above two small the biplane, yellow
+
+girl feeding a deer | child and deer in the forest | deer eats from her hand
+> a girl in a red coat holds a green leaf out to a tan deer on the green grass
+person, child reaching smiling, red coat, long brown hair, holding green leaf
+right big the deer, facing left
+below grass
+
+hunter and a stag | hunter in the forest | man with a bow hunts a deer
+> a hunter with a green hat aims his bow at a big orange stag with cream antlers
+person, reaching, olive shirt, brown trousers, short brown beard, wearing green cowboy hat, holding bow
+right big the stag, facing left
+below grass
+
+girl with a red hood meets a wolf | wolf in the forest talks to a little girl | child with a basket and a wolf
+> a small girl in a red robe with a basket stands in front of a big grey wolf with a bushy tail
+person, child reaching smiling, red robe, long brown hair, wearing red beanie, holding small brown bucket
+right big animal, standing, stout grey body, long legs, white muzzle, pointed ears, bushy tail, facing left
+below grass
+
+wolf chases a pig to its house | hungry wolf and a little pig | pig runs home from the wolf
+> a grey wolf runs after a small pink pig that flees to a house with a red roof
+animal, running, slim grey body, long legs, white muzzle, pointed ears, bushy tail
+right small the running pig
+right the house
+
+two children at a gingerbread house | gingerbread house | two kids at a candy house
+> two small children stand in front of a brown house with a pink roof, white icing and colorful sweets
+person, child pointing surprised, green shirt, brown shorts, yellow hair
+left person, child smiling, red dress, ponytail yellow hair
+right huge object, brown block, big pink roof top, white icing, sprinkles, white door
+
+girl meets three bears | three bears and a little girl | child waves at three bears
+> three brown bears sit in a row, a small girl with golden curls waves at them
+three cub, brown body, tan belly, round ears
+left person, child waving surprised, sky dress, curly gold hair
+
+a man fishing with a bear | bear and fisherman | bear steals the fish
+> a brown bear holds a cyan fish and stands next to a surprised fisherman at the blue water
+person, reaching surprised, yellow coat, wearing green cowboy hat, holding fishing rod
+right cub, standing, brown body, tan belly, round ears, holding fish
+below sea
+
+bear cub hugging a man | man hugs a bear | friendship between a man and a bear
+> a big brown bear and a small man in red hug each other, a heart floats above them
+person, hugging loving, red shirt, brown hair
+close big cub, hugging, brown body, tan belly, round ears
+above small object, red heart
+
+panda eating bamboo with a zookeeper | zoo keeper feeds a panda | feeding the panda
+> a zookeeper in green holds a green bamboo stick out to a big black and white panda
+person, reaching smiling, green shirt, tan trousers, wearing green baseball cap, holding tall thin lime pole
+right the panda
+
+girl with a koala | koala hug | little girl wants to hug a koala
+> a girl in a yellow dress stretches out her arms to a big grey koala with round ears
+person, child hugging smiling, yellow dress, long brown hair
+right the koala
+
+boy and a hedgehog | child finds a hedgehog in the garden | hedgehog visits a little boy
+> a small boy kneels on the grass in front of a round brown hedgehog with spikes
+person, child kneeling surprised, orange shirt, brown hair
+right the hedgehog, facing left
+below grass
+
+squirrel takes a nut from a childs hand | feeding a squirrel | child and squirrel in the park
+> a small girl holds a brown nut out to a red squirrel with a huge bushy tail
+person, child kneeling smiling, mint shirt, long brown hair, holding small brown egg
+right the squirrel, facing left
+below grass
+
+man riding an ostrich | ostrich race | riding on an ostrich
+> a laughing man with a red helmet rides on a big ostrich with long legs and a long neck
+person, riding laughing, yellow shirt, wearing red helmet
+on big the ostrich
+below sand
+
+boy riding a pig | pig race | child on a pink pig
+> a laughing boy with a straw hat rides on a running pink pig over green grass
+person, child riding laughing, blue shirt, red shorts, wearing cowboy hat
+on animal, running, stout pink body, short legs, no neck, short broad snout, pointed ears, curly tail
+below grass
+
+sheep shearing | farmer cuts the wool of a sheep | sheep gets a haircut
+> a farmer with a straw hat and big scissors stands next to a fluffy white sheep on the grass
+person, reaching smiling, red shirt, navy trousers, wearing cowboy hat, holding scissors
+right big the sheep, facing left
+below grass
+
+chicken farm | woman feeding chickens | farmers wife with hens
+> a woman with an apron and a bucket feeds two white hens and a yellow chick
+person, reaching smiling, green dress, white apron, brown bun hair, holding silver bucket
+right two small the hen, facing left
+right tiny the chick
+below grass
+
+rooster wakes up a man | rooster crows in the morning | cock a doodle doo
+> a big colorful rooster stands in front of an angry man with wild hair, the yellow sun rises above
+the rooster
+left person, cheering angry, sky shirt, sky trousers, brown afro hair
+above small the sun
+
+lizard scares a tourist | iguana on holiday | woman afraid of a lizard
+> a big green lizard with orange spikes creeps over the sand, a woman with a huge hat jumps back
+person, jumping surprised, rose dress, long brown hair, wearing sombrero
+right big the iguana, facing left
+below sand
+
+parrot sits on a mans head | man with a macaw | talking parrot
+> a big red and blue parrot sits on the head of a laughing man in a green shirt
+person, laughing, lime shirt, tan shorts, short brown beard
+carrying big the parrot
+
+ufo abducts a man | man gets abducted by alians | alien abduction
+> a silver ufo with a yellow light beam floats above a screaming man in a green shirt
+person, cheering surprised, green shirt, brown hair
+above huge the ufo
+
+man meets an alien | first contact with aliens | shaking hands with an alien
+> a man in a white coat reaches out his hand to a small green alien with huge dark eyes
+person, pointing surprised, white coat, brown hair
+right the alien
+
+astronaut fishing on the moon | fishing for stars | astronaut catches a star
+> an astronaut sits on a golden crescent moon and fishes with a long rod
+person, sitting, white spacesuit, cyan details, holding fishing rod
+on moon
+
+astronaut and his dog on the moon | dog in space | astronaut walking a dog
+> an astronaut in white and a tan dog stand on a big grey moon with craters
+person, waving, white spacesuit, orange details
+right small the dog
+on object, wide grey dome, silver dots
+
+fairy sitting on a mushroom | little fairy on a toadstool | elf on a red mushroom
+> a small fairy with yellow hair and a magic wand sits on a huge red mushroom with white dots
+person, child sitting smiling, pink dress, long yellow hair, holding wand
+on object, red mushroom
+below grass
+
+garden gnome with a wheelbarrow | gnome working in the garden | dwarf in the garden
+> a gnome with a red pointed hat and a long white beard pushes a red wheelbarrow with flowers
+person, dwarf pushing smiling, blue shirt, brown trousers, long white beard, wearing red party hat
+right the wheelbarrow
+below grass
+
+genie in a bottle | genie comes out of the lamp | three wishes
+> a blue genie rises out of a small golden lamp, a boy in white looks up surprised
+the genie
+below small object, wide gold oval, gold spout left, gold handle right, gold lid
+right small person, child cheering surprised, white shirt, red trousers, black hair
+
+ghost scares a man | man afraid of a ghost | haunted by a ghost
+> a big white ghost floats in front of a screaming man with his arms in the air
+person, cheering surprised, orange shirt, brown hair
+right big the ghost
+
+vampire with bats | vampire night | vampire at full moon
+> a vampire with a red cape stands under a full moon between two purple bats
+the vampire
+left small the bat
+right small the bat
+above the full moon
+
+zombie chasing a man | running from a zombie | zombie attack
+> a green zombie with stretched out arms runs after a screaming man in red
+person, running surprised, red shirt, brown hair
+left person, pushing zombie, brown shirt, grey trousers, green hair
+
+skeleton playing guitar | dancing skeleton musician | day of the dead party
+> a white skeleton with a big yellow hat plays a red guitar next to a woman in a red dress
+person, dancing, bones, wearing sombrero, holding guitar
+right person, dancing smiling, red dress, long black hair, wearing flower crown, facing left
+
+angel and devil | good and evil | angel versus devil
+> a white angel with a halo and a red devil with a trident stand face to face
+the angel
+right the devil, facing left
+
+ice queen with a polar bear | winter queen and her bear | queen of the ice
+> a queen in a long cyan gown with a silver crown stands next to a big white polar bear
+person, reaching smiling, cyan gown, long white hair, wearing silver crown, holding snowflake
+right big the polar bear
+below snow
+
+knight rescues the princess from the tower | princess in the tower | prince and princess at the castle
+> a knight with a sword stands below a tall tower, a princess with long yellow hair waves from its top
+person, waving smiling, pink dress, long yellow hair, wearing crown
+on small building, narrow towering silver crenel block, blue windows
+left big person, reaching smiling, silver armor, silver trousers, wearing silver helmet, holding sword
+
+mermaid on a rock and a ship | sailors hear a mermaid sing | mermaid sings for the sailors
+> a mermaid with long red hair sits on a grey rock, a brown pirate ship sails by
+person, waving smiling, violet shirt, green fish tail, long red hair
+on small object, grey rock
+right huge the pirate ship
+
+viking and his ship | viking warrior in front of a longship | vikings arrive
+> a viking with a brown beard, a helmet and an axe stands next to a ship with a red striped sail
+the viking
+right huge ship, viking, brown hull, cream sails, red stripes
+
+ninja against samurai | ninja fights a samurai | ninja vs samurai
+> a dark ninja with a red mask kicks at a samurai in red armor with a long sword
+person, kicking masked, black shirt, black trousers, red details
+right person, reaching angry, red armor, black trousers, black bun hair, facing left, holding sword
+
+duel in the wild west | two cowboys in a duel | showdown at high noon
+> two cowboys with big hats stand face to face on golden sand under a hot yellow sun
+person, pointing angry, red shirt, brown trousers, wearing brown cowboy hat
+right person, pointing angry, black coat, black trousers, short black beard, wearing black cowboy hat, facing left
+above small the sun
+right small object, green cactus
+below sand
+
+king with his lion | king and lion | lion next to the king
+> a king in a red robe with a golden crown and a staff stands next to a sitting golden lion
+the king
+right the sitting lion
+
+queen walking her corgis | queen and corgi | old queen with her dogs
+> an old queen in a mint green dress with a crown walks behind two small orange corgis
+person, walking smiling, mint dress, silver bun hair, wearing gold crown
+right two small the corgi
+below grass
+
+girl and her robot dog | robot dog | child plays with a robot dog
+> a girl in an orange dress kneels in front of a silver robot dog with cyan eyes
+person, child kneeling smiling, orange shirt, ponytail brown hair
+right animal, sitting, stout silver body, straight snout, pointed ears, thin tail, cyan eyes, facing left
+
+robot waiter serving coffee | robot brings a cup of coffee | robot butler
+> a big silver robot with cyan eyes holds a red cup of coffee for a sitting woman in green
+object, silver block, big silver block top, big cyan eyes front of block, silver arms, two silver legs, holding red cup
+right person, sitting smiling, green dress, long brown hair, facing left
+
+farmer driving a tractor | man on a tractor | tractor ride
+> a farmer with a straw hat and a red shirt drives a big green tractor over the grass
+person, sitting smiling, red shirt, blue trousers, wearing cowboy hat
+on the tractor
+below grass
+
+race driver wins the race | formula driver with a trophy | winner of the car race
+> a race driver in white with a red helmet cheers next to a red race car, a golden cup above
+person, cheering, white shirt, white trousers, wearing red helmet
+right big the race car
+above object, tall gold bowl, gold handle sides, small thick gold pole bottom, brown box bottom of pole
+
+grandma on a motorcycle | cool granny on a motorbike | old lady rides a chopper
+> a grandmother with a grey bun and sunglasses rides a red motorcycle
+person, riding laughing, violet dress, silver bun hair, wearing sunglasses
+on the motorcycle
+below road
+
+toddler on a tricycle | little kid on a trike | child rides a tricycle
+> a tiny laughing child with a yellow helmet rides on a red tricycle with yellow wheels
+person, child riding laughing, sky shirt, blue shorts, wearing yellow helmet
+on bike, trike, red frame, yellow wheels
+
+woman in a red convertible | driving with the top down | girl in a cabrio
+> a woman with long blond hair and sunglasses waves from a red convertible under a yellow sun
+person, waving laughing, white dress, long yellow hair, wearing sunglasses
+in the red convertible
+above small the sun
+below road
+
+pilot and his plane | pilot in front of an old airplane | old propeller plane with pilot
+> a pilot with a brown coat and a brown helmet waves next to a big red biplane with yellow wings
+person, waving smiling, brown coat, navy trousers, short black beard, wearing brown helmet
+right big the biplane
+
+boy and dog in a hot air balloon | kid flies with his dog in a balloon | balloon ride with a puppy
+> a waving boy and a tan dog look out of the basket of a big red and yellow balloon
+person, child waving laughing, green shirt, brown hair
+right cub, tan body, cream belly, floppy ears
+in hot air balloon
+
+boy on a flying carpet | magic carpet ride at night | prince on a flying carpet
+> a boy with a golden hat flies on a purple carpet under a golden moon and stars
+person, child sitting laughing, white shirt, red trousers, tan skin, black hair, wearing gold beanie
+on magic carpet
+above object, gold moon, small gold star left, small gold star right
+
+witch flying in front of the moon | witch on her broom at night | halloween witch
+> a witch with a pointed hat flies on her broom in front of a huge yellow moon
+person, riding laughing, purple dress, long orange hair, wearing witch hat
+on broom
+behind object, yellow disc
+
+wizard turns a man into a frog | magic spell gone wrong | man turned into a frog
+> a wizard in a blue robe raises his wand at a green frog with a black top hat, golden stars above
+person, reaching angry, blue robe, long white beard, wearing blue wizard hat, holding wand
+right small the frog, wearing black top hat
+above two tiny object, gold star
+
+strong man lifts a car | strongest man in the world | man holding a car over his head
+> a very strong man with a black beard lifts a small red car high above his head
+person, strong lifting angry, white shirt, black shorts, short black beard
+top huge the hatchback, red
+
+dwarf with a treasure | dwarf miner finds gold | dwarf with pickaxe and gold
+> a dwarf with a long orange beard and an axe stands next to a big chest full of gold
+person, dwarf reaching laughing, green shirt, brown trousers, long orange beard, wearing silver helmet, holding axe
+right the treasure chest
+
+boy catching fireflies | child with a lantern and glow worms | fireflies at night
+> a small boy with a glowing golden lantern stands between eight yellow lights in the dark
+person, child reaching smiling, green shirt, brown hair, holding lantern
+around eight tiny object, yellow disc
+
+man holding a snake | brave man holds a python | snake in his hand
+> a laughing man in a tan shirt holds a big green snake with a red tongue
+person, reaching laughing, tan shirt, brown trousers, short brown beard, holding the snake
+
+giant and a tiny man | small man meets a giant | giant looks down on a dwarf
+> a huge giant with a brown beard and green clothes waves at a tiny man in red
+person, giant waving laughing, green shirt, brown trousers, long brown beard
+right tiny person, waving surprised, red shirt, brown hair, facing left
+
+helicopter rescues a man from the sea | helicopter rescue | coast guard rescue
+> a red helicopter with a long rope flies above a man in yellow who waves in the blue sea
+person, swimming surprised, yellow shirt, brown hair
+above huge object, red oval, long thin red pole left, small white propeller left of pole, wide thin silver bar top, cyan disc front right, white rope bottom
+below sea
+
+rescue dog in the snow | saint bernard saves a man | avalanche dog
+> a big white and brown dog stands in the snow next to a man who lies there in a red coat
+animal, standing, stout white body, brown patches, thick legs, big head, short broad snout, floppy ears, bushy tail
+right person, lying smiling, red shirt, blue trousers, brown hair
+below snow
+
+child on a giant tortoise | riding a turtle | boy rides a tortoise
+> a small boy with a green cap rides on a giant tortoise with a brown shell
+person, child sitting laughing, orange shirt, wearing green baseball cap
+on big the giant tortoise
+below sand
+
+mermaid and a seahorse | mermaid meets a seahorse | mermaid waves at a huge sea horse
+> a mermaid with long pink hair and a cyan fish tail waves next to a big orange seahorse
+person, waving smiling, magenta shirt, cyan fish tail, long pink hair
+right big the seahorse, facing left
+
+boy waving at a steam train | child watches a steam locomotive | old steam train passes a boy
+> a big red steam train with grey smoke passes a small waving boy with a yellow cap
+train, steam, red body, gold trim, no wagons
+left small person, child waving laughing, blue shirt, wearing yellow baseball cap
+
+man riding a giant chicken | knight on a rooster | riding a huge rooster into battle
+> a small knight with a sword rides on a huge colorful rooster with a red comb
+person, sitting angry, silver armor, silver trousers, wearing silver helmet, holding sword
+on big the rooster

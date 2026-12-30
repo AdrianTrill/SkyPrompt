@@ -1,0 +1,378 @@
+pencil | a yellow pencil | sharp pencil
+> a yellow pencil with a pink eraser, a silver band and a pointed tan tip
+object, narrow tall thin yellow block, silver band top, pink block top, tan cone upside-down bottom, tilted right
+
+ruler | a school ruler
+> a long yellow ruler with dark marks along its upper edge
+object, long low yellow box, huge wide flat black comb front upper
+
+drawing compass | compass for drawing circles | pair of compasses
+> a silver drawing compass with two long pointed legs that meet at a round gold joint on top
+object, small gold ball, short thick silver pole top, huge silver blade upside-down tilted right bottom left, huge silver blade upside-down tilted left bottom right
+
+spiral notebook | notebook | exercise book
+> a tall blue notebook with a white label and a silver spiral along its left side
+object, tall blue box, white label, tall silver spring left
+
+a book | red book
+> a thick red book with a gold spine, a gold title and white pages
+object, red book
+
+open book | reading a book | an open old book
+> an open book with two white pages full of blue lines on a red cover
+object, red box, big white paper front left, big white paper front right
+
+push pin | drawing pin | thumbtack
+> a red push pin with a wide head and a long thin silver needle
+object, narrow red bucket upside-down, small thick red bar top, thick red bar bottom, long silver blade upside-down bottom of bar, tilted right
+
+sticky note | post it note | to do list
+> a yellow sticky note with a red pin on top says TO DO
+object, yellow block, small red ball front upper, blue text TO DO front lower
+
+clipboard | checklist | clipboard with a form
+> a brown clipboard holds a white sheet with blue lines under a silver clip
+object, tall brown box, huge white paper front, small silver box top
+
+briefcase | business bag | going to work
+> a wide brown briefcase with a dark handle and two gold locks
+object, wide brown box, black handle top, small gold block front left upper, small gold block front right upper
+
+learning the alphabet | abc on a board | first day of school
+> a wide green school board shows the big white letters ABC, two brown legs carry it
+object, wide forest box, yellow text ABC front, two long thick brown legs
+
+globe | school globe | world globe on a stand
+> a blue globe with green continents stands on a brown foot
+object, blue ball, big green cloud front left upper, green cloud front right lower, thick brown pole bottom, brown dome bottom of pole
+
+map with a location pin | city map | where are we on the map
+> a wide cream map with a blue river, a big red pin with a white dot stands in the middle
+object, wide cream box, thick blue zigzag, huge red drop upside-down top, small white disc front upper of drop
+
+location pin | gps marker | you are here
+> a big red map pin with a white dot, its point shows down
+object, red drop upside-down, white disc front upper
+
+compass | magnetic compass | which way is north
+> a round golden compass with a red needle that points up and a blue one that points down
+object, gold ring, narrow tall red triangle inside upper, narrow tall blue triangle upside-down inside lower, small white text N top
+
+love letter | valentine letter
+> a pink envelope with a big red heart in the middle
+object, pink envelope, big red heart front
+
+letter with a wax seal | old sealed letter
+> a cream envelope closed with a round red wax seal
+object, cream envelope, red disc front, small gold star front of disc
+
+air mail | flying letter | letter with wings
+> a white envelope with a red edge flies on two white wings
+object, white envelope, sky wings
+
+red post box | letter box | mailbox for letters
+> a tall red post box with a round top, a dark slot and a white label
+object, narrow tall red block, small red dome top, small thick black bar front upper, white label
+
+newspaper | the daily news | read the news
+> a white newspaper with the big dark word NEWS above grey lines and a grey picture
+object, tall white box, black text NEWS front upper, grey box front lower
+
+graduation | graduation cap | I graduated
+> a dark graduation cap with a gold tassel above a rolled diploma with a red ribbon
+object, graduation cap
+below object, long low cream pillow, big red ribbon front
+
+my desk at work | office desk | home office
+> a brown desk with two legs, a laptop and a red mug stand on it
+object, long thick brown bar, two long thick brown legs, laptop top, small red mug top right
+
+office chair | desk chair | swivel chair
+> a black office chair with a tall back, a thick seat and a silver foot with wheels
+object, tall black pillow, wide low black pillow bottom, thick silver pole bottom of pillow, silver bar bottom of pole, black wheels of bar
+
+fountain pen | a pen writes | signing with a pen
+> a slim navy fountain pen with a gold band and a pointed gold tip writes a wavy blue line
+object, narrow tall thin navy block, gold band, huge gold drop upside-down bottom, huge blue curve bottom of drop
+
+quill and ink | feather pen | writing with a feather
+> a long white feather stands tilted in a round blue ink pot
+object, blue pot, huge tall white leaf tilted right top
+
+set square | triangle ruler | geometry triangle
+> a lime triangle ruler with a dark triangular hole in the middle
+object, lime wedge, black wedge front lower
+
+stack of books | pile of books | books to read
+> three thick books in red, blue and yellow with white pages lie on top of each other
+object, wide low red box, white band, big wide flat blue box top, white band of box, huge flat yellow box top of box, white band of box
+
+books with an apple | teacher's desk | back to school
+> a red apple with a green leaf lies on two thick books in blue and orange with white pages
+object, wide low blue box, white band, huge flat orange box top, white band of box, red ball top of box, green leaf top of ball
+
+blackboard | chalkboard with math | math class
+> a wide green blackboard on two brown legs shows the white numbers 1+1
+object, wide forest box, white text 1+1 front, two long thick brown legs
+
+rubber stamp | approved stamp
+> a wide brown rubber stamp with a round handle and a red ink pad at the bottom
+object, wide low brown box, thick red bar bottom, short thick brown pole top, huge brown ball top of pole
+
+diploma | certificate | rolled up diploma with a ribbon
+> a rolled cream paper with a big red ribbon around its middle
+object, long low cream pillow, huge red ribbon front
+
+calendar | december 24 | what day is it
+> a white calendar page with a thick red top shows the big number 24
+object, white block, thick red band top, black text 24 front
+
+waste paper basket | trash can full of paper | bin
+> a grey basket with dark lines is full of white crumpled paper
+object, grey bucket, black grid, big white cloud top
+
+crayon | a red crayon | wax crayon
+> a thick red crayon with a pointed tip and two dark bands
+object, narrow tall thin red block, small red cone top, black band top, black band bottom, tilted right
+
+pencils in a cup | pen holder | colored pencils
+> a cyan cup holds a red, a yellow and a lime pencil with pointed tips
+object, cyan bucket, thick red blade top left, thick yellow blade top, thick lime blade top right
+
+abacus | counting frame | learning to count
+> a brown wooden frame with three rows of red, yellow and blue balls on silver bars
+object, brown frame, silver bar inside upper, five tiny red ball inside upper, silver bar inside, five tiny yellow ball inside, silver bar inside lower, five tiny blue ball inside lower
+
+test tubes | test tubes in a rack | chemistry lab
+> three narrow glasses with lime, magenta and cyan liquid stand in a brown rack
+object, wide low brown box, narrow tall white lime glass top left, narrow tall white magenta glass top, narrow tall white cyan glass top right
+
+chemistry flask | science experiment | bubbling flask
+> a lime glass flask, wide at the bottom with a narrow neck, cyan bubbles rise from it
+object, lime funnel upside-down, cyan bubbles
+
+boiling flask over a flame | chemistry experiment with fire
+> a round magenta flask with a white neck boils over a big orange flame, bubbles rise
+object, magenta ball, small white block top, big orange flame bottom, violet bubbles
+
+water molecule | h2o | molecule
+> a big red ball with two smaller white balls at its lower left and right
+object, red ball, white ball left lower, white ball right lower
+
+prism and rainbow | light through a prism | physics of light
+> a white beam enters a cyan triangle on the left, red, yellow and blue beams leave it on the right
+object, cyan triangle, thin white bar left, thin red bar tilted left right upper, thin yellow bar right, thin blue bar tilted right right lower
+
+newton's cradle | swinging balls desk toy
+> five silver balls hang on white threads in a wide dark frame
+object, wide black frame, five white strings, five tiny silver ball inside lower
+
+microscope | looking through a microscope | lab microscope
+> a white microscope with a curved arm, a tilted dark tube, a small table and a wide base
+object, white moon, tall thick black pole tilted left right upper, small thick cyan bar right lower, thick black bar bottom
+
+telescope | looking at the stars | stargazing with a telescope
+> a sky blue telescope on three long dark legs points up to a golden star
+object, long flat sky box tilted left, three huge black legs
+above tiny object, gold star
+
+syringe | vaccine | flu shot
+> a white syringe filled with cyan liquid, with a thin silver needle below and a dark plunger on top
+object, narrow tall thin white block, big tall cyan block front lower, silver pole bottom, huge black pole top, thick black bar top of pole, tilted right
+
+pill | a capsule | take your medicine
+> a big tilted capsule, one half is red and the other half is white
+object, red pillow, huge white pillow right, tilted left
+
+pill bottle | bottle of pills | medicine
+> an orange pill bottle with a white lid and a white label with a red cross
+object, tall orange box, big low white box top, big white block front, red plus front of block
+
+band aid | plaster | bandage for a small cut
+> a tan sticking plaster with a white middle and small brown dots, slightly tilted
+object, wide low peach pillow, white block front, brown dots of block, tilted left
+
+first aid kit | first aid box
+> a wide red first aid box with a big white cross and a dark handle
+object, wide red box, huge white plus front, black handle top
+
+wheelchair | a wheelchair
+> a blue wheelchair with one big silver wheel and a tiny wheel in front
+object, blue chair, big silver wheel front lower, tiny silver wheel bottom right
+
+heartbeat on a monitor | ecg | heart rate monitor
+> a dark monitor shows a lime zigzag line and a small red heart
+object, wide black box, big navy screen, big lime zigzag, small red heart front right upper
+
+x-ray of a hand | xray picture
+> a dark blue x-ray picture shows a big white hand
+object, tall navy block, huge white hand front
+
+blood donation | give blood | blood drop
+> a big red drop of blood with a white cross
+object, red drop, white plus front lower
+
+stethoscope | doctor's stethoscope
+> a dark stethoscope, two curved tubes join and bend to the side with a round silver disc at the end
+object, black arch upside-down, huge black hook bottom, silver disc left lower of hook
+
+hospital bed | sick in bed | bed in the hospital
+> a white hospital bed with a silver headboard, a cyan pillow and a blue blanket, a red cross above it
+object, long flat white box, tall narrow silver box left, small low cyan pillow top left, small low blue dome top right, four short silver legs
+above tiny object, red plus
+
+round glasses | reading glasses | eyeglasses
+> round golden glasses with two big rings and a small bridge between them
+object, two gold ring, small gold pole front lying
+
+face mask | medical mask | surgical mask
+> a sky blue face mask with white folds and a round white loop on each side
+object, sky pillow, three thin white stripes, white ring sides
+
+wallet | purse with money
+> a brown wallet with a gold button, a lime banknote looks out on top
+object, wide brown box, big wide low lime box top, thick rust band, small gold disc front right
+
+shopping bag | shopping bag with sale | bargain shopping
+> a tall magenta paper bag with a handle and the white word SALE
+object, tall magenta block, magenta strap, white text SALE front
+
+price sign fifty percent off | half price | discount
+> a red star-shaped sign with many points shows the white number 50
+object, red disc, twelve short red spikes, white text 50 front
+
+barcode | product code
+> a white label with a row of dark upright lines
+object, wide white box, eight thin black bars
+
+scales of justice | justice | balance scale | law
+> a golden scale, two bowls hang on threads from a long bar on a golden pole
+object, long thick gold pole, huge gold bar top, tiny white rope bottom left of bar, big gold bowl bottom of rope, tiny white rope bottom right of bar, big gold bowl bottom of rope, gold dome bottom
+
+open sign | the shop is open | we are open
+> a wide red sign on a dark string with the white word OPEN
+object, wide red box, black strap, white text OPEN front
+
+judge's gavel | gavel | court is in session
+> a brown wooden judge's hammer with two gold bands is tilted above a round wooden block
+object, thick brown pole, huge rust box top, two gold bars of box, tilted right
+right tiny object, wide low brown box
+
+magnifying glass | searching | detective's magnifying glass
+> a round cyan glass in a silver ring with a thick brown handle, slightly tilted
+object, silver ring, big sky disc inside, thick brown pole bottom, tilted left
+
+referee whistle | whistle | sports whistle
+> a silver whistle with a round body, a mouthpiece on the right and a red cord
+object, silver ball, silver box right upper, black disc front, red strap
+
+school bell | hand bell | ringing the bell
+> a golden hand bell with a brown handle, slightly tilted
+object, gold bell, thick brown pole top, tilted right
+
+top marks | grade a plus | I passed the test
+> a white sheet of paper with the big red letter A+
+object, tall white block, red text A+ front
+
+alphabet blocks | abc toy blocks | learning letters
+> three colorful toy blocks with the white letters A, B and C, the last one is on top
+object, red block, white text A front
+right object, blue block, white text B front
+top big object, green block, white text C front
+
+puzzle pieces | jigsaw puzzle | two pieces fit together
+> a green and an orange puzzle piece lie side by side
+object, green puzzle
+right object, orange puzzle
+
+mortar and pestle | pharmacy bowl | grinding herbs
+> a grey stone bowl on a foot with a thick brown stick that leans to the right
+object, grey bowl, big thick brown pole tilted right top, thick grey bar bottom, green leaves top left
+
+pharmacy sign | green cross | pharmacy
+> a big green cross with a white cross in the middle shines
+object, green plus, big white plus front
+
+coffee mug for the boss | best boss mug
+> a big white mug with the red word BOSS and white steam
+object, white mug, red text BOSS front, white steam
+
+paper boat | origami boat | little paper ship
+> a white paper boat with a pointed middle floats on cyan waves
+object, wide white hull, silver triangle top, cyan water
+
+ballot box | election | go vote
+> a blue box with the white word VOTE, a white paper falls in on top
+object, wide blue box, white paper top, white text VOTE front
+
+cash machine | atm | getting money from the bank
+> a tall blue cash machine with the white letters ATM, a dark screen and a lime banknote below
+object, tall blue block, white text ATM front upper, black box front, lime box front lower
+
+market stall | fruit stand | farmers market
+> a brown market stall with three oranges under a wide red roof on two poles
+object, wide low brown box, two thick brown pole top, big red canopy top of pole, three small orange ball top
+
+iv drip | infusion | drip in the hospital
+> a big cyan bag hangs from a tall silver stand, cyan drops fall out of it
+object, long thick silver pole, huge silver bar top, big tall cyan pillow bottom right of bar, cyan drops of pillow, silver bar bottom
+
+eye chart | eye test | at the eye doctor
+> a tall white board with a big dark letter E on top and smaller letters below
+object, tall white block, tiny black text E front upper, small black text T O Z front lower
+
+toothache | tooth with a hole | bad tooth
+> a white tooth with a small dark hole at its upper right makes a sad face
+object, white tooth, sky eyes, big red frown, tiny black disc front right upper
+
+stacks of coins | saving money | growing savings
+> three piles of golden coins, each one is higher than the one before, a coin floats above them
+object, low gold block, three rust stripes
+right object, gold block, five rust stripes
+right big object, tall gold block, eight rust stripes
+above tiny object, gold disc
+
+banknote | a one hundred bill | paper money
+> a wide green banknote with a white oval in the middle that shows the number 100
+object, wide green box, big white oval front, forest text 100 front of oval
+
+piggy bank | saving money in a piggy bank
+> a pink pig with short legs and a curly tail, a golden coin floats above its back
+animal, standing, stout pink body, short legs, no neck, big head, flat broad snout, magenta muzzle, pointed ears, curly tail
+above tiny object, gold disc
+
+credit card | bank card | debit card
+> a wide purple bank card with a golden chip and a white number below
+object, wide indigo box, small gold box front left upper, small white text 1234 front lower
+
+shopping cart | shopping trolley | supermarket cart
+> a silver shopping cart with a dark grid, a long red handle on the left and two dark wheels
+object, tall silver hull, black grid, long thick red pole left upper, silver bar bottom, black wheels of bar
+
+cash register | cashier | paying at the shop
+> a grey cash register with white keys, a dark display with big lime numbers and a golden drawer
+object, wide low grey box, white keys, big low black box top, lime text 9.99 front of box, huge flat gold box bottom
+
+strong magnet | magnetism | magnet pulls metal
+> a red magnet with white tips points up and pulls a silver gear, yellow lightning at its sides
+object, red magnet upside-down, silver gear top floating, yellow bolt sides upper
+
+water cooler | office water dispenser
+> a white water cooler with a big cyan bottle on top, a red and a blue button
+object, narrow tall white block, cyan bucket upside-down top, tiny red disc front left upper, tiny blue disc front right upper
+
+growing chart | profits are going up | bar chart
+> three bars in red, yellow and green stand on a silver line, each is higher than the one before
+object, long silver bar, small low red block top left, small tall yellow block top, narrow tall green block top right
+
+filing cabinet | drawers full of files
+> a tall grey cabinet, two white lines divide its three drawers, each has a dark handle
+object, tall grey block, two white stripes, small black bar front upper, small black bar front, small black bar front lower
+
+small shop | corner shop | little store
+> a cream shop with a red and white striped awning, two cyan windows and a brown door
+object, wide cream box, huge flat red box top, six white bars of box, small cyan block front left, small cyan block front right, brown door
+
+money bag | sack full of money | bag of gold
+> a tan sack tied with a red ribbon near its top, a big golden coin shines on it
+object, tan pear, red ribbon front upper, gold disc front lower

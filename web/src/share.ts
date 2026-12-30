@@ -5,7 +5,7 @@ import { refusal } from './match/manners.ts';
 import { parseShape, type Shape } from './shape.ts';
 
 export type Shared =
-  | { kind: 'recipe'; title: string; recipe: string }
+  | { kind: 'recipe'; title: string; recipe: string; uses?: Readonly<Record<string, string>> } // with the recipes behind "the cat"
   | { kind: 'shape'; shape: Shape } // from a language model that writes the parts itself
   | { kind: 'text'; text: string };
 
@@ -38,7 +38,7 @@ async function through(bytes: Uint8Array, stream: TransformStream<BufferSource, 
 
 /** What goes behind the # of a link. */
 export async function pack(show: Shared): Promise<string> {
-  const short = show.kind === 'recipe' ? { n: show.title, r: shortest(show.recipe) } : show.kind === 'text' ? { t: show.text } : { p: show.shape };
+  const short = show.kind === 'recipe' ? { n: show.title, r: shortest(show.recipe), ...(show.uses && Object.keys(show.uses).length > 0 && { u: show.uses }) } : show.kind === 'text' ? { t: show.text } : { p: show.shape };
   return KEY + toText(await through(new TextEncoder().encode(JSON.stringify(short)), new CompressionStream('deflate-raw')));
 }
 
@@ -53,8 +53,9 @@ export async function unpack(hash: string): Promise<Shared | null> {
     if (typeof show.t === 'string' && show.t.trim() && [...show.t].length <= 60) return { kind: 'text', text: show.t };
     if (typeof show.r === 'string' && typeof show.n === 'string') {
       const title = show.n.replace(/\s+/g, ' ').slice(0, 80);
-      cook(title, show.r);
-      return { kind: 'recipe', title, recipe: show.r };
+      const uses = Object.fromEntries(Object.entries((show.u ?? {}) as Record<string, unknown>).filter((entry): entry is [string, string] => typeof entry[1] === 'string'));
+      cook(title, show.r, (name) => (Object.hasOwn(uses, name) ? uses[name] : undefined));
+      return { kind: 'recipe', title, recipe: show.r, ...(Object.keys(uses).length > 0 && { uses }) };
     }
     if (show.p) return { kind: 'shape', shape: parseShape(show.p) };
   } catch {

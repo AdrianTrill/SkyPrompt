@@ -1,0 +1,249 @@
+# Garden and farm tools
+
+shovel | spade | a garden shovel
+> a long brown wooden stick with a short handle on top and a pointed silver blade below
+object, long thick brown pole, huge silver shield bottom, small thick brown bar top
+
+rake | garden rake | raking leaves
+> a long brown stick with a wide red rake at the bottom that has many thin teeth
+object, long thick brown pole, huge red comb bottom
+
+wheelbarrow | a wheelbarrow full of soil
+> a red wheelbarrow full of brown earth with a big dark wheel, one leg and a long brown handle
+object, red hull, brown dome top, big black wheel bottom left, long thick brown pole tilted right right upper, short brown pole bottom right
+
+wheelbarrow full of pumpkins | pumpkin harvest | autumn harvest
+> three round orange pumpkins lie in a green wheelbarrow with a big dark wheel and a brown handle
+object, green hull, three orange ball top, big black wheel bottom left, long thick brown pole tilted right right upper, short brown pole bottom right
+
+watering can | watering the flowers | a green watering can
+> a green watering can with a long spout and a round handle, a pink flower grows beside it
+object, green bucket, green spout, green handle right
+left small flower, pink petals, yellow center
+
+garden hose | a hose with water coming out | water hose
+> a green garden hose is rolled up in a spiral, and blue drops of water fall from its end
+object, green spiral, three cyan drop bottom right
+
+
+cutting a rose | pruning shears | garden scissors with a flower
+> open scissors with green handles and silver blades cut a red flower with a green stem
+object, green scissors, big red flower top
+
+lawn mower | mowing the lawn
+> a red lawn mower with a dark motor, two big wheels and a long silver handle on green grass
+object, wide low red box, black dome top, big black wheels, long silver pole tilted right top right
+below grass
+
+axe in a tree stump | chopping wood | an axe stuck in a log
+> a silver axe sticks at an angle in the top of a thick brown tree stump
+object, brown can, big silver axe tilted right top
+
+chainsaw | chain saw
+> an orange motor with a dark handle on top and a long silver blade full of sharp teeth
+object, orange block, big wide low silver box right, silver spikes top of box, silver spikes bottom of box, black handle top
+
+hand saw | saw | a saw for branches
+> a long silver blade with eight sharp teeth below and a brown wooden handle on the right
+object, wide low silver box, eight silver spikes bottom, brown block right
+
+rubber boots | wellies | rain boots in a puddle
+> two green rubber boots stand side by side in blue water
+object, two green boot, blue water
+
+a packet of seeds | flower seeds
+> a tall pale paper bag with a green edge on top and a big red flower on its front
+object, tall cream block, thick green band top, big red flower front
+
+old milk can | milk churn | fresh milk from the farm
+> a big silver can with round shoulders, a narrow neck, a lid and two round handles
+object, tall silver pillow, silver box top, silver handle sides, silver plate top of box
+
+hay bale | a bale of hay with a pitchfork
+> a wide golden bale of hay with two brown ropes, loose straw on top and a silver fork in it
+object, wide amber box, two brown bars, amber hair, silver fork tilted right top right
+
+scarecrow | a scarecrow in the field
+> a scarecrow with a yellow head, a straw hat and a blue shirt on a long brown pole
+object, blue shirt, amber ball top, tan hat top of ball, long brown pole bottom, black eyes front of ball
+
+old well | a stone well | wishing well
+> a grey stone well with white joints, two brown posts and a pointed red roof
+object, wide grey box, white grid, two thick brown pole top, wide red roof top of pole
+
+beehive | a beehive with bees | honey bees at home
+> a golden beehive with brown rings and a dark hole, and three small bees fly around it
+object, amber egg, four brown stripes, small black disc front lower
+around three huge flyer, short stout yellow body, white bee wings, black stripes
+
+basket of eggs | fresh eggs from the farm | egg basket
+> a brown woven basket with a high handle, full of white eggs
+object, big brown bowl, amber grid, five white egg top, brown strap
+
+a rusty old bucket | leaking bucket | old bucket with a hole
+> a rusty red brown bucket with brown rings and a silver handle, blue drops of water fall out below
+object, rust bucket, silver handle top, brown stripes, three cyan drops
+
+cow bell | cowbell
+> a golden bell, wide at the bottom, with a small golden ball below and a brown strap on top
+object, gold lampshade, small brown strap top, small gold ball bottom
+
+garden gnome | a gnome with a red hat | gnome in the garden
+> a small garden gnome with a red pointed hat, a long white beard and a blue coat
+person, dwarf smiling, blue robe, long white beard, wearing red party hat
+
+pinwheel | a colorful pinwheel in the garden | wind spinner
+> three pink blades with a yellow middle turn on a long white stick
+object, magenta yellow propeller, white pole bottom
+
+# Plants and pots
+
+cactus in a pot | cactus | a blooming cactus
+> a green cactus with two arms and a pink flower on top in an orange pot
+object, green cactus, orange bucket bottom, pink star top
+
+snake plant | house plant | a plant with long pointed leaves
+> five tall pointed green leaves stand upright in a white pot
+object, white bucket, five tall green blade top
+
+potted plant | a plant on the windowsill | houseplant with big leaves
+> a plant with five big green leaves that spread out in an orange pot with a yellow zigzag
+object, orange bucket, five big green leaves top, zigzag
+
+sunflower in a pot | sunflower | a big sunflower
+> a big sunflower with a brown middle and yellow petals on a long green stem in an orange pot
+object, brown disc, twelve yellow petals, long green pole bottom, huge orange bucket bottom of pole
+
+a small sprout | seedling | a little plant grows
+> a thin green stem with two green leaves grows out of a brown hill of earth
+object, brown hill, green pole top, two big green leaves top of pole
+
+hanging plant | a plant hanging from the ceiling
+> a white bowl full of green leaves hangs on a white rope, and thin green leaves hang down
+object, white bowl, green dome top, white strap top, long green fringe
+
+topiary | a bush cut into balls | round garden bush in a pot
+> a big and a small round green ball, one on the other, on a brown stem in an orange pot
+object, big green ball, green ball top, short thick brown pole bottom, huge orange bucket bottom of pole
+
+tomato plant | growing tomatoes | tomatoes on the balcony
+> a tall green bush with round red tomatoes grows in an orange pot
+object, orange bucket, huge green egg top, big red dots front of egg
+
+herbs in a pot | basil | fresh herbs for the kitchen
+> a bushy bright green herb grows in a white pot with a green heart on it
+object, white bucket, green cloud top, green heart front
+
+palm in a pot | indoor palm tree
+> a small palm tree with long green leaves stands in an orange pot
+tree, green palm crown
+on small object, orange bucket
+
+bonsai | bonsai tree | tiny japanese tree
+> a little tree with flat green clouds of leaves and a brown trunk in a low blue pot
+tree, wide green cloud crown, short trunk
+on small object, wide sky hull
+
+terrarium | plants in a glass jar
+> a light blue glass jar with a golden lid, green leaves grow in brown earth inside
+object, sky jar, huge brown band bottom, big green leaf front, green leaf front left, green leaf front right
+
+# Fences, greenhouse and birds
+
+greenhouse | a glass house for plants
+> a light blue glass house with white bars and a pointed roof, green plants grow inside
+object, wide sky box, wide sky roof top, white grid, three green leaf front lower
+
+picket fence | white garden fence | fence
+> a white fence with five pointed wooden boards side by side and light blue gaps between them
+object, wide low white box, white spikes top, sky bars, white band
+
+garden gate | wooden gate
+> a brown wooden gate with upright golden boards and a round brown arch above it
+object, brown block, five amber bars, brown arch top
+
+brick wall with ivy | brick wall | garden wall
+> a wide red brown brick wall with pale joints, a green plant grows over its left corner
+object, wide rust box, cream grid, green cloud top left
+
+bird house | birdhouse | a little house for birds
+> a golden wooden bird house with a red roof and a round dark hole on a brown post
+object, amber block, red roof top, small black disc front, thick brown pole bottom
+
+bird nest | a nest with eggs | three eggs in a nest
+> a flat brown nest with a golden zigzag of straw and three light blue eggs in it
+object, wide low brown bowl, amber zigzag, three sky egg top
+
+bird bath | a bird takes a bath
+> a small blue bird stands on a wide grey stone bowl with a thick foot
+object, wide low grey bowl, thick grey pole bottom, big grey bar bottom of pole
+top small bird, short blue body, yellow beak
+
+garden fountain | fountain | a stone fountain with water
+> a wide silver bowl with a small bowl above it, and blue water splashes up
+object, wide silver bowl, thick silver pole top, big silver bowl top of pole, big cyan sparks top of bowl, blue band top
+
+# Picnic and camping
+
+picnic basket | a basket for the picnic
+> a wide golden woven basket with a brown handle and a red cloth that hangs over its edge
+object, wide amber box, brown grid, brown handle top, red icing
+
+picnic table | wooden table with benches | table in the park
+> a table on two brown legs with a red and white cloth and a golden basket on top
+object, long thick red bar, white bars, two long thick brown legs, small amber bowl top, small brown strap top of bowl
+
+tent under the moon | camping | a tent at night
+> an orange tent with a purple entrance, and a golden moon stands above it on the right
+object, orange tent
+above right small object, gold moon
+
+campfire | a fire in the woods | bonfire
+> a big orange fire with a yellow middle burns on two crossed brown logs
+object, big orange flame, thick brown pole lying tilted left bottom, thick brown pole lying tilted right bottom
+
+cooking over the campfire | a pot over the fire | stew on an open fire
+> a black pot with a handle hangs on a chain over three orange flames
+object, black pot, black handle top, silver chain top, three orange flame bottom
+
+camping lantern | lantern | a light for the tent
+> a green lantern with a silver handle, an orange flame burns behind its blue glass
+object, sky block, big orange flame front, green box bottom, green dome top, silver handle top of dome
+
+hiking backpack | backpack | ready for the hike
+> a tall green backpack with a light green pocket, a golden band and a red blanket on top
+object, tall green pillow, big lime pillow front lower, gold band, wide low red pillow top
+
+cool box | cooler | ice box for cold drinks
+> a wide blue box with a white lid, a white handle on top and a white snowflake on it
+object, wide blue box, white band top, white handle top, big white snowflake front
+
+flashlight | torch | a flashlight in the dark
+> a dark flashlight with a silver head shines a wide yellow beam of light upwards to the right
+object, thick black pole, huge silver bucket top, huge yellow bucket top of bucket, tilted right
+
+compass | a hiking compass | which way is north
+> a round dark compass in a golden ring, a red needle points up and a white one points down
+object, navy disc, big gold ring back, narrow red triangle front upper, narrow white triangle upside-down front lower
+
+thermos | thermos flask | hot tea for the road
+> a tall green bottle with a silver cup on top and a silver band, white steam rises from it
+object, tall green can, small silver bucket upside-down top, silver band, steam
+
+
+swing | a garden swing | swing set
+> a red seat hangs on two long ropes from a brown wooden bar
+object, long thick brown bar, two long tan pole bottom, big thick red bar bottom of pole
+
+pocket knife | swiss army knife
+> a red pocket knife with a white cross, and two silver blades stand out of it
+object, long red pillow, white plus front, silver blade tilted left top left, silver blade tilted right top right
+
+sleeping bag | a warm sleeping bag
+> a tall blue sleeping bag with a white pillow on top and a yellow zipper down the middle
+object, tall blue pillow, white pillow top, long yellow pole front
+
+toasting marshmallows | marshmallow over the fire | smores
+> a white marshmallow on a long brown stick is held over a big orange fire on a brown log
+object, long thick brown pole lying, white block left, tilted right
+below big object, orange flame, two brown pole lying bottom
