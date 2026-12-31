@@ -17,10 +17,10 @@
 import { parseShape, type Shape } from '../shape.ts';
 import { KITS, readOptions } from './kits.ts';
 import { isPhrases } from './lines.ts';
-import { area, finish, panel, placeModel, shade, tube, type Model, type Piece, type Point } from './pen.ts';
+import { area, ball, finish, panel, placeModel, shade, tube, type Model, type Piece, type Point } from './pen.ts';
 import { RIDES, SEATS } from './rides.ts';
 import { paint } from './paint.ts';
-import { RecipeError, isSketch, sketch } from './sketch.ts';
+import { RecipeError, bounds, isSketch, sketch } from './sketch.ts';
 import { READ, amount, hold, measure, readShort, readThing, wear, works, type Known } from './thing.ts';
 
 export { KITS } from './kits.ts';
@@ -108,9 +108,12 @@ function combine(first: Scene, connector: string, lines: readonly string[], know
     const b = measure(second);
     const [seatX, seatY, share] = (ride && SEATS[thing]) || [second.back[0], inside && ride ? 0.1 : second.back[1], inside ? 0.62 : 0.78];
     const scale = (share * b.size) / a.size / size;
-    const deep = inside ? 0.34 * (a.high - first.ground) * scale : 0.04 * b.size;
+    // Nobody sits deeper than the bottom of what they sit in.
+    const hull = second.pieces.reduce((most, piece) => (area(piece) > area(most) ? piece : most));
+    const foot = inside ? Math.min(a.low, first.ground) : first.ground;
+    const deep = inside ? Math.min(0.28 * (a.high - foot) * scale, Math.max(0.1, 0.94 * (seatY - bounds([hull]).low))) : 0.04 * b.size;
     // Whoever sits in something is behind its front.
-    const rider = placeModel(first, scale, seatX - ((a.left + a.right) / 2) * scale, seatY - first.ground * scale - deep, inside ? -0.24 * b.size * scale : 0);
+    const rider = placeModel(first, scale, seatX - ((a.left + a.right) / 2) * scale, seatY - foot * scale - deep, inside ? -0.24 * b.size * scale : 0);
     return { ...rider, pieces: inside ? [...rider.pieces, ...second.pieces] : [...second.pieces, ...rider.pieces], ground: second.ground, unit: unit * scale };
   }
   const place = connector === 'with' ? 'right' : connector;
@@ -266,9 +269,20 @@ function fit(pieces: readonly Piece[]): Piece[] {
   return kept;
 }
 
+/** In a large scene a face is only a few drones wide. Brows would cover its eyes then, and closed eyes become dots. */
+function plainFaces(pieces: readonly Piece[]): Piece[] {
+  const apart = Math.sqrt((0.87 * pieces.reduce((sum, piece) => sum + area(piece), 0)) / 2000); // the drones, more or less
+  return pieces.flatMap((piece) => {
+    if (piece.kind !== 'tube' || !['brow', 'eye'].includes(piece.name ?? '')) return [piece];
+    const { left, right } = bounds([piece]);
+    if (right - left > 4.5 * apart) return [piece];
+    return piece.name === 'brow' ? [] : [ball('eye', piece.color, piece.via?.[0] ?? piece.from, [1.4 * apart, 1.4 * apart, 0.02])];
+  });
+}
+
 /** Turns a recipe into a shape. Throws a RecipeError or a ShapeError that says what is wrong. */
 export function cook(name: string, recipe: string, known: Known = unknown): Shape {
   const model = readScene(recipe, known);
   // The core moves every shape to its place, so only the size matters here: 4 units keep two decimals precise enough.
-  return parseShape(finish(name, paint(fit(placeModel(model, 4 / measure(model).size).pieces))));
+  return parseShape(finish(name, paint(fit(plainFaces(placeModel(model, 4 / measure(model).size).pieces)))));
 }

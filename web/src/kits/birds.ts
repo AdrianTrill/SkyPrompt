@@ -115,7 +115,8 @@ export const WINGS: Record<string, readonly (readonly [number, number])[]> = {
   feather: [[0.08, 0.36], [0.36, 0.62], [0.62, 0.66], [1, 0.34], [0.95, 0.14], [0.86, 0.12], [0.8, -0.06], [0.68, -0.05], [0.6, -0.22], [0.44, -0.18], [0.34, -0.32], [0.08, -0.34]],
   angel: [[0.08, 0.2], [0.3, 0.95], [0.62, 1.2], [0.98, 0.98], [0.9, 0.62], [0.94, 0.3], [0.76, 0.16], [0.76, -0.14], [0.56, -0.2], [0.5, -0.46], [0.28, -0.4], [0.1, -0.3]],
   bat: [[0.08, 0.3], [0.28, 0.52], [0.5, 0.92], [1, 0.5], [0.96, -0.3], [0.76, 0], [0.6, -0.44], [0.44, -0.1], [0.28, -0.5], [0.08, -0.24]],
-  dragon: [[0.08, 0.34], [0.3, 0.86], [0.42, 1.18], [0.72, 1.02], [1, 0.5], [0.98, -0.12], [0.8, 0.12], [0.68, -0.34], [0.5, 0], [0.36, -0.44], [0.24, -0.08], [0.08, -0.2]],
+  // The arm goes up to the wrist, which has a claw. From there four bones go to the tips.
+  dragon: [[0.08, 0.3], [0.2, 0.82], [0.36, 1.26], [0.4, 1.5], [0.46, 1.28], [0.78, 1.24], [1.08, 1.02], [0.98, 0.6], [1.15, 0.22], [0.9, 0.08], [0.92, -0.4], [0.66, -0.14], [0.5, -0.52], [0.3, -0.2], [0.08, -0.26]],
 };
 
 export function flyer(o: Flyer): Model {
@@ -129,8 +130,13 @@ export function flyer(o: Flyer): Model {
   const feathered = o.wings === 'feather' || o.wings === 'angel';
   if (o.tail === 'fan') for (const k of [-2, 2, -1, 1, 0]) pieces.push(strip('tail', k % 2 ? shade(wing, 0.8) : wing, [[k * w * 0.05, -h * 0.34], toward([0, -h * 0.3], -90 + k * 13, h * 0.46), toward([0, -h * 0.3], -90 + k * 13, h * 0.82 - Math.abs(k) * 0.05)], [w * 0.22, w * 0.34, w * 0.3]));
   if (o.tail === 'fork') for (const k of [-1, 1]) pieces.push(strip('tail', wing, [[k * w * 0.1, -h * 0.3], [k * w * 0.2, -h * 0.74], [k * w * 0.62, -h * 1.24]], [w * 0.3, w * 0.34, w * 0.12]));
-  if (o.tail === 'long' || o.tail === 'spade') pieces.push(strip('tail', o.color, [[0, -h * 0.34], [0.12, -h * 0.85], [-0.12, -h * 1.25], [0.12, -h * 1.62]], [w * 0.56, w * 0.34, w * 0.24, 0.12]));
-  if (o.tail === 'spade') pieces.push(panel('tail tip', o.accent, [[0.12, -h * 1.5], [-0.16, -h * 1.7], [0.2, -h * 2.0], [0.44, -h * 1.66]], { weight: 1.3 }));
+  const dragon = o.wings === 'dragon';
+  if (dragon && (o.tail === 'long' || o.tail === 'spade')) {
+    const wag: Extra = { move: swing([0, -h * 0.4], 4) };
+    pieces.push(strip('tail', o.color, [[0, -h * 0.3], [w * 0.3, -h * 0.78], [w * 0.12, -h * 1.16], [-w * 0.62, -h * 1.32], [-w * 1.3, -h * 1.1], [-w * 1.62, -h * 0.74]], [w * 0.7, w * 0.5, w * 0.38, w * 0.3, w * 0.22, w * 0.12], wag));
+    if (o.tail === 'spade') pieces.push(panel('tail tip', o.accent, ([[-1.56, -0.76], [-1.28, -0.62], [-1.74, -0.24], [-2.06, -0.66], [-1.7, -0.72]] as const).map(([x, y]): Point => [x * w, y * h]), { ...wag, weight: 1.3 }));
+  } else if (o.tail === 'long' || o.tail === 'spade') pieces.push(strip('tail', o.color, [[0, -h * 0.34], [0.12, -h * 0.85], [-0.12, -h * 1.25], [0.12, -h * 1.62]], [w * 0.56, w * 0.34, w * 0.24, 0.12]));
+  if (o.tail === 'spade' && !dragon) pieces.push(panel('tail tip', o.accent, [[0.12, -h * 1.5], [-0.16, -h * 1.7], [0.2, -h * 2.0], [0.44, -h * 1.66]], { weight: 1.3 }));
   switch (o.wings) {
     case 'butterfly':
     case 'moth': {
@@ -152,7 +158,8 @@ export function flyer(o: Flyer): Model {
     case 'dragon': {
       const outline = at(WINGS[o.wings]!);
       pieces.push(panel('wings', wing, outline, flap));
-      for (const k of o.wings === 'bat' ? [4, 6] : [5, 7, 9]) pieces.push(tube('wing bones', o.accent, [outline[0]!, [outline[2]![0], outline[2]![1] * 0.98], outline[k]!], 0, 0, { ...flap, weight: 1.6 }));
+      if (dragon) pieces.push(...[6, 8, 10, 12].map((k) => tube('wing bones', o.accent, [outline[2]!, outline[k]!], 0, 0, { ...flap, weight: 1.6 })), strip('wing arm', o.color, [outline[0]!, outline[1]!, outline[2]!], [0.3, 0.2, 0.14], flap));
+      else for (const k of [4, 6]) pieces.push(tube('wing bones', o.accent, [outline[0]!, [outline[2]![0], outline[2]![1] * 0.98], outline[k]!], 0, 0, { ...flap, weight: 1.6 }));
       break;
     }
     default: {
@@ -174,9 +181,12 @@ export function flyer(o: Flyer): Model {
     }
   }
   const wings = pieces.splice(0);
-  if (o.wings === 'dragon') pieces.push(strip('legs', o.color, [[w * 0.26, -h * 0.26], [w * 0.8, -h * 0.4], [w * 0.62, -h * 0.68]], [0.26, 0.24, 0.16], { mirror: 'x' }));
-  pieces.push(feathered || o.wings === 'dragon' ? smooth('body', o.color, [[0, h * 0.5], [w * 0.36, h * 0.36], [w * 0.5, h * 0.08], [w * 0.36, -h * 0.28], [0, -h * 0.5], [-w * 0.36, -h * 0.28], [-w * 0.5, h * 0.08], [-w * 0.36, h * 0.36]], { weight: 1.1 }) : blob('body', o.color, [0, 0], [w, h], 0, { weight: 1.1 }));
-  if (o.wings === 'dragon') pieces.push(blob('belly', o.accent, [0, -h * 0.06], [w * 0.56, h * 0.74], 0, { weight: 1.1 }), ...[-0.24, -0.08, 0.08].map((y) => tube('belly line', shade(o.accent, 0.6), [[-w * 0.2, y * h], [w * 0.2, y * h]], 0, 0, { weight: 1.4 })));
+  const claws = (name: string, x: number, y: number): Piece => panel(name, 'white', ([[-0.17, 0.05], [-0.19, -0.16], [-0.08, -0.04], [-0.01, -0.2], [0.06, -0.04], [0.17, -0.16], [0.17, 0.05]] as const).map(([u, v]): Point => [x + u, y + v]), { mirror: 'x', weight: 1.5 });
+  const alive = dragon && o.face !== 'none'; // without a face it only lends its wings to somebody else
+  if (alive) pieces.push(claws('claws', w * 0.74, -h * 0.74), smooth('legs', o.color, [[w * 0.2, -h * 0.2], [w * 0.62, -h * 0.18], [w * 0.92, -h * 0.4], [w * 0.8, -h * 0.58], [w * 0.98, -h * 0.68], [w * 0.92, -h * 0.76], [w * 0.52, -h * 0.76], [w * 0.5, -h * 0.6], [w * 0.2, -h * 0.5]], { mirror: 'x', weight: 1.1 }));
+  pieces.push(alive ? smooth('body', o.color, [[0, h * 0.5], [w * 0.42, h * 0.42], [w * 0.6, h * 0.14], [w * 0.5, -h * 0.2], [w * 0.36, -h * 0.44], [0, -h * 0.52], [-w * 0.36, -h * 0.44], [-w * 0.5, -h * 0.2], [-w * 0.6, h * 0.14], [-w * 0.42, h * 0.42]], { weight: 1.1 }) : feathered || dragon ? smooth('body', o.color, [[0, h * 0.5], [w * 0.36, h * 0.36], [w * 0.5, h * 0.08], [w * 0.36, -h * 0.28], [0, -h * 0.5], [-w * 0.36, -h * 0.28], [-w * 0.5, h * 0.08], [-w * 0.36, h * 0.36]], { weight: 1.1 }) : blob('body', o.color, [0, 0], [w, h], 0, { weight: 1.1 }));
+  if (dragon) pieces.push(smooth('belly', o.accent, [[0, h * 0.34], [w * 0.28, h * 0.2], [w * 0.32, -h * 0.1], [w * 0.2, -h * 0.4], [0, -h * 0.46], [-w * 0.2, -h * 0.4], [-w * 0.32, -h * 0.1], [-w * 0.28, h * 0.2]], { weight: 1.1 }), ...[-0.28, -0.12, 0.04].map((y) => tube('belly line', shade(o.accent, 0.5), [[-w * 0.26, y * h], [0, y * h - 0.05], [w * 0.26, y * h]], 0, 0, { weight: 1.4 })));
+  if (alive) pieces.push(claws('front claws', w * 0.62, -h * 0.12), strip('arms', o.color, [[w * 0.44, h * 0.26], [w * 0.86, h * 0.1], [w * 0.64, -h * 0.1]], [0.3, 0.26, 0.22], { mirror: 'x', weight: 1.1 }));
   if (o.coat === 'stripes')
     for (const k of [0.24, 0, -0.24]) {
       const half = (v: number) => (w / 2) * 0.88 * Math.sqrt(1 - (2 * v) ** 2);
@@ -188,19 +198,22 @@ export function flyer(o: Flyer): Model {
   const y = h * 0.5 + r * 0.3;
   const face = (x: number, v: number): Point => [x * r, y + v * r];
   if (o.face === 'ears') pieces.push(panel('ears', o.color, [face(0.08, 0.36), face(0.44, 1.05), face(0.5, 0.14)], { mirror: 'x', weight: 1.2 }), panel('inner ears', shade(o.color, 0.6), [face(0.2, 0.42), face(0.4, 0.82), face(0.43, 0.3)], { mirror: 'x', weight: 1.3 }));
-  if (o.face === 'horns') pieces.push(strip('horns', o.accent, [face(0.22, 0.32), face(0.6, 0.66), face(0.54, 1.15)], [r * 0.3, r * 0.26, r * 0.08], { mirror: 'x', weight: 1.3 }));
+  if (o.face === 'horns') pieces.push(panel('ear fins', shade(o.color, 0.72), [face(0.36, 0.16), face(0.98, 0.5), face(0.82, 0.12), face(1.0, -0.12), face(0.66, -0.12), face(0.36, -0.22)], { mirror: 'x', weight: 1.2 }), strip('horns', o.accent, [face(0.24, 0.3), face(0.5, 0.74), face(0.4, 1.26)], [r * 0.32, r * 0.25, r * 0.06], { mirror: 'x', weight: 1.3 }), panel('crest', o.accent, [face(-0.12, 0.4), face(0, 0.82), face(0.12, 0.4)], { weight: 1.4 }));
   if (o.face === 'feelers') pieces.push(tube('feelers', o.accent, [face(0.14, 0.35), face(0.5, 1.0), face(0.95, 1.3)], 0, 0, { mirror: 'x', weight: 1.8 }), blob('feeler tips', o.accent, face(0.98, 1.33), [0.14, 0.14], 0, { mirror: 'x', weight: 1.6 }));
   if (o.face === 'beak' || o.face === 'bird') {
     // The head of a flying bird is turned to the side, or nobody would see its beak.
     pieces.push(smooth('beak', 'gold', [face(0.3, 0.24), face(0.62, 0.26), face(0.92, 0.06), face(0.96, -0.24), face(0.72, -0.1), face(0.3, -0.18)], { weight: 1.4 }), smooth('head', o.face === 'bird' ? o.accent : o.color, [face(-0.38, -0.5), face(-0.5, 0.06), face(-0.3, 0.46), face(0.1, 0.52), face(0.44, 0.26), face(0.42, -0.12), face(0.38, -0.5), face(0, -0.62)], { weight: 1.25 }), ...eye(face(0.12, 0.14), r * 0.28, (o.face === 'bird' ? o.accent : o.color) === 'white'));
-  } else pieces.push(blob('head', o.color, [0, y], [r, r * 0.94], 0, { weight: 1.25 }));
+  } else if (o.face === 'horns') pieces.push(smooth('head', o.color, [face(0, 0.5), face(0.28, 0.5), face(0.48, 0.32), face(0.5, 0.04), face(0.36, -0.18), face(0.38, -0.44), face(0.3, -0.66), face(0, -0.72), face(-0.3, -0.66), face(-0.38, -0.44), face(-0.36, -0.18), face(-0.5, 0.04), face(-0.48, 0.32), face(-0.28, 0.5)], { weight: 1.25 }));
+  else pieces.push(blob('head', o.color, [0, y], [r, r * 0.94], 0, { weight: 1.25 }));
   if (o.face === 'ears') pieces.push(...eye(face(0.21, 0.08), r * 0.26, false, { mirror: 'x' }), smooth('mouth', 'red', [face(-0.18, -0.16), face(0, -0.22), face(0.18, -0.16), face(0, -0.32)], { weight: 1.4 }));
   if (o.face === 'feelers' || (o.face === 'none' && ['bee', 'dragonfly', 'butterfly', 'moth'].includes(o.wings))) pieces.push(...eye(face(0.22, 0.1), r * 0.3, o.color === 'white', { mirror: 'x' }), tube('mouth', 'red', [face(-0.18, -0.18), face(0, -0.26), face(0.18, -0.18)], 0, 0, { weight: 1.6 }));
   if (o.face === 'horns') pieces.push(
-    blob('snout', shade(o.color, 0.85), face(0, -0.26), [r * 0.8, r * 0.48], 0, { weight: 1.2 }),
-    blob('nostrils', 'black', face(0.17, -0.17), [r * 0.08, r * 0.07], 0, { mirror: 'x', weight: 1.6 }),
-    tube('mouth', o.color === 'red' || o.color === 'crimson' ? 'amber' : 'red', [face(-0.24, -0.34), face(0, -0.4), face(0.24, -0.34)], 0, 0, { weight: 1.5 }),
-    blob('eyes', 'white', face(0.24, 0.18), [r * 0.3, r * 0.28], 14, { mirror: 'x', weight: 1.5 }), blob('pupils', 'black', face(0.22, 0.16), [r * 0.1, r * 0.2], 0, { mirror: 'x', weight: 1.6 }));
+    blob('snout', shade(o.color, 0.8), face(0, -0.38), [r * 0.76, r * 0.6], 0, { weight: 1.2 }),
+    blob('nostrils', 'black', face(0.13, -0.2), [r * 0.08, r * 0.06], 30, { mirror: 'x', weight: 1.3 }),
+    strip('mouth', o.color === 'red' || o.color === 'crimson' ? 'amber' : 'red', [face(-0.33, -0.34), face(-0.18, -0.46), face(0, -0.5), face(0.18, -0.46), face(0.33, -0.34)], [r * 0.05, r * 0.08, r * 0.09, r * 0.08, r * 0.05], { weight: 1.4 }),
+    panel('fangs', 'white', [face(0.13, -0.5), face(0.2, -0.72), face(0.27, -0.42)], { mirror: 'x', weight: 1.7 }),
+    smooth('eyes', 'white', [face(0.06, 0.0), face(0.1, 0.2), face(0.26, 0.32), face(0.45, 0.36), face(0.45, 0.12), face(0.3, -0.04)], { mirror: 'x', weight: 1.6 }), blob('pupils', 'black', face(0.25, 0.14), [r * 0.1, r * 0.16], 0, { mirror: 'x', weight: 1.4 }),
+    strip('brows', shade(o.color, 0.8), [face(0.02, 0.14), face(0.24, 0.4), face(0.5, 0.48)], [r * 0.1, r * 0.12, r * 0.08], { mirror: 'x', weight: 1.3 }));
   // The wings beat behind the body.
   return { pieces: [...wings, ...place(pieces, 1, 0, 0, 0.2)], head: { at: [0, y, 0.2], size: o.head }, back: [0, h * 0.4, 0.2], hand: [0, -h * 0.5, 0.2], ground: -h * 0.55 };
 }

@@ -2,19 +2,22 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { mashups } from '../library/mashups';
 import { readLibrary } from '../library/read';
+import { newYear } from '../src/kits/letters';
 import { COLORS, ball, place, swing, type Piece } from '../src/kits/pen';
 import { cook, mend, shortest } from '../src/kits/recipe';
 import { bounds } from '../src/kits/sketch';
 import { recolor } from '../src/kits/variants';
+import { Library } from '../src/match/library';
 
 const folder = new URL('../library/', import.meta.url);
 const written = readdirSync(folder).filter((file) => file.endsWith('.txt')).flatMap((file) => readLibrary(readFileSync(new URL(file, folder), 'utf8')));
 const library = [...written, ...mashups(written)];
+const { known } = Library.from(library.map(({ names, category, recipe }) => [names, category, recipe]));
 
 describe('recipes', () => {
   it('makes a shape from every entry of the library, also in its shortest form', () => {
     expect(library.length).toBeGreaterThan(2000);
-    for (const { names, recipe } of library) expect(cook('x', shortest(recipe)), names[0]).toEqual(cook('x', recipe));
+    for (const { names, recipe } of library) expect(cook('x', shortest(recipe), known), names[0]).toEqual(cook('x', recipe, known));
   }, 60_000);
 
   it.each([
@@ -88,5 +91,28 @@ describe('the library', () => {
   it('gives every shape its own names', () => {
     const names = library.flatMap((entry) => entry.names);
     expect(names.filter((name, i) => names.indexOf(name) !== i)).toEqual([]);
+  });
+});
+
+describe('drawings', () => {
+  const parts = (recipe: string) => cook('x', recipe, known).parts;
+  const edge = (recipe: string, ...names: string[]) => bounds(parts(recipe).filter((part) => names.includes(part.name ?? '')));
+
+  it('hold an umbrella above the head and the hat', () => {
+    for (const recipe of ['person, holding red umbrella', 'person, wearing black top hat, holding red umbrella', 'animal, holding red umbrella', 'cub, waving, holding red umbrella'])
+      expect(edge(recipe, 'umbrella').low, recipe).toBeGreaterThan(edge(recipe, 'head').high - 0.05);
+  });
+
+  it('let nobody sit deeper than the bottom of a boat', () => {
+    const boat = 'person, sitting\nin boat';
+    expect(edge(boat, 'foot').low).toBeGreaterThan(edge(boat, 'hull').low);
+    expect(edge(boat, 'head').low).toBeGreaterThan(edge(boat, 'hull').high - 0.1);
+  });
+
+  it('celebrate the right year', () => {
+    expect(newYear(new Date(2026, 11, 31))).toBe('2027');
+    expect(newYear(new Date(2027, 0, 1))).toBe('2027');
+    const digits = parts('gold text NEWYEAR').map((part) => part.name);
+    for (const digit of newYear()) expect(digits).toContain(digit);
   });
 });

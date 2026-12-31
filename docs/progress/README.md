@@ -55,6 +55,20 @@ like cut paper, which also puts all 2,000 drones where the audience can see them
 64 before and 68 after, and the clear match stayed the same (53% and 54%). So this step is for people: they see faces now, and
 which leg is in front.
 
+## One by one
+
+![Fourteen shapes, before and after](one-by-one.jpg)
+
+*Photos of both versions of the page, on the same day.*
+
+Nice light doesn't help if a gorilla looks like a teddy bear. So all 1,175 things that were drawn by hand got a critical look, and the
+weakest were drawn again. The kits learned what was missing: wool, pompoms and eye masks for animals, stripes on legs and necks, open
+jaws, a head with one eye or with snakes. That helps every scene with such an animal too, 2,750 shapes in all.
+
+**This time the judge agrees.** Of the 59 things that it saw before and after, it recognized 50 before and all 59 after, and the clear
+match rose from 43% to 94%. These were the weakest shapes, and five of them were drawn once more after its first verdict. On 73
+everyday things picked by chance, most of them unchanged, it recognized 68 both times, with a clear match of 54% and 56%.
+
 ## A small model of our own
 
 ![A barber with a red balloon, a butler and a dentist, designed by the small model](small-model-1.jpg)

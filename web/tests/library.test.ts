@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { readLibrary } from '../library/read';
 import { cook } from '../src/kits/recipe';
 import { Library, typos } from '../src/match/library';
+import { PROGRAMME, programme } from '../src/show/programme';
 import { siteAddress } from '../src/match/meaning';
 import { knownIn, plainName, question } from '../src/match/question';
 import { isForeign, plain } from '../src/match/words';
@@ -80,4 +81,12 @@ describe('finding a shape', () => {
 describe('the language of a wish', () => {
   it.each(['un câine care doarme', 'ein hund im regen', 'le chat', 'une maison bleue', 'el perro con sombrero', 'il gatto', 'o casa pe deal', 'pisică'])('"%s" is not English', (wish) => expect(isForeign(wish)).toBe(true));
   it.each(['a kettledrum', 'dingo', 'crème brûlée on a plate', 'the café', 'two dogs playing', 'happy new year', 'a cat in la'])('"%s" is English, or nobody can tell', (wish) => expect(isForeign(wish)).toBe(false));
+});
+
+describe('the programme', () => {
+  it('shows something special on special days, right after the first shape', () => {
+    expect(programme(new Date(2026, 11, 31)).slice(0, 2)).toEqual(['dragon', 'happy new year']);
+    expect(programme(new Date(2027, 0, 6)).slice(0, 2)).toEqual(['dragon', 'happy new year']);
+    expect(programme(new Date(2027, 0, 7))).toEqual(PROGRAMME);
+  });
 });

@@ -245,7 +245,7 @@ export const cubDefaults = {
   coat: 'belly', // plain, patches, stripes
   nose: 'muzzle', // dot, pig, big, beak, none
   tail: 'none', // thin, bushy, curl
-  pose: 'sit', // wave, hug, stand, cheer
+  pose: 'sit', // wave, hug, stand, cheer, ape
   mood: 'happy', // sad, angry, sleepy, surprised
   head: [1.9, 1.7], // width and height
   color: 'brown',
@@ -261,7 +261,7 @@ export function cub(o: Cub): Model {
   const light = o.coat === 'patches' ? o.color : o.second;
   const pieces: Piece[] = [];
   const both = { mirror: 'x' as const };
-  const y = 0.62 + h / 2; // the middle of the head
+  const y = (o.pose === 'ape' ? 0.42 : 0.62) + h / 2; // the middle of the head
   if (o.tail === 'bushy') pieces.push(strip('tail', o.color, [[0.7, -1.3, -0.2], [1.6, -1.1, -0.2], [1.8, -0.2, -0.2], [1.5, 0.6, -0.2]], [0.36, 0.62, 0.7, 0.4], { move: swing([0.7, -1.3], 6) }), blob('tail tip', o.second, [1.46, 0.66, -0.2], [0.5, 0.56], 20, { move: swing([0.7, -1.3], 6) }));
   if (o.tail === 'thin' || o.tail === 'curl') { const line: Point[] = [[0.6, -1.35, -0.2], [1.5, -1.3, -0.2], [1.76, -0.5, -0.2], [1.6, 0.2, -0.2], ...(o.tail === 'curl' ? [[1.85, 0.5, -0.2], [2.14, 0.24, -0.2]] as Point[] : [])]; pieces.push(strip('tail', o.color, line, line.map((_, i) => 0.28 - 0.02 * i), { move: swing([0.6, -1.35], 6) })); }
   const inner = light === o.color ? shade(o.color, 0.65) : light;
@@ -274,17 +274,20 @@ export function cub(o: Cub): Model {
     case 'pointed': pieces.push(panel('ears', o.color, [[w * 0.08, y + h * 0.42], [w * 0.4, y + h * 0.96], [w * 0.49, y + h * 0.12]], both), panel('inner ears', light, [[w * 0.21, y + h * 0.5], [w * 0.37, y + h * 0.79], [w * 0.41, y + h * 0.34]], { ...both, weight: 1.2 })); break;
     case 'long': ear([w * 0.24, y + h * 0.96], [w * 0.26, h * 1.1], 0, -8, o.color), pieces.push(blob('inner ears', inner, [w * 0.24, y + h * 0.96], [w * 0.13, h * 0.8], -8, { ...both, weight: 1.2 })); break;
   }
+  const ape = o.pose === 'ape'; // on its fists, with huge shoulders
   const stands = o.pose === 'stand' || o.pose === 'hug';
   if (stands) pieces.push(blob('feet', limbs, [0.6, -2.02], [0.86, 0.44], 0, both), strip('legs', limbs, [[0.46, -1.0], [0.52, -1.92]], [0.76, 0.68], both));
-  pieces.push(smooth('body', o.color, [[0, 0.7], [0.6, 0.5], [0.94, -0.1], [1.04, -0.76], [0.8, -1.4], [0, -1.62], [-0.8, -1.4], [-1.04, -0.76], [-0.94, -0.1], [-0.6, 0.5]]));
-  if (o.coat === 'belly') pieces.push(blob('belly', o.second, [0, -0.66], [1.32, 1.5], 0, { weight: 1.05 }));
+  if (ape) pieces.push(blob('feet', limbs, [0.62, -1.76], [0.8, 0.4], 0, both), strip('legs', limbs, [[0.5, -1.0], [0.62, -1.68]], [0.86, 0.7], both), smooth('body', o.color, [[0, 1.0], [0.8, 0.96], [1.36, 0.5], [1.3, -0.1], [0.98, -0.8], [0.72, -1.3], [0, -1.42], [-0.72, -1.3], [-0.98, -0.8], [-1.3, -0.1], [-1.36, 0.5], [-0.8, 0.96]]), smooth('chest', o.second, [[0, 0.3], [0.7, 0.42], [0.92, 0.02], [0.5, -0.36], [0, -0.44], [-0.5, -0.36], [-0.92, 0.02], [-0.7, 0.42]]));
+  else pieces.push(smooth('body', o.color, [[0, 0.7], [0.6, 0.5], [0.94, -0.1], [1.04, -0.76], [0.8, -1.4], [0, -1.62], [-0.8, -1.4], [-1.04, -0.76], [-0.94, -0.1], [-0.6, 0.5]]));
+  if (o.coat === 'belly' && !ape) pieces.push(blob('belly', o.second, [0, -0.66], [1.32, 1.5], 0, { weight: 1.05 }));
   if (o.coat === 'stripes') for (const k of [0.16, -0.24, -0.64, -1.04]) pieces.push(smooth('stripe', o.second, [[0.9, k + 0.04], [0.34, k - 0.1], [0.86, k - 0.16]], { ...both, weight: 1.2 }));
-  if (!stands) pieces.push(blob('legs', limbs, [0.78, -1.2], [1.0, 0.86], -24, both), blob('paws', limbs, [1.08, -1.46], [0.9, 0.9], 0, both), blob('pads', o.coat === 'patches' ? shade(o.second, 0.65) : light, [1.1, -1.5], [0.46, 0.42], 0, { ...both, weight: 1.2 }));
+  if (!stands && !ape) pieces.push(blob('legs', limbs, [0.78, -1.2], [1.0, 0.86], -24, both), blob('paws', limbs, [1.08, -1.46], [0.9, 0.9], 0, both), blob('pads', o.coat === 'patches' ? shade(o.second, 0.65) : light, [1.1, -1.5], [0.46, 0.42], 0, { ...both, weight: 1.2 }));
   // The arms: hanging, waving, or stretched out for a hug.
-  const left: Point[] = o.pose === 'hug' ? [[0.76, 0.16], [1.4, 0.16], [1.96, 0.5]] : [[0.74, 0.16], [1.2, -0.3], [1.02, -0.8]];
+  const left: Point[] = ape ? [[1.02, 0.42], [1.72, -0.5], [1.6, -1.66]] : o.pose === 'hug' ? [[0.76, 0.16], [1.4, 0.16], [1.96, 0.5]] : [[0.74, 0.16], [1.2, -0.3], [1.02, -0.8]];
   const up: Point[] = [[0.76, 0.16, 0.2], [1.5, 0.34, 0.2], [1.84, 1.06, 0.2]];
   const right: Point[] = o.pose === 'wave' || o.pose === 'cheer' ? up : left;
-  const wide = [0.56, 0.56, 0.5];
+  const wide = ape ? [0.86, 0.78, 0.66] : [0.56, 0.56, 0.5];
+  if (ape) pieces.push(blob('fists', shade(o.second, 0.8), [1.54, -1.76], [0.84, 0.46], 0, both));
   if (o.pose === 'cheer') pieces.push(strip('arms', limbs, up, wide, { ...both, move: swing([0.8, 0.16, 0], 8) }));
   else if (right === left) pieces.push(strip('arms', limbs, left, wide, both));
   else pieces.push(strip('arm', limbs, left.map(([a, b]): Point => [-a, b]), wide), strip('arm', limbs, right, wide, { move: swing([0.8, 0.16, 0], 10) }));
@@ -318,6 +321,6 @@ export function cub(o: Cub): Model {
     else line('mouth', 'red', [[-0.12, m + 0.01], [0, m - 0.06], [0.12, m + 0.01]]);
   }
   const paw = right.at(-1)!;
-  return { pieces, head: { at: [0, y + h * 0.5 - w * 0.36, 0], size: w * 0.8 }, back: [0, 0.4, 0], hand: [paw[0], paw[1], paw[2] ?? 0] as Vec3, ground: stands ? -2.24 : -1.91 };
+  return { pieces, head: { at: [0, y + h * 0.5 - w * 0.36, 0], size: w * 0.8 }, back: [0, 0.4, 0], hand: [paw[0], paw[1], paw[2] ?? 0] as Vec3, ground: stands ? -2.24 : ape ? -1.98 : -1.91 };
 }
 const headShape = (w: number, h: number, y: number): Point[] => ([[0, 0.5], [0.3, 0.43], [0.48, 0.14], [0.47, -0.16], [0.28, -0.44], [0, -0.5], [-0.28, -0.44], [-0.47, -0.16], [-0.48, 0.14], [-0.3, 0.43]] as const).map(([x, v]): Point => [x * w, y + v * h]);

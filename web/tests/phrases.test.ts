@@ -30,7 +30,10 @@ describe('phrases', () => {
     const size = (recipe: string, name: string) => { const { left, right, low, high } = where(recipe, name); return [right - left, high - low] as const; };
     const [short, long] = [size('animal, short legs', 'near front leg')[1] / size('animal, short legs', 'body')[1], size('animal, towering legs', 'near front leg')[1] / size('animal, towering legs', 'body')[1]];
     expect(long).toBeGreaterThan(2 * short);
-    expect(cook('x', 'animal, orange body, black stripes').parts.filter((part) => part.name === 'stripe').length).toBeGreaterThan(5);
+    // Stripes on the body, and on the near legs.
+    const tiger = cook('x', 'animal, orange body, black stripes').parts;
+    expect(tiger.some((part) => part.name === 'stripes')).toBe(true);
+    expect(tiger.filter((part) => part.name === 'leg stripe').length).toBeGreaterThan(4);
     expect(cook('x', 'person, green shirt, long red hair').parts.find((part) => part.name === 'hair')!.color).toBe('#ff3b30');
   });
 
@@ -211,6 +214,13 @@ describe('the grammar', () => {
     const drawn = acceptor(grammar(false));
     for (const recipe of ['the snail', 'object, the snail top', 'person, holding the snail', 'object, red ball\nright the snail']) expect([accepts(`a snail\n${recipe}`), drawn(`a snail\n${recipe}`)], recipe).toEqual([true, false]);
     expect(drawn('a snail\nobject, brown spiral, long tan oval bottom, two tan antenna right')).toBe(true);
+  });
+
+  it('leaves out the words that the small model has never seen', () => {
+    for (const recipe of ['animal, white wool', 'animal, black eye mask', 'animal, ringed tail', 'person, cyclops', 'person, red vampire cape', 'person, wearing devil horns', 'cub, crouching']) {
+      expect(() => cook('x', recipe.replace('white wool', 'wool')), recipe).not.toThrow();
+      expect(accepts(`a dog\n${recipe}`), recipe).toBe(false);
+    }
   });
 
   it.each(['a dog\nthe', 'a dog\nanimal, seven legs', 'a dog\nobject, red', 'a dog', 'a dog\nperson, wearing tinfoil', 'a dog\nalert(1)'])('forbids "%s"', (answer) => expect(accepts(answer)).toBe(false));

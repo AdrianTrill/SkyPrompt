@@ -27,11 +27,11 @@ const kit = <T extends Options>(defaults: T, build: (options: T) => Model, words
 export const KITS: Record<string, Kit> = {
   beast: kit(beastDefaults, beast, {
     ears: 'pointed round floppy long big small none',
-    tail: 'thin bushy plume horse curly tuft stub up long flat none',
-    horns: 'none cow goat ram antlers unicorn rhino spear',
-    mane: 'none horse lion',
-    coat: 'plain stripes spots patches',
-    extra: 'none hump humps trunk shell spikes plates wings',
+    tail: 'thin bushy plume horse curly tuft stub up long flat ringed none',
+    horns: 'none cow goat ram antlers unicorn rhino spear boar',
+    mane: 'none horse lion frill',
+    coat: 'plain stripes spots patches wool pompoms mask band',
+    extra: 'none hump humps trunk shell spikes plates wings jaws griffin centaur bristles',
     pose: 'stand walk run jump sit lie sleep rear graze howl',
   }),
   cub: kit(cubDefaults, cub, {
@@ -39,7 +39,7 @@ export const KITS: Record<string, Kit> = {
     coat: 'plain belly patches stripes',
     nose: 'muzzle dot pig big beak none',
     tail: 'none thin bushy curl',
-    pose: 'sit wave hug stand cheer',
+    pose: 'sit wave hug stand cheer ape',
     mood: 'happy sad angry sleepy surprised',
   }),
   biped: kit(bipedDefaults, biped, { mouth: 'open closed', extra: 'none spikes sail pouch crest ears' }),
@@ -66,16 +66,16 @@ export const KITS: Record<string, Kit> = {
   octopus: kit(octopusDefaults, octopus, { form: 'round bell arrow', eyes: 'big small none' }),
   person: kit(personDefaults, person, {
     pose: 'stand wave dance run jump sit yoga kick cheer walk bow hero swim hold kneel lie fly point think climb punch pray lift ride push salute embrace',
-    outfit: 'plain dress gown suit robe armor coat apron tutu shorts spacesuit cape tail skirt kimono bones',
-    haircut: 'short long bun ponytail bald afro curly beard bigbeard',
+    outfit: 'plain dress gown suit robe armor coat apron tutu shorts spacesuit cape tail skirt kimono bones bandages smoke count boxer fur half',
+    haircut: 'short long bun ponytail bald afro curly beard bigbeard snakes',
     wings: 'none angel bat butterfly dragon',
-    look: 'plain smile mask skull visor clown zombie ghost sad angry surprised laugh cry love asleep',
+    look: 'plain smile mask skull visor clown zombie ghost sad angry surprised laugh cry love asleep cyclops bull fangs',
   }),
   face: kit(faceDefaults, face, {
     ears: 'none cat bear bunny dog mouse pig horse fox elephant',
     eyes: 'dot big happy sleepy wink heart star angry cross wide sun',
     mouth: 'smile grin sad open flat tongue cat beak kiss teeth zigzag none',
-    nose: 'none dot pig long triangle muzzle trunk',
+    nose: 'none dot pig big long triangle muzzle trunk',
     extra: 'none tears blush whiskers mane patches stripes horns glasses mustache halo teardrop antlers sweat hearts fire',
   }),
   car: kit(carDefaults, car, {

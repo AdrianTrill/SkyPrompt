@@ -66,6 +66,9 @@ uv run python training/checkup.py work/training/adapter                # how goo
 uv run python training/to_browser.py work/training/adapter work/browser/model
 ```
 
+The language has grown since this training: `wool`, `eye mask`, `ringed tail` and a few more. The model has never seen these words, so
+[its grammar](../web/src/kits/grammar.ts) leaves them out. Take them off the list there before you train again.
+
 What I found out on the way:
 
 - **Whole layers learn it**, not just a small addition (LoRA). The upper 14 of 28 layers are as good as all of them, in 60% of the time.

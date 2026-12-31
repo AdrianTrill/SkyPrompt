@@ -12,5 +12,5 @@ const copy = (from: string, to: string, wanted: RegExp) => {
 export function copyAssets(): void {
   copy('node_modules/onnxruntime-web/dist/', 'public/ort/', /^ort-wasm-simd-threaded\.(mjs|wasm)$/);
   copy('../docs/', 'public/', /^skyprompt\.mp4$/);
-  copy('../docs/progress/', 'public/progress/', /^(sky|designs-short|redrawn-short)\.jpg$/);
+  copy('../docs/progress/', 'public/progress/', /^(sky|designs-short|redrawn-short|one-by-one-short)\.jpg$/);
 }

@@ -6,12 +6,12 @@
 
 [![2,000 drones form a dragon, a cat with a crown on a skateboard, and a pirate ship above a lake](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
 
-[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (27 seconds)
+[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (26 seconds)
 
 There is nothing to install and no server: everything runs in your browser. Try
 
 - `a wizard fighting a dragon`, `storm in a teacup`, `when pigs fly`, `a trash can monster`
-- `happy birthday anna`, `la mulți ani maria`
+- `happy birthday anna`, `la mulți ani maria`, `happy new year`
 - then say what should be different: `make it blue`, `add a moon`, `put it on a skateboard`, `undo`
 - `"marry me"`: text in quotes is written in the sky
 - a picture: drop your logo on the page
@@ -77,11 +77,12 @@ page plays it at 5 times real speed, and one click switches to real speed.
 
 ## How it got better
 
-![Fourteen shapes, before and after](docs/progress/redrawn.jpg)
+![Fourteen shapes, before and after](docs/progress/one-by-one.jpg)
 
 First a large language model wrote every coordinate of a shape itself. It got better with better instructions, but it
-can't see, so heads got lost and legs floated. Now the coordinates come from kits, and a recipe only says what to build. The latest
-step, in the picture above, came from looking at photos of real shows: bright edges, soft insides and dark gaps.
+can't see, so heads got lost and legs floated. Now the coordinates come from kits, and a recipe only says what to build. Photos of
+real shows brought bright edges, soft insides and dark gaps. In the latest step, in the picture above, all 1,175 things that were
+drawn by hand got a critical look, and the weakest were drawn again.
 [All stages with their original pictures, and what did not help](docs/progress/README.md)
 
 ## Measured

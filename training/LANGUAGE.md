@@ -39,7 +39,7 @@ it say how that part looks. What is normal is left out: nobody says "medium".
 ### Phrases for every kind
 
 - `wearing [COLOR] HAT`: crown, top hat, party hat, santa hat, wizard hat, witch hat, cowboy hat, chef hat, graduation cap,
-  helmet, beanie, pirate hat, flower crown, baseball cap, sombrero, turban, beret, viking helmet, straw hat, headscarf, fur hat,
+  helmet, beanie, pirate hat, flower crown, baseball cap, sombrero, turban, beret, viking helmet, devil horns, nemes (of a pharaoh), straw hat, headscarf, fur hat,
   headphones, halo, sunglasses
 - `holding [COLOR] THING`: balloon, balloons, umbrella, sword, flag, flower, bouquet, wand, staff, trident, spear, fishing rod,
   ice cream, torch, lantern, axe, hammer, book, gift, heart, star, carrot, shield, bow, microphone, ball, spoon, frying pan,
@@ -83,13 +83,13 @@ petals, hair, fringe, strap, roots, zigzag, icing, sprinkles
 Words in brackets are choices, and all of them can be left out.
 
 - **animal** `standing walking running jumping sitting lying sleeping rearing grazing howling`; [short long] [slim stout huge]
-  COLOR **body**; COLOR **stripes**, **spots** or **patches**; [tiny short long towering] [thin thick massive] **legs**;
-  [no short long endless] [level raised upright] [thin thick massive] **neck**; COLOR [horse lion] **mane**; [tiny small big huge]
+  COLOR **body**; COLOR **stripes**, **spots**, **patches**, **pompoms**, **eye mask** or **back stripe**; **wool**; [tiny short long towering] [thin thick massive] **legs**;
+  [no short long endless] [level raised upright] [thin thick massive] **neck**; COLOR [horse lion] **mane**; COLOR **neck frill**; [tiny small big huge]
   **head**; [flat short long endless] [thin broad massive] [straight drooping] **snout**; COLOR **muzzle**; [pointed round floppy
-  long big small no] **ears**; COLOR [cow goat ram unicorn rhino spear] **horns**; COLOR **antlers**; **trunk**; **hump**, **two
-  humps**; COLOR **shell**, **spikes**, **plates**, **wings**; [thin bushy plumed flowing curly tufted stubby raised long flat no]
-  **tail**; COLOR **eyes** or **tusks**
-- **cub** `sitting waving hugging standing cheering`; COLOR **body**; COLOR **belly**, **patches** or **stripes**; [small big] [flat
+  long big small no] **ears**; COLOR [cow goat ram unicorn rhino spear] **horns**; COLOR **antlers**, **boar tusks**; **trunk**; **hump**, **two
+  humps**; COLOR **shell**, **spikes**, **plates**, **wings**, **eagle head**, **bristles**; **open jaws**, **human body**; [thin bushy plumed flowing curly
+  tufted stubby raised long flat ringed no] **tail**; COLOR **eyes** or **tusks**
+- **cub** `sitting waving hugging standing cheering crouching`; COLOR **body**; COLOR **belly**, **patches** or **stripes**; [small big] [flat
   tall] **head**; [round pointed long big floppy small side no] **ears**; [dot pig big beak no] **nose**; [thin bushy curled] **tail**;
   [happy sad angry sleepy surprised] **face**; COLOR **eyes**
 - **biped** [short long] [slim stout] [level upright] COLOR **body**; COLOR **belly**; [short long] [thin thick] **legs**; [tiny long]
@@ -109,12 +109,12 @@ Words in brackets are choices, and all of them can be left out.
   [hanging spread] [straight curled] COLOR **arms**; [big small no] COLOR **eyes**
 - **person** poses: `waving dancing running jumping sitting meditating kicking cheering walking bowing heroic swimming reaching
   kneeling lying flying pointing thinking climbing punching praying lifting riding pushing saluting hugging`; faces: `smiling sad
-  angry surprised laughing crying loving asleep masked skull clown zombie ghost`; builds: `child slim strong fat tall dwarf
+  angry surprised laughing crying loving asleep masked skull clown zombie ghost cyclops bull vampire`; builds: `child slim strong fat tall dwarf
   giant`, `bald`; COLOR **dress**, **gown** (to the floor), **suit**, **robe**, **armor**, **coat**, **spacesuit**, **kimono**, **shirt**,
-  **apron**, **tutu**, **cape**, **shorts**, **skirt**, **fish tail**; **bones** (skeleton); COLOR [angel bat butterfly dragon] **wings**; COLOR **trousers**, **shoes**; [short long curly bun
-  ponytail afro] COLOR **hair**; [long] COLOR **beard**; COLOR **skin**
+  **apron**, **tutu**, **cape**, **shorts**, **skirt**, **fish tail**, **bandages**, **fur**, **smoke tail**, **vampire cape**, **boxing gloves**; **bones** (skeleton); COLOR [angel bat butterfly dragon] **wings**; COLOR **trousers**, **shoes**; [short long curly bun
+  ponytail afro snake] COLOR **hair**; [long] COLOR **beard**; COLOR **skin**
 - **face** [narrow wide] COLOR **face**; COLOR [cat bear bunny dog mouse pig horse fox elephant] **ears**; [dot big happy sleepy winking
-  heart star angry crossed wide sun] **eyes**; [dot pig long triangle muzzle trunk] **nose**; [smiling grinning sad open flat tongue cat
+  heart star angry crossed wide sun] **eyes**; [dot pig big long triangle muzzle trunk] **nose**; [smiling grinning sad open flat tongue cat
   beak kissing teeth zigzag no] **mouth**; **tears**, **blush**, **whiskers**, **horns**, **glasses**, **mustache**, **halo**, **teardrop**,
   **antlers**, **sweat**, **hearts**, **fire**; COLOR **mane**, **patches** or **stripes**
 - **car** `sedan sports race convertible hatch suv van bus pickup truck limo vintage buggy`; COLOR **body**; COLOR **windows**; [small big

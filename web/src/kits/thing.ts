@@ -10,9 +10,9 @@ import { KITS, readOptions } from './kits.ts';
 import { letters } from './letters.ts';
 import { SHARED, isPhrases } from './lines.ts';
 import { COUNTS, SIZES, buildObject, type Lookup } from './object.ts';
-import { BOTH_HANDS, HATS, PROPS, SKETCHED_PROPS } from './people.ts';
+import { BOTH_HANDS, HATS, PROPS, SKETCHED_PROPS, canopy } from './people.ts';
 import type { Vec3 } from '../shape.ts';
-import { ball, hex, isColor, mirroredModel, place, placeModel, tiltedModel, toward, type Model, type Piece } from './pen.ts';
+import { hex, isColor, mirroredModel, place, placeModel, smooth, tiltedModel, toward, type Model, type Piece } from './pen.ts';
 import { NATURAL, SAID, readPhrases, say, type Options } from './phrases.ts';
 import { RIDES } from './rides.ts';
 import { RecipeError, bounds, isSketch, sketch } from './sketch.ts';
@@ -81,6 +81,13 @@ export function hold(m: Model, words: string, known: Known = nothing): Model {
   const [name, pieces] = propPieces(words, known);
   const [x, y, z] = m.hand;
   const scale = Math.min(1.1, measure(m).size / 3.6);
+  if (name === 'umbrella') {
+    // It has to be above the head and the hat, or nobody would see the face.
+    const { at, size } = m.head;
+    const top = Math.max(...m.pieces.map((piece) => bounds([piece])).filter((b) => b.left < at[0] + 0.3 * size && b.right > at[0] - 0.3 * size).map((b) => b.high));
+    const color = words.split(' ').find(isColor) ?? '';
+    return { ...m, pieces: [...m.pieces, ...place(canopy(color, [x, y - 0.4 * scale], [at[0] + (x - at[0]) * 0.24, top + 0.02 * size], Math.max(1.25 * size, 0.36 * measure(m).size)), 1, 0, 0, z + 0.15)] };
+  }
   return { ...m, pieces: [...m.pieces, ...place(pieces, scale, BOTH_HANDS.has(name) ? m.head.at[0] : x, y, z + 0.15)] };
 }
 /** Something on the back of an animal, or on the head of everybody else. */
@@ -103,8 +110,10 @@ function breathe(m: Model, color: string): Model {
   const long = Math.max(1.5 * s, 0.32 * measure(m).size);
   const at: Vec3 = front ? [x + 0.42 * s, y - 0.22 * s, z + 0.5 * s] : [x + Math.sign(ahead) * Math.min(Math.abs(ahead), 1.7 * s), y - Math.min(down, 0.4 * s), z];
   const angle = front ? -16 : ahead > 0 ? -8 : 188;
-  const flame = (length: number, wide: number, tint: string, near: number): Piece => ({ ...ball('fire', tint, toward(at, angle, length * 0.5, at[2] + near), [length, wide], angle, { weight: 1.3 }), move: { type: 'pulse', growth: 0.12 } });
-  return { ...m, pieces: [...m.pieces, flame(long, 0.36 * long, color, 0.1), flame(0.62 * long, 0.18 * long, 'yellow', 0.25)] };
+  // Flames spread out from the mouth and end in tongues.
+  const TONGUES = [[0, 0.05], [0.24, 0.15], [0.5, 0.27], [0.8, 0.44], [0.76, 0.24], [1.0, 0.25], [0.86, 0.06], [1.08, -0.05], [0.84, -0.14], [0.94, -0.34], [0.66, -0.25], [0.4, -0.2], [0.18, -0.12], [0, -0.05]] as const;
+  const flame = (length: number, tint: string, near: number): Piece => smooth('fire', tint, TONGUES.map(([u, v]) => toward(toward(at, angle, u * length, at[2] + near), angle + 90, v * length)), { weight: 1.3, move: { type: 'pulse', growth: 0.12 } });
+  return { ...m, pieces: [...m.pieces, flame(long, color, 0.1), flame(0.6 * long, 'yellow', 0.1)] };
 }
 
 const nothing: Known = () => undefined;

@@ -88,6 +88,16 @@ export function blob(name: string, color: string, [x, y, z = 0]: Point, [w, h]: 
     return [x + u * Math.cos(t) - v * Math.sin(t), y + u * Math.sin(t) + v * Math.cos(t), z];
   }), extra);
 }
+/** An outline like a cloud, for wool and fur. */
+export function curls(name: string, color: string, [x, y, z = 0]: Point, [w, h]: Point, turn = 0, lobes = 10, extra: Extra = {}): Piece {
+  const t = (turn * Math.PI) / 180;
+  return smooth(name, color, Array.from({ length: lobes * 3 }, (_, k): Point => {
+    const a = (2 * Math.PI * (k + (k % 3 === 1 ? -0.12 : k % 3 === 2 ? 0.12 : 0))) / (lobes * 3);
+    const r = k % 3 === 0 ? 0.9 : 1.05;
+    const [u, v] = [(w / 2) * r * Math.cos(a), (h / 2) * r * Math.sin(a)];
+    return [x + u * Math.cos(t) - v * Math.sin(t), y + u * Math.sin(t) + v * Math.cos(t), z];
+  }), extra);
+}
 /** A flat strip with round ends along a bent line. Every point has its own width. */
 export function strip(name: string, color: string, line: readonly Point[], widths: readonly number[], extra: Extra = {}): Piece {
   const last = line.length - 1;

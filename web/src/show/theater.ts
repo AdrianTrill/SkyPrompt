@@ -22,7 +22,7 @@ import { Stage } from '../scene/stage';
 import { encodeShape, type Shape } from '../shape';
 import { pack, unpack, type Shared } from '../share';
 import { Clip } from './clip.ts';
-import { PROGRAMME } from './programme.ts';
+import { programme } from './programme.ts';
 import { Sound } from './sound.ts';
 import { getState, setState } from './state';
 
@@ -31,6 +31,7 @@ const FAST = 5; // times real speed
 const HURRY = 15; // a flight can't be broken off safely, so the rest of it goes faster while something new is waiting
 const CLOSE = 0.5; // how much the names of shapes have to mean the same to be a hint for the small model
 const CAPITALS = /^[a-z0-9!?&'.:+ -]{1,24}$/i; // what the letters of the small model can write
+const INVITE = 'Type anything, and 2,000 drones form it';
 const REST = 8; // seconds that a shape stays before the next one, as long as nobody asks for anything
 const fromShape = (shape: Shape): Target => ({ kind: 'parts', numbers: encodeShape(shape), count: shape.parts.length });
 const fromRaster = ({ data, width, height }: Raster): Target => ({ kind: 'picture', rgba: data, width, height });
@@ -118,7 +119,7 @@ export class Theater {
   private async begin(): Promise<void> {
     const shared = await unpack(location.hash);
     if (shared) this.touched = true;
-    if (!shared || !(await this.fly(this.fromLink(shared)))) await this.playNext();
+    if (!shared || !(await this.fly({ ...this.fromLink(shared), note: INVITE }))) await this.playNext();
     this.show.advance(0);
     this.show.advance(3.5); // the page opens with the drones already on their way up
     this.stage.onPick = (drone) => this.ride(drone);
@@ -228,8 +229,9 @@ export class Theater {
     else void this.playNext(note);
   }
 
-  private async playNext(note = ''): Promise<void> {
-    const entry = this.library.named(PROGRAMME[this.next++ % PROGRAMME.length]!)!;
+  private async playNext(note = this.touched ? '' : INVITE): Promise<void> {
+    const names = programme();
+    const entry = this.library.named(names[this.next++ % names.length]!)!;
     await this.fly(this.fromEntry(entry, note));
   }
 

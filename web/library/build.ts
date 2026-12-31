@@ -15,7 +15,7 @@ import { PER_FILE, packPicture, type Drones } from '../src/match/pictures.ts';
 import type { Shape } from '../src/shape.ts';
 import { Library } from '../src/match/library.ts';
 import { EXAMPLES } from '../src/match/ideas.ts';
-import { HIGHLIGHTS, PROGRAMME } from '../src/show/programme.ts';
+import { FEASTS, HIGHLIGHTS, PROGRAMME } from '../src/show/programme.ts';
 import { copyAssets } from './assets.ts';
 import { embed } from './embed.ts';
 import { asEntries, handwritten } from './examples.ts';
@@ -43,7 +43,7 @@ async function entries(): Promise<Entry[]> {
   const examples = await without(handwritten(known).map((example) => ({ ...example, says: example.names, names: [...example.names, example.idea] })), HELD_BACK);
   const kept = [...allowed, ...asEntries(examples.map((example) => ({ ...example, names: example.says })), allowed.flatMap(({ names }) => names))];
   console.log(`${kept.length} shapes${HELD_BACK.length > 0 ? ', without everything near the final test' : ''}`);
-  const missing = [...PROGRAMME, ...HIGHLIGHTS].filter((name) => !kept.some((entry) => entry.names.includes(name)));
+  const missing = [...PROGRAMME, ...FEASTS.map(([, , name]) => name), ...HIGHLIGHTS].filter((name) => !kept.some((entry) => entry.names.includes(name)));
   const library = Library.from(kept.map(({ names, category, recipe }) => [names, category, recipe]));
   missing.push(...EXAMPLES.filter((wish) => !wish.startsWith('"') && !library.answer(wish)?.exact));
   if (missing.length > 0) throw new Error(`The page shows shapes that don't exist: ${missing.join(', ')}`);

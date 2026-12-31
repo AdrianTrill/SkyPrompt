@@ -9,19 +9,27 @@ import { GROUNDS } from './recipe.ts';
 import { RIDES } from './rides.ts';
 import { BUILDING_WORDS, FLAG_WORDS, POSE_WORDS } from './thing.ts';
 
+/** Words that are newer than the training of the small model. It has never seen them, so it could only use them by accident. */
+const UNLEARNED: ReadonlySet<string> = new Set([
+  'wool', 'pompoms', 'eye mask', 'back stripe', 'neck frill', 'open jaws', 'eagle head', 'human body', 'ringed', 'crouching', 'boar tusks', 'bristles',
+  'bandages', 'fur', 'smoke tail', 'vampire cape', 'boxing gloves', 'snake', 'cyclops', 'bull', 'vampire', 'devil horns', 'nemes',
+]); // prettier-ignore
+const learned = (words: Iterable<string>) => [...words].filter((word) => !UNLEARNED.has(word));
+
 const text = (value: string) => `"${value}"`;
 const oneOf = (words: Iterable<string>) => [...new Set(words)].map(text).join(' | ');
 const rule = (name: string, body: string) => `${name} ::= ${body}`;
 
 function kit(name: string): string[] {
   const { poses, slots } = SAID[name]!;
-  const phrases = slots.map((slot, i) => {
-    const words = [...Object.values(slot.levels ?? {}).flatMap((axes) => axes.flatMap((levels) => levels.map(([word]) => word))), ...Object.values(slot.words ?? {}).flatMap((values) => Object.keys(values))].filter(Boolean);
+  const phrases = slots.filter((slot) => learned(slot.nouns).length > 0).map((slot, i) => {
+    const words = [...Object.values(slot.levels ?? {}).flatMap((axes) => axes.flatMap((levels) => levels.map(([word]) => word))), ...Object.values(slot.words ?? {}).flatMap((values) => Object.keys(values))].filter((word) => word && !UNLEARNED.has(word));
     const before = [...(words.length > 0 ? [oneOf(words)] : []), ...(slot.color ? ['color'] : [])].join(' | ');
     return rule(`${name}-${i}`, `${before ? `((${before}) " ")* ` : ''}(${oneOf(slot.nouns)})`);
   });
-  const bare = Object.keys(poses).length > 0 ? [rule(`${name}-pose`, `(${oneOf(Object.keys(poses))}) (" " (${oneOf(Object.keys(poses))}))*`)] : [];
-  const all = [...slots.map((_, i) => `${name}-${i}`), ...(bare.length > 0 ? [`${name}-pose`] : []), 'shared'].join(' | ');
+  const alone = oneOf(learned(Object.keys(poses)));
+  const bare = alone ? [rule(`${name}-pose`, `(${alone}) (" " (${alone}))*`)] : [];
+  const all = [...phrases.map((_, i) => `${name}-${i}`), ...(bare.length > 0 ? [`${name}-pose`] : []), 'shared'].join(' | ');
   return [...phrases, ...bare, rule(name, `"${name}" (", " (${all}))*`)];
 }
 
@@ -45,7 +53,7 @@ function make(names: boolean): string {
     ...(names ? [rule('name', '"the " [a-z0-9] [a-z0-9\' -]*'), rule('known', `name (", " (color | ${oneOf(POSE_WORDS)} | shared))*`)] : []),
     rule('letters', '[A-Z0-9!?&\'+.:-] [A-Z0-9!?&\'+.: -]*'),
     rule('words', '(color " ")? "text " letters (", " shared)*'),
-    rule('hat', `(color " ")? (${oneOf(Object.keys(HATS))})`),
+    rule('hat', `(color " ")? (${oneOf(learned(Object.keys(HATS)))})`),
     rule('prop', `(color " ")? (${oneOf(props)})`),
     rule('shared', `"wearing " hat | "holding " (prop | part) | "carrying " part | "breathing " (color " ")? "fire" | "facing left" | "tilted left" | "tilted right" | "lying" | "upside-down"`),
     rule('object', '"object, " part (", " (part | shared))*'),

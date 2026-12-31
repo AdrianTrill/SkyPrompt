@@ -61,8 +61,8 @@ export function inRide(recipe: string): string {
   if (words[0] !== 'beast') return onRide(recipe, true);
   const value = (option: string) => words[words.lastIndexOf(option) + 1]!;
   const has = (option: string) => words.includes(option);
-  // Horns, trunks, shells and long necks only show from the side.
-  if (['horns', 'extra', 'mane'].some(has) || (has('neck') && Number(value('neck')) > 0.7)) return onRide(recipe, true);
+  // Horns, trunks, shells, wool and long necks only show from the side.
+  if (['horns', 'extra', 'mane'].some(has) || (has('neck') && Number(value('neck')) > 0.7) || (has('coat') && ['wool', 'pompoms', 'mask', 'band'].includes(value('coat')))) return onRide(recipe, true);
   const ears = has('ears') ? value('ears') : 'pointed';
   const options = ['color', 'second'].filter(has).map((option) => `${option} ${value(option)}`);
   const tail = FACING_TAILS[value('tail')];

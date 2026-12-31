@@ -25,6 +25,15 @@ export const HATS: Record<string, (color: string) => Piece[]> = {
   turban: (c) => [ball('turban', c || 'white', [0, 0.14], [1.24, 0.84, 0.8], 0, { weight: 1.5 }), tube('fold', c ? shade(c, 0.7) : 'silver', [[-0.56, 0.02, 0.36], [0.02, 0.44, 0.44], [0.54, 0.0, 0.36]], 0.04, 0.04, { weight: 1.9 }), ball('jewel', 'red', [0, 0.18, 0.46], [0.22, 0.26, 0.1], 0, { weight: 2.2 })],
   beret: (c) => [ball('beret', c || 'red', [-0.14, 0.2], [1.36, 0.46, 0.8], 12, { weight: 1.5 }), ball('stalk', c || 'red', [-0.1, 0.48], [0.14, 0.18, 0.1], 0, { weight: 1.8 })],
   'viking helmet': () => [panel('helmet', 'silver', flat([[-0.54, -0.06], [-0.5, 0.32], [-0.22, 0.6], [0.22, 0.6], [0.5, 0.32], [0.54, -0.06]], 0.08), { weight: 1.6 }), tube('horns', 'cream', [[0.46, 0.2, 0.1], [0.92, 0.36, 0.1], [0.94, 0.9, 0.1]], 0.16, 0.03, { mirror: 'x', weight: 1.6 }), tube('rim', 'gold', [[-0.54, 0, 0.2], [0.54, 0, 0.2]], 0.06, 0.06, { weight: 1.9 })],
+  // The striped cloth of a pharaoh, with a snake on the forehead.
+  nemes: (c) => [
+    panel('cloth', c || 'gold', flat([[0.44, -0.1], [0.62, 0.0], [0.86, -0.7], [0.96, -1.3], [0.5, -1.36], [0.46, -0.7]], 0.05), { mirror: 'x', weight: 1.5 }),
+    ...[0, 1, 2, 3].map((k) => tube('stripe', 'blue', [[0.47, -0.36 - k * 0.27, 0.05], [0.72 + k * 0.06, -0.3 - k * 0.27, 0.05]], 0.05, 0.05, { mirror: 'x', weight: 1.7 })),
+    panel('band', c || 'gold', flat([[-0.62, 0.0], [-0.54, 0.3], [-0.24, 0.48], [0.24, 0.48], [0.54, 0.3], [0.62, 0.0], [0.46, -0.12], [0.2, -0.04], [-0.2, -0.04], [-0.46, -0.12]], 0.05), { smooth: true, weight: 1.5 }),
+    tube('stripe', 'blue', [[-0.4, 0.2, 0.05], [0, 0.3, 0.05], [0.4, 0.2, 0.05]], 0.05, 0.05, { weight: 1.7 }),
+    tube('snake', 'red', [[0, 0.06, 0.1], [0.08, 0.3, 0.1], [0, 0.56, 0.1]], 0.06, 0.09, { weight: 1.8 }),
+  ],
+  'devil horns': (c) => [panel('horn', c || 'red', flat([[0.2, 0.02], [0.34, 0.42], [0.3, 0.86], [0.62, 0.56], [0.68, 0.12], [0.56, -0.16]], 0.05), { smooth: true, mirror: 'x', weight: 1.6 })],
   'straw hat': (c) => [panel('hat', c || 'tan', flat([[-1.1, -0.06], [-0.2, 0.62], [0, 0.7], [0.2, 0.62], [1.1, -0.06], [0, 0.04]], 0.1), { weight: 1.6 })],
   headscarf: (c) => [ring('scarf', c || 'red', [0, -0.42, 0.02], 0.5, 0.2, { arc: [-50, 230], weight: 1.6 }), panel('knot', c || 'red', flat([[-0.1, -0.88], [-0.36, -1.2], [0, -1.02], [0.36, -1.2], [0.1, -0.88]], 0.2), { weight: 1.8 })],
   'fur hat': (c) => [ball('fur', c || 'brown', [0, 0.2], [1.3, 0.72, 0.8], 0, { weight: 1.5 }), ball('flaps', c || 'brown', [0.52, -0.32], [0.34, 0.72, 0.4], 0, { mirror: 'x', weight: 1.5 }), ball('front', 'cream', [0, 0.12, 0.4], [0.7, 0.36, 0.16], 0, { weight: 1.7 })],
@@ -58,13 +67,25 @@ export const SKETCHED_PROPS: Readonly<Record<string, string>> = {
   barbell: 'tube bar silver .05 *1.6: -1.9,.1 1.9,.1;ball plates red mirror *1.4: 1.5,.1 .24,1.2,.9;ball plates yellow mirror *1.4: 1.78,.1 .2,.8,.6',
   banner: 'panel banner yellow *1.3: -1.7,.1 -1.7,.9 1.7,.9 1.7,.1;tube stripe red .05 *1.7 z .1: -1.5,.5 1.5,.5',
 };
+/** An umbrella from the hand to the middle of its lower edge. */
+export function canopy(color: string, [hx, hy]: Point, [x, y]: Point, wide: number): Piece[] {
+  const k = wide / 1.35;
+  const at = (points: readonly (readonly [number, number])[]) => flat(points.map(([u, v]) => [x + u * k, y + v * k] as const), 0.05);
+  return [
+    tube('stick', 'white', [[hx, hy], [x, y + 0.9 * k]], 0.03, 0.03, { weight: 1.6 }),
+    panel('umbrella', color || 'magenta', at([[-1.35, 0], [-1.1, 0.52], [-0.55, 0.88], [0, 1.0], [0.55, 0.88], [1.1, 0.52], [1.35, 0], [0.9, 0.14], [0.45, -0.02], [0, 0.14], [-0.45, -0.02], [-0.9, 0.14]]), { weight: 1.2 }),
+    ...[-0.45, 0.45].map((u) => tube('rib', 'white', [[x, y + 0.96 * k, 0.12], [x + u * k, y, 0.12]], 0, 0, { weight: 1.8 })),
+    ball('tip', 'white', [x, y + 1.06 * k, 0.05], [0.12 * k, 0.2 * k, 0.1], 0, { weight: 1.6 }),
+  ];
+}
 export const BOTH_HANDS: ReadonlySet<string> = new Set(['barbell', 'banner']);
 
 /** Things to hold. The hand is at 0,0. */
 export const PROPS: Record<string, (color: string) => Piece[]> = {
   balloon: (c) => [tube('string', 'white', [[0, 0], [0.12, 0.7], [0, 1.3]], 0, 0, { weight: 1.6 }), ball('balloon', c || 'red', [0, 1.9], [1.0, 1.25, 0.7], 0, { weight: 1.3, move: swing([0, 0], 4) })],
   balloons: () => ([['red', -0.55, 1.8], ['yellow', 0.05, 2.15], ['cyan', 0.6, 1.75], ['magenta', 0.02, 1.45]] as const).flatMap(([c, x, y]) => [tube('string', 'white', [[0, 0], [x, y - 0.4]], 0, 0, { weight: 1.3 }), ball('balloon', c, [x, y], [0.62, 0.76, 0.5], 0, { weight: 1.3 })]),
-  umbrella: (c) => [tube('stick', 'white', [[0, -0.5], [0, 1.6]], 0.03, 0.03, { weight: 1.6 }), panel('umbrella', c || 'magenta', flat([[-1.35, 1.1], [-1.1, 1.62], [-0.55, 1.98], [0, 2.1], [0.55, 1.98], [1.1, 1.62], [1.35, 1.1], [0.9, 1.24], [0.45, 1.08], [0, 1.24], [-0.45, 1.08], [-0.9, 1.24]], 0.05), { weight: 1.2 }), tube('ribs', 'white', [[0, 2.06, 0.12], [0.45, 1.1, 0.12]], 0, 0, { mirror: 'x', weight: 1.8 })],
+  umbrella: (c) => canopy(c, [0, -0.5], [0, 1.1], 1.35),
+  kite: (c) => [tube('string', 'white', [[0, 0], [0.7, 0.5], [1.3, 1.5]], 0, 0, { weight: 1.6 }), panel('kite', c || 'red', flat([[1.3, 1.3], [0.86, 2.2], [1.5, 2.9], [2.0, 2.06]]), { weight: 1.3, move: swing([0, 0], 3) }), panel('kite half', 'yellow', flat([[1.3, 1.3], [1.5, 2.9], [2.0, 2.06]]), { weight: 1.3, move: swing([0, 0], 3) }), tube('tail', 'cyan', [[1.3, 1.3, 0.1], [1.62, 1.06, 0.1], [1.42, 0.76, 0.1], [1.8, 0.5, 0.1]], 0.05, 0.05, { weight: 1.7, move: swing([0, 0], 3) })],
   sword: (c) => [panel('blade', c || 'silver', flat([[-0.1, 0.2], [-0.1, 1.7], [0, 2.0], [0.1, 1.7], [0.1, 0.2]]), { weight: 1.8 }), box('guard', 'gold', [0, 0.16], [0.6, 0.12, 0.1], 0, { weight: 1.8 }), tube('grip', 'brown', [[0, 0.1], [0, -0.3]], 0.07, 0.07, { weight: 1.6 })],
   flag: (c) => [tube('pole', 'white', [[0, -0.6], [0, 1.9]], 0.03, 0.03, { weight: 1.6 }), panel('flag', c || 'red', flat([[0.04, 1.88], [1.25, 1.78], [1.25, 1.02], [0.04, 1.1]]), { weight: 1.3, move: swing([0, 1.5], 5) })],
   flower: (c) => [tube('stem', 'green', [[0, -0.2], [0, 0.6]], 0.04, 0.04, { weight: 1.6 }), ball('petals', c || 'red', [0, 0.98, 0], [0.24, 0.36, 0.1], 0, { copies: { count: 6, center: [0, 0.74, 0], angle: 360 }, weight: 1.6 }), ball('middle', 'yellow', [0, 0.74, 0.1], [0.24, 0.24, 0.1], 0, { weight: 2 })],
@@ -95,7 +116,7 @@ export const faceDefaults = {
   ears: 'none', // cat, bear, bunny, dog, mouse, pig, horse, fox, elephant
   eyes: 'dot', // big, happy, sleepy, wink, heart, star, angry, cross, wide, sun
   mouth: 'smile', // grin, sad, open, flat, tongue, cat, beak, kiss, teeth, zigzag, none
-  nose: 'none', // dot, pig, long, triangle, muzzle, trunk
+  nose: 'none', // dot, pig, big, long, triangle, muzzle, trunk
   extra: 'none', // tears, blush, whiskers, mane, patches, stripes, horns, glasses, mustache, halo, teardrop, antlers, sweat, hearts, fire
   color: 'yellow',
   second: '', // ears, patches, muzzle
@@ -118,7 +139,7 @@ export function face(o: Face): Model {
     case 'horse': pieces.push(panel('ears', o.color, flat([[w * 0.18, h * 0.4], [w * 0.3, h * 0.72], [w * 0.44, h * 0.36]], 0), { ...pair, weight: 1.2 })); break;
     case 'elephant': pieces.push(panel('ears', second, flat([[w * 0.38, h * 0.36], [w * 0.7, h * 0.54], [w * 1.0, h * 0.28], [w * 0.98, -h * 0.16], [w * 0.7, -h * 0.4], [w * 0.44, -h * 0.2]], -0.1), { ...pair, smooth: true })); break;
   }
-  if (o.extra === 'horns') pieces.push(tube('horns', 'red', [[w * 0.24, h * 0.42], [w * 0.4, h * 0.6], [w * 0.34, h * 0.8]], w * 0.07, 0.03, { ...pair, weight: 1.5 }));
+  if (o.extra === 'horns') pieces.push(tube('horns', o.ears === 'none' ? 'red' : 'cream', [[w * 0.24, h * 0.42], [w * 0.4, h * 0.6], [w * 0.34, h * 0.8]], w * 0.07, 0.03, { ...pair, weight: 1.5 }));
   if (o.extra === 'antlers') pieces.push(tube('antlers', 'tan', [[w * 0.16, h * 0.44], [w * 0.3, h * 0.72], [w * 0.24, h * 1.02]], w * 0.04, 0.05, { ...pair, weight: 1.5 }), tube('tines', 'tan', [[w * 0.27, h * 0.66], [w * 0.5, h * 0.78], [w * 0.52, h * 0.98]], w * 0.035, 0.04, { ...pair, weight: 1.5 }));
   if (o.extra === 'fire') pieces.push(...[-0.3, 0, 0.3].map((k) => ball('fire', k ? 'orange' : 'red', [k * w, h * 0.56, -0.1], [w * 0.36, h * (0.6 - Math.abs(k) * 0.5), 0.3], 0, { move: { type: 'pulse', growth: 0.14 } })));
   pieces.push(ball('head', o.color, [0, 0], [w, h, Math.min(w, h) * 0.5]));
@@ -159,6 +180,7 @@ export function face(o: Face): Model {
   }
   switch (o.nose) {
     case 'dot': case 'muzzle': pieces.push(ball('nose', o.accent, [0, o.nose === 'muzzle' ? -h * 0.08 : -h * 0.05, z + 0.24], [w * 0.13, h * 0.1, 0.12], 0, { weight: 2 })); break;
+    case 'big': pieces.push(ball('nose', o.accent, [0, -h * 0.06, z + 0.16], [w * 0.2, h * 0.32, 0.2], 0, { weight: 1.7 })); break;
     case 'triangle': pieces.push(panel('nose', o.accent, flat([[-w * 0.06, -h * 0.03], [w * 0.06, -h * 0.03], [0, -h * 0.1]], z + 0.12), { weight: 2.4 })); break;
     case 'pig': pieces.push(ball('snout', second, [0, -h * 0.08, z + 0.1], [w * 0.36, h * 0.26, 0.3], 0, { weight: 1.5 }), ball('nostrils', o.accent, [w * 0.07, -h * 0.08, z + 0.28], [w * 0.07, h * 0.1, 0.08], 0, { ...pair, weight: 2.4 })); break;
     case 'long': pieces.push(cone('nose', 'orange', [0, -h * 0.02, z], [w * 0.42, -h * 0.08, z + 0.3], w * 0.07, { weight: 1.9 })); break;

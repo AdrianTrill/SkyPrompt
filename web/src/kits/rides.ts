@@ -2,6 +2,7 @@
 /** Where a rider sits, if it isn't the middle of the top, and how large the rider is compared with the ride. */
 export const SEATS: Readonly<Record<string, readonly [x: number, y: number, size: number]>> = {
   swing: [0, 0.02, 0.62],
+  'magic carpet': [0, 0.22, 0.66],
   moon: [0.35, -1.12, 0.62],
   'hot air balloon': [0, 0.1, 0.36],
 };
@@ -17,7 +18,7 @@ export const RIDES: Readonly<Record<string, string>> = {
   swing: 'tube ropes tan 0 x2+2,0: -1,0 -1,4;box seat red: 0,-.06 2.4,.16,.5;tube branch brown .14: -2,4.05 2,4.05',
   rocket: 'tube rocket white .42: -1.7,-.3 1.3,-.3;cone nose red .42: 1.3,-.3 2.2,-.3;panel fin red: -1.2,.05 -2.1,.75 -1.7,.05;panel fin red: -1.2,-.65 -2.1,-1.35 -1.7,-.65;ball window cyan: .6,-.3,.4 .4,.4,.1;ball fire orange pulse .15: -2.2,-.3 1.1,.6;ball fire yellow pulse .15: -2.05,-.3,.2 .6,.34',
   ball: 'ball ball red: 0,-1 2,2,1.6;ball stripe yellow: 0,-1,.1 .7,2.02,1.62;ball stripe cyan: 0,-1,.14 2.02,.36,1.64',
-  'magic carpet': 'panel carpet purple smooth swing 3: -2.4,.1 -1.4,.3 -.3,0 .8,.22 2.1,-.02 2.3,-.3 .9,-.06 -.2,-.28 -1.3,.02 -2.3,-.18;tube trim gold 0: -2.4,.1,.1 -1.4,.3,.1 -.3,0,.1 .8,.22,.1 2.1,-.02,.1;ball tassel gold: 2.4,-.36 .24,.36;ball tassel gold: -2.5,-.2 .24,.36',
+  'magic carpet': 'panel carpet purple smooth swing 3: -2.4,-.3 -1.6,-.12 -.8,-.36 0,-.52 .8,-.3 1.6,-.2 2.3,-.44 2,.1 1.6,.42 .8,.5 0,.26 -.8,.42 -1.6,.56 -2.1,.3;tube border gold 0 swing 3: -2.3,-.2 -1.6,-.02 -.8,-.26 0,-.42 .8,-.2 1.6,-.1 2.2,-.34;tube border gold 0 swing 3: -2,.24 -1.6,.46 -.8,.32 0,.16 .8,.4 1.6,.32 1.9,.06;panel pattern gold *1.3 swing 3: -.5,-.02 0,.1 .5,.06 0,-.26;panel pattern orange *1.3 mirror swing 3: 1.1,.1 1.4,.22 1.7,.08 1.4,-.02;tube tassel gold .04 x4+.09,.17 swing 3: -2.3,-.24 -2.62,-.3;tube tassel gold .04 x4+-.08,.15 swing 3: 2.26,-.36 2.6,-.44',
   broom: 'tube stick brown .06: -1.5,-.1 2.4,.3;panel bristles gold: -1.4,.1 -2.7,.34 -2.9,-.2 -2.7,-.7 -1.4,-.28;tube band red .1: -1.45,.1 -1.42,-.3',
   'lawn mower': 'panel body red: -1.3,-.3 -1.4,.4 .9,.4 1.6,.1 1.6,-.3;ring wheel silver .2: -.95,-.45,.2 .45;ring wheel silver .16: 1.1,-.6,.2 .3;tube wheel stick white .05: .5,.4 .2,1.2;box seat black: -.8,.5 .8,.2,.4',
   wave: 'panel wave blue smooth: -2.4,-1.2 -2.2,-.5 -1.2,-.2 .2,-.1 1.2,.5 2.2,.6 2.6,.1 2.2,.2 1.9,-.3 2.3,-.9 2.4,-1.2;tube foam white .08: 1.1,.52,.1 2,.66,.1 2.7,.2,.1 2.4,.05,.1;tube line cyan 0: -2.2,-.8,.1 -.6,-.5,.1 1,-.6,.1',

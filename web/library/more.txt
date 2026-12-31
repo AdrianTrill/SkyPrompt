@@ -1,29 +1,30 @@
 # Common things that people type and that have no place in the other files.
 @ Animals
-gorilla, ape = cub color grey second silver ears side pose hug head 1.7 1.6
-camel, dromedary = beast body 2.1 1 legs 1.25 .13 neck 1.1 40 .2 head .56 snout .46 .17 -20 ears small tail tuft extra hump color tan second brown +walk
+gorilla = cub color grey second silver ears side pose ape head 1.45 1.4 accent black
+ape = cub color brown second tan ears side pose ape head 1.5 1.4
+camel, dromedary = beast body 2 .95 legs 1.25 .13 neck 1.1 40 .2 head .56 snout .46 .17 -20 ears small tail tuft extra hump color tan second brown +walk
 platypus = beast body 1.8 .75 legs .28 .12 neck .15 8 .28 head .56 snout .6 .14 -4 ears none tail flat color brown second gold
-meerkat = cub color tan second cream ears small pose stand head 1.3 1.3
+meerkat = tube tail tan .15>.07 swing 6@.5,-1.6: .5,-1.5 1.3,-1.65 2,-1.2;ball foot tan mirror: .42,-1.95 .7,.32;panel body tan smooth: 0,.95 .42,.75 .5,.1 .72,-.8 .7,-1.5 .4,-1.88 0,-1.92 -.4,-1.88 -.7,-1.5 -.72,-.8 -.5,.1 -.42,.75;panel belly cream smooth: 0,.55 .24,.3 .32,-.6 .3,-1.3 0,-1.6 -.3,-1.3 -.32,-.6 -.24,.3;panel arm tan smooth mirror: .36,.6 .56,.2 .5,-.3 .2,-.5 .12,-.34 .28,-.1 .24,.4;ball ear brown mirror: .72,1.6 .3,.4;panel head tan smooth *1.1: 0,2.2 .45,2.08 .7,1.7 .55,1.3 .25,.98 0,.9 -.25,.98 -.55,1.3 -.7,1.7 -.45,2.08;panel muzzle cream smooth: 0,1.5 .3,1.35 .24,1.05 0,.96 -.24,1.05 -.3,1.35;ball patch black turn 24: -.32,1.68 .42,.36;ball patch black turn -24: .32,1.68 .42,.36;ball eye white *1.6 mirror: .3,1.69 .2,.22;ball pupil black *1.6 mirror: .3,1.69 .1,.12;ball nose black *1.6: 0,1.36 .26,.17;tube smile red 0 *1.5: -.13,1.14 0,1.08 .13,1.14;tube ground gold .05: -1.4,-2.12 2.2,-2.12
 mole = beast body 1.6 .95 legs .22 .12 neck .1 4 .34 head .62 snout .5 .12 -8 ears none tail stub color indigo second pink accent pink
 manatee, sea cow = fish body 2.8 1.3 tail round fin none nose none color grey second silver
 eel, moray eel = tube eel lime .22>.08: 2,.6 1.4,.9 .7,.5 0,-.1 -.8,-.2 -1.4,.3 -2.1,.2 -2.6,-.4;ball head lime *1.3: 2.1,.55 .62,.5;ball eye white *2: 2.2,.68,.25 .16,.16;panel fin green *1.1: 1.3,1 .6,.85 -.1,.25 -.8,.1 -.7,.35 0,.5 .6,1.1
 @ Birds
 mallard, duck, wild duck = bird body 1.8 .9 6 neck .45 70 .2 head .56 beak flat bill .5 legs .3 tail short color brown second silver accent green
 @ Dinosaurs and legends
-minotaur = person build 1.35 1 outfit shorts look plain haircut bald skin brown color brown second red accent black;wears helmet gold;holds axe
-centaur = person look plain haircut long hair brown color tan;on beast body 2 .9 legs 1.35 .13 neck .1 40 .2 head .3 snout 0 .1 0 ears none tail horse color brown second rust
-medusa = person outfit gown look plain haircut curly hair green color teal accent gold
+minotaur = person build 1.35 1 outfit shorts look bull skin brown color brown second red accent rust;holds axe
+centaur = beast body 1.9 .9 legs 1.2 .13 neck .2 62 .34 head .3 snout 0 .1 0 ears none tail horse color brown second rust extra centaur;holds bow
+medusa = person outfit gown look plain haircut snakes hair green color teal accent gold
 troll, goblin, ogre = person build 1.5 .8 outfit shorts look smile haircut bald skin green color brown second brown accent brown;holds staff brown
 sea monster = tube neck teal .3>.22: 1,-1 .9,.2 1.2,1.3 1.7,1.5;ball head teal *1.3: 1.9,1.45 .8,.55;ball eye yellow *2: 1.95,1.6,.3 .16,.16;ring humps teal .42 arc 0 180: -.2,-1 .7;ring humps teal .34 arc 0 180: -1.7,-1 .5;tube waves cyan 0 x2+0,-.25 slide .15,0: -2.8,-1.1 -1.9,-.95 -1,-1.1 0,-.95 1,-1.1 2,-.95 2.6,-1.1
 @ Food and drinks
-steak, meat = panel steak crimson smooth: -1.8,.3 -1.2,1.2 .2,1.4 1.6,.9 1.9,-.3 .8,-1.2 -.8,-1.1;panel fat cream smooth *1.2 z .1: -1.5,.4 -1,1 .1,1.15 -.1,.9 -.9,.7 -1.3,.2;ball bone white *1.4: .9,-.1,.12 .7,.6,.06
+steak, meat = panel fat cream smooth: -2.1,.15 -1.75,1 -.9,1.5 .1,1.55 1.1,1.3 1.9,.75 2.2,-.05 1.95,-.8 1.2,-1.15 .3,-1.05 -.5,-1.25 -1.4,-1.05 -2,-.55;panel meat crimson smooth: -1.85,-.05 -1.5,.55 -.75,1 .1,1.05 1,.85 1.65,.4 1.9,-.15 1.7,-.7 1.1,-.95 .3,-.85 -.5,-1.05 -1.3,-.88 -1.78,-.5;ball bone white: -1.05,-.1 .95,.85;ball marrow rose: -1.05,-.1 .42,.38;tube marbling rose .05: -.2,.6 .3,.35 .9,.4;tube marbling rose .05: -.1,-.05 .5,-.2 1.2,.0;tube marbling rose .05: .1,-.55 .7,-.6 1.3,-.4
 bacon = panel bacon red smooth: -2,.9 -1,.6 0,1 1,.6 2,.9 2,-.1 1,-.4 0,0 -1,-.4 -2,-.1;tube fat cream .1 *1.4 z .1: -1.9,.6 -1,.3 0,.7 1,.3 1.9,.6;tube fat cream .08 *1.4 z .1: -1.9,.2 -1,-.1 0,.3 1,-.1 1.9,.2
 glass of water, water = panel glass silver: -.95,1.5 -.75,-1.6 .75,-1.6 .95,1.5;panel water blue z .08: -.88,.9 -.7,-1.5 .7,-1.5 .88,.9;tube line cyan .06 *1.5 z .14: -.86,.9 -.3,1 .3,.8 .86,.9;ball ice white *1.3 z .1: -.3,.5 .5,.5,.06;ball ice white *1.3 z .1: .35,.1 .46,.46,.06
 acorn, hazelnut = panel nut amber smooth: -1.1,.3 -1,-.7 0,-1.8 1,-.7 1.1,.3;ball cap brown *1.1: 0,.6 2.7,1.1;tube stem brown .12 *1.4: 0,1.1 .2,1.7;ball shine cream *1.4: -.5,-.5,.1 .24,.6,.06
 @ Things
 knife, kitchen knife = panel blade silver: -2.2,.5 -2,-.1 .6,-.3 .6,.5;tube handle brown .2: .6,.15 2.2,.15;ball rivets gold *1.8 x3+.5,0 z .2: .95,.15 .14,.14
 fork = tube handle silver .11: 0,-2.1 0,.3;panel head silver *1.1: -.6,1.9 -.6,.6 0,.2 .6,.6 .6,1.9 .42,1.9 .4,.9 .22,.9 .2,1.9 -.2,1.9 -.22,.9 -.4,.9 -.42,1.9
-toaster = panel toaster silver smooth: -1.7,-1.2 -1.7,.4 -1.2,.8 1.2,.8 1.7,.4 1.7,-1.2;panel bread amber smooth: -.9,.8 -.95,1.6 -.5,1.9 0,1.6 -.05,.8;panel bread amber smooth: .1,.8 .05,1.7 .5,2 .95,1.7 .9,.8;ball lever red *1.6: 1.8,-.1 .3,.4;tube line red .06 *1.4 z .1: -1.5,-.6 1.5,-.6
+toaster = panel crust amber smooth: -.95,.3 -.95,1.35 -1.2,1.65 -1.05,2.05 -.5,2.2 .3,2.2 .85,2.05 1,1.65 .75,1.35 .75,.3;panel toast cream smooth: -.72,.3 -.74,1.4 -.94,1.68 -.8,1.9 -.4,2 .2,2 .6,1.9 .74,1.68 .54,1.4 .52,.3;panel toaster silver smooth: -1.75,-1.3 -1.85,-.4 -1.75,.4 -1.3,.72 0,.76 1.3,.72 1.75,.4 1.85,-.4 1.75,-1.3 0,-1.36;tube slot black .06: -1.15,.56 1.05,.56;tube stripe red .1: -1.5,-.75 1.5,-.75;ball lever red *1.6: 2.05,.05 .34,.36;tube rail white 0: 1.95,.3 1.95,-.7;ball button cyan *1.5: 1.2,-.15 .34,.34;ball foot indigo mirror: 1.2,-1.45 .5,.22;tube steam white 0 slide 0,.12: -.5,2.4 -.35,2.65 -.5,2.9;tube steam white 0 slide 0,.12: .3,2.4 .45,2.65 .3,2.9
 oven, stove, cooker = panel body silver: -1.5,-1.8 -1.5,1.5 1.5,1.5 1.5,-1.8;panel door indigo *1.1 z .1: -1.2,-1.4 -1.2,.4 1.2,.4 1.2,-1.4;ball fire orange *1.2 z .16: 0,-.7 1.5,.8,.06;tube handle white .08 *1.5 z .2: -1.1,.65 1.1,.65;ball knobs red *1.7 x4+.7,0: -1.05,1.1,.1 .34,.34;tube flames cyan .06 *1.4 x2+1.6,0: -1.2,1.65 -.4,1.65
 wallet, purse with money = panel notes green: -1.4,.4 -1.4,1.4 1.3,1.4 1.3,.4;panel wallet brown: -1.8,-1.2 -1.8,.8 1.8,.8 1.8,-1.2;panel flap tan *1.2 z .1: .7,-.5 .7,.2 1.8,.2 1.8,-.5;ball button gold *1.8: 1,-.15,.2 .28,.28;tube stitch cream 0 z .1 *1.4: -1.6,.6 1.6,.6
 credit card, bank card = panel card blue: -2,-1.2 -2,1.2 2,1.2 2,-1.2;panel strip indigo *1.2 z .1: -2,.5 -2,.95 2,.95 2,.5;panel chip gold *1.5 z .1: -1.6,-.3 -1.6,.2 -1,.2 -1,-.3;tube numbers white .06 *1.7 z .1 x4+.85,0: -1.6,-.7 -1,-.7;ball sign red *1.4: 1.1,-.1,.12 .6,.6,.05;ball sign orange *1.4: 1.5,-.1,.16 .6,.6,.05
@@ -31,9 +32,9 @@ pocket watch = ring case gold .26: 0,-.4 1.5;ball face cream: 0,-.4 2.6,2.6,.2;b
 helmet, bike helmet = panel shell red smooth: -1.7,-.6 -1.6,.5 -.8,1.3 .4,1.4 1.5,.7 1.9,-.4 .8,-.7;tube vents white .1 *1.4 z .1: -1,.2 -.2,.9 .8,.7;tube vents white .1 *1.4 z .1: -.7,-.2 .1,.3 1.2,.2;tube strap silver .06: -1.1,-.6 -.3,-1.7 .7,-.7
 shopping cart, trolley = shopping cart
 teacup ride = teacup
-boat, little boat = boat
+boat, little boat = panel hull red smooth: -2.3,-.2 -1,-.3 1,-.3 2.6,.15 2.1,-.8 1.6,-1.3 -1.5,-1.3 -2,-.9;tube stripe white .06: -2.15,-.55 0,-.62 2.2,-.45;panel cabin white: -1,-.28 -.95,.75 .6,.75 .9,-.28;panel window cyan: -.75,.5 -.75,.05 -.2,.05 -.2,.5;panel window cyan: .02,.5 .02,.05 .62,.05 .48,.5;panel roof blue: -1.2,.72 -1.1,.98 .75,.98 .85,.72;tube mast brown .06: -.2,1 -.2,2.3;panel flag gold swing 6@-.2,2: -.14,2.3 1,1.95 -.14,1.6;tube wave cyan 0 slide .15,0: -3,-1.3 -2.2,-1.12 -1.4,-1.32 -.6,-1.12 .2,-1.32 1,-1.12 1.8,-1.32 2.6,-1.12 3.2,-1.3;tube wave blue 0 slide -.15,0: -2.7,-1.62 -1.9,-1.45 -1.1,-1.65 -.3,-1.45 .5,-1.65 1.3,-1.45 2.1,-1.65 2.8,-1.48;ball buoy orange: -1.5,-.72 .5,.5;ball buoy hole white *1.3: -1.5,-.72 .22,.22
 sled, sledge = sled
-magic carpet ride = magic carpet
+magic carpet ride = person look smile hair black color purple second gold pose yoga;wears turban gold;on magic carpet
 iceberg = iceberg
 sheriff badge, sheriff's star = panel star gold: 0,1.9 -.5,.75 -1.75,.7 -.8,-.2 -1.1,-1.5 0,-.8 1.1,-1.5 .8,-.2 1.75,.7 .5,.75;ball tips amber *1.3 x5: 0,1.95 .4,.4;ring ring amber .1 *1.4 z .1: 0,.05 .7;ball middle white *1.3: 0,.05,.12 .6,.6,.05
 @ Sport
@@ -44,7 +45,7 @@ ice hockey, hockey, hockey stick = tube stick tan .11: 1.6,2 -.4,-1.4;panel blad
 doll = person build 1.2 .72 outfit gown haircut long look smile hair yellow color pink accent white;wears flower crown
 @ Buildings
 library, city library = building block 0 3.2 1.6 flat tan 0 0 roof brown extra columns accent cream door 0 .6 .9 second gold
-factory, power plant = building block .4 2.6 1.1 flat brown 4 1 block -1.4 .4 2.4 flat red block -.8 .4 2 flat red door 1.2 .5 .7 second yellow;with ball smoke grey: 0,0 1,.7;ball smoke silver: .8,.6 1.2,.8
+factory, power plant = panel hall brown: -2.3,-1.4 -2.3,.1 -1.5,.75 -1.5,.1 -.7,.75 -.7,.1 .1,.75 .1,-1.4;panel tower red: .1,-1.4 .1,.35 1.6,.35 1.6,-1.4;panel chimney rust: .35,.35 .42,1.75 .72,1.75 .8,.35;panel chimney rust: 1,.35 1.07,1.4 1.35,1.4 1.42,.35;tube band white .06: .4,1.45 .76,1.45;tube band white .06: 1.05,1.12 1.38,1.12;panel windows yellow x3+.75,0: -2.1,-.2 -1.65,-.2 -1.65,-.6 -2.1,-.6;panel windows cyan x3+.45,0: .3,0 .6,0 .6,-.4 .3,-.4;panel door cream: .6,-1.4 .6,-.7 1.1,-.7 1.1,-1.4;ball smoke silver pulse .08: .62,2.05 .6,.4;ball smoke silver pulse .08: 1.05,2.4 .85,.55;ball smoke white pulse .08: 1.75,2.65 1.1,.65;ball smoke grey pulse .08: 1.35,1.75 .5,.34;tube ground green .05: -2.7,-1.45 2.2,-1.45
 stadium, arena = panel bowl silver smooth: -2.4,.4 -1.8,-.9 1.8,-.9 2.4,.4 1.4,.1 0,0 -1.4,.1;ball pitch green *1.1: 0,.25,.1 3.4,.6,.1;tube rim white .1 *1.2: -2.4,.45 -1.2,.8 0,.9 1.2,.8 2.4,.45;tube lamps silver .06 mirror: 2,.6 2.2,1.9;box lights yellow *1.7 mirror: 2.2,2 .6,.3,.1
 colosseum, roman arena = panel wall tan: -2.2,-1.2 -2.2,.8 -.4,1.3 -.2,.7 .6,.6 .8,.9 2.2,.6 2.2,-1.2;panel arches indigo *1.2 z .1 x6+.7,0: -1.95,-1.1 -1.95,-.6 -1.75,-.4 -1.55,-.6 -1.55,-1.1;panel arches indigo *1.2 z .1 x6+.7,0: -1.95,-.15 -1.95,.25 -1.75,.4 -1.55,.25 -1.55,-.15;tube ground gold .06: -2.6,-1.25 2.6,-1.25
 great wall of china, great wall = panel wall tan: -2.5,-1 -2.5,-.4 -1.2,.2 -.2,-.1 .8,.4 2.5,.9 2.5,.3 .8,-.2 -.2,-.7 -1.2,-.4;panel tower gold: -1.6,-.4 -1.6,1 -.8,1 -.8,-.4;panel tower gold: 1,.2 1,1.8 1.9,1.8 1.9,.2;panel hills green smooth z -.2: -2.7,-1.6 -2.5,-.8 -1.2,-.5 0,-.9 1,-.4 2.7,.1 2.7,-1.6;ball windows indigo *1.8: -1.2,.5,.1 .24,.36;ball windows indigo *1.8: 1.45,1.3,.1 .24,.36

@@ -56,8 +56,11 @@ function lines(words: string[]): string[] {
 export const writable = (text: string): string =>
   text.toUpperCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'SS').replace(/[^A-Z0-9!?+'.:& -]/g, ' ').replace(/\s+/g, ' ').trim();
 
+/** In winter "NEWYEAR" is the year that everybody celebrates. */
+export const newYear = (today = new Date()): string => String(today.getFullYear() + (today.getMonth() >= 6 ? 1 : 0));
+
 export function letters(text: string, color = 'white'): Model {
-  const plain = writable(text);
+  const plain = writable(text.replace(/\bNEWYEAR\b/, newYear()));
   if (!plain) throw new RecipeError('there are no letters to write');
   if (plain.length > LONGEST_WORDS) throw new RecipeError(`a text can have ${LONGEST_WORDS} letters`);
   const pieces: Piece[] = [];

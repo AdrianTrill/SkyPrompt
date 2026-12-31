@@ -235,7 +235,7 @@ def main() -> None:
         browser = play.chromium.launch(channel="chrome", args=GPU)
         page = browser.new_page(viewport={"width": 1280, "height": 720}, device_scale_factor=1.5)
         page.add_init_script(SETUP)
-        page.clock.install()
+        page.clock.install(time="2027-06-01T22:00:00")  # an ordinary day, without a special programme
         page.goto(f"http://127.0.0.1:{server.server_address[1]}/")
         for _ in range(400):  # until the drones are on their way
             page.clock.run_for(30)

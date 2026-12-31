@@ -682,6 +682,13 @@ nav .icon {
   }
 }
 @media (min-width: 900px) {
+  /* The tools on the right need their room. */
+  .ideas {
+    max-width: calc(100% - 270px);
+  }
+  .show:not([data-home]) .ideas {
+    max-width: calc(100% - 110px);
+  }
   .show:not([data-home]) {
     --panel: clamp(420px, 44vw, 760px);
   }
