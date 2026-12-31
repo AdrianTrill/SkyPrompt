@@ -1,5 +1,5 @@
 // Reads what the small model wrote: first a sentence that says how the thing looks, then the recipe.
-import { cook, mend, type Known } from '../kits/recipe.ts';
+import { cook, drawnAlready, mend, type Known } from '../kits/recipe.ts';
 import type { Shape } from '../shape.ts';
 
 export interface Answer {
@@ -36,11 +36,11 @@ export function makesUpNames(text: string, known: Known): boolean {
   return text.includes('\n') && [...recipe.matchAll(NAMED)].some(([, name]) => !known(name!) && !known(name!.replace(/s$/, '')));
 }
 
-/** If an answer goes round in circles. The same phrase twice in one thing would only draw the same part again. */
+/** If an answer goes round in circles, and draws the same part again. */
 export function repeats(text: string): boolean {
   return text.split('\n').slice(1).some((line) => {
     const phrases = line.split(', ').slice(0, -1); // the last one isn't finished
-    return new Set(phrases).size < phrases.length;
+    return phrases.some((phrase, i) => drawnAlready(phrase, phrases.slice(0, i)));
   });
 }
 

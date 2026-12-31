@@ -1,7 +1,9 @@
 // The drones themselves. From the shore one only sees their lights, so they are drawn only for somebody who rides along.
-import { BoxGeometry, BufferAttribute, BufferGeometry, CylinderGeometry, DynamicDrawUsage, InstancedBufferAttribute, InstancedMesh, Matrix4, MeshBasicNodeMaterial } from 'three/webgpu';
+import { BoxGeometry, BufferAttribute, BufferGeometry, CylinderGeometry, DynamicDrawUsage, Euler, InstancedBufferAttribute, InstancedMesh, Matrix4, MeshBasicNodeMaterial, type Vector3 } from 'three/webgpu';
+import type { Pilot } from './pilot';
 
 const WIDTH = 0.36; // metres from rotor to rotor, like the HighGreat EMO
+const [CLEAR, GONE] = [28, 46]; // metres. Further away there is only the light, and a body would be a dark line in it
 
 /** One geometry of boxes and discs. The shading is painted on, because at night there is no light to compute it from. */
 function quadcopter(): BufferGeometry {
@@ -43,13 +45,27 @@ export class Bodies {
     this.mesh.visible = false;
   }
 
-  /** The lamp hangs below the drone and shines on it a little. */
-  show(positions: Float32Array, lights: Float32Array): void {
+  /**
+   * Draws those that are close to the eye. The lamp hangs below the drone and shines on it a little. The last drone is the
+   * visitor's own, and leans to where it flies.
+   */
+  show(positions: Float32Array, lights: Float32Array, pilot: Pilot | null, eye: Vector3): void {
+    const { matrix } = this;
     const paint = this.mesh.instanceColor!.array as Float32Array;
+    let shown = 0;
     for (let i = 0; i < this.count; i++) {
-      this.mesh.setMatrixAt(i, this.matrix.makeTranslation(positions[3 * i]!, positions[3 * i + 1]! + 0.07, positions[3 * i + 2]!));
-      for (let k = 0; k < 3; k++) paint[3 * i + k] = [0.045, 0.053, 0.07][k]! + 0.12 * Math.min(1, lights[3 * i + k]!);
+      const own = i === this.count - 1;
+      if (own && !pilot) continue;
+      const [x, y, z] = [positions[3 * i]!, positions[3 * i + 1]!, positions[3 * i + 2]!];
+      const size = Math.min(1, (GONE - Math.hypot(x - eye.x, y - eye.y, z - eye.z)) / (GONE - CLEAR));
+      if (size <= 0) continue;
+      if (own) matrix.makeRotationFromEuler(new Euler(-0.03 * pilot!.pace, pilot!.heading, 1.4 * pilot!.bank, 'YXZ'));
+      else matrix.makeScale(size, size, size);
+      this.mesh.setMatrixAt(shown, matrix.setPosition(x, y + 0.07, z));
+      for (let k = 0; k < 3; k++) paint[3 * shown + k] = [0.045, 0.053, 0.07][k]! + 0.12 * Math.min(1, lights[3 * i + k]!);
+      shown++;
     }
+    this.mesh.count = shown;
     this.mesh.instanceMatrix.needsUpdate = true;
     this.mesh.instanceColor!.needsUpdate = true;
   }

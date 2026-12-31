@@ -4,9 +4,9 @@
 
 ### [Open it: adriantrill.github.io/SkyPrompt](https://adriantrill.github.io/SkyPrompt/)
 
-[![2,000 drones form a dragon, a cat with a crown on a skateboard, and a pirate ship above a lake](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
+[![2,000 drones form a dragon, and a cat with a crown on a skateboard. Somebody flies through them with a drone of their own. Without the planner they nearly crash and turn red](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
 
-[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (26 seconds)
+[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (34 seconds, 1.5 times faster than on the page)
 
 There is nothing to install and no server: everything runs in your browser. Try
 
@@ -16,9 +16,11 @@ There is nothing to install and no server: everything runs in your browser. Try
 - `"marry me"`: text in quotes is written in the sky
 - a picture: drop your logo on the page
 - [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with nearly 10,000 shapes
-- **Ride along**: click on a drone and fly with it
+- **Ride along**: click on a drone and fly with it. Then press an arrow key, and you fly a drone of your own, through the show and
+  around it
 - [the quiz](https://adriantrill.github.io/SkyPrompt/quiz/): ten secret shapes. How many do your friends recognize?
-- the **planner** switch: without it, thousands of drones nearly crash, and turn red
+- the **planner** switch: the planner decides which drone takes which place, so that no two ever meet on the way. Without it,
+  thousands nearly crash, and turn red
 - **Video** saves a short clip, and **Share** copies a link that contains the whole show
 
 > **The AI isn't on the public site yet.** It is switched on last, when the rest of the app is finished. Until then the site shows
@@ -36,7 +38,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 | From Enter to the first movement | 0.2 s if the drones are at rest, and up to 2 s if they are still on their way, with an Apple M4 |
 | Shapes | nearly 10,000 recipes, each formed once by the real flight code before it gets on the page |
 | Frames per second | 60 at laptop size and at phone size, on an Apple M4, and still 57 while another program kept its graphics chip busy |
-| The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [82 of 100 new wishes are recognized](#how-good-is-the-ai) |
+| The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [78 of 100 new wishes are recognized](#how-good-is-the-ai) |
 | Page | 1 MB. The text model for new words (about 40 MB) only loads when you start to type, and later the AI (465 MB) only if you say yes |
 
 ## How it works
@@ -113,25 +115,31 @@ sure it is that the picture clearly shows the wish. Nothing near these 100 wishe
 <!-- final-test -->
 | What the drones show | Recognized | Single things | Odd combinations | Clear match |
 | --- | ---: | ---: | ---: | ---: |
-| The AI, after its second look | 82 of 100 | 53 of 70 | 29 of 30 | 43% |
-| The AI, its first idea | 73 of 100 | 46 of 70 | 27 of 30 | 34% |
-| Without the AI: the closest shape in the library | 71 of 100 | 45 of 70 | 26 of 30 | 28% |
-| The same model without training, with the language explained | 2 of 100 | 1 of 70 | 1 of 30 | 1% |
+| The AI, after its second look | 78 of 100 | 53 of 70 | 25 of 30 | 44% |
+| The AI, its first idea | 65 of 100 | 42 of 70 | 23 of 30 | 28% |
+| Without the AI: the closest shape in the library | 73 of 100 | 47 of 70 | 26 of 30 | 28% |
+| The same model without training, with the language explained | 2 of 100 | 1 of 70 | 1 of 30 | 0% |
 <!-- /final-test -->
 
-- **The second look makes the difference.** The AI's first idea is no better than the closest shape in the library. But while the drones
-  fly, it tries more ideas and looks at a picture of each. It changed 35 of the 100 shows, which helped ten times and hurt once.
-- **All 100 wishes got a shape that can fly,** 3.1 seconds after Enter (median), at no cost, because the visitor's own graphics card does
-  the work. Without its training, the same model wrote 2 shapes that can be drawn at all.
+- **The second look makes the difference.** The AI's first idea is worse than the closest shape in the library. But while the drones
+  fly, it tries more ideas and looks at a picture of each, and of that closest shape too. It changed 47 of the 100 shows, which helped 16
+  times and hurt 3 times.
+- **All 100 wishes got a shape that can fly,** 0.8 seconds after Enter (median), at no cost, because the visitor's own graphics card does
+  the work. Without its training, the same model wrote 7 shapes that can be drawn at all.
 - **It learned from 6,456 examples** that a large language model wrote and checked by looking at the pictures, and from
   thousands of scenes and changes made of their parts. [What it learned, and what I found out on the way](training/README.md)
-- **It is good at scenes,** who does what, with what, and where: 29 of the 30 odd combinations were recognized. It is weaker at single
-  things that it has never seen, because it knows much less about the world than a large model.
+- **You can talk to it.** "He looks sad today", "our team plays in green" or "it's for Tom" is no order, but it says what should change. In
+  [a test of its own](eval/README.md#talking-to-the-drones-added-after-the-final-test), it understood 10 of 24 such remarks. After two more lessons, and a rule that
+  notices remarks, it understands 18.
+- **Talking cost nothing that I can measure.** Before it learned about remarks, the AI reached [82 of 100](results/final-1.json). Now 9 other wishes are
+  recognized and 13 are not. A difference like that comes by chance alone in half of all cases, and 360 more wishes are drawn equally well by
+  both. So I kept the version that people can talk to.
+- **It is weakest at single things that it has never seen,** because it knows much less about the world than a large model.
 - **The library doesn't need it.** Without the AI the page shows known shapes, puts them together, or finds the closest one.
 
 How shapes are judged was fixed before the first one existed, in [`eval/`](eval/README.md), and so were the 100 prompts of the final
-test. Nobody looked at them before, and a program kept everything near them out of the training, and out of the library until the test
-was over. The page that you can visit knows more than the tested one: elephants, for example, had to wait.
+test. They were never used to improve anything, and a program keeps everything near them out of the training, and out of the library
+during the test. The page that you can visit knows 1,115 shapes more than the tested one, for example elephants.
 
 ## Run it yourself
 
@@ -151,7 +159,7 @@ npm run dev    # forms all shapes once, then open the address it prints
 okapi = beast legs 1.2 .13 neck .9 50 .24 horns goat coat stripes color brown second white
 ```
 
-**The AI on your own computer:** [train it](training/README.md), which takes about 3 hours on a MacBook, or use any other language
+**The AI on your own computer:** [train it](training/README.md), which takes about 4 hours on a MacBook, or use any other language
 model. A small local server ([uv](https://docs.astral.sh/uv/) starts it) hands out the page, and only its own page may use it.
 
 ```sh

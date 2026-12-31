@@ -12,7 +12,7 @@ export const personDefaults = {
   haircut: 'short', // long, bun, ponytail, bald, afro, curly, beard, bigbeard, snakes
   wings: 'none', // angel, bat, butterfly, dragon
   feathers: 'white', // color of the wings
-  look: 'plain', // smile, mask, skull, visor, clown, zombie, ghost, sad, angry, surprised, laugh, cry, love, asleep, cyclops, bull, fangs
+  look: 'plain', // smile, mask, skull, visor, clown, zombie, ghost, sad, angry, surprised, laugh, cry, love, asleep, tired, cyclops, bull, fangs
   skin: 'skin',
   hair: 'brown',
   color: 'blue', // top
@@ -234,7 +234,7 @@ export function person(o: Person): Model {
   for (const s of [-1, 1]) {
     const x = s * 0.17;
     if (hollow) pieces.push(dot('eye', 'black', [x * 1.06, 0.06], [0.2, 0.22]));
-    else if (o.look === 'asleep' || o.look === 'laugh') pieces.push(line('eye', 'black', [[x - 0.09, 0], [x, o.look === 'laugh' ? 0.08 : -0.06], [x + 0.09, 0]]));
+    else if (o.look === 'asleep' || o.look === 'tired' || o.look === 'laugh') pieces.push(line('eye', 'black', [[x - 0.09, 0], [x, o.look === 'laugh' ? 0.08 : -0.06], [x + 0.09, 0]]));
     else if (o.look === 'love') pieces.push(onHead('heart eye', 'red', [[x, -0.12], [x - 0.13, 0.02], [x - 0.08, 0.1], [x, 0.06], [x + 0.08, 0.1], [x + 0.13, 0.02]], { weight: 1.5 }));
     else if (o.look === 'surprised' || o.look === 'zombie' || (o.look === 'mask' && !wrapped)) pieces.push(dot('eye white', o.look === 'zombie' && s > 0 ? 'yellow' : 'white', [x, 0.02], o.look === 'zombie' && s < 0 ? [0.17, 0.18] : [0.21, 0.24], { weight: 1.3 }), dot('eye', 'black', [x, 0.01], [0.06, 0.08], { weight: 1.3 }));
     else pieces.push(dot('eye white', 'white', [x, 0.01], [0.16, 0.19], { weight: 1.3 }), dot('eye', 'black', [x + 0.01, 0.0], [0.07, 0.1], { weight: 1.3 }));
@@ -248,7 +248,7 @@ export function person(o: Person): Model {
   if (wrapped || skull) return done();
   switch (o.look) {
     case 'sad': case 'cry': case 'angry': lips([-0.15, -0.31], [0, -0.23], [0.15, -0.31]); break;
-    case 'surprised': pieces.push(dot('mouth', 'red', [0, -0.27], [0.15, 0.19])); break;
+    case 'surprised': case 'tired': pieces.push(dot('mouth', 'red', [0, -0.27], [0.15, 0.19])); break; // a yawn
     case 'ghost': pieces.push(dot('mouth', 'black', [0, -0.24], [0.17, 0.2])); break;
     case 'zombie': pieces.push(onHead('mouth', 'black', [[-0.19, -0.2], [0.19, -0.23], [0.16, -0.33], [-0.16, -0.31]])); break;
     case 'laugh': pieces.push(onHead('mouth', 'red', [[-0.2, -0.17], [0, -0.19], [0.2, -0.17], [0.13, -0.31], [0, -0.35], [-0.13, -0.31]], { weight: 1.4 })); break;

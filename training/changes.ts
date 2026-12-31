@@ -10,6 +10,8 @@ import { nameOf } from '../web/src/match/simply.ts';
 import { MOODS, PLACES, SETTINGS, VERBS, WAYS } from '../web/src/match/requests.ts';
 import { plural } from '../web/src/match/words.ts';
 import { a } from './describe.ts';
+import * as remark from './remarks.ts';
+import { AFTER, BEFORE, type It } from './remarks.ts';
 
 export interface Dice {
   roll: () => number;
@@ -27,20 +29,13 @@ export interface Extra {
 }
 interface Change {
   say: string;
+  remarks?: readonly string[]; // the same without asking for it: "he just heard bad news"
   idea: string;
   lines: Line[];
 }
 type Maker = (lines: Line[], it: It, title: string, dice: Dice, extras: readonly Extra[]) => Change | undefined;
 
 // How to talk about it -----------------------------------------------------------------------------------------------
-interface It {
-  him: string; // give HIM a hat
-  his: string; // make HIS hat red
-  he: string; // now HE wears
-  is: string;
-  has: string;
-  s: string; // now it dance-S
-}
 const SHE = /\b(woman|girl|queen|princess|mother|mom|mum|grandma|granny|lady|bride|witch|mermaid|ballerina|fairy|waitress|nurse|aunt|sister|daughter|wife|girlfriend|goddess|nun|maid|cowgirl|actress|businesswoman|hen|cow)\b/;
 const HE = /\b(man|boy|king|prince|father|dad|grandpa|guy|groom|wizard|knight|santa|monk|brother|son|husband|boyfriend|god|cowboy|pirate|barber|butler|gentleman|clown|waiter|snowman|rooster|lumberjack|fisherman|fireman|policeman)\b/;
 const talk = (first: Line, title: string, { chance }: Dice): It => {
@@ -69,7 +64,7 @@ const color: Maker = (lines, it, title, { pick, chance }) => {
   if (!first || writeLines([first]) === writeLines([lines[0]!])) return undefined;
   const name = /^(?:an? |the )?([a-z]+)$/.exec(title)?.[1];
   const say = pick([`make ${it.him} ${tint}`, `make ${it.him} ${tint}`, `${tint} please`, `in ${tint}`, `i want ${it.him} in ${tint}`, `can you make ${it.him} ${tint}`, `change the color to ${tint}`, `paint ${it.him} ${tint}`, `turn ${it.him} ${tint}`, `${tint} instead`, `${it.he} should be ${tint}`, `now in ${tint}`, `a ${tint} one`, tint, ...(name ? [`make the ${name} ${tint}`, `a ${tint} ${name}`] : [])]);
-  return { say, idea: `now ${name && chance(0.5) ? `the ${name} ${are(name)}` : `${it.he} ${it.is}`} ${tint}`, lines: [first, ...lines.slice(1)] };
+  return { say, remarks: remark.inColor(tint, it), idea: `now ${name && chance(0.5) ? `the ${name} ${are(name)}` : `${it.he} ${it.is}`} ${tint}`, lines: [first, ...lines.slice(1)] };
 };
 
 /** One part in another color: "make the roof red". */
@@ -95,7 +90,7 @@ const partColor: Maker = (lines, it, _, { pick, chance }) => {
   const tint = pick(TINTS.filter((word) => word !== from));
   first.phrases[at] = replaceColor(first.phrases[at]!, from, tint);
   const say = pick([`make the ${noun} ${tint}`, `make ${it.his} ${noun} ${tint}`, `${tint} ${noun}`, `${tint} ${noun} please`, `change the ${noun} to ${tint}`, `the ${noun} should be ${tint}`, `with ${one(`${tint} ${noun}`)}`, `can the ${noun} be ${tint}`, `give ${it.him} ${one(`${tint} ${noun}`)}`]);
-  return { say, idea: `now the ${noun} ${are(noun)} ${tint}`, lines: [first, ...rest] };
+  return { say, remarks: remark.partInColor(noun, tint, are(noun), one, it), idea: `now the ${noun} ${are(noun)} ${tint}`, lines: [first, ...rest] };
 };
 
 const HAT_NAMES = Object.keys(HATS);
@@ -110,7 +105,7 @@ const wear: Maker = (lines, it, _, { pick, chance }) => {
   const some = one(said);
   const first = without(lines[0]!, 'wearing');
   const say = pick([`add ${some}`, `give ${it.him} ${some}`, `put ${some} on ${it.him}`, `with ${some}`, `now with ${some}`, `${it.he} should wear ${some}`, `put ${some} on ${it.his} head`, `can ${it.he} wear ${some}`, `make ${it.him} wear ${some}`, `${it.he} needs ${some}`, `let ${it.him} wear ${some}`]);
-  return { say, idea: `now ${it.he} wear${it.s} ${some}`, lines: [{ ...first, phrases: [...first.phrases, `wearing ${said}`] }, ...lines.slice(1)] };
+  return { say, ...(said === hat && { remarks: remark.wearing(hat, it) }), idea: `now ${it.he} wear${it.s} ${some}`, lines: [{ ...first, phrases: [...first.phrases, `wearing ${said}`] }, ...lines.slice(1)] };
 };
 const hold: Maker = (lines, it, _, { pick, chance }) => {
   if (/text /.test(lines[0]!.kind) || !(LIVING.test(lines[0]!.kind) || lines[0]!.kind.startsWith('the '))) return undefined;
@@ -119,7 +114,7 @@ const hold: Maker = (lines, it, _, { pick, chance }) => {
   const some = one(said);
   const first = without(lines[0]!, 'holding');
   const say = pick([`give ${it.him} ${some}`, `give ${it.him} ${some}`, `let ${it.him} hold ${some}`, `with ${some} in ${it.his} hand`, `${it.he} should hold ${some}`, `put ${some} in ${it.his} hand`, `add ${some} in ${it.his} hand`, `make ${it.him} hold ${some}`, `${it.he} should carry ${some}`]);
-  return { say, idea: `now ${it.he} hold${it.s} ${some}`, lines: [{ ...first, phrases: [...first.phrases, `holding ${said}`] }, ...lines.slice(1)] };
+  return { say, ...(said === prop && { remarks: remark.holding(prop, it) }), idea: `now ${it.he} hold${it.s} ${some}`, lines: [{ ...first, phrases: [...first.phrases, `holding ${said}`] }, ...lines.slice(1)] };
 };
 /** Without the hat, the balloon, or another thing of the scene. */
 const remove: Maker = (lines, it, title, { pick }) => {
@@ -133,14 +128,14 @@ const remove: Maker = (lines, it, title, { pick }) => {
     const last = noun.split(' ').at(-1)!;
     const said = verb === 'wearing' && pick([true, false]) ? last : noun;
     const say = pick([`without the ${said}`, `remove the ${said}`, `take the ${said} off`, `take away the ${said}`, `take off ${it.his} ${said}`, `delete the ${said}`, `get rid of the ${said}`, `remove ${it.his} ${said}`]);
-    return { say, idea: `now without the ${noun}`, lines: [without(lines[0]!, verb!), ...lines.slice(1)] };
+    return { say, remarks: remark.without(said, verb === 'wearing', it), idea: `now without the ${noun}`, lines: [without(lines[0]!, verb!), ...lines.slice(1)] };
   }
   const [line, name] = choice;
   const many = /^(two|three|four|five|six|seven|eight|nine|ten|twelve)/.test(line.many) || line.where === 'around' ? (name.endsWith('s') ? name : plural(name)) : name;
   const whole = /^(?:an? |the )?([a-z]+)( |$)/.exec(title)?.[1];
   const alone = lines.length === 2 && whole && pick([true, false, false]);
   const say = alone ? pick([`only the ${whole}`, `just the ${whole}`, `remove everything except the ${whole}`]) : pick([`without the ${many}`, `remove the ${many}`, `take the ${many} away`, `delete the ${many}`, `take away the ${many}`, `get rid of the ${many}`, `remove the ${many} please`]);
-  return { say, idea: `now without the ${many}`, lines: lines.filter((other) => other !== line) };
+  return { say, remarks: remark.gone(many, many === name ? are(name) : 'are', lines.length === 2, it), idea: `now without the ${many}`, lines: lines.filter((other) => other !== line) };
 };
 
 /** Something new next to it, above it, behind it. */
@@ -160,14 +155,14 @@ const add: Maker = (lines, it, _, { pick, chance }, extras) => {
   const say = simple ? pick([`add ${some}`, `and ${some}`, `with ${some}`, `can you add ${some}`, `now add ${some}`]) : pick([`add ${some} ${place}`, `put ${some} ${place}`, `add ${some} ${place}`, `with ${some} ${place}`, `now ${some} ${place}`]);
   const [kind, ...phrases] = extra.line.split(', ');
   const line = { where, many: [several, size].filter(Boolean).join(' '), kind: kind!, phrases: where === 'right' && chance(0.4) && LIVING.test(kind!) ? [...phrases, 'facing left'] : phrases };
-  return { say, idea: `now with ${some} ${fill(now, it)}`, lines: [...lines, line] };
+  return { say, remarks: remark.joined(some, extra.name, place, where, LIVING.test(kind!) || extra.group === 'animal' || extra.group === 'person', it), idea: `now with ${some} ${fill(now, it)}`, lines: [...lines, line] };
 };
 const ride: Maker = (lines, it, _, { pick }) => {
   if (/^(building|tree|ship|train)$|text /.test(lines[0]!.kind)) return undefined;
   const [line, [says, now]] = pick(Object.entries(WAYS));
   const [where, ...kind] = line.split(' ');
   const say = pick(says);
-  return { say: say.includes('IT') ? fill(say, it) : `put ${it.him} ${say}`, idea: `now ${it.he} ${it.is} ${now}`, lines: [...lines.filter((other) => other.where !== 'on' && other.where !== 'in'), { where: where!, many: '', kind: kind.join(' '), phrases: [] }] };
+  return { say: say.includes('IT') ? fill(say, it) : `put ${it.him} ${say}`, remarks: remark.seated(line, it), idea: `now ${it.he} ${it.is} ${now}`, lines: [...lines.filter((other) => other.where !== 'on' && other.where !== 'in'), { where: where!, many: '', kind: kind.join(' '), phrases: [] }] };
 };
 const setting: Maker = (lines, it, _, { pick }) => {
   const [says, now, added] = pick(SETTINGS);
@@ -175,9 +170,9 @@ const setting: Maker = (lines, it, _, { pick }) => {
   const old = lines.filter((line) => !more.some((other) => other.where === line.where));
   if (old.length + more.length > 5) return undefined;
   const sentence = now.startsWith('IT stands') ? `now ${it.he} stand${it.s}${now.slice(9)}` : `now ${fill(now, it)}`;
-  return { say: fill(pick(says), it), idea: sentence, lines: [...old, ...more] };
+  return { say: fill(pick(says), it), remarks: remark.around(added, it), idea: sentence, lines: [...old, ...more] };
 };
-const count: Maker = (lines, _, title, { pick }) => {
+const count: Maker = (lines, it, title, { pick }) => {
   const first = lines[0]!;
   if (/text /.test(first.kind) || lines.length > 2) return undefined;
   const words = first.many.split(' ').filter(Boolean);
@@ -189,7 +184,7 @@ const count: Maker = (lines, _, title, { pick }) => {
   const wanted = another ? larger : next;
   const say = another ? pick(['add another one', 'one more', 'add one more', ...(name ? [`add another ${name}`, `one more ${name}`] : [])]) : wanted === 'one' ? pick(['only one', 'just one', 'make it one', 'only one of them']) : pick([`${wanted} of them`, `make it ${wanted}`, `i want ${wanted}`, `${wanted} please`, `make ${wanted} of them`, `make that ${wanted}`, ...(name && !name.endsWith('s') ? [`make it ${wanted} ${plural(name)}`] : [])]);
   const size = words.filter((word) => !Object.hasOwn(COUNTS, word));
-  return { say, idea: wanted === 'one' ? 'now there is only one' : `now there are ${wanted} of them`, lines: [{ ...first, many: [...(wanted === 'one' ? [] : [wanted]), ...size].join(' ') }, ...lines.slice(1)] };
+  return { say, remarks: remark.counted(wanted, it), idea: wanted === 'one' ? 'now there is only one' : `now there are ${wanted} of them`, lines: [{ ...first, many: [...(wanted === 'one' ? [] : [wanted]), ...size].join(' ') }, ...lines.slice(1)] };
 };
 
 /** "Longer legs", "a bigger head": one step on the scale of the kit. */
@@ -217,7 +212,7 @@ const size: Maker = (lines, it, _, { pick }) => {
     const numbered = Object.hasOwn(COUNTS, plain[0]!) ? 1 : 0;
     first.phrases[at] = [...plain.slice(0, numbered), ...(next ? [next] : []), ...plain.slice(numbered)].join(' ');
     const more = up ? 'bigger' : 'smaller';
-    return { say: pick([`make the ${form} ${more}`, `${more} ${form}`, `a ${more} ${form}`, `the ${form} should be ${more}`, `with a ${more} ${form}`]).replace(/\ba ([a-z]+ [a-z]+s)$/, '$1'), idea: `now the ${form} ${are(form)} ${more}`, lines: [first, ...rest] };
+    return { remarks: remark.resized(form, more, are(form), it), say: pick([`make the ${form} ${more}`, `${more} ${form}`, `a ${more} ${form}`, `the ${form} should be ${more}`, `with a ${more} ${form}`]).replace(/\ba ([a-z]+ [a-z]+s)$/, '$1'), idea: `now the ${form} ${are(form)} ${more}`, lines: [first, ...rest] };
   }
   const kit = SAID[first.kind];
   if (!kit) return undefined;
@@ -240,7 +235,7 @@ const size: Maker = (lines, it, _, { pick }) => {
   if (at >= 0) first.phrases.splice(at, 1, ...(changed.length > 1 ? [changed.join(' ')] : []));
   else first.phrases.push(changed.join(' '));
   const word = up ? more : less;
-  return { say: pick([`${word} ${noun}`, `make ${it.his} ${noun} ${word}`, `with ${word} ${noun}`, `give ${it.him} ${word} ${noun}`, `the ${noun} should be ${word}`, `make the ${noun} ${word}`]).replace(/^((?:with|give \w+) )([a-z]+ (?:head|neck|tail|snout|beak|crown|trunk|stem|center))$/, '$1a $2'), idea: `now ${it.he} ${it.has} ${one(`${word} ${noun}`)}`, lines: [first, ...rest] };
+  return { remarks: remark.resized(noun, word, are(noun), it), say: pick([`${word} ${noun}`, `make ${it.his} ${noun} ${word}`, `with ${word} ${noun}`, `give ${it.him} ${word} ${noun}`, `the ${noun} should be ${word}`, `make the ${noun} ${word}`]).replace(/^((?:with|give \w+) )([a-z]+ (?:head|neck|tail|snout|beak|crown|trunk|stem|center))$/, '$1a $2'), idea: `now ${it.he} ${it.has} ${one(`${word} ${noun}`)}`, lines: [first, ...rest] };
 };
 /** Another thing of the scene larger, smaller, or somewhere else. */
 const other: Maker = (lines, it, _, { pick }) => {
@@ -259,7 +254,7 @@ const other: Maker = (lines, it, _, { pick }) => {
     const up = now === 4 ? false : now === 0 ? true : pick([true, true, false]);
     line.many = [...words.filter((word) => !Object.hasOwn(SIZES, word)), levels[now + (up ? 1 : -1)]!].filter(Boolean).join(' ');
     const more = up ? 'bigger' : 'smaller';
-    return { say: pick([`make the ${said} ${more}`, `${more} ${said}`, `the ${said} should be ${more}`, `can the ${said} be ${more}`]), idea: `now the ${said} ${verb} ${more}`, lines: changed };
+    return { remarks: remark.resized(said, more, verb, it), say: pick([`make the ${said} ${more}`, `${more} ${said}`, `the ${said} should be ${more}`, `can the ${said} be ${more}`]), idea: `now the ${said} ${verb} ${more}`, lines: changed };
   }
   const free = ['right', 'left', 'above', 'behind', 'front'].filter((where) => !lines.some((line) => line.where === where));
   if (free.length === 0 || line.where === 'around') return undefined;
@@ -276,7 +271,7 @@ const pose: Maker = (lines, it, title, { pick }) => {
   const word = pick(poses.filter((word) => !first.phrases.some((phrase) => phrase.split(' ').includes(word))));
   const verb = VERBS[word]!;
   const say = pick([`make ${it.him} ${verb}`, `let ${it.him} ${verb}`, `${it.he} should ${verb}`, `now ${word}`, `make ${it.him} ${verb}`, `can ${it.he} ${verb}`, `let ${it.him} be ${word}`, `${it.he} should be ${word}`]);
-  return { say, idea: `now ${it.he} ${it.is} ${word}`, lines: [posed(first, word)!, ...lines.slice(1)] };
+  return { say, remarks: remark.posing(word, it), idea: `now ${it.he} ${it.is} ${word}`, lines: [posed(first, word)!, ...lines.slice(1)] };
 };
 const mood: Maker = (lines, it, _, { pick }) => {
   const first = lines[0]!;
@@ -286,8 +281,8 @@ const mood: Maker = (lines, it, _, { pick }) => {
   const phrases = first.phrases.map((phrase) => (isPose('person', phrase) ? phrase.split(' ').filter((said) => !Object.hasOwn(MOODS, said)).join(' ') : phrase)).filter(Boolean);
   const at = phrases[0] && isPose('person', phrases[0]) ? phrases.shift()! : '';
   const say = pick(says);
-  const adjective = ['happy', 'sad', 'angry', 'surprised'].includes(say);
-  return { say: pick(adjective ? [`make ${it.him} ${say}`, `${it.he} should be ${say}`, `make ${it.him} look ${say}`] : [`make ${it.him} ${say}`, `let ${it.him} ${say}`, `${it.he} should ${say}`]), idea: `now ${it.he} ${word === 'loving' ? `${it.is} in love` : word === 'asleep' ? `${it.is} asleep` : ['smiling', 'crying', 'laughing'].includes(word) ? `${it.is} ${word}` : `look${it.s} ${word}`}`, lines: [{ ...first, phrases: [[at, word].filter(Boolean).join(' '), ...phrases] }, ...lines.slice(1)] };
+  const adjective = ['happy', 'sad', 'angry', 'surprised', 'tired'].includes(say);
+  return { remarks: remark.feeling(word, it), say: pick(adjective ? [`make ${it.him} ${say}`, `${it.he} should be ${say}`, `make ${it.him} look ${say}`] : [`make ${it.him} ${say}`, `let ${it.him} ${say}`, `${it.he} should ${say}`]), idea: `now ${it.he} ${word === 'loving' ? `${it.is} in love` : word === 'asleep' ? `${it.is} asleep` : ['smiling', 'crying', 'laughing'].includes(word) ? `${it.is} ${word}` : `look${it.s} ${word}`}`, lines: [{ ...first, phrases: [[at, word].filter(Boolean).join(' '), ...phrases] }, ...lines.slice(1)] };
 };
 /** What only one phrase can say. */
 const special: Maker = (lines, it, _, { pick, roll }) => {
@@ -300,25 +295,25 @@ const special: Maker = (lines, it, _, { pick, roll }) => {
   if (at < 0.22) {
     if (/text /.test(first.kind)) return undefined;
     const say = pick([`turn ${it.him} around`, `let ${it.him} look the other way`, `look the other way`, `make ${it.him} face the other way`, 'mirror it', `turn ${it.him} to the other side`]);
-    return has(/^facing left$/) ? { say, idea: `now ${it.he} look${it.s} to the right`, lines: minus(/^facing left$/) } : { say: pick([say, `make ${it.him} look left`, 'facing left', `turn ${it.him} to the left`]), idea: `now ${it.he} look${it.s} to the left`, lines: plus('facing left') };
+    return has(/^facing left$/) ? { say, remarks: remark.only('facing', it), idea: `now ${it.he} look${it.s} to the right`, lines: minus(/^facing left$/) } : { say: pick([say, `make ${it.him} look left`, 'facing left', `turn ${it.him} to the left`]), remarks: remark.only('facing', it), idea: `now ${it.he} look${it.s} to the left`, lines: plus('facing left') };
   }
-  if (at < 0.37) return has(/^upside-down$/) ? { say: pick([`turn ${it.him} back`, `put ${it.him} back on ${it.his} feet`]), idea: `now ${it.he} ${it.is} the right way up again`, lines: minus(/^upside-down$/) } : { say: pick([`turn ${it.him} upside down`, `flip ${it.him}`, `make ${it.him} stand on ${it.his} head`, `upside down please`, `flip ${it.him} over`]), idea: `now ${it.he} ${it.is} upside down`, lines: plus('upside-down') };
+  if (at < 0.37) return has(/^upside-down$/) ? { say: pick([`turn ${it.him} back`, `put ${it.him} back on ${it.his} feet`]), idea: `now ${it.he} ${it.is} the right way up again`, lines: minus(/^upside-down$/) } : { say: pick([`turn ${it.him} upside down`, `flip ${it.him}`, `make ${it.him} stand on ${it.his} head`, `upside down please`, `flip ${it.him} over`]), remarks: remark.only('upside-down', it), idea: `now ${it.he} ${it.is} upside down`, lines: plus('upside-down') };
   if (at < 0.45) { const side = pick(['left', 'right']); return has(/^tilted/) ? undefined : { say: pick([`tilt ${it.him} to the ${side}`, `tilt ${it.him} ${side}`, `lean ${it.him} to the ${side}`]), idea: `now ${it.he} lean${it.s} to the ${side}`, lines: plus(`tilted ${side}`) }; }
-  if (at < 0.68) { const blue = pick(['', '', '', 'blue ', 'green ', 'pink ']); return !living || has(/^breathing/) ? undefined : { say: pick([`let ${it.him} breathe ${blue}fire`, `make ${it.him} breathe ${blue}fire`, `add ${blue}fire`, `${it.he} should breathe ${blue}fire`, `make ${it.him} spit ${blue}fire`]), idea: `now ${it.he} breathe${it.s} ${blue}fire`, lines: plus(`breathing ${blue}fire`) }; }
+  if (at < 0.68) { const blue = pick(['', '', '', 'blue ', 'green ', 'pink ']); return !living || has(/^breathing/) ? undefined : { say: pick([`let ${it.him} breathe ${blue}fire`, `make ${it.him} breathe ${blue}fire`, `add ${blue}fire`, `${it.he} should breathe ${blue}fire`, `make ${it.him} spit ${blue}fire`]), ...(!blue && { remarks: remark.only('fire', it) }), idea: `now ${it.he} breathe${it.s} ${blue}fire`, lines: plus(`breathing ${blue}fire`) }; }
   if (at < 0.9) {
     const [tint, kind] = [pick(['white', 'white', 'pink', 'purple', 'gold', 'red', 'cyan']), pick(['angel', 'angel', 'butterfly', 'bat', 'dragon'])];
     if (has(/wings$/) || !['person', 'animal', 'object'].includes(first.kind)) return undefined;
     const plain = first.kind !== 'person';
     const say = pick([`give ${it.him} wings`, `add wings`, `with wings`, `${it.he} should have wings`]);
     const exact = pick([`give ${it.him} ${kind} wings`, `add ${tint} ${kind} wings`, `with ${kind} wings`]);
-    return plain ? { say, idea: `now ${it.he} ${it.has} ${tint} wings`, lines: plus(`${tint} wings`) } : pick([true, false]) ? { say, idea: `now ${it.he} ${it.has} white wings`, lines: plus('white angel wings') } : { say: exact.replace(new RegExp(`${tint} (?=${kind})`), exact.startsWith('add') ? `${tint} ` : ''), idea: `now ${it.he} ${it.has} ${tint} ${kind} wings`, lines: plus(`${tint} ${kind} wings`) };
+    return plain ? { say, ...(tint === 'white' && { remarks: remark.only('wings', it) }), idea: `now ${it.he} ${it.has} ${tint} wings`, lines: plus(`${tint} wings`) } : pick([true, false]) ? { say, remarks: remark.only('wings', it), idea: `now ${it.he} ${it.has} white wings`, lines: plus('white angel wings') } : { say: exact.replace(new RegExp(`${tint} (?=${kind})`), exact.startsWith('add') ? `${tint} ` : ''), idea: `now ${it.he} ${it.has} ${tint} ${kind} wings`, lines: plus(`${tint} ${kind} wings`) };
   }
   return first.kind !== 'person' ? undefined : pick([
     { say: pick([`make ${it.him} fat`, `make ${it.him} fatter`]), idea: `now ${it.he} ${it.is} fat`, word: 'fat' },
     { say: pick([`make ${it.him} strong`, `give ${it.him} muscles`, `make ${it.him} stronger`]), idea: `now ${it.he} ${it.is} strong`, word: 'strong' },
     { say: pick([`make ${it.him} a child`, `make ${it.him} younger`]), idea: `now ${it.he} ${it.is} a child`, word: 'child' },
     { say: pick([`make ${it.him} thin`, `make ${it.him} slimmer`]), idea: `now ${it.he} ${it.is} slim`, word: 'slim' },
-  ].map(({ say, idea, word }): Change => { const phrases = first.phrases.map((phrase) => (isPose('person', phrase) ? phrase.split(' ').filter((said) => !['fat', 'strong', 'child', 'slim', 'tall', 'giant', 'dwarf'].includes(said)).join(' ') : phrase)).filter(Boolean); const start = phrases[0] && isPose('person', phrases[0]) ? phrases.shift()! : ''; return { say, idea, lines: [{ ...first, phrases: [[start, word].filter(Boolean).join(' '), ...phrases] }, ...lines.slice(1)] }; }));
+  ].map(({ say, idea, word }): Change => { const phrases = first.phrases.map((phrase) => (isPose('person', phrase) ? phrase.split(' ').filter((said) => !['fat', 'strong', 'child', 'slim', 'tall', 'giant', 'dwarf'].includes(said)).join(' ') : phrase)).filter(Boolean); const start = phrases[0] && isPose('person', phrases[0]) ? phrases.shift()! : ''; return { say, remarks: remark.only(word, it), idea, lines: [{ ...first, phrases: [[start, word].filter(Boolean).join(' '), ...phrases] }, ...lines.slice(1)] }; }));
 };
 const WORDS = ['happy birthday', 'i love you', 'thank you', 'hello', 'welcome', 'good luck', 'congrats', 'merry christmas', 'happy new year', 'good night', 'party', 'love', 'yes', 'wow', 'marry me', 'sorry', 'the end', 'open', 'sale', 'team', 'we won', 'go', 'peace', 'home', 'hi mom', 'be mine', 'smile', 'dream', '2027', 'miss you'];
 const NAMES = 'anna maria david alex andrei elena mihai ioana sofia emma noah liam mia leo lucas julia laura max tom ben lisa sara nina paul daniel victor radu ana chris adi matei luca zoe eva oliver amelia'.split(' ');
@@ -331,12 +326,22 @@ const text: Maker = (lines, it, _, { pick, chance }) => {
   if (at >= 0) {
     const changed = copy(lines);
     const old = /^(?:(\S+) )?text /.exec(changed[at]!.kind)!;
+    const greeting = /text ((?:HAPPY BIRTHDAY|CONGRATS|WELCOME|GOOD LUCK|THANK YOU|I LOVE YOU|MISS YOU|HELLO|GOOD NIGHT|MARRY ME|BE MINE|SORRY)!?)$/.exec(changed[at]!.kind)?.[1];
+    if (greeting && chance(0.7)) {
+      const name = pick(NAMES);
+      changed[at]!.kind = `${changed[at]!.kind} ${name.toUpperCase()}`;
+      return { say: pick([`add the name ${name}`, `write ${name} too`]), remarks: remark.nameFor(name), idea: `now it says ${greeting} ${name.toUpperCase()}`, lines: changed };
+    }
     if (chance(0.35)) {
       changed[at]!.kind = changed[at]!.kind.replace(/^(\S+ )?text/, `${tint} text`);
       return old[1] === tint ? undefined : { say: pick([`make the text ${tint}`, `${tint} letters`, `the letters should be ${tint}`, `make the letters ${tint}`]), idea: `now the letters are ${tint}`, lines: changed };
     }
     changed[at]!.kind = `${old[1] ?? 'white'} text ${capitals}`;
     return { say: pick([`change the text to ${words}`, `write ${words} instead`, `it should say ${words}`, `make it say ${words}`]), idea: `now it says ${capitals}`, lines: changed };
+  }
+  if (LIVING.test(lines[0]!.kind) && chance(0.25) && !lines.some((line) => line.where === 'below') && lines.length < 5) {
+    const name = pick(NAMES);
+    return { say: `write ${it.his} name below, ${name}`, remarks: remark.called(name, it), idea: `now the name ${name.toUpperCase()} shines below ${it.him} in ${tint}`, lines: [...lines, { where: 'below', many: '', kind: `${tint} text ${name.toUpperCase()}`, phrases: [] }] };
   }
   const where = pick(['above', 'above', 'below']);
   if (lines.length > 4 || lines.some((line) => line.where === where)) return undefined;
@@ -359,7 +364,7 @@ const swap: Maker = (lines, _, title, { pick, chance }, extras) => {
   changed[which] = { ...lines[which]!, kind: kind!, phrases: [...phrases.filter((phrase) => !kept.some((other) => other.split(' ')[0] === phrase.split(' ')[0])), ...kept] };
   const some = a(extra.name);
   const say = which === 0 ? pick([`make it ${some}`, `${some} instead`, ...(old ? [`${some} instead of the ${old}`, `change the ${old} to ${some}`, `replace the ${old} with ${some}`, `make the ${old} ${some}`] : [])]) : pick([`${some} instead of the ${old}`, `change the ${old} to ${some}`, `replace the ${old} with ${some}`]);
-  return { say, idea: `now it is ${some}${old ? ` instead of the ${old}` : ''}`, lines: changed };
+  return { say, ...(which === 0 && { remarks: remark.instead(some, old) }), idea: `now it is ${some}${old ? ` instead of the ${old}` : ''}`, lines: changed };
 };
 
 const MAKERS: readonly (readonly [weight: number, Maker])[] = [[16, color], [12, partColor], [12, wear], [8, hold], [9, remove], [16, add], [7, ride], [14, setting], [5, count], [7, size], [5, other], [8, pose], [4, mood], [7, special], [7, text], [6, swap]];
@@ -371,8 +376,13 @@ const casual = (say: string, { chance, pick }: Dice): string => {
   return chance(0.08) && !/please|instead/.test(say) ? `${say} ${pick(['please', 'too', 'pls'])}` : say;
 };
 
-/** One change of a shape, or of a shape that has been changed before. Undefined if this one doesn't work out. */
-export function change(source: Source, dice: Dice, extras: readonly Extra[]): { say: string; before: string; idea: string; after: string } | undefined {
+const aloud = (say: string, { chance, pick }: Dice): string => (chance(0.18) ? `${pick(BEFORE)}${say}` : chance(0.1) ? `${say}${pick(AFTER)}` : say);
+
+/**
+ * One change of a shape, or of a shape that has been changed before. Undefined if this one doesn't work out. `chatty` is how
+ * often somebody only says what is wrong, and doesn't ask for anything.
+ */
+export function change(source: Source, dice: Dice, extras: readonly Extra[], chatty = 0.6): { say: string; before: string; idea: string; after: string } | undefined {
   let lines = readLines(source.recipe);
   const it = talk(lines[0]!, source.title, dice);
   const once = (lines: Line[]): Change | undefined => {
@@ -384,10 +394,13 @@ export function change(source: Source, dice: Dice, extras: readonly Extra[]): { 
   const made = once(lines);
   if (!made) return undefined;
   let { say, idea, lines: after } = made;
-  if (dice.chance(0.12)) {
+  const remarks = made.remarks ?? [];
+  const remarked = remarks.length > 0 && dice.chance(chatty);
+  if (remarked) say = aloud(dice.pick(remarks), dice);
+  else if (dice.chance(0.12)) {
     const second = once(after);
     if (second && !/^(in |a |only|just)/.test(second.say) && second.say.split(' ').length > 2) [say, idea, after] = [`${say} and ${second.say}`, `${idea}, and ${second.idea.replace(/^now /, '')}`, second.lines];
   }
   const [before, recipe] = [writeLines(lines), writeLines(after)];
-  return before === recipe ? undefined : { say: casual(say, dice), before, idea, after: recipe };
+  return before === recipe ? undefined : { say: remarked ? say : casual(say, dice), before, idea, after: recipe };
 }

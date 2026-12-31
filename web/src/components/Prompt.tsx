@@ -6,6 +6,7 @@ import type { Entry } from '../match/library';
 import { EXAMPLES } from '../match/ideas';
 import { Icon } from './Icon';
 import { Ideas } from './Ideas';
+import { Pad } from './Pad';
 import { useShow, withTheater } from './useShow';
 
 /** How a change to the shape that is there begins. Nobody who types that wants to see names of shapes. */
@@ -38,7 +39,7 @@ export function Prompt() {
   const [suggestions, setSuggestions] = useState<readonly Entry[]>([]);
   const [chosen, setChosen] = useState(-1);
   const last = useRef('');
-  const { changeable } = useShow();
+  const { changeable, aboard } = useShow();
   const example = useExample(!text && !focused && !changeable);
   const router = useRouter();
   const home = usePathname() === '/';
@@ -93,7 +94,7 @@ export function Prompt() {
 
   return (
     <>
-      <Ideas onPick={leave} />
+      {aboard === null ? <Ideas onPick={leave} /> : <Pad />}
       <form className="prompt" onSubmit={submit}>
         {focused && suggestions.length > 0 && (
           <ul className="suggestions" id="suggestions" role="listbox" aria-label="Shapes">

@@ -1,0 +1,23 @@
+{
+  "notes": "How many remarks and new wishes from eval/prompts/talk.json are understood on the real page (eval/talk.py). A remark is understood if the new recipe has what was asked for, no longer has what had to go, and still has everything else. The tuning half was read while the page and the model were improved. The answers of the test half were only counted, never read. before: the page and the model of the first final test. after: with the rule for remarks, and the model that learned remarks.",
+  "before": {
+    "remarks": {
+      "tuning": "11 of 24",
+      "test": "10 of 24"
+    },
+    "new wishes": {
+      "tuning": "8 of 8",
+      "test": "8 of 8"
+    }
+  },
+  "after": {
+    "remarks": {
+      "tuning": "20 of 24",
+      "test": "18 of 24"
+    },
+    "new wishes": {
+      "tuning": "7 of 8",
+      "test": "8 of 8"
+    }
+  }
+}

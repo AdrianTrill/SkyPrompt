@@ -16,6 +16,8 @@ import socket
 import threading
 import time
 import zlib
+from collections.abc import Iterator
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
@@ -70,8 +72,10 @@ def ask(page: Page, wish: str) -> list[dict[str, Any]]:
     box.fill(wish)
     start = time.perf_counter()
     box.press("Enter")
-    # Either the drones leave for something new, or the page says that it has no idea.
-    lost = "/no idea|never seen|no safe way|do not fit/.test(document.querySelector('.message').innerText)"
+    # Either the drones leave for something new, or the page gives up. While it still thinks, it may say that
+    # the drones don't fit into a shape, and then it tries another one.
+    said = "/no idea|never seen|no safe way|do not fit/.test(document.querySelector('.message').innerText)"
+    lost = f"(!document.querySelector('.show').dataset.thinking && {said})"
     page.wait_for_function(f"(before) => ({link} && {link} !== before) || {lost}", arg=before)
     first = page.evaluate(link)
     seconds = [time.perf_counter() - start]
@@ -91,6 +95,34 @@ def ask(page: Page, wish: str) -> list[dict[str, Any]]:
     ]
 
 
+@contextmanager
+def open_page(model: Path, unseen: list[str] | None = None) -> Iterator[Page]:
+    """The real page in Chrome, once the small model and its eyes are ready."""
+    app = live.create_app(model=model)
+    # A port of its own, so that a second test never talks to the server of the first one, and its model.
+    door = socket.create_server(("127.0.0.1", 0))
+    server = uvicorn.Server(uvicorn.Config(app, log_level="error"))
+    threading.Thread(target=server.run, kwargs={"sockets": [door]}, daemon=True).start()
+    with sync_playwright() as play:
+        browser = play.chromium.launch(channel="chrome", args=GPU)
+        page = browser.new_page(viewport={"width": 1280, "height": 800})
+        page.set_default_timeout(180_000)
+        if unseen:
+            without(page, unseen)
+        page.goto(f"http://127.0.0.1:{door.getsockname()[1]}/")
+        page.evaluate("localStorage.setItem('skyprompt:ai', 'yes')")
+        page.reload()
+        page.wait_for_selector(".facts [title*='looks at the result']")
+        page.locator(".prompt > input[type=text]").click()  # loads the text model for the hints
+        page.wait_for_timeout(15_000)
+        served = "fetch('/model/resolve/main/ndarray-cache.json').then((reply) => reply.json())"
+        size = page.evaluate(f"{served}.then((made) => made.metadata.ParamBytes)")
+        print(f"the model in the browser has {size / 1e6:.0f} MB", flush=True)
+        yield page
+        browser.close()
+    server.should_exit = True
+
+
 def main() -> None:
     options = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     options.add_argument("prompts", choices=["dev", "final", "new", "unseen", "wild"])
@@ -100,27 +132,7 @@ def main() -> None:
     chosen = options.parse_args()
     chosen.folder.mkdir(parents=True, exist_ok=True)
     prompts = choices.load(chosen.prompts)
-    app = live.create_app(model=chosen.model)
-    # A port of its own, so that a second test never talks to the server of the first one, and its model.
-    door = socket.create_server(("127.0.0.1", 0))
-    server = uvicorn.Server(uvicorn.Config(app, log_level="error"))
-    threading.Thread(target=server.run, kwargs={"sockets": [door]}, daemon=True).start()
-    with sync_playwright() as play:
-        browser = play.chromium.launch(channel="chrome", args=GPU)
-        page = browser.new_page(viewport={"width": 1280, "height": 800})
-        page.set_default_timeout(180_000)
-        if chosen.unseen:
-            without(page, [prompt["text"] for prompt in prompts])
-        address = f"http://127.0.0.1:{door.getsockname()[1]}/"
-        page.goto(address)
-        page.evaluate("localStorage.setItem('skyprompt:ai', 'yes')")
-        page.reload()
-        page.wait_for_selector(".facts [title*='looks at the result']")
-        page.locator(".prompt > input[type=text]").click()  # loads the text model for the hints
-        page.wait_for_timeout(15_000)
-        served = "fetch('/model/resolve/main/ndarray-cache.json').then((reply) => reply.json())"
-        size = page.evaluate(f"{served}.then((made) => made.metadata.ParamBytes)")
-        print(f"the model in the browser has {size / 1e6:.0f} MB", flush=True)
+    with open_page(chosen.model, [prompt["text"] for prompt in prompts] if chosen.unseen else None) as page:
         for prompt in prompts:
             path = chosen.folder / f"{prompt['id']}.json"
             if path.exists():
@@ -135,8 +147,6 @@ def main() -> None:
             better = " and had a better idea" if len(versions) > 1 else ""
             what = f"looked{better}" if versions[0]["looked"] else "no second look"
             print(f"{prompt['text']}: after {versions[0]['seconds']} s, {what}", flush=True)
-        browser.close()
-    server.should_exit = True
 
 
 if __name__ == "__main__":

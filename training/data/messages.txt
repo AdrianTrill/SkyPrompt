@@ -185,7 +185,12 @@ i miss you | miss you | missing you
 blue text I MISS YOU
 below the broken heart
 
-marry me | will you marry me | marry me laura
+marry me | will you marry me
+> the pink words MARRY ME above a golden ring with a big diamond
+pink text MARRY ME
+below object, gold ring, cyan gem top
+
+marry me laura | laura, will you marry me
 > the pink words MARRY ME LAURA above a golden ring with a big diamond
 pink text MARRY ME LAURA
 below object, gold ring, cyan gem top

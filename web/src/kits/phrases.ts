@@ -177,7 +177,7 @@ export const SAID: Readonly<Record<string, Kit>> = {
     name: 'person',
     poses: {
       ...each('pose', 'standing:stand waving:wave dancing:dance running:run jumping:jump sitting:sit meditating:yoga kicking:kick cheering:cheer walking:walk bowing:bow heroic:hero swimming:swim reaching:hold kneeling:kneel lying:lie flying:fly pointing:point thinking:think climbing:climb punching:punch praying:pray lifting:lift riding:ride pushing:push saluting:salute hugging:embrace pirouetting:ballet'),
-      ...each('look', 'smiling:smile masked:mask skull clown zombie ghost sad angry surprised laughing:laugh crying:cry loving:love asleep cyclops bull vampire:fangs'),
+      ...each('look', 'smiling:smile masked:mask skull clown zombie ghost sad angry surprised laughing:laugh crying:cry loving:love asleep tired cyclops bull vampire:fangs'),
       child: { build: [1.15, 0.72] }, slim: { build: [0.85, 1.05] }, strong: { build: [1.32, 1] }, fat: { build: [1.6, 0.92] }, tall: { build: [1, 1.14] }, dwarf: { build: [1.35, 0.66] }, giant: { build: [1.5, 1.15] }, bald: { haircut: 'bald' },
     },
     slots: [

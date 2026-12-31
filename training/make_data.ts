@@ -59,7 +59,7 @@ interface Pair {
   recipe: string;
   /** What the library calls it. It is designed from scratch here, so its own name isn't among the hints. */
   own: readonly string[];
-  from: 'hand' | 'library' | 'scene' | 'change' | 'language' | 'practice';
+  from: 'hand' | 'library' | 'scene' | 'change' | 'spoken' | 'remark' | 'language' | 'practice';
   /** What is in the sky while somebody types this: what a change is about, or something that a new wish has nothing to do with. */
   before?: { title: string; recipe: string };
 }
@@ -369,14 +369,22 @@ while (changes.length < CHANGES) {
     refused++;
   }
 }
-const far = async (some: readonly Pair[]) => (await without(some.map((pair) => ({ ...pair, names: [`${pair.before!.title} ${pair.wish}`, pair.idea] })), ['final', 'wild'])).filter(({ names }) => !holds(names.join(' ')));
+/** Far enough from everything that a test asks for, and from what it says about a shape. */
+const far = async (some: readonly Pair[]) => {
+  const apart = await without(some.map((pair) => ({ ...pair, names: [`${pair.before!.title} ${pair.wish}`, pair.idea] })), ['final', 'wild']);
+  return without(apart.filter(({ names }) => !holds(names.join(' '))).map((pair) => ({ ...pair, names: [pair.wish] })), ['talk', 'talk-more', 'changes']);
+};
 pairs.push(...(await far(changes)));
 
-// Written by hand, in the way people talk.
+// Written by hand, in the way people talk. The third and fourth file have remarks: "he looks sad today".
 const spoken = new URL('changes/', here);
-const said = readdirSync(spoken).filter((file) => file.endsWith('.txt')).flatMap((file) => readChanges(readFileSync(new URL(file, spoken), 'utf8'), readShapes(readFileSync(new URL(`shapes/${file}`, spoken), 'utf8'))));
-const natural = said.flatMap(({ before, wishes, idea, recipe }): Pair[] => (drawable(recipe) && drawable(before.recipe) ? wishes.map((wish) => ({ wish, idea, recipe, own: [], from: 'change', before })) : []));
-for (let times = 0; times < 2; times++) pairs.push(...(await far(natural))); // they are worth more than those from a program
+const natural = readdirSync(spoken).filter((file) => file.endsWith('.txt')).flatMap((file) =>
+  readChanges(readFileSync(new URL(file, spoken), 'utf8'), readShapes(readFileSync(new URL(`shapes/${file}`, spoken), 'utf8'))).flatMap(({ before, wishes, idea, recipe }): Pair[] =>
+    drawable(recipe) && drawable(before.recipe) ? wishes.map((wish) => ({ wish, idea, recipe, own: [], from: Number.parseInt(file) > 2 ? 'remark' : 'spoken', before })) : [],
+  ),
+);
+const worth = await far(natural); // more than those from a program
+pairs.push(...worth, ...worth, ...worth.filter(({ from }) => from === 'remark'));
 
 // 5. Other languages -------------------------------------------------------------------------------------------------
 const languages = new URL('languages/', here);
@@ -454,15 +462,24 @@ const line = ({ wish, idea, recipe, own, before }: Pair, i: number, check = fals
 };
 /** What could be in the sky while somebody asks for something new. */
 const shapes = pairs.filter(({ before, recipe }) => !before && recipe.length < 260).map(({ wish, recipe }) => ({ title: wish, recipe }));
-const train = pairs.map((pair, i) => line(pair, i));
+// Smaller mixes for a model that has learned all this already: mostly changes, and enough of the rest that it doesn't forget.
+const MIXES: Readonly<Record<string, Record<Pair['from'], number>>> = {
+  more: { change: 7500, spoken: 2500, remark: 0, hand: 3500, library: 1500, scene: 1200, language: 1300, practice: 0 },
+  natural: { change: 2500, spoken: 1500, remark: 2600, hand: 1800, library: 500, scene: 500, language: 600, practice: 0 },
+};
+const mix = Object.keys(MIXES).find((name) => process.argv.includes(`--${name}`));
+const left = { ...MIXES[mix ?? 'more']! };
+const chosen = mix ? pairs.map((pair, i) => ({ pair, i, at: roll() })).sort((x, y) => x.at - y.at).filter(({ pair }) => left[pair.from]-- > 0) : pairs.map((pair, i) => ({ pair, i }));
+const train = chosen.map(({ pair, i }) => line(pair, i));
 const valid = checked.map((pair, i) => line(pair, pairs.length + i, true));
 for (let i = train.length - 1; i > 0; i--) {
   const j = Math.floor(roll() * (i + 1));
   [train[i], train[j]] = [train[j]!, train[i]!];
 }
-mkdirSync(out, { recursive: true });
-writeFileSync(new URL('train.jsonl', out), train.join(''));
-writeFileSync(new URL('valid.jsonl', out), valid.join(''));
-const count = (from: Pair['from']) => pairs.filter((pair) => pair.from === from).length;
+const folder = mix ? new URL(`${mix}/`, out) : out;
+mkdirSync(folder, { recursive: true });
+writeFileSync(new URL('train.jsonl', folder), train.join(''));
+writeFileSync(new URL('valid.jsonl', folder), valid.join(''));
+const count = (from: Pair['from']) => chosen.filter(({ pair }) => pair.from === from).length;
 console.log(`handwritten: ${works.length}, ${allowed.length} are far enough from the tests, ${hand.length} without the ${KEPT} things to check`);
-console.log(`${train.length} pairs: ${count('hand')} by hand, ${count('library')} from the library, ${count('scene')} new scenes, ${count('change')} changes, ${count('language')} in other languages, ${count('practice')} from practice (${refused} didn't work). ${valid.length} to check`);
+console.log(`${train.length} pairs: ${count('hand')} by hand, ${count('library')} from the library, ${count('scene')} new scenes, ${count('change')} changes, ${count('spoken')} natural ones, ${count('remark')} remarks, ${count('language')} in other languages, ${count('practice')} from practice (${refused} didn't work). ${valid.length} to check`);

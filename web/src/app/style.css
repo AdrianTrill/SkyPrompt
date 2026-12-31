@@ -236,6 +236,104 @@ nav .icon {
 .ideas button:active {
   transform: scale(0.96);
 }
+/* --- for whoever is on board --- */
+
+/* The lights can be anywhere now, also behind the text. */
+.show[data-aboard] > main::before {
+  background: radial-gradient(closest-side, rgb(1 3 11 / 0.96), rgb(1 3 11 / 0.84) 62%, transparent);
+}
+.show[data-aboard] > header {
+  background: linear-gradient(rgb(1 3 11 / 0.82), rgb(1 3 11 / 0.5) 60%, transparent);
+}
+.show[data-aboard] .tools::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -24px -18px -24px -20px;
+  background: radial-gradient(farthest-side at 100% 50%, rgb(1 3 11 / 0.86), rgb(1 3 11 / 0.6) 60%, transparent);
+}
+.show[data-aboard] .caption span {
+  color: rgb(214 227 252 / 0.84);
+}
+
+.where {
+  font-variant-numeric: tabular-nums;
+}
+.caption .where[data-close] {
+  color: #ff8a70;
+}
+.pad {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 34px;
+  animation: appear 0.8s;
+}
+.pad button {
+  display: grid;
+  place-items: center;
+  height: 34px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: rgb(214 227 252 / 0.84);
+  font-size: 13.5px;
+  white-space: nowrap;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  transition:
+    color 0.15s,
+    border-color 0.15s,
+    background 0.15s;
+}
+.pad [data-way] {
+  width: 40px;
+  padding: 0;
+  border-radius: 11px; /* like the keys on a keyboard */
+}
+.pad .icon {
+  width: 17px;
+  height: 17px;
+}
+.pad [data-way='right'] .icon {
+  rotate: 90deg;
+}
+.pad [data-way='back'] .icon {
+  rotate: 180deg;
+}
+.pad [data-way='left'] .icon {
+  rotate: -90deg;
+}
+.pad button:hover,
+[data-held~='ahead'] .pad [data-way='ahead'],
+[data-held~='back'] .pad [data-way='back'],
+[data-held~='left'] .pad [data-way='left'],
+[data-held~='right'] .pad [data-way='right'] {
+  color: #fff;
+  border-color: rgb(110 205 255 / 0.65);
+  background: rgb(40 92 160 / 0.45);
+}
+@media (pointer: coarse) {
+  .pad {
+    gap: 9px;
+    height: 52px;
+  }
+  .pad [data-way] {
+    width: 52px;
+    height: 52px;
+    border-radius: 15px;
+  }
+  .pad .icon {
+    width: 22px;
+    height: 22px;
+  }
+}
 .looking::after,
 .message[data-busy]::after {
   content: '';
@@ -380,6 +478,12 @@ nav .icon {
 }
 .caption .alarm {
   color: #ff8a7e;
+}
+.caption .alarm small {
+  display: block;
+  margin-top: 3px;
+  color: rgb(214 227 252 / 0.84);
+  font-size: 13px;
 }
 .caption .alarm output {
   color: #ff6b5e;

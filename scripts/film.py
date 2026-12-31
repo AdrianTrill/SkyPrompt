@@ -1,9 +1,10 @@
-"""Films the real page for the README: docs/skyprompt.mp4, half a minute with sound, and docs/show.webp.
+"""Films the real page for the README: docs/skyprompt.mp4, about 35 seconds with sound, and docs/show.webp.
 
     cd web && npm run build && cd ..
     PYTHONPATH=python uv run python scripts/film.py
 
-The page gets a clock of its own that only moves on after every picture, so the film is smooth everywhere.
+The page gets a clock of its own that only moves on after every picture. So the film is smooth everywhere. It
+plays everything 1.5 times faster than the page.
 Needs Google Chrome and ffmpeg.
 """
 
@@ -22,6 +23,7 @@ from skyprompt.settings import ROOT
 
 GPU = ["--enable-unsafe-webgpu", "--enable-gpu", "--ignore-gpu-blocklist", "--use-angle=metal"]
 RATE = 44_100  # samples per second
+PACE = 1.5  # times faster than the page
 
 # Chance always decides in the same way, and there is a mouse pointer to look at.
 SETUP = """
@@ -90,14 +92,15 @@ class Film:
         return self.frames / self.fps
 
     def frame(self) -> None:
-        self.page.clock.run_for(round(1000 / self.fps))
-        self.page.evaluate(STEP, 1000 / self.fps)
+        self.page.clock.run_for(round(1000 * PACE / self.fps))
+        self.page.evaluate(STEP, 1000 * PACE / self.fps)
         assert self._ffmpeg.stdin
         self._ffmpeg.stdin.write(self.page.screenshot(type="jpeg", quality=95))
         self.frames += 1
 
     def wait(self, seconds: float) -> None:
-        for _ in range(round(seconds * self.fps)):
+        """Films for some seconds on the page's clock."""
+        for _ in range(round(seconds * self.fps / PACE)):
             self.frame()
 
     def title(self, big: str, small: str, seconds: float, fade: float = 0.5) -> None:
@@ -135,13 +138,16 @@ class Film:
         self.wait(0.25)
         self.page.keyboard.press("Enter")
 
-    def until_there(self, name: str, longest: float = 9) -> None:
+    def until_there(self, name: str, longest: float = 14) -> None:
         """Films until the drones have formed what this title says."""
-        self.wait(1)
-        for _ in range(round(longest * self.fps)):
+        left, resting = False, 0
+        for _ in range(round(longest * self.fps / PACE)):
             self.frame()
-            closest = self.page.inner_text(".facts output")
-            if name in self.page.inner_text(".caption").lower() and closest == "2.20 m":
+            named = name in self.page.inner_text(".caption").lower()
+            at_rest = self.page.inner_text(".facts output") == "2.20 m"
+            left = left or (named and not at_rest)
+            resting = resting + 1 if named and at_rest else 0
+            if left and resting > 0.2 * self.fps:
                 break
         self.arrivals.append(self.seconds)
 
@@ -152,25 +158,36 @@ class Film:
 
 
 def story(film: Film) -> None:
-    film.title("Type anything", "and 2,000 drones form it", 3.0)
+    keys = film.page.keyboard
+    film.title("Type anything", "and 2,000 drones form it", 2.8)
+    film.wait(0.8)
     film.type("a cat with a crown on a skateboard")
-    film.until_there("skateboard", 5)
-    film.wait(0.7)
+    film.until_there("skateboard")
     film.type("add a moon above it")
-    film.wait(3.2)
+    film.wait(2)
+    film.click(".tools button:first-child", 0.6)  # ride along
+    film.hide_mouse()
+    film.wait(2.8)
+    keys.down("ArrowUp")  # and fly a drone of one's own: back out of the show, right through it, and around
+    film.wait(0.2)
+    keys.up("ArrowUp")
+    film.wait(2)
     film.arrivals.append(film.seconds)
-    film.click(".switch", 0.6)  # without the planner
+    keys.down("ArrowUp")
+    film.wait(3.4)
+    keys.down("ArrowLeft")
+    film.wait(1.75)
+    keys.up("ArrowLeft")
+    film.wait(0.8)
+    keys.up("ArrowUp")
+    keys.press("Escape")
+    film.wait(2.2)
+    film.click(".switch", 0.5)  # without the planner
     film.wait(3.4)
     film.click(".switch", 0.1)  # with it, the drones go on to the next shape of the programme
-    film.wait(0.6)
-    film.click(".tools button:first-child", 0.5)  # ride along
     film.hide_mouse()
-    film.wait(5.6)
-    film.page.keyboard.press("Escape")
-    film.page.evaluate("document.activeElement.blur()")
-    film.wait(2.4)
-    film.arrivals.append(film.seconds)
-    film.title("SkyPrompt", "adriantrill.github.io/SkyPrompt", 2.6, 0.6)
+    film.until_there("ship")
+    film.title("SkyPrompt", "adriantrill.github.io/SkyPrompt", 2.8, 0.5)
 
 
 def music(path: Path, seconds: float, arrivals: list[float]) -> None:
@@ -201,7 +218,7 @@ def music(path: Path, seconds: float, arrivals: list[float]) -> None:
         file.writeframes(samples.tobytes())
 
 
-def animation(video: Path, path: Path, size: tuple[int, int] = (880, 495), fps: int = 12) -> None:
+def animation(video: Path, path: Path, size: tuple[int, int] = (800, 450), fps: int = 10) -> None:
     """The same without sound, because GitHub shows pictures in a README, but no videos."""
     shrink = [
         "-vf",
@@ -241,6 +258,8 @@ def main() -> None:
             page.clock.run_for(30)
             if page.locator(".show[data-ready]").count():
                 break
+        page.clock.pause_at(page.evaluate("Date.now()") + 100)  # it would also run while pictures are taken
+        page.clock.run_for(3600)  # the drones are on their way already
         film = Film(page, silent, chosen.fps)
         story(film)
         film.finish()

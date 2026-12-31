@@ -1,11 +1,12 @@
 // Runs the show: takes wishes, has the flights planned in the background, and moves the drones in every frame.
 import { Show, type Crashes, type Plan, type Target } from '../core/core';
+import type { Rules } from '../kits/grammar.ts';
 import { cook, type Known } from '../kits/recipe.ts';
 import { makesUpNames, readAnswer, repeats, unfinished, type Answer } from '../designer/answer.ts';
 import { Critic } from '../designer/critic.ts';
 import { Model, canRun, modelAddress } from '../designer/model.ts';
 import { DesignProblem, design } from '../live';
-import { followUp, inOne, readable } from '../match/change.ts';
+import { followUp, inOne, isRemark, readable } from '../match/change.ts';
 import type { IdeasReply, IdeasRequest } from '../match/ideas.worker.ts';
 import { decide } from '../match/decide.ts';
 import { greeting } from '../match/greetings.ts';
@@ -18,6 +19,7 @@ import { isForeign } from '../match/words.ts';
 import { PictureError, drawPicture, drawText, type Raster } from '../picture';
 import { PlannerClient } from '../planner';
 import { quoted, LONGEST_TEXT } from '../prompt';
+import type { Pilot } from '../scene/pilot';
 import { Stage } from '../scene/stage';
 import { encodeShape, type Shape } from '../shape';
 import { pack, unpack, type Shared } from '../share';
@@ -39,6 +41,13 @@ const fromRaster = ({ data, width, height }: Raster): Target => ({ kind: 'pictur
 const isLive = () => document.documentElement.dataset.live !== undefined;
 const TRIES = [0, 0.7, 0.9]; // how daring the small model is, if its first answer can't be drawn
 const DARING = [0.9, 1, 0.7]; // if somebody wants to see another idea
+/** Where the visitor's own drone can go, and the keys for it. With shift, the arrows go up and down. */
+export type Way = 'ahead' | 'back' | 'left' | 'right' | 'up' | 'down';
+const KEYS: Readonly<Record<string, readonly [plain: Way, shifted: Way]>> = {
+  ArrowUp: ['ahead', 'up'], ArrowDown: ['back', 'down'], ArrowLeft: ['left', 'left'], ArrowRight: ['right', 'right'], PageUp: ['up', 'up'], PageDown: ['down', 'down'],
+}; // prettier-ignore
+const OWN_SPEED = [20, 36] as const; // metres per second at 5 times real speed, at first and after a while
+const REAL_SPEED = 8; // metres per second, what a show drone can really do
 const TOP_SPEED = 13; // metres per second, about what the fastest drones reach
 const FILMED = 8; // times real speed, or a video would be mostly take-off
 const REMEMBERED = 20; // shows that one can go back to
@@ -88,8 +97,8 @@ export class Theater {
   onClosest: (metres: number) => void = () => {};
   /** How many near-crashes there were so far, in a flight without the planner. */
   onCrashes: (count: number) => void = () => {};
-  /** How high the visitor's drone is in metres, and how fast in metres per second. */
-  onBoard: (height: number, speed: number) => void = () => {};
+  /** How high the visitor's drone is in metres, how fast in metres per second, and for one's own how far away the nearest other one is. */
+  onBoard: (height: number, speed: number, nearest: ReturnType<Pilot['nearest']> | null) => void = () => {};
 
   private constructor(
     private readonly canvas: HTMLCanvasElement,
@@ -122,8 +131,10 @@ export class Theater {
     if (!shared || !(await this.fly({ ...this.fromLink(shared), note: INVITE }))) await this.playNext();
     this.show.advance(0);
     this.show.advance(3.5); // the page opens with the drones already on their way up
-    this.stage.onPick = (drone) => this.ride(drone);
-    addEventListener('keydown', ({ key }) => key === 'Escape' && getState().aboard !== null && this.ride(null));
+    this.stage.onPick = (drone) => !location.pathname.includes('/quiz') && this.ride(drone); // there one wants to see everything
+    addEventListener('keydown', (event) => this.press(event, true));
+    addEventListener('keyup', (event) => this.press(event, false));
+    addEventListener('blur', () => this.letGo());
     addEventListener('hashchange', () => void unpack(location.hash).then((show) => show && this.wish(this.fromLink(show))));
     setState({ ready: true });
 
@@ -136,6 +147,8 @@ export class Theater {
       const flying = this.show.flying;
       this.show.advance(played);
       this.noticeTakeoff();
+      this.ahead = this.held.has('ahead') ? this.ahead + seconds : 0;
+      this.stage.top = this.speed === 1 ? REAL_SPEED : OWN_SPEED[0] + (OWN_SPEED[1] - OWN_SPEED[0]) * Math.min(1, this.ahead / 3);
       this.stage.draw(this.show.positions, this.show.flying ? this.show.flown : 1, seconds);
       this.clip?.frame();
       if (flying && !this.show.flying) this.sound?.arrive();
@@ -161,20 +174,53 @@ export class Theater {
   /** How fast it is where the visitor listens: on the shore, or on board. */
   private listen(seconds: number): void {
     const { aboard } = getState();
+    const own = this.stage.pilot;
     const drone = aboard ?? 0;
     const p = this.show.positions.subarray(3 * drone, 3 * drone + 3);
     const [x, y, z] = this.before.at as [number, number, number];
-    const speed = this.before.drone === drone && seconds > 0 ? Math.hypot(p[0]! - x, p[1]! - y, p[2]! - z) / seconds : 0;
+    const moved = this.before.drone === drone && seconds > 0 ? Math.hypot(p[0]! - x, p[1]! - y, p[2]! - z) / seconds : 0;
     this.before.at = [...p], this.before.drone = drone;
+    const speed = own ? Math.hypot(...own.speed) / this.speed : moved;
     this.sound?.update(Math.min(1, speed / TOP_SPEED), aboard === null ? 0 : 1);
-    if (aboard !== null) this.onBoard(p[1]!, speed);
+    if (aboard !== null) this.onBoard(own ? own.at[1] : p[1]!, speed, own ? own.nearest(this.show.positions) : null);
   }
 
   /** Takes the visitor along with a drone, or back to the shore. */
   ride(drone: number | null = this.stage.goodSeat()): void {
     this.touched ||= drone !== null;
+    this.letGo();
+    if (drone !== null) (document.activeElement as HTMLElement | null)?.blur(); // the keys are for flying now
     this.stage.ride(drone);
-    setState({ aboard: drone });
+    setState({ aboard: drone, piloting: false });
+  }
+
+  private readonly held = new Set<Way>();
+  private ahead = 0; // seconds that somebody has been flying ahead
+  /** An arrow is pressed or let go. The first one takes the visitor off the drone, and into one of their own. */
+  steer(way: Way, pressed: boolean): void {
+    const { aboard, piloting } = getState();
+    if (pressed && aboard === null) return;
+    if (pressed) this.held.add(way);
+    else this.held.delete(way);
+    if (pressed && !piloting) this.stage.takeOff(), setState({ piloting: true });
+    const axis = (more: Way, less: Way) => Number(this.held.has(more)) - Number(this.held.has(less));
+    Object.assign(this.stage.stick, { ahead: axis('ahead', 'back'), turn: axis('right', 'left'), climb: axis('up', 'down') });
+    document.documentElement.dataset.held = [...this.held].join(' '); // the buttons light up
+  }
+  private letGo(): void {
+    for (const way of [...this.held]) this.steer(way, false);
+  }
+  private press(event: KeyboardEvent, pressed: boolean): void {
+    if (getState().aboard === null) return;
+    if (pressed && event.key === 'Escape') return this.ride(null);
+    const ways = KEYS[event.key];
+    if (!pressed) return ways?.forEach((way) => this.steer(way, false));
+    const target = event.target instanceof Element ? event.target : null;
+    if (target?.closest('input, .sheet')) return; // somebody types, or reads
+    if (event.key === ' ' && !target?.closest('button, a')) return event.preventDefault(), this.ride();
+    if (!ways) return;
+    event.preventDefault();
+    if (!event.repeat) this.steer(ways[event.shiftKey ? 1 : 0], true);
   }
 
   toggleSound(): void {
@@ -224,15 +270,14 @@ export class Theater {
     if (!now) return;
     this.newWish(this.wished);
     if (!this.careful) return void this.fly(now, false);
-    const note = '0 near-crashes with the planner';
+    const note = '0 near-crashes: with the planner, no two drones ever meet';
     if (this.past.length > 1 && this.past.at(-2)!.title !== now.title) this.past.pop(), void this.fly({ ...this.past.pop()!, note });
     else void this.playNext(note);
   }
 
   private async playNext(note = this.touched ? '' : INVITE): Promise<void> {
-    const names = programme();
-    const entry = this.library.named(names[this.next++ % names.length]!)!;
-    await this.fly(this.fromEntry(entry, note));
+    const shapes = programme().flatMap((name) => this.library.named(name) ?? []);
+    await this.fly(this.fromEntry(shapes[this.next++ % shapes.length]!, note));
   }
 
   // --- wishes ---
@@ -260,7 +305,8 @@ export class Theater {
     const signal = this.newWish();
     const known = this.library.answer(input);
     if (follow === 'again' && now && canDesign) return this.model ? this.think(now.title, signal, undefined, DARING, now.recipe) : this.offer(input);
-    if (follow === 'change' && now && (wished || !known?.exact)) {
+    const remark = now !== undefined && wished && !known?.exact && isRemark(input, `${now.title} ${now.recipe}`);
+    if (now && (remark || (follow === 'change' && (wished || !known?.exact)))) {
       // Simple changes need no AI. "Cat with a crown" is a better title than "cat", but only if nothing else has changed yet.
       const whole = this.library.answer(now.title)?.recipe === now.recipe ? this.library.answer(inOne(now.title, input) ?? '') : undefined;
       if (whole?.exact) return void (await this.fly(this.fromRecipe(whole.title, whole.recipe)));
@@ -355,7 +401,8 @@ export class Theater {
 
   /**
    * The small model designs a shape. It also sees what is in the sky `now`, and decides if the wish is about that: then it
-   * starts with "now", as in "now the cat is blue". `not` is a design that somebody has seen already.
+   * starts with "now", as in "now the cat is blue". It has no choice if that is clear from the words. `not` is a design that
+   * somebody has seen already.
    */
   private async think(wish: string, signal: AbortSignal, now?: Now, tries = TRIES, not = ''): Promise<void> {
     this.say(getState().ai === 'ready' ? 'Thinking …' : 'The AI is on its way …', Infinity, true);
@@ -364,11 +411,12 @@ export class Theater {
     const names = near.filter(({ alike }) => alike >= CLOSE).flatMap(({ entry }) => plainName(this.library, entry) ?? []);
     const asked = question(wish, knownIn(this.library, wish), [...new Set(names)].slice(0, 2));
     const there = now && readable(now.title, now.recipe, this.library);
+    const about = there !== undefined && (followUp(wish, there) === 'change' || isRemark(wish, `${now!.title} ${there}`));
     const { known } = this.library;
     for (const daring of tries) {
       if (signal.aborted) return;
       try {
-        const text = await this.write(there ? beside(asked, now.title, there) : asked, daring, signal, (sofar) => {
+        const text = await this.write(there ? beside(asked, now.title, there) : asked, daring, { names: true, now: about }, signal, (sofar) => {
           const { idea, shape } = unfinished(sofar, known);
           setState({ idea, message: '', ...(shape && { sketch: shape }) });
         });
@@ -387,7 +435,7 @@ export class Theater {
     }
     setState({ idea: '', sketch: null });
     if (signal.aborted) return;
-    if (now && followUp(wish, there) === 'change') return this.say('The drones did not understand that. Please try it in other words.');
+    if (about) return this.say('The drones did not understand that. Please try it in other words.');
     const message = greeting(wish);
     const found = message ? this.fromRecipe(wish, message) : await this.closestTo(wish);
     if (signal.aborted) return;
@@ -400,12 +448,12 @@ export class Theater {
    * An answer of the small model. It stops when it goes round in circles. If it uses a shape that the library doesn't have, it
    * has to start again and draw it by itself.
    */
-  private async write(asked: string, daring: number, signal: AbortSignal, say: (text: string) => void = () => {}, names = true): Promise<string> {
+  private async write(asked: string, daring: number, rules: Rules, signal: AbortSignal, say: (text: string) => void = () => {}): Promise<string> {
     const { known } = this.library;
     const halt = new AbortController();
-    const madeUp = (text: string) => names && makesUpNames(text, known);
-    const text = await this.model!.write(asked, daring, AbortSignal.any([signal, halt.signal]), (sofar) => (madeUp(sofar) || repeats(sofar) ? halt.abort() : say(sofar)), names);
-    return madeUp(`${text}\n`) ? this.write(asked, daring, signal, say, false) : text;
+    const madeUp = (text: string) => rules.names && makesUpNames(text, known);
+    const text = await this.model!.write(asked, daring, rules, AbortSignal.any([signal, halt.signal]), (sofar) => (madeUp(sofar) || repeats(sofar) ? halt.abort() : say(sofar)));
+    return madeUp(`${text}\n`) ? this.write(asked, daring, { ...rules, names: false }, signal, say) : text;
   }
 
   /**
@@ -420,7 +468,7 @@ export class Theater {
     setState({ looking: true });
     try {
       for (let k = 0; k < MORE[0] || (k < MORE[1] && this.rested < LOOK); k++) {
-        const text = await this.write(asked, DARING[k % DARING.length]!, signal);
+        const text = await this.write(asked, DARING[k % DARING.length]!, { names: true, now: false }, signal);
         try {
           const answer = readAnswer(text, known, wish);
           if (ideas.every(({ recipe }) => recipe !== answer.recipe)) ideas.push({ ...answer, shape: cook('idea', answer.recipe, known) });

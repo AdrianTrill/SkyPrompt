@@ -69,7 +69,7 @@ export const KITS: Record<string, Kit> = {
     outfit: 'plain dress gown suit robe armor coat apron tutu shorts spacesuit cape tail skirt kimono bones bandages smoke count boxer fur half',
     haircut: 'short long bun ponytail bald afro curly beard bigbeard snakes',
     wings: 'none angel bat butterfly dragon',
-    look: 'plain smile mask skull visor clown zombie ghost sad angry surprised laugh cry love asleep cyclops bull fangs',
+    look: 'plain smile mask skull visor clown zombie ghost sad angry surprised laugh cry love asleep tired cyclops bull fangs',
   }),
   face: kit(faceDefaults, face, {
     ears: 'none cat bear bunny dog mouse pig horse fox elephant',

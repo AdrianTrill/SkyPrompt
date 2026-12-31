@@ -12,7 +12,7 @@ import {
   OneFactor,
   ZeroFactor,
 } from 'three/webgpu';
-import { Fn, attribute, cameraProjectionMatrix, cameraViewMatrix, float, hash, instanceIndex, length, max, screenSize, sin, smoothstep, time, uniform, varying, vec2, vec3, vec4 } from 'three/tsl';
+import { Fn, attribute, cameraProjectionMatrix, cameraViewMatrix, float, hash, instanceIndex, length, max, mix, screenSize, sin, smoothstep, time, uniform, varying, vec2, vec3, vec4 } from 'three/tsl';
 
 export interface LightsOptions {
   positions: Float32Array; // x, y, z in metres
@@ -31,8 +31,9 @@ export class Lights {
   readonly focal = uniform(1000);
   readonly leastPixels = uniform(1);
   readonly twinkle = uniform(0);
-  /** Metres, of the bright core. */
+  /** Metres, of the bright core. The second is for lights right around the camera, where one wants to see what carries them. */
   readonly radius = uniform(1);
+  readonly nearRadius = uniform(1);
 
   constructor({ positions, colors, radius, leastPixels, twinkle, mirrored = false }: LightsOptions) {
     const geometry = new InstancedBufferGeometry();
@@ -45,7 +46,7 @@ export class Lights {
     geometry.setAttribute('light', this.colors);
 
     this.leastPixels.value = leastPixels;
-    this.radius.value = radius;
+    this.radius.value = this.nearRadius.value = radius;
     this.twinkle.value = twinkle;
     const GLOW = 4.5; // size of the glow compared with the core
     const corner = attribute<'vec3'>('position', 'vec3').xy;
@@ -68,7 +69,8 @@ export class Lights {
     material.vertexNode = Fn(() => {
       const world = mirrored ? spot.mul(vec3(1, -1, 1)) : spot;
       const clip = cameraProjectionMatrix.mul(cameraViewMatrix.mul(vec4(world, 1))).toVar();
-      const pixels = max(this.focal.mul(this.radius).div(max(clip.w, 0.1)), this.leastPixels);
+      const metres = mix(this.nearRadius, this.radius, smoothstep(12, 70, clip.w));
+      const pixels = max(this.focal.mul(metres).div(max(clip.w, 0.1)), this.leastPixels);
       size.assign(pixels);
       seen.assign(smoothstep(0.8, 2.6, clip.w));
       // Waves smear a reflection up and down, more so for lights that are low above the horizon.

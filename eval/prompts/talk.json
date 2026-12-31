@@ -1,0 +1,875 @@
+{
+ "purpose": "What people could type when something is in the sky already: 48 remarks about it, which say what should be different without always asking for it, and 16 wishes for something new. Written before the page learned to see the difference. Those with an odd number were used for that, the even ones only for the test.",
+ "talk": [
+  {
+   "id": "t01",
+   "title": "a wizard with a staff",
+   "recipe": "person, standing smiling, purple robe, long white beard, wearing purple wizard hat, holding staff",
+   "wish": "he looks sad today",
+   "has": [
+    "(sad|crying)"
+   ],
+   "not": [
+    "smiling"
+   ],
+   "keeps": [
+    "purple robe",
+    "wizard hat",
+    "staff"
+   ]
+  },
+  {
+   "id": "t02",
+   "title": "a pirate",
+   "recipe": "person, standing smiling, red coat, black trousers, short black beard, wearing pirate hat, holding sword",
+   "wish": "why is he so cheerful? pirates are mean",
+   "has": [
+    "angry"
+   ],
+   "not": [
+    "smiling"
+   ],
+   "keeps": [
+    "red coat",
+    "pirate hat",
+    "sword"
+   ]
+  },
+  {
+   "id": "t03",
+   "title": "a wizard with a staff",
+   "recipe": "person, standing smiling, purple robe, long white beard, wearing purple wizard hat, holding staff",
+   "wish": "he looks tired",
+   "has": [
+    "(tired|asleep|sleeping|sad|lying|sitting)"
+   ],
+   "not": [],
+   "keeps": [
+    "purple robe",
+    "wizard hat"
+   ]
+  },
+  {
+   "id": "t04",
+   "title": "a queen",
+   "recipe": "person, standing smiling, purple gown, long yellow hair, wearing gold crown",
+   "wish": "she just heard bad news",
+   "has": [
+    "(sad|crying|surprised|angry)"
+   ],
+   "not": [
+    "smiling"
+   ],
+   "keeps": [
+    "purple gown",
+    "gold crown"
+   ]
+  },
+  {
+   "id": "t05",
+   "title": "a clown with balloons",
+   "recipe": "person, cheering clown, yellow shirt, blue trousers, red hair, wearing red party hat, holding balloons",
+   "wish": "he seems exhausted, let him rest",
+   "has": [
+    "(tired|asleep|lying|sitting|sleeping|sad)"
+   ],
+   "not": [
+    "cheering"
+   ],
+   "keeps": [
+    "yellow shirt",
+    "blue trousers"
+   ]
+  },
+  {
+   "id": "t06",
+   "title": "a dog",
+   "recipe": "animal, sitting, tan body, floppy ears, raised tail",
+   "wish": "he's sleepy",
+   "has": [
+    "(sleeping|lying)"
+   ],
+   "not": [
+    "sitting"
+   ],
+   "keeps": [
+    "tan body",
+    "floppy ears"
+   ]
+  },
+  {
+   "id": "t07",
+   "title": "a grey cat",
+   "recipe": "animal, standing, grey body, pointed ears, raised tail",
+   "wish": "she wants to play with a red ball",
+   "has": [
+    "red ball"
+   ],
+   "not": [],
+   "keeps": [
+    "grey body",
+    "pointed ears"
+   ]
+  },
+  {
+   "id": "t08",
+   "title": "a galloping horse",
+   "recipe": "animal, running, brown body, long legs, horse mane, flowing tail",
+   "wish": "it looks exhausted, it should take a break",
+   "has": [
+    "(standing|lying|sleeping|grazing|sitting)"
+   ],
+   "not": [
+    "running"
+   ],
+   "keeps": [
+    "brown body",
+    "horse mane"
+   ]
+  },
+  {
+   "id": "t09",
+   "title": "a knight",
+   "recipe": "person, reaching angry, silver armor, wearing silver helmet, holding sword",
+   "wish": "he lost his sword",
+   "has": [],
+   "not": [
+    "sword"
+   ],
+   "keeps": [
+    "silver armor",
+    "helmet"
+   ]
+  },
+  {
+   "id": "t10",
+   "title": "a teddy bear",
+   "recipe": "cub, sitting, brown body, tan belly, round ears",
+   "wish": "my daughter wants hers in pink",
+   "has": [
+    "pink body"
+   ],
+   "not": [
+    "brown body"
+   ],
+   "keeps": [
+    "sitting"
+   ]
+  },
+  {
+   "id": "t11",
+   "title": "a penguin",
+   "recipe": "cub, standing, black body, white belly, beak nose, no ears",
+   "wish": "isn't he cold? give him something warm for the head",
+   "has": [
+    "wearing"
+   ],
+   "not": [],
+   "keeps": [
+    "black body",
+    "white belly"
+   ]
+  },
+  {
+   "id": "t12",
+   "title": "my house",
+   "recipe": "building, cream gable block, red roof, brown door, chimney",
+   "wish": "mine has a blue roof",
+   "has": [
+    "blue roof"
+   ],
+   "not": [
+    "red roof"
+   ],
+   "keeps": [
+    "chimney",
+    "cream"
+   ]
+  },
+  {
+   "id": "t13",
+   "title": "a sailing ship",
+   "recipe": "ship, sail, brown hull, white sails, two masts\nbelow sea",
+   "wish": "pirates have black sails",
+   "has": [
+    "black sails"
+   ],
+   "not": [
+    "white sails"
+   ],
+   "keeps": [
+    "brown hull",
+    "below sea"
+   ]
+  },
+  {
+   "id": "t14",
+   "title": "a sports car",
+   "recipe": "car, sports, red body, cyan windows",
+   "wish": "mine is yellow",
+   "has": [
+    "yellow body"
+   ],
+   "not": [
+    "red body"
+   ],
+   "keeps": [
+    "sports"
+   ]
+  },
+  {
+   "id": "t15",
+   "title": "a tree",
+   "recipe": "tree, green round crown, brown trunk",
+   "wish": "it's spring, everything is in bloom",
+   "has": [
+    "(blossom|flower)"
+   ],
+   "not": [],
+   "keeps": [
+    "^tree"
+   ]
+  },
+  {
+   "id": "t16",
+   "title": "a flower for my mom",
+   "recipe": "flower, red petals, yellow center, long green stem",
+   "wish": "she likes yellow flowers more",
+   "has": [
+    "yellow petals"
+   ],
+   "not": [
+    "red petals"
+   ],
+   "keeps": [
+    "^flower"
+   ]
+  },
+  {
+   "id": "t17",
+   "title": "happy birthday",
+   "recipe": "gold text HAPPY BIRTHDAY",
+   "wish": "it's for tom",
+   "has": [
+    "TOM"
+   ],
+   "not": [],
+   "keeps": [
+    "HAPPY BIRTHDAY"
+   ]
+  },
+  {
+   "id": "t18",
+   "title": "a cat and a dog",
+   "recipe": "animal, sitting, orange body, pointed ears\nright animal, sitting, brown body, floppy ears, facing left",
+   "wish": "the dog should be white",
+   "has": [
+    "right animal.*white body"
+   ],
+   "not": [],
+   "keeps": [
+    "orange body"
+   ]
+  },
+  {
+   "id": "t19",
+   "title": "an astronaut",
+   "recipe": "person, waving, white spacesuit",
+   "wish": "he just planted a flag",
+   "has": [
+    "flag"
+   ],
+   "not": [],
+   "keeps": [
+    "spacesuit"
+   ]
+  },
+  {
+   "id": "t20",
+   "title": "a cook",
+   "recipe": "person, standing smiling, white shirt, red apron, brown hair, wearing chef hat, holding spoon",
+   "wish": "he holds a pizza, not a spoon",
+   "has": [
+    "pizza"
+   ],
+   "not": [
+    "spoon"
+   ],
+   "keeps": [
+    "chef hat",
+    "red apron"
+   ]
+  },
+  {
+   "id": "t21",
+   "title": "a bear on a ball",
+   "recipe": "animal, standing, brown body, round ears, stubby tail\non ball",
+   "wish": "the ball is boring, put him on a skateboard",
+   "has": [
+    "on skateboard"
+   ],
+   "not": [
+    "on ball"
+   ],
+   "keeps": [
+    "brown body"
+   ]
+  },
+  {
+   "id": "t22",
+   "title": "a fairy",
+   "recipe": "person, waving smiling, pink dress, long yellow hair, violet butterfly wings, holding wand",
+   "wish": "she dropped her wand",
+   "has": [],
+   "not": [
+    "wand"
+   ],
+   "keeps": [
+    "pink dress",
+    "butterfly wings"
+   ]
+  },
+  {
+   "id": "t23",
+   "title": "a robot",
+   "recipe": "object, silver block, big silver block top, cyan eyes of block, red smile of block, silver arms, silver legs",
+   "wish": "his eyes should glow red",
+   "has": [
+    "red eyes"
+   ],
+   "not": [
+    "cyan eyes"
+   ],
+   "keeps": [
+    "silver block",
+    "silver arms"
+   ]
+  },
+  {
+   "id": "t24",
+   "title": "an owl",
+   "recipe": "bird, upright stout brown body, cream belly, brown wings, no neck, big head, short hooked beak, short tail",
+   "wish": "it's night, where are the stars?",
+   "has": [
+    "star"
+   ],
+   "not": [],
+   "keeps": [
+    "brown body",
+    "cream belly"
+   ]
+  },
+  {
+   "id": "t25",
+   "title": "santa claus",
+   "recipe": "person, waving smiling, red coat, long white beard, wearing santa hat",
+   "wish": "he forgot the presents",
+   "has": [
+    "(gift|present|box|bag|sack)"
+   ],
+   "not": [],
+   "keeps": [
+    "red coat",
+    "santa hat"
+   ]
+  },
+  {
+   "id": "t26",
+   "title": "a rocket",
+   "recipe": "rocket, white body, red fins, cyan windows",
+   "wish": "it should already be close to the moon",
+   "has": [
+    "moon"
+   ],
+   "not": [],
+   "keeps": [
+    "white body",
+    "red fins"
+   ]
+  },
+  {
+   "id": "t27",
+   "title": "a wedding couple",
+   "recipe": "person, standing smiling, white gown, long brown hair, holding bouquet\nclose person, standing smiling, black suit, short brown hair, facing left",
+   "wish": "i have red hair",
+   "has": [
+    "red.* hair"
+   ],
+   "not": [],
+   "keeps": [
+    "white gown",
+    "black suit"
+   ]
+  },
+  {
+   "id": "t28",
+   "title": "an elephant",
+   "recipe": "animal, standing, stout grey body, thick legs, big ears, trunk",
+   "wish": "he's afraid of mice, put one in front of him",
+   "has": [
+    "mouse"
+   ],
+   "not": [],
+   "keeps": [
+    "grey body",
+    "trunk"
+   ]
+  },
+  {
+   "id": "t29",
+   "title": "a clownfish",
+   "recipe": "fish, orange body, white stripes, fan tail",
+   "wish": "it looks lonely",
+   "has": [
+    "((two|three|four|five|six) |^right |^left |^around |^close )"
+   ],
+   "not": [],
+   "keeps": [
+    "orange body",
+    "white stripes"
+   ]
+  },
+  {
+   "id": "t30",
+   "title": "a surfer",
+   "recipe": "person, standing smiling, blue shorts, tan skin, yellow hair\non surfboard",
+   "wish": "there's a shark behind him!",
+   "has": [
+    "shark"
+   ],
+   "not": [],
+   "keeps": [
+    "blue shorts",
+    "on surfboard"
+   ]
+  },
+  {
+   "id": "t31",
+   "title": "a witch on her broom",
+   "recipe": "person, sitting smiling, black gown, lime skin, long orange hair, wearing witch hat\non broom",
+   "wish": "she's furious",
+   "has": [
+    "angry"
+   ],
+   "not": [
+    "smiling"
+   ],
+   "keeps": [
+    "witch hat",
+    "on broom"
+   ]
+  },
+  {
+   "id": "t32",
+   "title": "grandpa reading a book",
+   "recipe": "person, sitting smiling bald, brown sweater, grey trousers, short white beard, holding book",
+   "wish": "he fell asleep",
+   "has": [
+    "(tired|asleep|sleeping)"
+   ],
+   "not": [
+    "smiling"
+   ],
+   "keeps": [
+    "brown sweater",
+    "white beard"
+   ]
+  },
+  {
+   "id": "t33",
+   "title": "a lighthouse",
+   "recipe": "object, tall narrow white cone, three red stripes, yellow box top\nbelow sea",
+   "wish": "in my town the stripes are blue",
+   "has": [
+    "blue stripes"
+   ],
+   "not": [
+    "red stripes"
+   ],
+   "keeps": [
+    "white cone",
+    "below sea"
+   ]
+  },
+  {
+   "id": "t34",
+   "title": "a blue butterfly",
+   "recipe": "flyer, thin black body, blue butterfly wings, feelers face, no tail",
+   "wish": "a few flowers around it would be nice",
+   "has": [
+    "flower"
+   ],
+   "not": [],
+   "keeps": [
+    "blue butterfly wings"
+   ]
+  },
+  {
+   "id": "t35",
+   "title": "a mermaid",
+   "recipe": "person, sitting smiling, violet top, teal fish tail, long red hair",
+   "wish": "she's a singer, she needs a microphone",
+   "has": [
+    "microphone"
+   ],
+   "not": [],
+   "keeps": [
+    "fish tail",
+    "red hair"
+   ]
+  },
+  {
+   "id": "t36",
+   "title": "a t-rex",
+   "recipe": "biped, green body, lime belly, tiny arms, open mouth, long tail",
+   "wish": "it breathes fire like a dragon",
+   "has": [
+    "breathing .*fire"
+   ],
+   "not": [],
+   "keeps": [
+    "green body",
+    "tiny arms"
+   ]
+  },
+  {
+   "id": "t37",
+   "title": "a cowboy",
+   "recipe": "person, standing, red shirt, blue trousers, short brown beard, wearing cowboy hat",
+   "wish": "a cowboy without a horse? come on",
+   "has": [
+    "(horse|animal)"
+   ],
+   "not": [],
+   "keeps": [
+    "cowboy hat",
+    "red shirt"
+   ]
+  },
+  {
+   "id": "t38",
+   "title": "a birthday cake",
+   "recipe": "object, wide cream box, pink icing, three thin red pole top, three tiny yellow flame top of pole",
+   "wish": "i turn five, so five candles",
+   "has": [
+    "five .*pole"
+   ],
+   "not": [],
+   "keeps": [
+    "cream box",
+    "pink icing"
+   ]
+  },
+  {
+   "id": "t39",
+   "title": "a football player",
+   "recipe": "person, kicking, red shirt, white shorts, brown hair\nright small object, white ball",
+   "wish": "our team plays in green",
+   "has": [
+    "green shirt"
+   ],
+   "not": [
+    "red shirt"
+   ],
+   "keeps": [
+    "kicking",
+    "white shorts"
+   ]
+  },
+  {
+   "id": "t40",
+   "title": "a heart",
+   "recipe": "object, red heart",
+   "wish": "it's broken",
+   "has": [
+    "(broken|crack|bolt|zigzag|half)"
+   ],
+   "not": [],
+   "keeps": [
+    "heart"
+   ]
+  },
+  {
+   "id": "t41",
+   "title": "a steam train",
+   "recipe": "train, steam, black body, red trim, two wagons",
+   "wish": "it drives through the snow",
+   "has": [
+    "snow"
+   ],
+   "not": [],
+   "keeps": [
+    "black body",
+    "steam"
+   ]
+  },
+  {
+   "id": "t42",
+   "title": "a bee",
+   "recipe": "flyer, stout yellow body, short silver bee wings, black stripes, feelers face, no tail",
+   "wish": "bees love flowers, give her one",
+   "has": [
+    "flower"
+   ],
+   "not": [],
+   "keeps": [
+    "yellow body",
+    "black stripes"
+   ]
+  },
+  {
+   "id": "t43",
+   "title": "a violinist",
+   "recipe": "person, standing smiling, black suit, brown hair, holding violin",
+   "wish": "she's a woman in a long red dress",
+   "has": [
+    "red (gown|dress)"
+   ],
+   "not": [
+    "black suit"
+   ],
+   "keeps": [
+    "violin"
+   ]
+  },
+  {
+   "id": "t44",
+   "title": "a king on his throne",
+   "recipe": "person, sitting smiling, red robe, white beard, wearing gold crown\non object, tall purple chair",
+   "wish": "the throne should be golden",
+   "has": [
+    "gold chair"
+   ],
+   "not": [
+    "purple chair"
+   ],
+   "keeps": [
+    "red robe",
+    "gold crown"
+   ]
+  },
+  {
+   "id": "t45",
+   "title": "a tiger",
+   "recipe": "animal, walking, long orange body, black stripes, thick legs, round ears",
+   "wish": "he had a big lunch and sleeps now",
+   "has": [
+    "(sleeping|lying)"
+   ],
+   "not": [
+    "walking"
+   ],
+   "keeps": [
+    "orange body",
+    "black stripes"
+   ]
+  },
+  {
+   "id": "t46",
+   "title": "a monkey with a banana",
+   "recipe": "cub, sitting, brown body, tan belly, side ears, curled tail, holding banana",
+   "wish": "he's sad because the banana is gone",
+   "has": [
+    "sad"
+   ],
+   "not": [
+    "banana"
+   ],
+   "keeps": [
+    "brown body",
+    "tan belly"
+   ]
+  },
+  {
+   "id": "t47",
+   "title": "an ice cream",
+   "recipe": "object, amber cone, big pink ball top, small white ball top of ball",
+   "wish": "i hate strawberry, i want chocolate",
+   "has": [
+    "brown ball"
+   ],
+   "not": [
+    "pink ball"
+   ],
+   "keeps": [
+    "amber cone"
+   ]
+  },
+  {
+   "id": "t48",
+   "title": "santa claus",
+   "recipe": "person, waving smiling, red coat, long white beard, wearing santa hat",
+   "wish": "he is so happy that he dances",
+   "has": [
+    "dancing"
+   ],
+   "not": [
+    "waving"
+   ],
+   "keeps": [
+    "red coat",
+    "santa hat"
+   ]
+  },
+  {
+   "id": "n01",
+   "title": "a wizard with a staff",
+   "recipe": "person, standing smiling, purple robe, long white beard, wearing purple wizard hat, holding staff",
+   "wish": "a dog eating spaghetti",
+   "new": true,
+   "not": [
+    "purple robe"
+   ]
+  },
+  {
+   "id": "n02",
+   "title": "a pirate",
+   "recipe": "person, standing smiling, red coat, black trousers, short black beard, wearing pirate hat, holding sword",
+   "wish": "a hedgehog with an apple on its back",
+   "new": true,
+   "not": [
+    "red coat"
+   ]
+  },
+  {
+   "id": "n03",
+   "title": "my house",
+   "recipe": "building, cream gable block, red roof, brown door, chimney",
+   "wish": "two penguins in love",
+   "new": true,
+   "not": [
+    "cream gable"
+   ]
+  },
+  {
+   "id": "n04",
+   "title": "a grey cat",
+   "recipe": "animal, standing, grey body, pointed ears, raised tail",
+   "wish": "my sister playing the drums",
+   "new": true,
+   "not": [
+    "grey body"
+   ]
+  },
+  {
+   "id": "n05",
+   "title": "a queen",
+   "recipe": "person, standing smiling, purple gown, long yellow hair, wearing gold crown",
+   "wish": "a whale under the stars",
+   "new": true,
+   "not": [
+    "purple gown"
+   ]
+  },
+  {
+   "id": "n06",
+   "title": "a sports car",
+   "recipe": "car, sports, red body, cyan windows",
+   "wish": "a snail racing a turtle",
+   "new": true,
+   "not": [
+    "sports"
+   ]
+  },
+  {
+   "id": "n07",
+   "title": "a tree",
+   "recipe": "tree, green round crown, brown trunk",
+   "wish": "an old man feeding pigeons",
+   "new": true,
+   "not": [
+    "round crown"
+   ]
+  },
+  {
+   "id": "n08",
+   "title": "a rocket",
+   "recipe": "rocket, white body, red fins, cyan windows",
+   "wish": "a shy monster under a bed",
+   "new": true,
+   "not": [
+    "red fins"
+   ]
+  },
+  {
+   "id": "n09",
+   "title": "a flower for my mom",
+   "recipe": "flower, red petals, yellow center, long green stem",
+   "wish": "a bear that plays golf",
+   "new": true,
+   "not": [
+    "red petals"
+   ]
+  },
+  {
+   "id": "n10",
+   "title": "a sailing ship",
+   "recipe": "ship, sail, brown hull, white sails, two masts\nbelow sea",
+   "wish": "dinner for two by candlelight",
+   "new": true,
+   "not": [
+    "brown hull"
+   ]
+  },
+  {
+   "id": "n11",
+   "title": "a knight",
+   "recipe": "person, reaching angry, silver armor, wearing silver helmet, holding sword",
+   "wish": "the last dinosaur on earth",
+   "new": true,
+   "not": [
+    "silver armor"
+   ]
+  },
+  {
+   "id": "n12",
+   "title": "a teddy bear",
+   "recipe": "cub, sitting, brown body, tan belly, round ears",
+   "wish": "a scarecrow who loves birds",
+   "new": true,
+   "not": [
+    "brown body, tan belly"
+   ]
+  },
+  {
+   "id": "n13",
+   "title": "a robot",
+   "recipe": "object, silver block, big silver block top, cyan eyes of block, red smile of block, silver arms, silver legs",
+   "wish": "they lived happily ever after",
+   "new": true,
+   "not": [
+    "silver arms"
+   ]
+  },
+  {
+   "id": "n14",
+   "title": "a bee",
+   "recipe": "flyer, stout yellow body, short silver bee wings, black stripes, feelers face, no tail",
+   "wish": "it takes two to tango",
+   "new": true,
+   "not": [
+    "yellow body"
+   ]
+  },
+  {
+   "id": "n15",
+   "title": "an elephant",
+   "recipe": "animal, standing, stout grey body, thick legs, big ears, trunk",
+   "wish": "the smell of fresh coffee",
+   "new": true,
+   "not": [
+    "trunk"
+   ]
+  },
+  {
+   "id": "n16",
+   "title": "a king on his throne",
+   "recipe": "person, sitting smiling, red robe, white beard, wearing gold crown\non object, tall purple chair",
+   "wish": "a pizza with legs",
+   "new": true,
+   "not": [
+    "red robe"
+   ]
+  }
+ ]
+}

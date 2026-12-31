@@ -181,6 +181,21 @@ const RULES: readonly Rule[] = [
     return text && text.length <= LONGEST_WORDS && letters(text) ? [...lines.filter((line) => line.where !== where), { where, many: '', kind: `gold text ${text}`, phrases: [] }] : undefined;
   }),
 ];
+
+/** "I like blue more", "our team plays in green": only the color is new. */
+const ALSO = "(?:but|i|we|you|it|he|she|they|mine|ours|hers|my|his|her|our|the|a|real|usual|usually|one|ones|favou?rite|colou?r|is|are|was|were|would|should|be|prefer|likes?|loves?|hates?|don't|had|in|only|always|really|much|son|daughter|kids?|wife|husband|mum|mom|dad|team|school|club|flag|plays?|wears?|not|bit|more|better|best|mind|nicer|looks?|fits|too)";
+const TASTE = new RegExp(`^(?=.*\\b(?:prefer|likes?|loves?|hates?|had|favou?rite|colou?r|is|are|be|better|more|nicer|plays?|wears?)\\b)(?:${ALSO} )*(${HUE})(?: ${ALSO})*$`);
+/** "In my town the stripes are blue" and "mine has a blue roof". */
+const PAINTED = new RegExp(`\\b(?:the|his|her|its|their|my|our) ([a-z]+) (?:is|are|was|were|would be|should be|must be|looks?) (?:usually |always |actually |really |better |nicer |supposed to be )?(?:in )?(${HUE})(?: in [a-z ]+)?$`);
+const HAVING = new RegExp(`\\b(?:has|have|had|wants?|prefer|likes?|needs?|wears?|wore) (?:an? )?(${HUE}) ([a-z]+)$`);
+/** What a remark about a color asks for: "mine has a blue roof" means "make the roof blue". */
+export function colorWish(wish: string): string | undefined {
+  const text = wish.toLowerCase().replace(/[^a-z0-9' -]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const [taste, painted, having] = [TASTE, PAINTED, HAVING].map((pattern) => pattern.exec(text));
+  if (/\b(?:hates?|don't|not)\b/.test(text)) return undefined; // then it should be another color
+  return taste ? `make it ${taste[1]}` : painted ? `make the ${painted[1]} ${painted[2]}` : having ? `make the ${having[2]} ${having[1]}` : undefined;
+}
+
 const PLACE = list(Object.values(PLACES).flatMap(([asks]) => asks));
 const ADD = new RegExp(`^(?:(?:add|put|place|draw|with|and|how about|what about) )(?:(an?|the|some|another|${NUMBER}) )?(?:(${Object.keys(SIZES).join('|')}) )?([a-z]+(?: [a-z]+){0,3}?)(?: (${PLACE}))?$`);
 const MORE = new RegExp(`^(?:(an?|${NUMBER}) )(?:(${Object.keys(SIZES).join('|')}) )?([a-z]+(?: [a-z]+){0,3}?) (${PLACE})$`);
@@ -199,7 +214,7 @@ export function simply(recipe: string, wish: string, library: Library, title = '
   const drawn = (text: string) => { try { return JSON.stringify(cook('x', text, library.known).parts); } catch { return ''; } };
   const before = drawn(recipe);
   const lines = readLines(recipe);
-  const text = bare(wish);
+  const text = bare(colorWish(wish) ?? wish);
   const good = (changed: Line[] | undefined): string | undefined => {
     const after = changed && writeLines(changed);
     const shape = after && drawn(after);

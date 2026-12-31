@@ -214,15 +214,34 @@ function readBlocks(recipe: string): Block[] {
   return blocks;
 }
 
+/**
+ * If a phrase would only draw again what the phrases before it have drawn. "Blue cone top of block" is new after another block,
+ * because it is about the last one, and "plate top of plate" makes a stack. But nobody needs that five times, so a model that goes
+ * round in circles is still found.
+ */
+export function drawnAlready(phrase: string, before: readonly string[]): boolean {
+  const last = before.lastIndexOf(phrase);
+  if (last < 0) return false;
+  const about = / of ([a-z]+)$/.exec(phrase)?.[1];
+  const another = about !== undefined && before.slice(last).some((other) => other.split(' of ')[0]!.split(' ').includes(about));
+  return !another || before.filter((other) => other === phrase).length > 3;
+}
+
+/** "On the broom" is one that stands upright. Somebody who sits on it means "on broom". */
+const SEAT = new RegExp(`^(on|in) the (${Object.keys(RIDES).join('|')})$`, 'gm');
+
 /** Leaves out what a small language model made up, like "color barber", and keeps the rest. Throws if too little is left. */
-export function mend(recipe: string, known: Known = unknown): string {
+export function mend(answer: string, known: Known = unknown): string {
+  const recipe = answer.replace(SEAT, '$1 $2');
   const mendLine = (line: string): string => {
+    const [aside] = /^(?:left|right) /.exec(line) ?? []; // "above right small object, gold moon"
+    if (aside) return aside + mendLine(line.slice(aside.length));
     if (isPhrases(line)) {
       const { thing } = amount(line);
       const start = line.slice(0, line.length - thing.length);
       const [kind, ...phrases] = thing.split(',').map((phrase) => phrase.trim()).filter(Boolean) as [string, ...string[]];
       const good: string[] = [];
-      for (const phrase of phrases) if (!good.includes(phrase) && works(() => readThing([kind, ...good, phrase].join(', '), known))) good.push(phrase);
+      for (const phrase of phrases) if (!drawnAlready(phrase, good) && works(() => readThing([kind, ...good, phrase].join(', '), known))) good.push(phrase);
       return start + [kind, ...good].join(', ');
     }
     const [name, ...words] = line.split(' ') as [string, ...string[]];
@@ -235,7 +254,9 @@ export function mend(recipe: string, known: Known = unknown): string {
     }
     return [name, ...said.filter((option) => works(() => readOptions(name, [...option]))).flat()].join(' ');
   };
-  const [first, ...others] = readBlocks(recipe).map(({ connector, lines }): Block => ({ connector, lines: ['wears', 'holds'].includes(connector) ? lines.slice(0, 1) : isSketch(lines[0] ?? '') ? lines.map(mendLine).filter(Boolean) : lines.slice(0, 1).map(mendLine) }));
+  // "In box" is a ride, although a box can also be drawn with numbers.
+  const fine = (connector: string, line = '') => ['wears', 'holds'].includes(connector) || (['on', 'in'].includes(connector) && Object.hasOwn(RIDES, line));
+  const [first, ...others] = readBlocks(recipe).map(({ connector, lines }): Block => ({ connector, lines: fine(connector, lines[0]) ? lines.slice(0, 1) : isSketch(lines[0] ?? '') ? lines.map(mendLine).filter(Boolean) : lines.slice(0, 1).map(mendLine) }));
   if (!first?.lines.length) throw new RecipeError('nothing in this recipe says what to build');
   const scene = readFirst(first, known);
   const blocks = [first, ...others.filter((block) => block.lines.length > 0 && works(() => combine(scene, block.connector, block.lines, known))).slice(0, MOST - 1)];

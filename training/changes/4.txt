@@ -1,0 +1,1898 @@
+1 | coal-black cats are my favourites | ours is as black as the night
+> now the cat is black
+animal, slim black body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+
+1 | she knocked over the flower pot again | guess who broke the vase
+> now a red flower in a pot stands next to the cat
+animal, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+right small the potted plant
+
+1 | what about her kitten | you forgot her little one
+> now a small orange kitten sits next to her
+animal, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+right small animal, sitting, orange body, pointed ears
+
+1 | she fell asleep on the sofa an hour ago | shh, don't wake her up
+> now the cat sleeps
+animal, sleeping, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+
+1 | she saw a dog | a dog came around the corner
+> now the cat is afraid of a dog next to her
+animal, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+right the dog, facing left
+
+1 | cats love cardboard | give a cat a box and she moves in
+> now the cat sits in a box
+animal, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+in box
+
+1 | she thinks she's a queen | everybody serves her
+> now the cat wears a golden crown
+animal, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail, wearing gold crown
+
+1 | she's after a mouse again | there's a mouse in the kitchen
+> now the cat runs after a tiny mouse
+animal, running, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+right tiny the mouse, running
+
+2 | he feels alone in the park | he'd love someone to play with
+> now a second dog stands next to him
+animal, tan body, brown mane, floppy ears, raised tail
+right animal, brown body, floppy ears, raised tail, facing left
+
+2 | a dalmatian has spots, you know | he's a dalmatian
+> now the dog is white with black spots
+animal, white body, black spots, floppy ears, raised tail
+
+2 | it's a cold day, he needs a scarf or something | he's shivering
+> now the dog wears a warm beanie
+animal, tan body, brown mane, floppy ears, raised tail, wearing red beanie
+
+2 | he brought me my slippers | he stole a slipper
+> now the dog holds a shoe
+animal, tan body, brown mane, floppy ears, raised tail, holding the shoe
+
+2 | ours is a dachshund, much longer | he's so long, like a sausage
+> now the dog has a very long body and tiny legs
+animal, long slim tan body, tiny legs, brown mane, floppy ears, raised tail
+
+2 | he's a good boy, he deserves something from the grill | he smells hot dogs
+> now a hot dog lies next to the dog
+animal, tan body, brown mane, floppy ears, raised tail
+right small the hot dog
+
+2 | we lost him last year, he's an angel now | he's in heaven
+> now the dog wears a halo on a cloud
+animal, tan body, brown mane, floppy ears, raised tail, wearing halo
+on cloud
+
+2 | he runs away whenever i call him | he never listens and just runs
+> now the dog runs
+animal, running, tan body, brown mane, floppy ears, raised tail
+
+3 | it has a cold and sneezes little flames | don't get too close, it's hot
+> now the dragon breathes fire
+flyer, fat long green body, crimson dragon wings, huge head, horns face, spade tail, gold markings, breathing fire
+
+3 | a knight has come to fight it | who dares to fight it
+> now a small knight with a sword stands in front of it
+flyer, fat long green body, crimson dragon wings, huge head, horns face, spade tail, gold markings
+right small the knight, facing left
+
+3 | it's a baby, it just hatched
+> now a small dragon comes out of a white egg
+flyer, fat long green body, crimson dragon wings, huge head, horns face, spade tail, gold markings
+below object, white egg, zigzag
+
+3 | the princess was kidnapped by it | it took the princess away
+> now a small princess sits on the dragon
+flyer, fat long green body, crimson dragon wings, huge head, horns face, spade tail, gold markings
+carrying small person, sitting surprised, pink gown, long yellow hair
+
+3 | ice dragons are blue | it comes from the land of ice
+> now the dragon is ice blue
+flyer, fat long sky body, crimson dragon wings, huge head, horns face, spade tail, gold markings
+
+3 | it's asleep on the mountain | it hasn't moved for a hundred years
+> now the dragon sits on a wide mountain
+flyer, fat long green body, crimson dragon wings, huge head, horns face, spade tail, gold markings
+below object, wide grey mountain
+
+4 | she wants to be a normal horse | the horn fell off
+> now it is a white horse without a horn
+animal, white body, long legs, long neck, magenta horse mane, small head, long drooping snout, small ears, flowing tail
+
+4 | hers should be black like the night | in her dream it was a dark one
+> now the unicorn is black
+animal, black body, long legs, long neck, magenta horse mane, small head, long drooping snout, small ears, unicorn horns, flowing tail
+
+4 | it can fly as well, of course | where are its wings
+> now the unicorn has white wings
+animal, white body, long legs, long neck, magenta horse mane, small head, long drooping snout, small ears, unicorn horns, flowing tail, white wings
+
+4 | a little girl sits on its back | my niece wants to ride it
+> now a small girl rides the unicorn
+animal, white body, long legs, long neck, magenta horse mane, small head, long drooping snout, small ears, unicorn horns, flowing tail
+carrying small person, child sitting laughing, pink dress, long yellow hair
+
+4 | stars, i want more magic around it | it isn't magical without stars
+> now golden stars shine all around the unicorn
+animal, white body, long legs, long neck, magenta horse mane, small head, long drooping snout, small ears, unicorn horns, flowing tail
+around eight tiny object, gold star
+
+5 | the cowboy is missing | who rides it
+> now a cowboy sits on the horse
+animal, brown body, long legs, long neck, rust horse mane, small head, long drooping snout, small ears, flowing tail
+carrying small person, riding smiling, red shirt, wearing cowboy hat
+
+5 | he's as white as snow in the film | the prince always has a white one
+> now the horse is white
+animal, white body, long legs, long neck, rust horse mane, small head, long drooping snout, small ears, flowing tail
+
+5 | she had a foal this spring | there's a foal, isn't it cute
+> now a small foal stands next to the horse
+animal, brown body, long legs, long neck, rust horse mane, small head, long drooping snout, small ears, flowing tail
+right small animal, brown body, long legs, rust horse mane
+
+5 | it's galloping over the fields | nobody can stop it
+> now the horse gallops over the grass
+animal, running, brown body, long legs, long neck, rust horse mane, small head, long drooping snout, small ears, flowing tail
+below grass
+
+5 | it's hungry after the ride | carrots! it loves them
+> now a carrot lies next to the horse
+animal, brown body, long legs, long neck, rust horse mane, small head, long drooping snout, small ears, flowing tail
+right small the carrot
+
+6 | it never forgets anything, it studied | it went to university
+> now the elephant wears a graduation cap
+animal, long huge grey body, massive legs, short raised massive neck, huge head, flat thin straight snout, big ears, cream horns, trunk, tufted tail, wearing graduation cap
+
+6 | it's taking a shower | it cools down with water
+> now blue drops fall on the elephant
+animal, long huge grey body, massive legs, short raised massive neck, huge head, flat thin straight snout, big ears, cream horns, trunk, tufted tail
+above object, grey cloud, cyan drops
+
+6 | indian elephants are painted for the festival
+> now the elephant wears a flower crown
+animal, long huge grey body, massive legs, short raised massive neck, huge head, flat thin straight snout, big ears, cream horns, trunk, tufted tail, wearing flower crown
+
+6 | it dances on a ball in the circus | it works in the circus
+> now the elephant stands on a ball
+animal, long huge grey body, massive legs, short raised massive neck, huge head, flat thin straight snout, big ears, cream horns, trunk, tufted tail
+on ball
+
+6 | the little one holds on to its tail | and its baby
+> now a small elephant walks next to it
+animal, long huge grey body, massive legs, short raised massive neck, huge head, flat thin straight snout, big ears, cream horns, trunk, tufted tail
+right small the elephant
+
+7 | he's a coward, he ran away from a mouse | he's scared of everything
+> now the lion looks sad next to a tiny mouse
+animal, long amber body, rust lion mane, short broad straight snout, round ears, tufted tail
+right tiny the mouse, facing left
+
+7 | he's king of the savanna, and where is his crown | a king needs a crown
+> now the lion wears a golden crown
+animal, long amber body, rust lion mane, short broad straight snout, round ears, tufted tail, wearing gold crown
+
+7 | he yawns, it's too hot to hunt | at noon he does nothing at all
+> now the lion lies down
+animal, lying, long amber body, rust lion mane, short broad straight snout, round ears, tufted tail
+
+7 | show me his teeth | he roars so loud
+> now the lion roars with open jaws
+animal, long amber body, rust lion mane, short broad straight snout, round ears, tufted tail, open jaws
+
+8 | they are almost extinct, only two left
+> now there are two tigers
+two animal, long orange body, black stripes, short broad straight snout, round ears, tufted tail
+
+8 | siberian ones are white | there are white ones too, you know
+> now the tiger is white with black stripes
+animal, long white body, black stripes, short broad straight snout, round ears, tufted tail
+
+8 | it swims, tigers love water | it isn't afraid of water at all
+> now the tiger stands in the water
+animal, long orange body, black stripes, short broad straight snout, round ears, tufted tail
+below sea
+
+9 | he found honey | he smelled honey from far away
+> now the bear stands next to a pot of honey
+animal, long huge brown body, thick legs, short raised thick neck, tan mane, big head, short snout, round ears, stubby tail
+right small object, amber jar, gold icing
+
+9 | he sleeps through the winter | wake him in spring
+> now the bear sleeps in the snow
+animal, sleeping, long huge brown body, thick legs, short raised thick neck, tan mane, big head, short snout, round ears, stubby tail
+below snow
+
+9 | polar bears live there, not brown ones | up there they are white
+> now the bear is white and stands on the snow
+animal, long huge white body, thick legs, short raised thick neck, tan mane, big head, short snout, round ears, stubby tail
+below snow
+
+9 | he caught a salmon | he was fishing in the river
+> now the bear holds a fish
+animal, long huge brown body, thick legs, short raised thick neck, tan mane, big head, short snout, round ears, stubby tail, holding fish
+
+9 | in the circus they made him ride a bike | poor bear, they made him cycle
+> now the bear rides a bicycle
+animal, long huge brown body, thick legs, short raised thick neck, tan mane, big head, short snout, round ears, stubby tail
+on the bicycle
+
+10 | he's late, he's always late | he checks the time and runs
+> now the rabbit runs with a clock next to it
+animal, running, short white body, tiny legs, short neck, pink mane, flat thin straight snout, long ears, stubby tail
+right small the clock
+
+10 | he's a magician's rabbit | he lives in a hat
+> now the rabbit sits in a black hat
+animal, short white body, tiny legs, short neck, pink mane, flat thin straight snout, long ears, stubby tail
+below object, black bucket, red band
+
+10 | all these little ones, rabbits don't stay alone for long | they have so many babies
+> now four small rabbits sit around it
+animal, short white body, tiny legs, short neck, pink mane, flat thin straight snout, long ears, stubby tail
+around four small animal, white body, long ears
+
+10 | it's easter! | he hides eggs, you know
+> now colorful easter eggs lie next to the rabbit
+animal, short white body, tiny legs, short neck, pink mane, flat thin straight snout, long ears, stubby tail
+right small object, pink egg, yellow zigzag
+left small object, sky egg, white dots
+
+11 | he stole a chicken last night | the farmer is missing a hen
+> now the fox holds a hen
+animal, slim orange body, thin legs, thin neck, white mane, small head, thin snout, pointed ears, bushy tail, holding the hen
+
+11 | arctic ones are white | in winter he turns white
+> now the fox is white and stands in the snow
+animal, slim white body, thin legs, thin neck, white mane, small head, thin snout, pointed ears, bushy tail
+below snow
+
+11 | he's so clever, he reads books
+> now the fox wears glasses and holds a book
+animal, slim orange body, thin legs, thin neck, white mane, small head, thin snout, pointed ears, bushy tail, wearing sunglasses, holding book
+
+12 | he howls because it's full moon | full moon tonight, listen
+> now the wolf howls at a yellow moon
+animal, howling, grey body, white mane, long snout, pointed ears, bushy tail
+above object, yellow disc
+
+12 | he's not alone, they hunt as a pack | where is his pack
+> now three wolves run together
+three animal, running, grey body, white mane, long snout, pointed ears, bushy tail
+
+12 | he dressed up as a grandmother, remember | he ate the grandma
+> now the wolf wears a white bonnet
+animal, grey body, white mane, long snout, pointed ears, bushy tail, wearing white beanie
+
+13 | he's a dj in the jungle | the jungle is dancing to his music
+> now the monkey wears headphones
+cub, waving, brown body, tan belly, side ears, curled tail, wearing headphones
+
+13 | he swings through the trees all day
+> now the monkey sits on a swing
+cub, waving, brown body, tan belly, side ears, curled tail
+on swing
+
+13 | he covers his eyes, he saw nothing | he's one of three, you know them
+> now there are three monkeys
+three cub, sitting, brown body, tan belly, side ears, curled tail
+
+14 | his throat hurts, imagine that | she has a very sore throat
+> now the giraffe wears a scarf and looks sad
+animal, stout amber body, rust spots, towering legs, endless upright thin neck, small head, drooping snout, small ears, tufted tail, wearing red beanie
+
+14 | she's looking for leaves up there | she's eating from the tree
+> now a tall tree stands next to the giraffe
+animal, stout amber body, rust spots, towering legs, endless upright thin neck, small head, drooping snout, small ears, tufted tail
+right big tree, green crown, tall trunk
+
+14 | the spots are way too dark, more like brown on yellow
+> now the giraffe is yellow with brown spots
+animal, stout yellow body, brown spots, towering legs, endless upright thin neck, small head, drooping snout, small ears, tufted tail
+
+15 | he loves mud more than anything | he rolled in the mud
+> now the pig stands in brown mud
+animal, stout pink body, short legs, no neck, rose mane, big head, short broad straight snout, pointed ears, magenta horns, curly tail
+below object, wide flat brown oval
+
+15 | he believes he can fly | one day he'll fly
+> now the pig has white wings
+animal, stout pink body, short legs, no neck, rose mane, big head, short broad straight snout, pointed ears, magenta horns, curly tail, white wings
+
+15 | he's a rich pig, he saves every cent
+> now golden coins lie next to the pig
+animal, stout pink body, short legs, no neck, rose mane, big head, short broad straight snout, pointed ears, magenta horns, curly tail
+right three small object, gold disc
+
+16 | the milk is fresh | she gives twenty liters a day
+> now a glass of milk stands next to the cow
+animal, long stout white body, black patches, raised thick neck, broad drooping snout, small ears, cow horns, tufted tail
+right small the glass of milk
+
+16 | swiss cows wear bells | i can hear her bell
+> now a golden bell hangs next to the cow
+animal, long stout white body, black patches, raised thick neck, broad drooping snout, small ears, cow horns, tufted tail
+left small the bell
+
+16 | the milka one is purple, haha | in the advert she's purple
+> now the cow is purple with white patches
+animal, long stout violet body, white patches, raised thick neck, broad drooping snout, small ears, cow horns, tufted tail
+
+17 | she was shorn today | no wool any more, it's summer
+> now the sheep has no wool
+animal, white body, thin legs, short raised neck, tan mane, short snout, small ears, no tail
+
+17 | every family has a black one | the black one of the family
+> now the sheep is black
+animal, stout black body, wool, thin legs, short raised neck, tan mane, short snout, small ears, no tail
+
+17 | i can't sleep, let me count them | one, two, three and i'm asleep
+> now three sheep jump
+three animal, jumping, stout white body, wool, thin legs, short raised neck, tan mane, short snout, small ears, no tail
+
+18 | her ducklings swim behind her | she has a lot of babies
+> now three small yellow ducklings follow the duck
+bird, long level brown body, silver wings, green flat beak, short tail, short legs
+left three small the duckling
+
+18 | it swims on the pond | the pond is its home
+> now the duck swims on the water
+bird, swimming, long level brown body, silver wings, green flat beak, short tail, short legs
+below sea
+
+19 | it studied law | it's the wisest of all birds
+> now the owl wears a graduation cap
+the owl, wearing graduation cap
+
+19 | it only wakes up when it's dark | the night is its time
+> now a golden moon shines above the owl
+the owl
+above small object, gold moon
+
+19 | it sits on its branch | owls sit in trees
+> now the owl sits on a branch
+the owl
+on object, long thick brown pole lying
+
+20 | it caught a rabbit | something small is in its claws
+> now the eagle carries a small rabbit
+flyer, long brown body, brown wings, big head, bird face, white markings
+below small the rabbit
+
+20 | the americans love it | it's on their coin, the flag is missing
+> now the flag of america waves behind the eagle
+flyer, long brown body, brown wings, big head, bird face, white markings
+behind the flag of america
+
+21 | mine is green | green ones talk even more
+> now the parrot is green
+bird, upright green body, yellow belly, blue wings, short thick neck, short white hooked beak, long tail, short legs
+
+21 | it repeats every word: hello, hello, hello
+> now the word HELLO shines above the parrot
+bird, upright red body, yellow belly, blue wings, short thick neck, short white hooked beak, long tail, short legs
+above yellow text HELLO
+
+21 | the pirate is gone, but he left his hat
+> now the parrot wears a pirate hat
+bird, upright red body, yellow belly, blue wings, short thick neck, short white hooked beak, long tail, short legs, wearing pirate hat
+
+22 | he's dressed for a wedding anyway | he only needs a bow and he's a groom
+> now the penguin holds a bouquet
+the penguin, holding bouquet
+
+22 | the ice is melting away under his feet | it's getting smaller and smaller, his ice
+> now the penguin stands on a small iceberg
+the penguin
+on iceberg
+
+22 | he slides down the hill, whee
+> now the penguin sits on a sled
+the penguin
+on sled
+
+23 | the diver had better be quick | somebody is swimming right there!
+> now a diver swims in front of the shark
+fish, long sky body, white belly, shark fins
+right small person, swimming surprised, black shirt, wearing helmet
+
+23 | mine has a head like a hammer | it's a hammerhead
+> now the shark has a hammer head
+fish, long sky body, white belly, shark fins, hammer nose
+
+23 | it's hunting small fish | its dinner is swimming away
+> now three small fish flee from the shark
+fish, long sky body, white belly, shark fins
+right three small fish, gold body, facing left
+
+24 | jonah sat inside it, didn't he | there's a man inside
+> now a small man sits on the whale
+fish, long blue body, sky belly, whale tail, no fins, spout
+carrying small person, sitting surprised, brown robe
+
+24 | it's called moby dick | the white one from the book
+> now the whale is white
+fish, long white body, sky belly, whale tail, no fins, spout
+
+25 | it plays the drums, eight arms are enough | with eight arms you can be a whole band
+> now the octopus plays the drums
+octopus, purple head
+front small the drum
+
+25 | it's angry and turned red | it changes its color when it's angry
+> now the octopus is red
+octopus, red head
+
+25 | it lives in a sunken ship
+> now a small ship lies below the octopus
+octopus, purple head
+below small ship, sail, brown hull, white sails, tilted right
+
+26 | she's 120 years old | she's older than my grandma
+> now the number 120 shines above the turtle
+animal, lime body, tiny legs, raised thin neck, gold mane, tiny head, flat thin straight snout, no ears, forest horns, shell, stubby tail
+above gold text 120
+
+26 | she's so slow, she needs wheels
+> now the turtle rides a skateboard
+animal, lime body, tiny legs, raised thin neck, gold mane, tiny head, flat thin straight snout, no ears, forest horns, shell, stubby tail
+on skateboard
+
+26 | she hid in her shell | nobody is home
+> now only the shell with its small legs is left
+animal, lime body, tiny legs, no neck, tiny head, no ears, forest horns, shell, stubby tail
+
+27 | it swallowed something big | it had an elephant for lunch
+> now a small elephant sits on the snake
+the snake
+top small the elephant
+
+27 | somebody plays the flute and it dances
+> now a flute lies next to the snake
+the snake
+right small the flute
+
+27 | it's actually harmless and wears glasses
+> now the snake wears sunglasses
+the snake, wearing sunglasses
+
+28 | kiss it and see what happens | it's a prince, i know it
+> now the frog wears a golden crown
+the frog, wearing gold crown
+
+28 | a fly! dinner is served | it stares at a fly
+> now a tiny fly buzzes above the frog
+the frog
+above tiny the bee
+
+28 | it sits on its leaf in the pond
+> now the frog sits on a green leaf
+the frog
+on small object, wide flat green disc
+
+29 | mine is blue, the big shiny kind | there are such beautiful blue ones
+> now the butterfly has blue wings
+flyer, thin long cream body, blue butterfly wings, small head, feelers face, no tail, cyan markings
+
+29 | they came by the thousands | the whole meadow is full of them
+> now five butterflies fly around
+five flyer, thin long cream body, orange butterfly wings, small head, feelers face, no tail, cyan markings
+
+29 | last week it was still a caterpillar
+> now a small green caterpillar sits below the butterfly
+flyer, thin long cream body, orange butterfly wings, small head, feelers face, no tail, cyan markings
+below small the caterpillar
+
+30 | she's tired of working | even bees need a day off
+> now the bee rests on a red flower
+flyer, fat long yellow body, short sky bee wings, black stripes, big head, feelers face, no tail
+on flower, red petals, yellow center
+
+30 | she's the queen of the hive | all the others work for her
+> now the bee wears a golden crown
+flyer, fat long yellow body, short sky bee wings, black stripes, big head, feelers face, no tail, wearing gold crown
+
+30 | she's looking for flowers | she lands on a daisy
+> now a white flower stands below the bee
+flyer, fat long yellow body, short sky bee wings, black stripes, big head, feelers face, no tail
+below flower, white petals, yellow center
+
+31 | it's sitting in its web | the web is missing
+> now the spider sits in a white web
+bug, purple plump body, eight long violet legs, no feelers
+behind the spider web
+
+31 | my brother screams when he sees it
+> now a boy screams next to the spider
+bug, purple plump body, eight long violet legs, no feelers
+right person, surprised cheering, blue shirt, brown hair
+
+31 | tarantulas are brown and hairy
+> now the spider is brown
+bug, brown plump body, eight long rust legs, no feelers
+
+32 | its arms are so short, it can't clap | the poor thing can't hug anybody
+> now a small heart floats above the tyrannosaurus
+biped, green body, lime belly
+above small object, red heart
+
+32 | the comet is coming | that was the end of them
+> now a fiery rock falls from the sky
+biped, green body, lime belly
+above right small object, grey rock, orange flames
+
+32 | it's just a costume, a kid is inside
+> now a small boy stands next to the tyrannosaurus
+biped, green body, lime belly
+right small person, child laughing, green shirt
+
+33 | it burns and is born again | there should be ashes under it
+> now orange flames burn below the phoenix
+flyer, orange body, red angel wings, bird face, forked tail, yellow markings
+below object, orange flame
+
+33 | blue fire would be cooler | the hottest fire is blue
+> now the phoenix is blue with cyan wings
+flyer, blue body, cyan angel wings, bird face, forked tail, yellow markings
+
+34 | she combs her hair on a rock | she sits on her rock and waits for sailors
+> now the mermaid sits on a grey rock
+person, sitting, smiling, violet shirt, teal fish tail, red long hair
+on object, wide grey rock
+
+34 | she collects pearls | she found a pearl
+> now a white pearl lies in a shell next to her
+person, swimming, smiling, violet shirt, teal fish tail, red long hair
+right small object, pink bowl, white ball top
+
+34 | she fell in love with a sailor | and there is her sailor
+> now a sailor stands next to her
+person, swimming, smiling, violet shirt, teal fish tail, red long hair
+right person, smiling, white shirt, navy trousers, short brown hair, facing left
+
+34 | hers is green, not blue | in our book the tail is green
+> now the mermaid has a green tail
+person, swimming, smiling, violet shirt, green fish tail, red long hair
+
+35 | he sits on his throne all day | where is his throne
+> now the king sits on a golden throne
+person, sitting, smiling, red robe, gold shoes, brown hair, long beard, wearing crown, holding gold staff
+behind object, tall gold block, big crimson block front
+
+35 | he's young and has no beard yet | he was crowned at sixteen
+> now the king has no beard
+person, smiling, red robe, gold shoes, brown hair, wearing crown, holding gold staff
+
+35 | the crown is too heavy for him | he gave his crown to his son
+> now the king has no crown
+person, smiling, red robe, gold shoes, brown hair, long beard, holding gold staff
+
+35 | he's in a terrible mood | off with their heads!
+> now the king looks angry
+person, angry, red robe, gold shoes, brown hair, long beard, wearing crown, holding gold staff
+
+35 | he prefers blue | royal blue, please
+> now the king wears a blue robe
+person, smiling, blue robe, gold shoes, brown hair, long beard, wearing crown, holding gold staff
+
+36 | she drinks tea at five | tea time, your majesty
+> now the queen holds a cup of tea
+person, smiling, purple gown, gold shoes, yellow long hair, wearing crown, holding cup
+
+36 | she always had her dogs with her | those little dogs were everywhere
+> now a small dog sits next to the queen
+person, smiling, purple gown, gold shoes, yellow long hair, wearing crown, holding red staff
+right small the dog, sitting
+
+36 | she's over ninety and still rules | she's an old lady
+> now the queen has silver hair
+person, smiling, purple gown, gold shoes, silver long hair, wearing crown, holding red staff
+
+36 | she isn't amused | nobody makes her laugh
+> now the queen looks angry
+person, angry, purple gown, gold shoes, yellow long hair, wearing crown, holding red staff
+
+37 | her prince is late | where is prince charming
+> now a prince with a crown stands next to her
+person, waving, smiling, pink gown, pink shoes, yellow long hair, wearing crown
+right person, smiling, blue coat, wearing gold crown, facing left
+
+37 | she fell asleep for a hundred years | the spell worked, she's asleep
+> now the princess sleeps
+person, lying asleep, pink gown, pink shoes, yellow long hair, wearing crown
+
+37 | at midnight she loses her shoe | one shoe is missing
+> now a small shoe lies next to the princess
+person, waving, smiling, pink gown, pink shoes, yellow long hair, wearing crown
+right small the glass slipper
+
+37 | she has black hair, like snow white | hair as black as ebony
+> now the princess has long black hair
+person, waving, smiling, pink gown, pink shoes, black long hair, wearing crown
+
+37 | she cries because the ball was cancelled | the ball was cancelled
+> now the princess cries
+person, crying, pink gown, pink shoes, yellow long hair, wearing crown
+
+38 | he's looking for a dragon | there must be a dragon somewhere
+> now a dragon stands next to the knight
+person, silver armor, grey trousers, blue shoes, wearing silver helmet, holding sword
+right big the dragon, facing left
+
+38 | he put his weapon down | he doesn't want to fight any more
+> now the knight waves without a sword
+person, waving, silver armor, grey trousers, blue shoes, wearing silver helmet
+
+38 | i want to see his face, take that thing off his head
+> now the knight smiles without a helmet
+person, smiling, silver armor, grey trousers, blue shoes, holding sword
+
+38 | he's the black knight | he's the evil one, all in black
+> now the knight wears black armor
+person, black armor, grey trousers, blue shoes, wearing silver helmet, holding sword
+
+38 | he comes on his horse | knights don't walk
+> now the knight rides a horse
+person, riding, silver armor, grey trousers, blue shoes, wearing silver helmet, holding sword
+on the horse
+
+39 | his spell went wrong | oops, that wasn't the right spell
+> now the wizard looks surprised and purple smoke rises next to him
+person, surprised, purple robe, gold shoes, silver hair, long beard, wearing wizard hat, holding cyan staff
+right small object, violet cloud
+
+39 | he is thinking hard | he's looking for the right spell
+> now the wizard thinks and holds a book
+person, thinking, purple robe, gold shoes, silver hair, long beard, wearing wizard hat, holding book
+
+39 | he's still young, a student | he only started last week
+> now the wizard has short brown hair and no beard
+person, purple robe, gold shoes, short brown hair, wearing wizard hat, holding cyan staff
+
+39 | his owl brings a letter | and where is his owl
+> now an owl sits next to the wizard
+person, purple robe, gold shoes, silver hair, long beard, wearing wizard hat, holding cyan staff
+right small the owl
+
+40 | her soup is boiling | something green is cooking
+> now a black pot with green soup stands next to her
+person, smiling, purple gown, black shoes, green long hair, wearing witch hat, holding lime staff
+right object, black bowl, lime dome top, orange flames bottom
+
+40 | she'd rather fly than walk | she's on her way to the mountain
+> now the witch flies on a broom
+person, sitting, smiling, purple gown, black shoes, green long hair, wearing witch hat, holding lime staff
+on broom
+
+40 | she's actually really nice, she bakes cookies
+> now the witch smiles and holds a cookie
+person, smiling, purple gown, black shoes, green long hair, wearing witch hat, holding the cookie
+
+40 | her cat should be with her | a witch without a cat, impossible
+> now a black cat sits next to the witch
+person, smiling, purple gown, black shoes, green long hair, wearing witch hat, holding lime staff
+right small the black cat, sitting
+
+40 | hair as red as fire, please
+> now the witch has long red hair
+person, smiling, purple gown, black shoes, red long hair, wearing witch hat, holding lime staff
+
+41 | x marks the spot | he found the map, now he needs the treasure
+> now a treasure chest stands next to the pirate
+person, smiling, red coat, brown trousers, black shoes, black hair, short beard, wearing pirate hat, holding sword
+right the treasure chest
+
+41 | he lost a leg to a shark, or an eye | he's blind on one eye
+> now the pirate wears an eye patch and looks angry
+person, angry, red coat, brown trousers, black shoes, black hair, short beard, wearing pirate hat, holding sword
+
+41 | his men left him alone on an island | they left him behind
+> now the pirate is sad and stands on sand under a palm tree
+person, sad, red coat, brown trousers, black shoes, black hair, short beard, wearing pirate hat, holding sword
+right tree, palm crown
+below sand
+
+41 | he drinks rum all day
+> now the pirate holds a brown bottle
+person, smiling, red coat, brown trousers, black shoes, black hair, short beard, wearing pirate hat, holding the bottle
+
+42 | he moves in the shadow of the night | you can't see him in the dark
+> now a yellow moon shines behind the ninja
+person, kicking, masked, bald, indigo shirt, indigo trousers, red shoes, indigo skin
+behind object, yellow disc
+
+42 | he's in a hurry, he runs over the roofs
+> now the ninja runs over a roof
+person, running, masked, bald, indigo shirt, indigo trousers, red shoes, indigo skin
+below object, wide red roof
+
+42 | it's a girl under that mask
+> now the ninja has a long black ponytail
+person, kicking, masked, black ponytail hair, indigo shirt, indigo trousers, red shoes, indigo skin
+
+43 | earth is so far away from here | he can see the earth from there
+> now a blue planet shines next to the astronaut
+person, waving, white spacesuit, white trousers, cyan shoes
+right small object, blue ball, green cloud front
+
+43 | nobody told him about the aliens | he isn't alone up there
+> now a small green alien stands next to him
+person, waving, white spacesuit, white trousers, cyan shoes
+right small the alien
+
+43 | he floats around | there's no gravity there
+> now the astronaut floats
+person, flying, white spacesuit, white trousers, cyan shoes
+
+43 | his rocket flew away without him | they forgot him on the moon
+> now the astronaut stands on grey ground and waves at a rocket
+person, waving, white spacesuit, white trousers, cyan shoes
+above right small rocket, white body
+below object, wide flat grey oval
+
+44 | the baby is healthy | she just delivered a baby
+> now the doctor holds a baby
+person, smiling, white coat, blue trousers, white shoes, holding the baby
+
+44 | my doctor has long dark hair | it's a woman in our clinic
+> now the doctor has long black hair
+person, smiling, white coat, blue trousers, long black hair, white shoes, holding red heart
+
+44 | an apple a day keeps him away
+> now the doctor holds a red apple
+person, smiling, white coat, blue trousers, white shoes, holding the apple
+
+45 | he likes donuts, haha | he's on his break, donut time
+> now the police officer holds a donut
+person, smiling, blue shirt, navy trousers, black shoes, wearing navy baseball cap, holding the donut
+
+45 | the thief got away | he couldn't catch him
+> now the police officer runs
+person, running, angry, blue shirt, navy trousers, black shoes, wearing navy baseball cap, holding red lollipop
+
+45 | his dog finds everything | he has a police dog
+> now a dog sits next to the police officer
+person, smiling, blue shirt, navy trousers, black shoes, wearing navy baseball cap, holding red lollipop
+right the dog, sitting
+
+46 | the whole house is burning behind her | behind him everything burns
+> now big orange flames burn behind the firefighter
+person, smiling, red shirt, navy trousers, yellow shoes, wearing red helmet, holding axe
+behind object, big orange flame
+
+46 | he came with the big truck | where's the fire engine
+> now a red fire truck stands next to him
+person, smiling, red shirt, navy trousers, yellow shoes, wearing red helmet, holding axe
+right big car, truck, red body, white ladder
+
+46 | he saved a little girl | the girl is safe in his arms
+> now the firefighter carries a small girl
+person, smiling, red shirt, navy trousers, yellow shoes, wearing red helmet
+carrying small person, child smiling, pink dress
+
+47 | the steak is burnt | something smells burnt
+> now a pan with flames is next to the cook
+person, smiling, white shirt, red apron, grey trousers, brown hair, short beard, wearing chef hat, holding spoon
+right small object, black disc, long black pole right, orange flame front
+
+47 | she runs the kitchen, it's a woman | our chef is my mother
+> now the cook has long brown hair
+person, smiling, white shirt, red apron, grey trousers, brown long hair, wearing chef hat, holding spoon
+
+47 | today he makes a wedding cake | five layers! he's proud of his cake
+> now a big wedding cake stands next to the cook
+person, smiling, white shirt, red apron, grey trousers, brown hair, short beard, wearing chef hat, holding spoon
+right the wedding cake
+
+47 | he cut his finger | ouch, the knife was sharp
+> now the cook cries
+person, crying, white shirt, red apron, grey trousers, brown hair, short beard, wearing chef hat, holding spoon
+
+48 | the harvest was terrible | no rain for months
+> now the farmer is sad under a hot sun
+person, sad, red shirt, blue shorts, brown hair, short beard, wearing cowboy hat, holding carrot
+above object, yellow ball, rays
+
+48 | the tractor is his pride | he just bought a tractor
+> now a tractor stands next to the farmer
+person, smiling, red shirt, blue shorts, brown hair, short beard, wearing cowboy hat, holding carrot
+right the tractor
+
+48 | he sells eggs and chickens
+> now a hen stands next to the farmer
+person, smiling, red shirt, blue shorts, brown hair, short beard, wearing cowboy hat, holding carrot
+right small the hen
+
+49 | nobody did their homework | the class is so loud
+> now the teacher looks angry
+person, angry, green shirt, brown skirt, brown bun hair, holding red book
+
+49 | she writes on the board: two plus two
+> now a green board with the text 2+2 stands behind the teacher
+person, smiling, green shirt, brown skirt, brown bun hair, holding red book
+behind object, wide green block, white text 2+2 front
+
+49 | summer holidays! she's off to the beach
+> now the teacher wears sunglasses and stands on sand
+person, smiling, green shirt, brown skirt, brown bun hair, wearing sunglasses, holding red book
+below sand
+
+50 | he ate all the cookies | the cookies were for him
+> now santa holds a cookie
+person, waving, smiling, strong, red coat, red trousers, black shoes, white hair, long beard, wearing santa hat, holding the cookie
+
+50 | i've been good, where is my present | what did he bring me
+> now santa holds a green gift
+person, waving, smiling, strong, red coat, red trousers, black shoes, white hair, long beard, wearing santa hat, holding green gift
+
+50 | he's on the beach in australia | christmas is in summer there
+> now santa stands on the sand with sunglasses
+person, waving, smiling, strong, red coat, red trousers, black shoes, white hair, long beard, wearing santa hat, wearing sunglasses
+below sand
+
+50 | he comes down the chimney | he's stuck in the chimney
+> now santa sits on a red chimney
+person, waving, smiling, strong, red coat, red trousers, black shoes, white hair, long beard, wearing santa hat
+on object, tall red block
+
+51 | behind the smile he's sad | nobody laughed at his jokes
+> now the clown cries
+person, crying, yellow shirt, blue trousers, red shoes, red curly hair, wearing party hat, holding balloons
+
+51 | he scares me, he looks evil | he's from a horror film
+> now the clown looks angry in red and black
+person, angry, black shirt, red trousers, red shoes, red curly hair, wearing party hat, holding balloons
+
+51 | he juggles, he never drops one | he can juggle with three
+> now colorful balls fly above the clown
+person, cheering, clown, yellow shirt, blue trousers, red shoes, red curly hair, wearing party hat, holding balloons
+above three small object, red ball
+
+52 | the sun is rising, he has to hurry | sunlight! that's bad for him
+> now the sun rises behind the surprised vampire
+person, vampire, black shirt, crimson vampire cape, black trousers, black short hair, white skin
+behind object, orange disc, rays
+
+52 | he's a vegetarian | he only drinks tomato juice
+> now the vampire holds a tomato
+person, vampire, black shirt, crimson vampire cape, black trousers, black short hair, white skin, holding the tomato
+
+52 | he sleeps in there during the day | his bed is a coffin
+> now the vampire lies in a brown coffin
+person, lying, vampire, black shirt, crimson vampire cape, black trousers, black short hair, white skin
+on object, long flat brown box
+
+52 | the countess is even more dangerous | it's a lady with long black hair
+> now the vampire has long black hair and a red dress
+person, vampire, red gown, crimson vampire cape, black long hair, white skin
+
+53 | brains, he wants brains | he's hungry for brains
+> now the zombie holds a pink brain
+person, bowing, zombie, brown shirt, grey trousers, grey shoes, forest hair, lime skin, holding the brain
+
+53 | they come out at night, whole groups of them
+> now three zombies walk under the moon
+three person, bowing, zombie, brown shirt, grey trousers, grey shoes, forest hair, lime skin
+above small object, gold moon
+
+53 | he was a banker once | he wears a suit and a tie, he was a banker
+> now the zombie wears a grey suit
+person, bowing, zombie, grey suit, grey shoes, forest hair, lime skin
+
+54 | it's friendly and only wants to play | it isn't scary at all
+> now the ghost holds a red balloon
+the ghost, holding red balloon
+
+54 | it lives in the old castle | it haunts a castle
+> now a castle stands behind the ghost
+the ghost
+behind the castle
+
+54 | boo! | it always says boo
+> now the word BOO shines above the ghost
+the ghost
+above white text BOO
+
+55 | she sings for the lord | the choir of heaven, she plays the harp
+> now the angel holds a harp
+person, white gown, gold shoes, gold long hair, wearing halo, holding the harp
+
+55 | angels fly, don't they | where are her wings, please
+> now the angel has big white wings
+person, white gown, white angel wings, gold shoes, gold long hair, wearing halo
+
+55 | she's fallen | she isn't innocent any more
+> now the angel wears black and has no halo
+person, black gown, gold shoes, gold long hair
+
+56 | he can fly, faster than the wind | up in the air with him
+> now the superhero flies
+person, flying, smiling, blue shirt, red cape, red trousers, black hair
+
+56 | the villain won this time | he lost against the villain
+> now the superhero kneels and is sad
+person, kneeling, sad, blue shirt, red cape, red trousers, black hair
+
+56 | nobody may see his face | his identity is secret
+> now the superhero wears a mask
+person, heroic, masked, blue shirt, red cape, red trousers, black hair
+
+56 | green suits him better, red is for villains
+> now the superhero has a green cape
+person, heroic, smiling, blue shirt, green cape, red trousers, black hair
+
+57 | he scored! | what a goal, everybody is cheering
+> now the word GOAL shines above the player
+the soccer player
+above yellow text GOAL
+
+57 | he got a red card | the referee sent him off
+> now a red card is next to the player
+the soccer player
+right small object, tall red box
+
+58 | she plays for the women's team | it's a woman with a ponytail
+> now the basketball player has a black ponytail
+person, jumping, smiling, orange shirt, orange shorts, white shoes, black ponytail hair, brown skin, holding orange ball
+
+58 | he always hits it, three points! | there must be a basket somewhere
+> now a basket hangs next to him
+person, jumping, smiling, orange shirt, orange shorts, white shoes, black afro hair, brown skin, holding orange ball
+right the basketball hoop
+
+58 | la is yellow, not orange | our jerseys are yellow
+> now the basketball player wears yellow
+person, jumping, smiling, yellow shirt, yellow shorts, white shoes, black afro hair, brown skin, holding orange ball
+
+59 | she practiced so hard and won | first prize for her
+> now the ballerina holds a golden cup
+person, pirouetting, smiling, pink shirt, pink tutu, brown bun hair, holding gold cup
+
+59 | in this act she's the black swan
+> now the ballerina wears a black tutu
+person, pirouetting, smiling, black shirt, black tutu, brown bun hair
+
+59 | the prince lifts her up, where is he
+> now a dancer in blue stands next to the ballerina
+person, pirouetting, smiling, pink shirt, pink tutu, brown bun hair
+right person, dancing smiling, blue shirt, white trousers
+
+60 | his horse is thirsty | he never goes anywhere without his horse
+> now a horse stands next to the cowboy
+person, smiling, red shirt, blue trousers, brown shoes, brown short hair, wearing cowboy hat, holding bow
+right the horse, facing left
+
+60 | he plays the banjo by the fire | at night he sings at the campfire
+> now the cowboy holds a guitar next to a campfire
+person, smiling, red shirt, blue trousers, brown shoes, brown short hair, wearing cowboy hat, holding guitar
+right small the campfire
+
+60 | there's a cactus everywhere in the desert | he rides through the desert
+> now a cactus stands next to the cowboy on the sand
+person, smiling, red shirt, blue trousers, brown shoes, brown short hair, wearing cowboy hat, holding bow
+right the cactus
+below sand
+
+61 | they came over the sea | he needs his ship
+> now a viking ship floats next to the viking
+person, strong, brown armor, brown trousers, gold shoes, orange hair, long beard, wearing viking helmet, holding axe
+right ship, sail, brown hull, red sails
+
+61 | he drinks mead out of a horn | after the battle they drink
+> now the viking laughs and holds a beer
+person, strong laughing, brown armor, brown trousers, gold shoes, orange hair, long beard, wearing viking helmet, holding the beer
+
+61 | his beard is grey, he's an old warrior
+> now the viking has a grey beard
+person, strong, brown armor, brown trousers, gold shoes, grey hair, long grey beard, wearing viking helmet, holding axe
+
+62 | he lost his job today | he got fired
+> now the man is sad
+person, sad, blue shirt
+
+62 | he's going bald | no hair left on his head
+> now the man is bald
+person, smiling bald, blue shirt
+
+62 | he's getting married tomorrow, he needs something nicer | not in a t-shirt, it's a wedding
+> now the man wears a black suit
+person, smiling, black suit
+
+62 | he works out every day | look at his muscles
+> now the man is strong and lifts a barbell
+person, strong, smiling, blue shirt, holding barbell
+
+62 | he bought flowers for his mother
+> now the man holds flowers
+person, smiling, blue shirt, holding bouquet
+
+62 | he had too many burgers | he gained some weight
+> now the man is fat
+person, fat, smiling, blue shirt
+
+63 | she's blonde | my wife is blonde
+> now the woman has long yellow hair
+person, smiling, red dress, red shoes, yellow long hair
+
+63 | she's pregnant, they're so happy
+> now a baby is next to the woman under a red heart
+person, smiling, red dress, red shoes, brown long hair
+right small the baby
+above small object, red heart
+
+63 | she's a nurse, she works at the hospital
+> now the woman wears a white dress
+person, smiling, white dress, white shoes, brown long hair
+
+63 | she runs every morning before work
+> now the woman runs in a pink shirt
+person, running, smiling, pink shirt, navy shorts, red shoes, brown long hair
+
+63 | she got the promotion! | she did it, she's the boss now
+> now the woman cheers
+person, cheering, smiling, red dress, red shoes, brown long hair
+
+64 | he learned to ride a bike today | no training wheels any more
+> now the boy rides a bicycle
+person, riding, smiling, child, green shirt, blue trousers, red shoes
+on the bicycle
+
+64 | he fell and cries for his mom
+> now the boy cries
+person, crying, child, green shirt, blue trousers, red shoes
+
+64 | his kite got stuck | he's flying a kite
+> now a kite flies above the boy
+person, smiling, child, green shirt, blue trousers, red shoes
+above small the kite
+
+64 | he wants to be an astronaut when he grows up
+> now the boy wears a white spacesuit
+person, smiling, child, white spacesuit
+
+65 | she's turning six | six candles for her
+> now the number 6 shines above the girl
+person, smiling, child, magenta dress, white shoes, yellow ponytail hair
+above gold text 6
+
+65 | she found a ladybug | look what's on her hand
+> now the girl holds a ladybug
+person, smiling, child, magenta dress, white shoes, yellow ponytail hair, holding the ladybug
+
+65 | she hates pink, she likes black | not everything has to be pink
+> now the girl wears a black dress
+person, smiling, child, black dress, white shoes, yellow ponytail hair
+
+65 | she's jumping in puddles | it stopped raining and she jumps
+> now the girl jumps over blue water
+person, jumping, laughing, child, magenta dress, white shoes, yellow ponytail hair
+below object, wide flat blue oval
+
+66 | she knits all winter | she's knitting a scarf for me
+> now the grandmother holds a ball of wool
+person, smiling, violet dress, grey shoes, silver bun hair, holding the ball of yarn
+
+66 | she bakes the best cake in the world | come in, there's cake
+> now a cake stands next to the grandmother
+person, smiling, violet dress, grey shoes, silver bun hair, holding red book
+right the birthday cake
+
+66 | she bought a motorcycle, can you believe it
+> now the grandmother rides a motorcycle
+person, riding, smiling, violet dress, grey shoes, silver bun hair, holding red book
+on the motorcycle
+
+67 | he can walk without it again | he threw his stick away
+> now the grandfather waves without his staff
+person, waving, smiling, brown coat, grey trousers, silver hair, long beard
+
+67 | he fell asleep in front of the tv | he only wanted to rest his eyes
+> now the grandfather sleeps next to a television
+person, sitting, asleep, brown coat, grey trousers, silver hair, long beard, holding brown staff
+right the television
+
+67 | he tells stories from the war, always so serious
+> now the grandfather looks sad
+person, sad, brown coat, grey trousers, silver hair, long beard, holding brown staff
+
+68 | the bride said no | she left him at the altar
+> now the groom is sad and alone
+person, sad, indigo suit, indigo trousers
+
+68 | two brides, please, they're both women | it's anna and clara, two brides
+> now two brides stand side by side
+person, smiling, white gown, brown bun hair
+right person, smiling, white gown, yellow long hair
+
+68 | they've been married for fifty years | it's their golden wedding
+> now the number 50 shines above the couple
+person, smiling, white gown, brown bun hair
+right person, smiling, indigo suit, indigo trousers
+above gold text 50
+
+68 | the first dance! | they open the dance floor
+> now the couple dances
+person, dancing, smiling, white gown, brown bun hair
+right person, dancing, smiling, indigo suit, indigo trousers
+
+69 | mom took the photo, but she should be in it too | the mother is missing
+> now the mother stands on the other side
+person, smiling, blue shirt
+right person, cheering, smiling, child, yellow shirt, red trousers
+left person, smiling, red dress, brown long hair
+
+69 | the baby has arrived | they're four now
+> now a baby is there too
+person, smiling, blue shirt
+right person, cheering, smiling, child, yellow shirt, red trousers
+left small the baby
+
+69 | they moved into their new home | they bought a house
+> now a house stands behind the family
+person, smiling, blue shirt
+right person, cheering, smiling, child, yellow shirt, red trousers
+behind big the house
+
+70 | the music stopped | the party's over for them
+> now the couple stands still
+person, standing, smiling, indigo suit
+right person, standing, smiling, red gown, yellow long hair
+
+70 | it's tango, so she needs a rose | tango! passion!
+> now a red rose floats above the couple
+person, dancing, smiling, indigo suit
+right person, dancing, smiling, red gown, yellow long hair
+above small flower, spiral, red petals
+
+71 | it needs a new battery, it can hardly move | its battery is almost dead
+> now an empty red battery hangs above the robot
+the robot
+above small object, wide red box, small red block right
+
+71 | it learned to love | even robots have feelings
+> now a red heart floats above the robot
+the robot
+above small object, red heart
+
+71 | it cleans my flat | it's my cleaning robot
+> now the robot holds a broom
+the robot, holding broom
+
+71 | somebody built it a girlfriend | it needs a partner
+> now a pink robot stands next to it
+the robot
+right the robot, pink, facing left
+
+72 | he came with his ufo | how did he get here
+> now a silver ufo floats above the alien
+the alien
+above rocket, saucer, silver body
+
+72 | take me to your leader, he says
+> now the alien waves next to a man in a suit
+the alien
+right person, waving surprised, black suit, facing left
+
+73 | the kids gave it a carrot and a broom
+> now the snowman holds a broom
+the snowman, holding broom
+
+73 | the dog did something to it | a dog came by, haha
+> now a dog stands next to the snowman
+the snowman
+right small the dog, facing left
+
+73 | it feels at home up in the mountains | it's cold enough there
+> now snow falls around the snowman
+the snowman
+around eight tiny object, white disc
+
+74 | it broke down | the engine is smoking
+> now grey smoke rises from the car
+car, blue body
+above small object, grey cloud
+
+74 | we're going on holiday, all our bags are on the roof
+> now two brown suitcases are on top of the car
+car, blue body
+top two small the suitcase
+
+74 | they just got married | just married, with a heart
+> now a red heart floats above the car
+car, blue body
+above small object, red heart
+
+74 | mine is an old red one
+> now the car is red
+car, red body
+
+74 | it's faster than all the others | it wants to win the race
+> now it is a blue race car
+car, race, blue body
+
+75 | it crossed the finish line first | checkered flag!
+> now a checkered flag waves next to the race car
+car, race, crimson body
+right the checkered flag
+
+75 | the tires are smoking | what a start, so much smoke
+> now white smoke rises behind the race car
+car, race, crimson body
+left small object, white cloud
+
+76 | in london they are red | red ones, with two floors
+> now the bus is red
+car, bus, red body
+
+76 | the kids are late for school | school starts, so it's yellow
+> now the bus is yellow
+car, bus, yellow body
+
+76 | people wait at the stop in the rain
+> now it rains on the bus
+car, bus, green body
+above object, grey cloud, cyan drops
+
+77 | he crashed it | it won't drive any more
+> now the motorcycle lies on its side
+bike, motorcycle, red frame, gold seat, lying
+
+77 | the biker is missing | a big guy with a beard owns it
+> now a strong man with a beard rides the motorcycle
+bike, motorcycle, red frame, gold seat
+carrying person, riding strong, black shirt, long brown beard
+
+78 | somebody stole the front wheel... no wait, just add a rider
+> now a woman rides the bicycle
+bike, cyan frame
+carrying person, riding smiling, red shirt, long brown hair
+
+78 | the basket is full of flowers
+> now red flowers are on the bicycle
+bike, cyan frame
+top small flower, red petals
+
+79 | it carries coal, so it needs wagons | where are the wagons
+> now the train pulls two wagons
+train, crimson body, two wagons
+
+79 | it goes over a bridge | the bridge is so high
+> now a stone bridge is below the train
+train, crimson body, no wagons
+below object, wide grey block, three black arch front
+
+79 | it's the night train to paris
+> now a golden moon shines above the train
+train, crimson body, no wagons
+above small object, gold moon
+
+80 | the banner says marry me | it pulls a message through the sky: marry me
+> now the words MARRY ME fly behind the plane
+plane, white body, sky wings, red details
+below red text MARRY ME
+
+80 | it's landing | we're almost home, i can see the runway
+> now the plane lands on a grey road
+plane, white body, sky wings, red details
+below road
+
+80 | we fly above the clouds
+> now white clouds float below the plane
+plane, white body, sky wings, red details
+below two object, white cloud
+
+81 | they rescue somebody from the sea | there's a man in the water
+> now a man waves in the sea below the helicopter
+the helicopter
+below small person, waving surprised, orange shirt
+below sea
+
+82 | three, two, one, liftoff! | it's taking off
+> now a big flame comes out of the rocket
+rocket, white body, long flame
+
+82 | the russians were first, theirs was green
+> now the rocket is green
+rocket, green body
+
+82 | it reached the moon | they made it to the moon
+> now a golden moon is next to the rocket
+rocket, white body
+right object, gold moon
+
+83 | it's a ghost ship, it glows | nobody is on board but it still sails
+> now a ghost floats above the pirate ship
+ship, brown hull, white sails, three masts, skull, red stripes
+above small the ghost
+
+83 | the enemy is shooting at it | cannonballs everywhere
+> now black balls fly around the pirate ship
+ship, brown hull, white sails, three masts, skull, red stripes
+around four tiny object, black ball
+
+83 | they were attacked by a giant squid
+> now a big octopus is next to the pirate ship
+ship, brown hull, white sails, three masts, skull, red stripes
+right the octopus, facing left
+
+84 | mine is a green one with yellow wheels | everybody here drives green ones
+> now the tractor is green
+the tractor, green
+
+84 | he brings in the hay | hay season!
+> now a yellow hay bale lies next to the tractor
+the tractor
+right small the hay bale
+
+85 | it beats only for her: sophie | sophie has it
+> now the name SOPHIE shines below the heart
+the heart
+below red text SOPHIE
+
+85 | somebody shot an arrow through it | cupid was here
+> now a golden arrow goes through the heart
+the heart with an arrow
+
+85 | black fits my mood better | i'm in a dark mood today
+> now the heart is black
+the heart, black
+
+85 | two hearts beat as one
+> now there are two hearts
+two the heart
+
+86 | the sky is full of them | one star isn't a sky
+> now twelve small stars shine around the star
+the star
+around twelve tiny object, white star
+
+86 | make a wish, it's falling | quick, a wish, it falls down
+> now it is a shooting star
+the shooting star
+
+87 | a string broke | it's out of tune
+> now the guitar is there with a sad face
+the guitar
+above small the musical note, tilted right
+
+87 | mine is electric | rock music needs an electric one
+> now it is an electric guitar
+the electric guitar
+
+87 | listen, it's playing a love song | i hear music
+> now colorful notes float above the guitar
+the guitar
+above two small the musical note
+
+88 | it's ringing | somebody is calling me
+> now two yellow arcs are next to the phone
+the smartphone
+right small object, thick yellow arch, tilted right
+
+88 | it fell down again | the display is broken
+> now the phone has a cracked screen
+the cracked phone screen
+
+89 | coffee next to it, or i can't work | i work better with coffee
+> now a cup of coffee stands next to the laptop
+the laptop
+right small the coffee cup
+
+89 | the cat sits on it again | someone with four legs lies on my keyboard
+> now a cat sits on top of the laptop
+the laptop
+top the cat, sitting
+
+90 | i had an idea and it was brilliant | eureka!
+> now yellow rays shine around the light bulb
+the light bulb
+around eight tiny object, yellow star
+
+90 | it's burnt out | somebody has to change it, it's dead
+> now the light bulb is grey
+the light bulb, grey
+
+91 | it's a fairy tale | once upon a time there was a dragon
+> now a small dragon rises above the book
+the book
+above small the dragon
+
+91 | she reads it in one night
+> now a woman reads next to the book
+the book
+right person, sitting smiling, red dress, long brown hair
+
+92 | it's five to twelve, wake up | it rings every morning at six
+> now it is an alarm clock
+the alarm clock
+
+92 | time flies | it goes by so fast
+> now the clock flies on a rocket
+the clock
+on rocket
+
+93 | it's for my mother, she loves green | green paper would be better
+> now the gift is green
+the gift, green
+
+93 | they all want one | one gift for three kids?
+> now there are three gifts
+three the gift
+
+93 | inside there's a puppy | guess what's inside: a puppy
+> now a small dog sits on top of the gift
+the gift
+top small the dog, sitting
+
+94 | cappadocia! the sky is full of them there
+> now three hot air balloons fly together
+three the hot air balloon
+
+94 | they fly over the mountains
+> now a wide mountain rises below the balloon
+the hot air balloon
+below object, wide mountain
+
+95 | finally it rains, that's what i bought it for | what's it good for without rain
+> now blue drops fall on the umbrella
+the umbrella
+above object, grey cloud, cyan drops
+
+95 | the wind turned it inside out | the storm broke it
+> now the umbrella is upside down
+the umbrella, upside-down
+
+96 | somebody took the last slice | only one piece is left
+> now only one slice of pizza is left
+the slice of pizza
+
+96 | beer goes well with it | you need something to drink with it
+> now a beer stands next to the pizza
+the pizza
+right small the beer
+
+96 | it's for the four of us
+> now there are four pizzas
+four the pizza
+
+97 | no burger without fries | what about the fries
+> now french fries stand next to the hamburger
+the hamburger
+right small the french fries
+
+97 | it's huge, it needs a stick to hold it | i'm so hungry, two of them
+> now there are two hamburgers
+two the hamburger
+
+98 | it's melting | it's melting faster than i can eat
+> now drops fall from the ice cream
+the ice cream
+below small object, pink drop
+
+98 | mint for me | mint is the best flavour
+> now the ice cream is mint green
+the ice cream, mint
+
+98 | a cherry on top makes it perfect
+> now a red cherry is on top of the ice cream
+the ice cream
+top tiny the cherry
+
+98 | my little brother wants one too
+> now there are two ice creams
+two the ice cream
+
+99 | she blew them all out | the candles are out
+> now grey smoke rises above the cake
+the birthday cake
+above small object, grey cloud
+
+99 | he's allergic to strawberries, so chocolate please | it's a chocolate cake
+> now the cake is brown
+the birthday cake, brown
+
+99 | it's for lea, she turns three
+> now the words LEA 3 shine above the cake
+the birthday cake
+above pink text LEA 3
+
+99 | the dog ate half of it | our dog was faster than the guests
+> now a dog stands next to the cake
+the birthday cake
+right the dog, facing left
+
+100 | it's still too hot to drink
+> now white steam rises from the coffee cup
+the coffee cup
+above small object, white cloud
+
+100 | two of us need one | one for you, one for me
+> now there are two cups
+two the coffee cup
+
+100 | a croissant with it and i'm in paris
+> now a croissant lies next to the coffee cup
+the coffee cup
+right small the croissant
+
+101 | it's not ripe yet | green ones are for next week
+> now the banana is green
+the banana, green
+
+101 | a monkey wants it | somebody hairy is after it
+> now a monkey stands next to the banana
+the banana
+right the monkey, facing left
+
+102 | cheers, my friend! | you never drink alone
+> now there are two beers
+two the beer
+
+102 | dark beer for me
+> now the beer is brown
+the beer, brown
+
+103 | our neighbours planted a big tree in front of it | the garden is missing a tree
+> now a green tree stands next to the house
+building, wide cream gable block, red roof, cyan windows, blue door, chimney
+right tree, green crown
+
+103 | it's for sale | they want to sell it
+> now a sign FOR SALE stands below the house
+building, wide cream gable block, red roof, cyan windows, blue door, chimney
+below red text FOR SALE
+
+103 | somebody is at home, it's warm inside | smoke comes out of the chimney
+> now grey smoke rises above the house
+building, wide cream gable block, red roof, cyan windows, blue door, chimney
+above small object, grey cloud
+
+103 | it snowed the whole night, everything is white
+> now the house stands in the snow with a white roof
+building, wide cream gable block, white roof, cyan windows, blue door, chimney
+below snow
+
+103 | the witch lives there, it's made of candy
+> now the house is pink with a white roof
+building, wide pink gable block, white roof, cyan windows, blue door, chimney
+
+104 | the princess is locked in up there | someone is waving from the tower
+> now a small princess waves from the top of the castle
+building, silver crenel block, top narrow low silver cone block, left narrow tall silver cone block, right narrow tall silver cone block, red roof, cyan windows, brown door, flag
+top small person, waving, pink gown, long yellow hair, wearing crown
+
+104 | it's made of sand | the kids built it at the beach
+> now the castle is made of sand
+building, tan crenel block, top narrow low tan cone block, left narrow tall tan cone block, right narrow tall tan cone block, red roof, cyan windows, brown door, flag
+below sand
+
+104 | fireworks for the king's wedding | they celebrate the wedding with fireworks
+> now colorful fireworks burst above the castle
+building, silver crenel block, top narrow low silver cone block, left narrow tall silver cone block, right narrow tall silver cone block, red roof, cyan windows, brown door, flag
+above the fireworks
+
+105 | they said yes in there last summer | we got married there
+> now a red heart floats above the church
+building, wide white gable block, left narrow tall white spire block, blue roof, cyan windows, blue door, cross
+above small object, red heart
+
+105 | at christmas it's covered in snow
+> now the church stands in the snow
+building, wide white gable block, left narrow tall white spire block, blue roof, cyan windows, blue door, cross
+below snow
+
+106 | a ship is lost out there | it shows the ship the way
+> now a small ship floats next to the lighthouse
+the lighthouse
+right small ship, sail, brown hull, white sails
+
+106 | the storm is getting worse | the waves are huge tonight
+> now a big wave rolls below the lighthouse
+the lighthouse
+below the wave
+
+107 | a bear is outside | something big sneaks around it
+> now a brown bear stands next to the tent
+the tent
+right the bear, facing left
+
+107 | we made a fire and sang songs | it's cozy with a fire
+> now a campfire burns next to the tent
+the tent
+right small the campfire
+
+108 | autumn came overnight | in october it turns red and orange
+> now the tree has orange leaves
+tree, orange crown
+
+108 | our kids want a swing there | a swing hangs from it
+> now a small swing hangs next to the tree
+tree, green crown
+right small the swing
+
+108 | the apples are ripe | newton sat under it
+> now red apples hang on the tree
+tree, green crown, red fruit
+
+108 | they cut it down | only the stump is left
+> now only the brown trunk is left
+object, brown bucket upside-down, tan disc top
+
+108 | there's a nest in it, can you see the bird
+> now a small bird sits on top of the tree
+tree, green crown
+top small the bird
+
+109 | a coconut fell on his head | somebody sleeps under it
+> now a man sleeps under the palm tree
+tree, wide flat green palm crown, tall thin trunk
+right person, lying asleep, red shorts
+
+109 | that's where i want to be right now, by the sea
+> now the palm tree stands by the blue sea
+tree, wide flat green palm crown, tall thin trunk
+below sea
+
+110 | the lights are broken this year | no electricity, no lights
+> now the christmas tree has no lights
+tree, tall green pine crown, short trunk
+
+110 | the cat jumped into it | guess who sits in the tree again, the cat
+> now a cat sits on top of the christmas tree
+tree, tall green pine crown, short trunk, lights
+top small the cat, sitting
+
+110 | silver looks more elegant than green
+> now the christmas tree is silver
+tree, tall silver pine crown, short trunk, lights
+
+111 | he never gave me one... until now | it's from him to me, in a vase
+> now a man holds the rose out next to it
+flower, spiral, red petals, pink center
+right person, kneeling smiling, black suit
+
+111 | white ones for the funeral | white roses are for weddings
+> now the rose is white
+flower, spiral, white petals, cream center
+
+111 | a dozen of them, it's our anniversary
+> now five roses stand together
+five flower, spiral, red petals, pink center
+
+112 | it always turns to the light | it needs light to grow
+> now the sun shines above the sunflower
+flower, eighteen short narrow yellow petals, huge brown center, long stem
+above object, yellow ball, rays
+
+112 | winter is coming and it let its head hang | it's withered
+> now the sunflower is brown and withered
+flower, eighteen short narrow brown petals, huge black center, long stem
+
+113 | a man has walked on it | one small step for a man
+> now a small astronaut stands on the moon
+the moon
+top small the astronaut
+
+113 | wolves love it | somebody howls at it
+> now a wolf howls below the moon
+the moon
+below the wolf, howling
+
+114 | it's behind the clouds today | no sun today, just clouds
+> now a white cloud covers the sun
+the sun
+front object, white cloud
+
+114 | it's laughing, what a day | it's in a good mood today
+> now the sun wears sunglasses
+the sun, wearing sunglasses
+
+114 | it's going down, how romantic
+> now the sun sets behind the sea
+the sun
+below sea
+
+115 | there's gold at the end of it | the leprechaun hides his gold there
+> now a pot of gold stands next to the rainbow
+the rainbow
+right small the pot of gold
+
+115 | it only comes with rain | first it has to rain
+> now blue drops fall under the rainbow
+the rainbow
+below object, grey cloud, cyan drops
+
+116 | it's quiet now | it hasn't erupted for a thousand years
+> now the volcano is quiet and covered with grass
+the volcano
+below grass
+
+116 | run! everybody run! | people are running away from it
+> now small people run away from the volcano
+the volcano
+right two small person, running surprised, blue shirt
+
+117 | that's my sister, she turns thirty
+> now the number 30 shines above the words
+pink text HAPPY BIRTHDAY ANNA
+below object, wide cream box, pink icing, five red pole top, five tiny yellow flame top of pole
+above gold text 30
+
+117 | anna doesn't like cake | she'd prefer flowers over a cake
+> now flowers are below the words
+pink text HAPPY BIRTHDAY ANNA
+below object, bouquet
+
+117 | wrong name! he's called david | it's david's birthday, not anna's
+> now the words say HAPPY BIRTHDAY DAVID
+pink text HAPPY BIRTHDAY DAVID
+below object, wide cream box, pink icing, five red pole top, five tiny yellow flame top of pole
+
+117 | blue is for him, pink isn't
+> now the words are blue
+blue text HAPPY BIRTHDAY ANNA
+below object, wide cream box, pink icing, five red pole top, five tiny yellow flame top of pole
+
+120 | she passed her driving test | it's for her driving licence
+> now a small car is below the word
+lime text CONGRATULATIONS
+below small the car
+
+120 | it's for the bride and groom
+> now two golden rings are below the word
+lime text CONGRATULATIONS
+below the wedding rings
+
+121 | she fell off | that went wrong, ouch
+> now the cat lies next to the skateboard
+animal, lying, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+right the skateboard, upside-down
+
+121 | safety first, she needs something on her head
+> now the cat wears a helmet
+animal, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail, wearing helmet
+on skateboard
+
+121 | she prefers the sea | she'd rather surf
+> now the cat rides a surfboard on the sea
+animal, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+on surfboard
+below sea
+
+122 | the hat flew away | a gust of wind and it was gone, the hat
+> now the dog has no hat
+animal, tan body, brown mane, floppy ears, raised tail
+
+122 | he's a detective, not a gentleman
+> now the dog holds a magnifying glass
+animal, tan body, brown mane, floppy ears, raised tail, wearing top hat, holding magnifying glass
+
+122 | he's a cook today
+> now the dog wears a chef hat
+animal, tan body, brown mane, floppy ears, raised tail, wearing chef hat
+
+123 | the dragon breathes fire at him | he's getting roasted
+> now orange flames shoot between the wizard and the dragon
+person, reaching angry, purple robe, long white beard, wearing purple wizard hat, holding staff
+right big the dragon, facing left
+above object, orange flame
+
+123 | the dragon is only as big as a cat, haha | it's a tiny little dragon
+> now the dragon is tiny
+person, reaching angry, purple robe, long white beard, wearing purple wizard hat, holding staff
+right tiny the dragon, facing left
+
+123 | he won, the dragon flew away | the dragon gave up and left
+> now the wizard cheers alone
+person, cheering smiling, purple robe, long white beard, wearing purple wizard hat, holding staff
+
+123 | two against one isn't fair, but who cares: a second dragon
+> now two dragons attack the wizard
+person, reaching angry, purple robe, long white beard, wearing purple wizard hat, holding staff
+right two big the dragon, facing left
+
+125 | she let go of it | it's flying away, she let go
+> now the red balloon flies above the sad child
+person, sad, child, red dress, red shoes, brown long hair
+above small the balloon
+
+125 | she wants more, one is boring for her
+> now the child holds many balloons
+person, smiling, child, red dress, red shoes, brown long hair, holding balloons
+
+125 | it's a boy, actually | that's my son, not my daughter
+> now a boy in a blue shirt holds the balloon
+person, smiling, child, blue shirt, navy trousers, short brown hair, holding red balloon
+
+126 | the horse doesn't like it there | he fell off the horse
+> now the astronaut sits next to the horse
+person, sitting sad, white spacesuit, cyan details
+right the horse
+
+126 | they landed on mars together | mars is red, you know
+> now they ride over a red planet
+person, sitting, white spacesuit, cyan details
+on the horse, running
+below object, wide low rust dome
+
+127 | they had an egg | they're parents now
+> now a small penguin stands between them
+the penguin
+right the penguin
+in the heart
+front small the penguin
+
+127 | she left him for a seal | it's over between those two
+> now a broken heart is behind the penguin
+the penguin
+right the penguin
+behind the broken heart
+
+128 | the jar is empty and he's sad | no honey left
+> now the bear is sad and the pot is gone
+cub, brown body, tan belly, round ears, sad face
+
+128 | the bees want it back | here come the bees
+> now three bees fly above the bear
+cub, brown body, tan belly, round ears
+right small object, brown pot, gold icing
+above three small the bee
+
+129 | he's dreaming of mice | in her dream there are mice
+> now a small mouse floats above the cat
+animal, sitting, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+on moon
+above small the mouse
+
+129 | she's awake now and plays with a star
+> now the cat stands and holds a star
+animal, standing, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail, holding star
+on moon
+
+130 | he's as old as me and has lost an ear | he's been washed too often, he's grey now
+> now the teddy bear is grey
+cub, grey body, white belly
+
+130 | he sleeps next to her every night
+> now the teddy bear lies next to a sleeping girl
+cub, tan body, cream belly
+right person, lying asleep, pink dress, long yellow hair
+
+130 | he's waiting for a hug | he misses her so much
+> now the teddy bear is sad
+cub, sitting, sad face, tan body, cream belly
+
+131 | he's cold, he has no skin after all
+> now the skeleton wears a warm beanie
+person, bones, wearing blue beanie
+
+131 | he drank too much milk, look how strong he is
+> now the skeleton holds a barbell
+person, bones, holding barbell
+
+131 | they dance all night in mexico | it's the day of the dead
+> now the skeleton dances with a sombrero
+person, dancing, bones, wearing sombrero
+
+131 | his dog ran off with a bone | a dog stole one of them
+> now a dog with a bone stands next to the skeleton
+person, bones
+right the dog, holding the bone
+
+132 | twins! | there are two of them, we didn't expect that
+> now there are two babies
+two the baby
+
+132 | it cries all night | nobody has slept since it came
+> now blue drops are next to the crying baby
+the baby
+right small object, cyan drop
+
+132 | it just said its first word: papa
+> now the word PAPA shines above the baby
+the baby
+above sky text PAPA

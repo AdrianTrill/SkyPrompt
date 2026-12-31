@@ -141,6 +141,10 @@ describe('an answer that goes round in circles', () => {
     const start = 'a toaster\nobject, silver block, red disc front, black bar top';
     expect([start, `${start}, red disc front`, `${start}, red disc front, `].map(repeats)).toEqual([false, false, true]);
     expect(repeats('a pair\nperson, red shirt\nright person, red shirt, blue trousers')).toBe(false);
+    // The second roof belongs to the second tower. But a stack of plates has to end.
+    const towers = 'two towers\nobject, grey bar, tan block top left, red cone top of block, tan block top right, red cone top of block, ';
+    const plates = (count: number) => `plates\nobject, white plate, ${'white plate top of plate, '.repeat(count)}`;
+    expect([towers, plates(4), plates(5)].map(repeats)).toEqual([false, false, true]);
     expect(readAnswer(`${start}, red disc front, red disc fr`, known).recipe).toBe('object, silver block, red disc front, black bar top');
   });
 });
@@ -210,20 +214,29 @@ describe('the grammar', () => {
     expect(refused).toEqual([]);
   }, 120_000);
 
+  it('and nothing of that gets lost when an answer is mended', () => {
+    const drawn = examples.filter(({ recipe }) => { try { return cook('x', recipe, known); } catch { return false; } }); // a few use shapes that the library makes later
+    expect(drawn.length).toBeGreaterThan(0.99 * examples.length);
+    expect(drawn.filter(({ recipe }) => mend(recipe, known) !== recipe).map(({ file, line, recipe }) => `${file}:${line} ${recipe}`)).toEqual([]);
+  }, 120_000);
+
   it('can forbid the shapes of the library, for things that it doesn\'t have', () => {
-    const drawn = acceptor(grammar(false));
+    const drawn = acceptor(grammar({ names: false, now: false }));
     for (const recipe of ['the snail', 'object, the snail top', 'person, holding the snail', 'object, red ball\nright the snail']) expect([accepts(`a snail\n${recipe}`), drawn(`a snail\n${recipe}`)], recipe).toEqual([true, false]);
     expect(drawn('a snail\nobject, brown spiral, long tan oval bottom, two tan antenna right')).toBe(true);
   });
 
+  it('can make the answer say what is different now', () => {
+    const changed = acceptor(grammar({ names: true, now: true }));
+    expect(['now he looks sad\nperson, sad', 'a sad knight\nperson, sad', 'nowhere\nperson, sad'].map(changed)).toEqual([true, false, false]);
+  });
+
   it('leaves out the words that the small model has never seen', () => {
-    for (const recipe of ['animal, white wool', 'animal, black eye mask', 'animal, ringed tail', 'person, cyclops', 'person, red vampire cape', 'person, wearing devil horns', 'cub, crouching']) {
-      expect(() => cook('x', recipe.replace('white wool', 'wool')), recipe).not.toThrow();
-      expect(accepts(`a dog\n${recipe}`), recipe).toBe(false);
-    }
+    const dancer = 'person, pirouetting, pink tutu';
+    expect(() => cook('x', dancer)).not.toThrow();
+    expect(accepts(`a ballerina\n${dancer}`)).toBe(false);
     // But it can repeat what is in the sky.
-    const vampire = 'person, vampire, red vampire cape';
-    expect(acceptor(grammar(true, `he looks too happy\nbefore: vampire\n${vampire}`))(`an angry vampire\n${vampire}, angry`)).toBe(true);
+    expect(acceptor(grammar(undefined, `she looks too happy\nbefore: ballerina\n${dancer}`))(`now she is sad\n${dancer}, sad`)).toBe(true);
   });
 
   it.each(['a dog\nthe', 'a dog\nanimal, seven legs', 'a dog\nobject, red', 'a dog', 'a dog\nperson, wearing tinfoil', 'a dog\nalert(1)'])('forbids "%s"', (answer) => expect(accepts(answer)).toBe(false));

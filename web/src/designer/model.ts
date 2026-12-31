@@ -1,4 +1,5 @@
 // The small trained model, as the rest of the page sees it.
+import type { Rules } from '../kits/grammar.ts';
 import type { News, Order } from './model.worker.ts';
 
 export const MEGABYTES = 345; // to download, once
@@ -45,11 +46,8 @@ export class Model {
     this.worker.postMessage(order);
   }
 
-  /**
-   * Writes an answer, and says after every word what it has so far. With `daring` at 0 it is always the same one. Without
-   * `names` it may not use any shape of the library.
-   */
-  async write(question: string, daring: number, signal: AbortSignal, say: (text: string) => void = () => {}, names = true): Promise<string> {
+  /** Writes an answer, and says after every word what it has so far. With `daring` at 0 it is always the same one. */
+  async write(question: string, daring: number, rules: Rules, signal: AbortSignal, say: (text: string) => void): Promise<string> {
     await this.ready;
     signal.throwIfAborted();
     const id = this.next++;
@@ -62,7 +60,7 @@ export class Model {
         else if (!signal.aborted) say(news.text);
       }),
     );
-    this.tell({ id, question, daring, names });
+    this.tell({ id, question, daring, rules });
     try {
       return await answer;
     } finally {

@@ -55,12 +55,12 @@ export default function Page() {
         <p>
           For everything else there is a small language model. It says in one sentence what it has in mind, then it writes the recipe, and you can watch its sketch grow. While the drones fly, it tries a few more ideas, looks at a picture of each, and changes the show if one of them is clearly better.
         </p>
-        <p>You can also talk to it. The page itself understands “make it blue”, “add a moon” or “without the hat”. The AI also understands “he looks too happy”. It knows what is in the sky, and changes only what you asked for.</p>
+        <p>You can also talk to it. The page itself understands “make it blue”, “add a moon” or “without the hat”. The AI also understands what people just say: “he looks tired”, “our team plays in green”, “somebody turned him into a frog”. It knows what is in the sky, and changes only what you mean.</p>
         <p>
-          It has 0.6 billion numbers, about a thousandth of a large model, and was trained on a MacBook in two hours. A large model wrote the 6,500 examples that it learned from, looked at every picture, and fixed what nobody would recognize. It runs on your own graphics card, so what you type stays with you. It still gets things wrong, above all what a rare thing looks like.
+          It has 0.6 billion numbers, about a thousandth of a large model, and was trained on a MacBook in less than four hours. A large model wrote the 6,500 examples that it learned from, looked at every picture, and fixed what nobody would recognize. It runs on your own graphics card, so what you type stays with you. It still gets things wrong, above all what a rare thing looks like.
         </p>
         <p>
-          How good is it? It got {second.of} wishes that nobody had looked at before. An independent model saw only the drones and had to pick the right wish out of 10. It recognized <strong>{second.recognized} of {second.of}</strong>. With the AI&apos;s first idea alone it was {first.recognized}, and without any AI, just with the closest shape that the page knows, {without.recognized}. Guessing would give {second.of / 10}.
+          How good is it? It got {second.of} wishes that had been kept away from it. An independent model saw only the drones and had to pick the right wish out of 10. It recognized <strong>{second.recognized} of {second.of}</strong>. With the AI&apos;s first idea alone it was {first.recognized}, and without any AI, just with the closest shape that the page knows, {without.recognized}. Guessing would give {second.of / 10}.
         </p>
 
         <h2>3. A recipe becomes 2,000 places</h2>
@@ -83,7 +83,8 @@ export default function Page() {
           </li>
         </ul>
         <p>Speed and acceleration stay within what real show drones can do. The page plays it 5 times faster, because a real flight takes a minute. You can switch that off below the text box.</p>
-        <p>You can also switch off the planner. Then every drone takes any spot, and those that nearly crash turn red. Or click on a drone and ride along.</p>
+        <p>You can also switch off the planner. Then every drone takes any spot, and those that nearly crash turn red.</p>
+        <p>Or click on a drone and ride along. The arrow keys give you a drone of your own: fly through the show and around it. All others keep their way, and yours slides around them.</p>
 
         <h2>5. How it got better</h2>
         <p>These are the original pictures from every stage. Nothing was made again later to look worse.</p>
@@ -114,6 +115,13 @@ export default function Page() {
             <p>Then more than 80 of nearly 1,200 hand-drawn things were drawn again. Now a sheep has wool, a cyclops has one eye, and the dragon that opens the show looks like one.</p>
             <figure>
               <img src={`${BASE}/progress/one-by-one-short.jpg`} alt="A dragon, a sheep, a gorilla, a cyclops, a centaur and a vampire, before and after" loading="lazy" />
+            </figure>
+          </li>
+          <li>
+            <h3>Understanding what people say</h3>
+            <p>Nobody only gives orders. “He looks sad today” is about the wizard in the sky, but the AI drew something new. It learned that from thousands of remarks. In a test with new ones, it understood 10 of 24 before, and 18 now.</p>
+            <figure>
+              <img src={`${BASE}/progress/remarks-short.jpg`} alt="A wizard, a wedding couple and a witch in the sky, and what three remarks about them led to, before and now" loading="lazy" />
             </figure>
           </li>
         </ol>

@@ -136,3 +136,9 @@ describe('drawings', () => {
     for (const digit of newYear()) expect(digits).toContain(digit);
   });
 });
+
+it('puts somebody on a broom that lies in the air, also if the small model says "the broom"', () => {
+  const known = (name: string) => (name === 'broom' ? 'object, long brown pole, gold cone bottom' : undefined);
+  expect(mend('person, sitting, black gown\non the broom', known)).toBe('person, sitting, black gown\non broom');
+  expect(mend('person, standing, black gown\nright the broom', known)).toBe('person, standing, black gown\nright the broom');
+});

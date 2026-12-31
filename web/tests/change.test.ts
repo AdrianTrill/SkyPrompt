@@ -5,7 +5,7 @@ import { readChanges, readShapes } from '../../training/read_changes';
 import { readExamples } from '../../training/read';
 import { spell } from '../src/designer/answer';
 import { cook } from '../src/kits/recipe';
-import { followUp, inOne, readable } from '../src/match/change';
+import { followUp, inOne, isRemark, readable } from '../src/match/change';
 import { changes } from '../src/match/ideas';
 import { simply } from '../src/match/simply';
 import { Library } from '../src/match/library';
@@ -67,11 +67,25 @@ describe('talking about what is in the sky', () => {
     ['blue heart', HEART.replace('red', 'blue'), /^the heart, blue$/],
     ['teddy bear and a cat', 'cub color brown;with beast legs .5 .14 tail up color orange', /^cub, brown body.*\nright animal, orange body/],
     ['two friends', 'person, waving, red shirt\nright person, blue shirt, facing left', /^person, waving, red shirt\nright person, blue shirt, facing left$/],
+    ['sold', 'person, waving, grey suit\nabove two big yellow text SOLD\non skateboard', /^person, waving, grey suit\nabove two big yellow text SOLD\non skateboard$/],
   ])('says %s in phrases', (title, recipe, said) => {
     const phrases = readable(title, recipe, library)!;
     expect(phrases).toMatch(said);
     expect(cook('x', phrases, library.known).parts.length).toBeGreaterThan(0);
   });
+});
+
+describe('remarks', () => {
+  const sky = 'a knight\nperson, silver armor, long red plume, holding sword\nright the bear';
+
+  it.each([
+    'he looks sad today', "isn't he cold?", 'Her eyes are green', 'mine has a blue roof', 'it drives through the snow', "it's for Tom", 'way too big', 'not scary enough',
+    'the sword is ugly', 'why is the plume so long?', 'nobody needs the bear', 'I have a green plume', 'our team plays in green', 'red is my favourite color',
+  ])('notices that "%s" is about what is in the sky', (wish) => expect(isRemark(wish, sky)).toBe(true)); // prettier-ignore
+
+  it.each([
+    'a dog that lost its ball', 'a boy and his dog', 'they lived happily ever after', "it's raining cats and dogs", 'the hat is ugly', 'mine cart', 'ours polaire', 'a rose', 'too many cooks', 'looks can be deceiving', 'I have a green car', 'the bear',
+  ])('takes "%s" for a new wish', (wish) => expect(isRemark(wish, sky)).toBe(false)); // prettier-ignore
 });
 
 describe('changes that need no AI', () => {
@@ -92,9 +106,13 @@ describe('changes that need no AI', () => {
     ['make it blue and add a moon', `${CAT.replace('orange', 'blue')}\nabove small object, gold moon`],
     ['with longer legs', `${CAT}, long legs`],
     ['a teddy bear instead of the cat', 'the teddy bear, wearing gold crown'],
+    ['mine is blue', 'animal, sitting, blue body, pointed ears, wearing gold crown'],
+    ['Red is my favourite color!', 'animal, sitting, red body, pointed ears, wearing gold crown'],
+    ['in the book his crown is red', 'animal, sitting, orange body, pointed ears, wearing red crown'],
+    ['my cat has a silver crown', 'animal, sitting, orange body, pointed ears, wearing silver crown'],
   ])('%s', (wish, after) => expect(simply(CAT, wish, library, 'cat')).toBe(after));
 
-  it.each(['he looks too happy', 'make it more festive', 'make it orange', 'remove the hat', 'replace the dog with a cat', 'in red and green', 'something for my grandma', 'add a flux capacitor'])('leaves "%s" to the AI', (wish) => expect(simply(CAT, wish, library, 'cat with a dog')).toBeUndefined());
+  it.each(['he looks too happy', 'i don\'t like blue', 'she has a red balloon', 'make it more festive', 'make it orange', 'remove the hat', 'replace the dog with a cat', 'in red and green', 'something for my grandma', 'add a flux capacitor'])('leaves "%s" to the AI', (wish) => expect(simply(CAT, wish, library, 'cat with a dog')).toBeUndefined());
 });
 
 describe('spelling', () => {
@@ -118,7 +136,7 @@ describe('examples of changes for the small model', () => {
     const pick = <T>(list: readonly T[]): T => list[Math.floor(roll() * list.length)]!;
     const sources = files('data').flatMap((file) => readExamples(text(`data/${file}`))).filter(({ recipe }) => !recipe.includes('the ')).map(({ prompts, recipe }) => ({ title: prompts[0]!, recipe }));
     const extras = [{ name: 'cat', line: 'the cat', group: 'animal' }, { name: 'heart', line: 'the heart', group: 'object' }];
-    const made = Array.from({ length: 600 }, () => pick(sources)).flatMap((source) => { const one = change(source, { roll, pick, chance: (p) => roll() < p }, extras); return one ? [{ ...one, title: source.title }] : []; });
+    const made = Array.from({ length: 600 }, () => pick(sources)).flatMap((source) => { const one = change(source, { roll, pick, chance: (p) => roll() < p }, extras, 0); return one ? [{ ...one, title: source.title }] : []; });
     expect(made.length).toBeGreaterThan(300);
     const broken = made.filter(({ after }) => { try { cook('x', after, library.known); return false; } catch { return true; } });
     expect(broken.length).toBeLessThan(6);

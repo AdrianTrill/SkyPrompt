@@ -11,8 +11,17 @@ These rules were written before any shape existed.
 
 ## The final test
 
-It was done once, on December 31, 2026, with commit `45b8896`. Afterwards the shapes that had been held back came into the library, so to
-repeat it, build the library without them:
+It was done twice, each time with a finished version:
+
+1. On December 31, 2026, with commit `45b8896`: 82 of 100 ([all results](../results/final-1.json)).
+2. A few hours later, when the model had learned to understand remarks: 78 of 100 ([all results](../results/final.json)). 9 wishes are recognized that
+   weren't before, and 13 no longer. That can easily be chance (52%). The model had been chosen before this test, with other wishes. The 100
+   prompts are known since the first round, but nothing was changed because of them.
+
+One wish had to be asked again in the second round, because the script gave up while the page was still trying. It counts as not
+recognized, as it did before.
+
+On the public page the library knows more than during the test, so to repeat it, build the library without everything near the prompts:
 
 ```sh
 cd web && npm run library -- --final-test && npx next build && node library/tidy.mjs
@@ -24,6 +33,28 @@ PYTHONPATH=python uv run python eval/final.py                                   
 ```
 
 The untrained model gets the whole description of the language and three examples with every question, because it has never seen it.
+
+## Talking to the drones, added after the final test
+
+- [`prompts/talk.json`](prompts/talk.json): 48 remarks about something in the sky ("he looks sad today", "mine has a blue roof"), and 16 wishes for
+  something new that come while something else is there. I wrote them before I changed anything. A program checks that what the remark
+  means is there, that what had to go is gone, and that everything else is still the same.
+- Those with an odd number were for tuning. Of the even ones I only looked at how many are right, never at the answers.
+- [`prompts/talk-more.json`](prompts/talk-more.json): 76 more remarks about shapes that people type often. They were written to choose between several trained models,
+  so they are no test.
+
+```sh
+PYTHONPATH=python uv run --group judge python eval/talk.py work/talk
+```
+
+| Understood on the real page | Before | After |
+| --- | ---: | ---: |
+| Remarks, test half | 10 of 24 | **18 of 24** |
+| Remarks, tuning half | 11 of 24 | 20 of 24 |
+| New wishes, both halves | 16 of 16 | 15 of 16 |
+
+The one new wish that got lost is "they lived happily ever after" while a robot is in the sky. The results are in
+[`results/talk.json`](../results/talk.json).
 
 ## Details added with milestone 2, before the final test
 

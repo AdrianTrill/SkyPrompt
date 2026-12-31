@@ -3,6 +3,7 @@
 import { COLORS, isColor } from '../kits/pen.ts';
 import { DOING } from '../kits/variants.ts';
 import type { Entry, Library } from './library.ts';
+import { plain } from './words.ts';
 
 const MOST = 6;
 /** Categories of whole scenes. They are no help for a new one, because only single things can be used by their name. */
@@ -28,6 +29,7 @@ export function knownIn(library: Library, wish: string): string[] {
     for (let count = Math.min(4, words.length - at); count > 0; count--) {
       const part = words.slice(at, at + count);
       if (SKIPPED.has(part[0]!) || SKIPPED.has(part.at(-1)!)) continue;
+      if (!plain(part.join(' '))) continue; // "looks like a mop" is no thumbs up, although that is called "like" too
       // The orange of "an orange cat" is no fruit.
       if (count === 1 && isColor(part[0]!) && at + 1 < words.length) continue;
       const name = plainName(library, library.named(part.join(' ')));

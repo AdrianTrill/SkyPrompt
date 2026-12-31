@@ -33,6 +33,13 @@ describe('finding a shape', () => {
     expect(cook('x', answer!.recipe).parts.length).toBeGreaterThan(0);
   });
 
+  it('knows who does something to whom, and lets the exact name win', () => {
+    const zoo = Library.from(['dog walking a man', 'man walking his dog', 'cat chasing a mouse', 'heart', 'hearts', 'santa stuck in a chimney'].map((name) => [[name], 'Stories', 'person']));
+    const shown = (wish: string) => zoo.named(wish)?.names[0];
+    expect(['a man walking a dog', 'the dog walking a man', 'hearts', 'a heart', 'a stuck santa in the chimney'].map(shown)).toEqual(['man walking his dog', 'dog walking a man', 'hearts', 'heart', 'santa stuck in a chimney']);
+    expect(shown('a mouse chasing a cat')).toBeUndefined();
+  });
+
   it('does what was asked for', () => {
     const { recipe } = library.answer('a black cat wearing a blue top hat, holding a balloon, on a surfboard')!;
     expect(recipe.split(';').slice(1)).toEqual(['wears top hat blue', 'holds balloon', 'on surfboard']);
@@ -72,6 +79,7 @@ describe('finding a shape', () => {
   it('tells the small model which known shapes could help', () => {
     expect(knownIn(library, 'A black CAT, riding a skateboard!')).toEqual(['cat', 'skateboard']);
     expect(knownIn(library, 'my teddy bear on an orange horse')).toEqual(['teddy bear', 'horse']); // no bear, and no fruit
+    expect(knownIn(Library.from([[['thumbs up', 'like'], 'Signs', 'face'], [['mop'], 'Things', 'face']]), 'a dog that looks like a mop')).toEqual(['mop']);
     expect(plainName(library, library.named('running horse'))).toBe('horse');
     expect(question('A wolf & 3 pigs?!', ['wolf', 'pig'], ['wolf'])).toBe('a wolf & 3 pigs?!\nknown: wolf, pig');
     expect(question('a gizmo', [])).toBe('a gizmo');

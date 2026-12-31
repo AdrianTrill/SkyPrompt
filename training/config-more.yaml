@@ -1,0 +1,25 @@
+# Continues the training with what the model couldn't do yet: understand remarks about the sky ("he looks sad today").
+# cd web && CHANGES=12000 npm run training-data -- --more
+# uv run --group train python -m mlx_lm lora --config training/config-more.yaml --resume-adapter-file work/training/adapter/adapters.safetensors
+model: Qwen/Qwen3-0.6B
+train: true
+data: work/training/more
+adapter_path: work/training/talk
+fine_tune_type: full
+num_layers: 14
+optimizer: adamw
+mask_prompt: true
+batch_size: 16
+max_seq_length: 256
+# One pass, with small steps, so that it keeps what it can do already.
+iters: 1080
+learning_rate: 3.0e-5
+lr_schedule:
+  name: cosine_decay
+  warmup: 50
+  arguments: [3.0e-5, 1080, 1.0e-6]
+steps_per_report: 20
+steps_per_eval: 270
+val_batches: -1
+save_every: 270
+seed: 11

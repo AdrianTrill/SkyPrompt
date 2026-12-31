@@ -110,7 +110,7 @@ Words in brackets are choices, and all of them can be left out.
 - **person** poses: `waving dancing running jumping sitting meditating kicking cheering walking bowing heroic swimming reaching
   kneeling lying flying pointing thinking climbing punching praying lifting riding pushing saluting hugging
   pirouetting`; faces: `smiling sad
-  angry surprised laughing crying loving asleep masked skull clown zombie ghost cyclops bull vampire`; builds: `child slim strong fat tall dwarf
+  angry surprised laughing crying loving asleep tired masked skull clown zombie ghost cyclops bull vampire`; builds: `child slim strong fat tall dwarf
   giant`, `bald`; COLOR **dress**, **gown** (to the floor), **suit**, **robe**, **armor**, **coat**, **spacesuit**, **kimono**, **shirt**,
   **apron**, **tutu**, **cape**, **shorts**, **skirt**, **fish tail**, **bandages**, **fur**, **smoke tail**, **vampire cape**, **boxing gloves**; **bones** (skeleton); COLOR [angel bat butterfly dragon] **wings**; COLOR **trousers**, **shoes**; [short long curly bun
   ponytail afro snake] COLOR **hair**; [long] COLOR **beard**; COLOR **skin**

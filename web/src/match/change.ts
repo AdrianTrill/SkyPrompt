@@ -2,8 +2,10 @@
 // of the present shape together with the wish, and writes a new one.
 import { COLORS, isColor } from '../kits/pen.ts';
 import { isPhrases } from '../kits/lines.ts';
+import { RIDES } from '../kits/rides.ts';
 import { inPhrases } from '../kits/thing.ts';
 import type { Library } from './library.ts';
+import { colorWish } from './simply.ts';
 
 const IT = '(?:it|him|her|them|this|that|these|those|everything|everyone|all|the|its|his|their)';
 const NEAR = '(?:on|in|under|behind|beside|next to|around|above|over|below|in front of|to|left of|right of)';
@@ -45,6 +47,34 @@ export function followUp(wish: string, recipe = ''): 'change' | 'again' | 'back'
   return CHANGE.test(text) || (part && recipe.split(/[^a-z]+/).includes(part)) ? 'change' : undefined;
 }
 
+const SAYS = "(?:(?:and|but|so|oh|wow|cool|nice|great|ok|okay|hey|hm+|no|yes|yeah|well|maybe|actually|sorry|today|now|i|we|you|think|thought|guess|bet|hope|wish|want|prefer|remember|imagined?|know|see|like|love|hate|don't|didn't|that|if|because)[, ]+){0,5}";
+const ASKS = "(?:(?:what|why|where|when|how|is|isn't|are|aren't|was|does|doesn't|do|did|can|can't|could|couldn't|should|shouldn't|will|won't|would|wouldn't|has|hasn't|give|let|make|poor|for|to|of|with|all)[, ]+){0,4}";
+const IS = "(?:is|are|was|were|isn't|aren't|should(?:n't)?|could|must|would|looks?|has|have|had|needs?|can(?:'t)?|seems?|went|fell|broke)";
+const REMARK = new RegExp(`^${SAYS}(?:${[
+  // "he looks sad today", "isn't she cold?", "her eyes should glow", "mine has a blue roof"
+  `${ASKS}(?:he|she|his|her|him)(?:'s|'ll|'d)?\\b.+`, `${ASKS}(?:they(?! lived| say| call)|their|them)(?:'re|'ll|'d)?\\b.+`, `(?:mine|ours|hers|yours|this one|that one) ${IS}\\b.+`,
+  // "it looks lonely", but no sayings such as "it takes two" and nothing about the weather
+  "it (?!is |takes |was |rain|snow|gets |does |never |all |smells |works |slipped |warms |hurts |depends )[a-z']+ .+",
+  `it(?:'s| is) (?:${HUE}|too(?! late)|so|for|very|really|rather|usually|supposed to|missing|a bit|a little|on|from|not [a-z]+ enough|.+ now$)\\b.*`,
+  // "too big", "not scary enough"
+  '(?:way |much |a bit |a little )?too (?:(?:big|small|large|long|short|tall|thick|thin|fat|dark|bright|high|low|scary|cute|sad|boring|simple|plain|little|close|colou?rful)\\b.*|many|much|few)', 'not [a-z]+ enough', '(?:looks|seems) (?!can\\b).+',
+  'there should (?:also )?be .+',
+].join('|')})$`);
+const ABOUT = [
+  new RegExp(`\\b(?:the|my|our|your|these|those) (?:[a-z]+ )?([a-z]+) ${IS}\\b`, 'g'), // "the stripes are blue"
+  new RegExp(`\\b(?:is|are|isn't|aren't) (?:the|these|those) (?:[a-z]+ )?([a-z]+) (?:so|too|not|for|like|missing|gone)\\b`, 'g'), // "why are the legs so short"
+  new RegExp(`\\b(?:don't|do not|hate|nobody|lose|less|no)\\b.* the ([a-z]+)\\b`, 'g'), // "nobody needs the hat"
+  new RegExp(`\\b(?:have|has|had|wants?|prefer|likes?|needs?) (?:an? )?(?:(?:${HUE}|long|longer|short|shorter|curly|big|bigger|small|smaller) )+([a-z]+)$`, 'g'), // "I have red hair"
+];
+
+/** If somebody only says something about what is in the `sky`, without asking for anything: "he looks sad today", "the hat is ugly". */
+export function isRemark(wish: string, sky: string): boolean {
+  const text = plainText(wish);
+  if (REMARK.test(text) || colorWish(text)?.startsWith('make it')) return true;
+  const there = new Set(plainText(sky).split(/[ -]/).flatMap((word) => [word, `${word}s`, word.replace(/s$/, '')]));
+  return ABOUT.some((pattern) => [...text.matchAll(pattern)].some(([, thing]) => there.has(thing!)));
+}
+
 const COLORED = new RegExp(`^${POLITE}(?:(?:make|paint|turn|color|colour) (?:it|him|her|them) |in )?(${Object.keys(COLORS).join('|')})${END}$`);
 const SEATED = new RegExp(`^${POLITE}(?:put|let|set) (?:it|him|her|them) (?:(?:ride|stand|sit|fly|surf|balance) )?((?:on|in) .+?)${END}$`);
 const GIVEN = new RegExp(`^${POLITE}(?:add|with|put|give (?:it|him|her|them)|let (?:it|him|her|them) (?:wear|hold)) (an? [a-z ]+?)(?: (?:on|in) (?:it|him|her|them|(?:its|his|her|the) (?:head|hand|paw)))?${END}$`);
@@ -70,7 +100,7 @@ const colorFirst = (thing: string): string => {
 /** Any recipe in phrases, so that it can be changed. What was drawn without words is used by its name. */
 export function readable(title: string, recipe: string, library: Library): string | undefined {
   const thing = (said: string, name = ''): string | undefined => {
-    if (isPhrases(said) || /^(\S+ )?text /.test(said)) return said;
+    if (isPhrases(said) || /^(?:[a-z]+ )*text /.test(said)) return said; // "big red text SOLD"
     const words = inPhrases(said);
     if (words) return words;
     const entry = library.entries.find((entry) => entry.recipe === said);
@@ -88,12 +118,13 @@ export function readable(title: string, recipe: string, library: Library): strin
     if (worn) main &&= `${main}, ${worn[1] === 'wears' ? 'wearing' : 'holding'} ${colorFirst(worn[2]!)}`;
     else {
       const [, where, what] = PLACED.exec(line)!;
-      const said = thing(what!) ?? (/^[a-z ]+$/.test(what!) ? what : undefined);
-      if (!said) return undefined;
-      others.push(`${where === 'with' ? 'right' : where} ${said}`);
+      const ride = (where === 'on' || where === 'in') && Object.hasOwn(RIDES, what!);
+      const said = ride ? what : (thing(what!) ?? (/^[a-z ]+$/.test(what!) ? what : undefined));
+      if (said) others.push(`${where === 'with' ? 'right' : where} ${said}`);
+      else main = undefined; // some of it is only a drawing
     }
   }
   if (main) return [main, ...others].join('\n');
   const whole = library.named(title);
-  return whole && `the ${whole.names[0]!}`;
+  return whole?.recipe === recipe ? `the ${whole.names[0]!}` : undefined;
 }

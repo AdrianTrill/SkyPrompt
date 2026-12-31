@@ -11,11 +11,15 @@ import { BUILDING_WORDS, FLAG_WORDS, POSE_WORDS } from './thing.ts';
 
 /** Words that are newer than the training of the small model. It has never seen them, so it could only use them by accident. But it
  * has to repeat them if they are in the sky already, or a vampire would lose its cape when somebody wants to see it angry. */
-const UNLEARNED = [
-  'wool', 'pompoms', 'eye mask', 'back stripe', 'neck frill', 'open jaws', 'eagle head', 'human body', 'ringed', 'crouching', 'boar tusks', 'bristles',
-  'bandages', 'fur', 'smoke tail', 'vampire cape', 'boxing gloves', 'snake', 'cyclops', 'bull', 'vampire', 'devil horns', 'nemes', 'roman helmet', 'shaggy', 'pirouetting', 'scythe', 'kite',
-]; // prettier-ignore
+const UNLEARNED = ['pirouetting'];
 type Hidden = ReadonlySet<string>;
+
+export interface Rules {
+  /** It may use shapes of the library by their names. Without, it has to draw everything. */
+  names: boolean;
+  /** The wish is about what is in the sky, so the answer says what is different *now*. */
+  now: boolean;
+}
 
 const text = (value: string) => `"${value}"`;
 const oneOf = (words: Iterable<string>) => [...new Set(words)].map(text).join(' | ');
@@ -34,15 +38,14 @@ function kit(name: string, hidden: Hidden): string[] {
   return [...phrases, ...bare, rule(name, `"${name}" (", " (${all}))*`)];
 }
 
-/** Without `names` everything has to be drawn, because no shape of the library may be used by its name. */
-function make(names: boolean, hidden: Hidden): string {
+function make({ names, now }: Rules, hidden: Hidden): string {
   const orName = names ? ' | name' : '';
   const props = Object.keys({ ...PROPS, ...SKETCHED_PROPS });
   const forms = [...Object.keys(FORMS), ...Object.keys(DETAILS), ...BORROWED].filter((name) => name !== 'text');
   const kits = Object.keys(SAID);
   return [
     rule('root', 'idea "\\n" first ("\\n" more)*'),
-    rule('idea', '[a-zA-Z0-9] [a-zA-Z0-9 ,\'!?&+.:%-]*'),
+    rule('idea', `${now ? '"now " ' : ''}[a-zA-Z0-9] [a-zA-Z0-9 ,'!?&+.:%-]*`),
     rule('first', `many? (${names ? 'known | ' : ''}words | object | building | flag | ${kits.join(' | ')})`),
     rule('more', '("right " | "left " | "close " | "leash " | "above " ("left " | "right ")? | "top " | "behind " | "front " | "around " | "carrying " | "below " | "on " | "in ") (first | (size " ")? ride) | "below " ground'),
     rule('many', `(count " ")? (size " ")? `),
@@ -70,9 +73,9 @@ function make(names: boolean, hidden: Hidden): string {
 }
 
 const made = new Map<string, string>();
-export function grammar(names = true, question = ''): string {
+export function grammar(rules: Rules = { names: true, now: false }, question = ''): string {
   const hidden = UNLEARNED.filter((word) => !new RegExp(`\\b${word}\\b`).test(question));
-  const key = `${names} ${hidden.join()}`;
-  if (!made.has(key)) made.set(key, make(names, new Set(hidden)));
+  const key = JSON.stringify([rules.names, rules.now, hidden]);
+  if (!made.has(key)) made.set(key, make(rules, new Set(hidden)));
   return made.get(key)!;
 }

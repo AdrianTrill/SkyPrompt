@@ -1,0 +1,398 @@
+1. cat
+animal, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+
+2. dog
+animal, tan body, brown mane, floppy ears, raised tail
+
+3. dragon
+flyer, fat long green body, crimson dragon wings, huge head, horns face, spade tail, gold markings
+
+4. unicorn
+animal, white body, long legs, long neck, magenta horse mane, small head, long drooping snout, small ears, unicorn horns, flowing tail
+
+5. horse
+animal, brown body, long legs, long neck, rust horse mane, small head, long drooping snout, small ears, flowing tail
+
+6. elephant
+animal, long huge grey body, massive legs, short raised massive neck, huge head, flat thin straight snout, big ears, cream horns, trunk, tufted tail
+
+7. lion
+animal, long amber body, rust lion mane, short broad straight snout, round ears, tufted tail
+
+8. tiger
+animal, long orange body, black stripes, short broad straight snout, round ears, tufted tail
+
+9. bear
+animal, long huge brown body, thick legs, short raised thick neck, tan mane, big head, short snout, round ears, stubby tail
+
+10. rabbit
+animal, short white body, tiny legs, short neck, pink mane, flat thin straight snout, long ears, stubby tail
+
+11. fox
+animal, slim orange body, thin legs, thin neck, white mane, small head, thin snout, pointed ears, bushy tail
+
+12. wolf
+animal, grey body, white mane, long snout, pointed ears, bushy tail
+
+13. monkey
+cub, waving, brown body, tan belly, side ears, curled tail
+
+14. giraffe
+animal, stout amber body, rust spots, towering legs, endless upright thin neck, small head, drooping snout, small ears, tufted tail
+
+15. pig
+animal, stout pink body, short legs, no neck, rose mane, big head, short broad straight snout, pointed ears, magenta horns, curly tail
+
+16. cow
+animal, long stout white body, black patches, raised thick neck, broad drooping snout, small ears, cow horns, tufted tail
+
+17. sheep
+animal, stout white body, wool, thin legs, short raised neck, tan mane, short snout, small ears, no tail
+
+18. mallard
+bird, long level brown body, silver wings, green flat beak, short tail, short legs
+
+19. owl
+the owl
+
+20. eagle
+flyer, long brown body, brown wings, big head, bird face, white markings
+
+21. parrot
+bird, upright red body, yellow belly, blue wings, short thick neck, short white hooked beak, long tail, short legs
+
+22. penguin
+the penguin
+
+23. shark
+fish, long sky body, white belly, shark fins
+
+24. blue whale
+fish, long blue body, sky belly, whale tail, no fins, spout
+
+25. octopus
+octopus, purple head
+
+26. turtle
+animal, lime body, tiny legs, raised thin neck, gold mane, tiny head, flat thin straight snout, no ears, forest horns, shell, stubby tail
+
+27. snake
+the snake
+
+28. frog
+the frog
+
+29. butterfly
+flyer, thin long cream body, orange butterfly wings, small head, feelers face, no tail, cyan markings
+
+30. bee
+flyer, fat long yellow body, short sky bee wings, black stripes, big head, feelers face, no tail
+
+31. spider
+bug, purple plump body, eight long violet legs, no feelers
+
+32. tyrannosaurus
+biped, green body, lime belly
+
+33. phoenix
+flyer, orange body, red angel wings, bird face, forked tail, yellow markings
+
+34. mermaid
+person, swimming, smiling, violet shirt, teal fish tail, red long hair
+
+35. king
+person, smiling, red robe, gold shoes, brown hair, long beard, wearing crown, holding gold staff
+
+36. queen
+person, smiling, purple gown, gold shoes, yellow long hair, wearing crown, holding red staff
+
+37. princess
+person, waving, smiling, pink gown, pink shoes, yellow long hair, wearing crown
+
+38. knight
+person, silver armor, grey trousers, blue shoes, wearing silver helmet, holding sword
+
+39. wizard
+person, purple robe, gold shoes, silver hair, long beard, wearing wizard hat, holding cyan staff
+
+40. witch
+person, smiling, purple gown, black shoes, green long hair, wearing witch hat, holding lime staff
+
+41. pirate
+person, smiling, red coat, brown trousers, black shoes, black hair, short beard, wearing pirate hat, holding sword
+
+42. ninja
+person, kicking, masked, bald, indigo shirt, indigo trousers, red shoes, indigo skin
+
+43. astronaut
+person, waving, white spacesuit, white trousers, cyan shoes
+
+44. doctor
+person, smiling, white coat, blue trousers, white shoes, holding red heart
+
+45. police officer
+person, smiling, blue shirt, navy trousers, black shoes, wearing navy baseball cap, holding red lollipop
+
+46. firefighter
+person, smiling, red shirt, navy trousers, yellow shoes, wearing red helmet, holding axe
+
+47. cook
+person, smiling, white shirt, red apron, grey trousers, brown hair, short beard, wearing chef hat, holding spoon
+
+48. farmer
+person, smiling, red shirt, blue shorts, brown hair, short beard, wearing cowboy hat, holding carrot
+
+49. teacher
+person, smiling, green shirt, brown skirt, brown bun hair, holding red book
+
+50. santa claus
+person, waving, smiling, strong, red coat, red trousers, black shoes, white hair, long beard, wearing santa hat
+
+51. clown
+person, cheering, clown, yellow shirt, blue trousers, red shoes, red curly hair, wearing party hat, holding balloons
+
+52. vampire
+person, vampire, black shirt, crimson vampire cape, black trousers, black short hair, white skin
+
+53. zombie
+person, bowing, zombie, brown shirt, grey trousers, grey shoes, forest hair, lime skin
+
+54. ghost
+the ghost
+
+55. angel
+person, white gown, gold shoes, gold long hair, wearing halo
+
+56. superhero
+person, heroic, smiling, blue shirt, red cape, red trousers, black hair
+
+57. soccer player
+the soccer player
+
+58. basketball player
+person, jumping, smiling, orange shirt, orange shorts, white shoes, black afro hair, brown skin, holding orange ball
+
+59. ballerina
+person, pirouetting, smiling, pink shirt, pink tutu, brown bun hair
+
+60. cowboy
+person, smiling, red shirt, blue trousers, brown shoes, brown short hair, wearing cowboy hat, holding bow
+
+61. viking
+person, strong, brown armor, brown trousers, gold shoes, orange hair, long beard, wearing viking helmet, holding axe
+
+62. man
+person, smiling, blue shirt
+
+63. woman
+person, smiling, red dress, red shoes, brown long hair
+
+64. boy
+person, smiling, child, green shirt, blue trousers, red shoes
+
+65. girl
+person, smiling, child, magenta dress, white shoes, yellow ponytail hair
+
+66. grandmother
+person, smiling, violet dress, grey shoes, silver bun hair, holding red book
+
+67. grandfather
+person, smiling, brown coat, grey trousers, silver hair, long beard, holding brown staff
+
+68. wedding couple
+person, smiling, white gown, brown bun hair
+right person, smiling, indigo suit, indigo trousers
+
+69. family
+person, smiling, blue shirt
+right person, cheering, smiling, child, yellow shirt, red trousers
+
+70. couple dancing
+person, dancing, smiling, indigo suit
+right person, dancing, smiling, red gown, yellow long hair
+
+71. robot
+the robot
+
+72. alien
+the alien
+
+73. snowman
+the snowman
+
+74. car
+car, blue body
+
+75. race car
+car, race, crimson body
+
+76. bus
+car, bus, green body
+
+77. motorcycle
+bike, motorcycle, red frame, gold seat
+
+78. bicycle
+bike, cyan frame
+
+79. steam engine
+train, crimson body, no wagons
+
+80. jet
+plane, white body, sky wings, red details
+
+81. helicopter
+the helicopter
+
+82. rocket
+rocket, white body
+
+83. pirate ship
+ship, brown hull, white sails, three masts, skull, red stripes
+
+84. tractor
+the tractor
+
+85. heart
+the heart
+
+86. star
+the star
+
+87. guitar
+the guitar
+
+88. smartphone
+the smartphone
+
+89. laptop
+the laptop
+
+90. light bulb
+the light bulb
+
+91. book
+the book
+
+92. clock
+the clock
+
+93. gift
+the gift
+
+94. hot air balloon
+the hot air balloon
+
+95. umbrella
+the umbrella
+
+96. pizza
+the pizza
+
+97. hamburger
+the hamburger
+
+98. ice cream
+the ice cream
+
+99. birthday cake
+the birthday cake
+
+100. coffee cup
+the coffee cup
+
+101. banana
+the banana
+
+102. beer
+the beer
+
+103. house
+building, wide cream gable block, red roof, cyan windows, blue door, chimney
+
+104. castle
+building, silver crenel block, top narrow low silver cone block, left narrow tall silver cone block, right narrow tall silver cone block, red roof, cyan windows, brown door, flag
+
+105. church
+building, wide white gable block, left narrow tall white spire block, blue roof, cyan windows, blue door, cross
+
+106. lighthouse
+the lighthouse
+
+107. tent
+the tent
+
+108. tree
+tree, green crown
+
+109. palm tree
+tree, wide flat green palm crown, tall thin trunk
+
+110. christmas tree
+tree, tall green pine crown, short trunk, lights
+
+111. rose
+flower, spiral, red petals, pink center
+
+112. sunflower
+flower, eighteen short narrow yellow petals, huge brown center, long stem
+
+113. moon
+the moon
+
+114. sun
+the sun
+
+115. rainbow
+the rainbow
+
+116. volcano
+the volcano
+
+117. happy birthday anna
+pink text HAPPY BIRTHDAY ANNA
+below object, wide cream box, pink icing, five red pole top, five tiny yellow flame top of pole
+
+120. congratulations
+lime text CONGRATULATIONS
+below object, gold bucket, gold handle sides, gold triangle bottom, white star front
+
+121. cat on a skateboard
+animal, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+on skateboard
+
+122. dog with a top hat
+animal, tan body, brown mane, floppy ears, raised tail, wearing top hat
+
+123. wizard fighting a dragon
+person, reaching angry, purple robe, long white beard, wearing purple wizard hat, holding staff
+right big the dragon, facing left
+
+125. child with a balloon
+person, smiling, child, red dress, red shoes, brown long hair, holding red balloon
+
+126. astronaut riding a horse
+person, sitting, white spacesuit, cyan details
+on the horse, running
+
+127. two penguins in a heart
+the penguin
+right the penguin
+in the heart
+
+128. bear with honey
+cub, brown body, tan belly, round ears
+right small object, brown pot, gold icing
+
+129. sleeping cat on the moon
+animal, sitting, slim orange body, thin legs, short neck, cream mane, flat snout, pointed ears, lime horns, raised tail
+on moon
+
+130. teddy bear
+cub, tan body, cream belly
+
+131. skeleton
+person, bones
+
+132. baby
+the baby

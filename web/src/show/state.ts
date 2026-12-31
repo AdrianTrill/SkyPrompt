@@ -23,13 +23,14 @@ export interface State {
   back: boolean; // there is a show to go back to
   careful: boolean; // the planner is on
   aboard: number | null; // the drone that the visitor rides along with
+  piloting: boolean; // the visitor has left it and flies a drone of their own
   sound: boolean;
   recording: boolean;
   clip: Blob | null; // the last video
 }
 
 type Listener = () => void;
-let state: State = { ready: false, title: '', note: '', message: '', busy: false, speed: 5, shared: '', shapes: 0, ai: 'none', arrived: 0, wanted: '', idea: '', sketch: null, eyes: false, looking: false, changeable: false, changes: [], back: false, careful: true, aboard: null, sound: false, recording: false, clip: null };
+let state: State = { ready: false, title: '', note: '', message: '', busy: false, speed: 5, shared: '', shapes: 0, ai: 'none', arrived: 0, wanted: '', idea: '', sketch: null, eyes: false, looking: false, changeable: false, changes: [], back: false, careful: true, aboard: null, piloting: false, sound: false, recording: false, clip: null };
 const listeners = new Set<Listener>();
 
 export const getState = (): State => state;

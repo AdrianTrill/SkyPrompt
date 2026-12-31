@@ -79,7 +79,15 @@ const POSING: Readonly<Record<string, readonly string[]>> = {
 const FILLERS = new Set('big small little tiny giant huge large cute funny happy angry beautiful pretty cool amazing old young baby fat nice lovely great fluffy flying glowing shiny colorful magic magical crazy silly fast slow wild scary tall long short new real'.split(' '));
 const NUMBERS: Readonly<Record<string, number>> = { two: 2, '2': 2, three: 3, '3': 3, pair: 2, couple: 2 };
 
-const sorted = (words: readonly string[]) => [...words].sort().join(' ');
+const ROLE = /^(?:on|in|under|behind|above|over|inside|into|from|for|to|without)$|ing$/;
+/** The order of the words doesn't matter, except for who does something to whom: a cat chasing a mouse is no mouse chasing a cat. */
+function sorted(words: readonly string[]): string {
+  const at = words.findIndex((word, i) => i > 0 && i < words.length - 1 && ROLE.test(word));
+  const some = (part: readonly string[]) => [...part].sort().join(' ');
+  return at < 0 ? some(words) : `${some(words.slice(0, at))} ${words[at]} ${some(words.slice(at + 1))}`;
+}
+/** A name as somebody types it, without what doesn't matter. */
+const asTyped = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim().replace(/^(?:an?|the|my|some) /, '');
 const withoutArticle = (text: string) => text.trim().replace(/^(an?|the|his|her|its|their|some|my)\s+/, '');
 const article = (word: string) => (/^(sunglasses|headphones|balloons|skis)$/.test(word) || /^(two|three|the) /.test(word) ? word : `${/^[aeiou]/.test(word) ? 'an' : 'a'} ${word}`);
 
@@ -105,11 +113,14 @@ interface Found {
 }
 
 export class Library {
+  private readonly byName = new Map<string, Entry>();
   private readonly byWords = new Map<string, Entry>();
   private readonly joined = new Map<string, Entry>(); // "firetruck" is a fire truck
   constructor(readonly entries: readonly Entry[]) {
     for (const entry of entries)
       for (const name of entry.names) {
+        const typed = asTyped(name);
+        if (typed && !this.byName.has(typed)) this.byName.set(typed, entry);
         const words = plainWords(name);
         const key = sorted(words);
         if (key && !this.byWords.has(key)) this.byWords.set(key, entry);
@@ -122,10 +133,10 @@ export class Library {
     return new Library(rows.map(([names, category, recipe], index) => ({ index, names, category, recipe })));
   }
 
-  /** The shape with exactly this name, in any word order. */
+  /** The shape with this name, or with the same words in another order or number. */
   named(text: string): Entry | undefined {
     const words = plainWords(text);
-    return this.byWords.get(sorted(words)) ?? this.joined.get(words.join(''));
+    return this.byName.get(asTyped(text)) ?? this.byWords.get(sorted(words)) ?? this.joined.get(words.join(''));
   }
 
   /** The recipe behind "the cat". A small language model may also say "the old lighthouse", which is a lighthouse. */

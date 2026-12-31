@@ -84,7 +84,22 @@ designed in about 2 seconds by a model with 0.6 billion numbers on a MacBook. Th
 
 That was its first version. Then its language got words instead of numbers ("short thick legs"), it learned from 6,456 examples instead
 of the library alone, it learned to change what is in the sky, and it got a second look at its own drawings. In the final test,
-the judge recognized 82 of 100 wishes that were new to it. [How it learned](../../training/README.md)
+the judge recognized 82 of 100 wishes that were new to it.
+
+[How it learned](../../training/README.md)
+
+## Understanding what people say
+
+![Six remarks about something in the sky, and what they led to before and now](remarks.jpg)
+
+*Real answers on the page. The first row is in the sky, then somebody types the words at the top. These remarks were used for tuning.*
+
+People don't only give orders. "He looks sad today" is about the wizard, but the model drew something new, because it had only learned
+orders such as "remove the hat". So it got two more lessons, with thousands of remarks in the way people talk. Of 24 remarks that were kept for
+testing, it understood 10 before and 18 after.
+
+In the final test this version reaches 78 of 100, and the one before 82. The difference can easily be chance, and so can both numbers be a few
+points off.
 
 ## What did not help
 

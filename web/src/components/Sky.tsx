@@ -19,7 +19,7 @@ export function Sky() {
 
 function Show() {
   const canvas = useRef<HTMLCanvasElement>(null);
-  const { ready, title, note, message, busy, idea, sketch, looking, aboard, careful } = useShow();
+  const { ready, title, note, message, busy, idea, sketch, looking, aboard, piloting, careful } = useShow();
   const thinking = idea !== '' || sketch !== null;
   const path = usePathname();
   const quiz = path.startsWith('/quiz');
@@ -29,7 +29,7 @@ function Show() {
     void import('../show/theater').then(({ openTheater }) => openTheater(canvas.current!, BASE));
   }, []);
   return (
-    <div className="show" data-ready={ready || undefined} data-home={home || undefined} data-thinking={thinking || undefined}>
+    <div className="show" data-ready={ready || undefined} data-home={home || undefined} data-thinking={thinking || undefined} data-aboard={aboard !== null || undefined}>
       <canvas ref={canvas} className="sky" role="img" aria-label={`2,000 lit drones in the night sky over a lake${title && `, forming: ${title}`}`} />
       <Sketch />
       <header>
@@ -56,7 +56,7 @@ function Show() {
       <main>
         <div className="caption" aria-hidden={!!message || thinking}>
           {message || thinking ? null : aboard !== null ? (
-            <OnBoard drone={aboard} />
+            <OnBoard drone={aboard} piloting={piloting} />
           ) : (
             <>
               <strong key={title}>{title}</strong>
@@ -104,18 +104,26 @@ function Share() {
   );
 }
 
-/** What somebody who rides along gets to know. */
-function OnBoard({ drone }: { drone: number }) {
+const WHERE = { ahead: 'ahead of you', behind: 'behind you', left: 'to your left', right: 'to your right' } as const;
+/** What somebody who rides along, or flies, gets to know. */
+function OnBoard({ drone, piloting }: { drone: number; piloting: boolean }) {
   const where = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     withTheater((theater) => {
-      theater.onBoard = (height, speed) => void (where.current && (where.current.textContent = `${Math.round(height)} m above the water, ${Math.round(3.6 * speed)} km/h`));
+      theater.onBoard = (height, speed, nearest) => {
+        if (!where.current) return;
+        const pace = `${Math.round(3.6 * speed)} km/h`;
+        where.current.textContent = nearest === null ? `${Math.round(height)} m up, ${pace}. Fly yourself with the arrows` : `${Math.round(height)} m up, ${pace}, ${nearest.away < 20 ? `nearest drone ${nearest.away.toFixed(1)} m` : `the show is ${WHERE[nearest.where]}`}`;
+        where.current.toggleAttribute('data-close', nearest !== null && nearest.away < 1.5);
+      };
     });
   }, []);
   return (
     <>
-      <strong>On board drone {(drone + 1).toLocaleString('en')}</strong>
-      <span ref={where}>…</span>
+      <strong key={String(piloting)}>{piloting ? 'You are flying' : `On board drone ${(drone + 1).toLocaleString('en')}`}</strong>
+      <span className="where" ref={where}>
+        …
+      </span>
     </>
   );
 }
@@ -131,6 +139,7 @@ function Crashes() {
   return (
     <span className="alarm">
       <output ref={count}>0</output> near-crashes without the planner
+      <small>Every drone just takes any place. The planner picks the places so that no two ever meet.</small>
     </span>
   );
 }
@@ -178,7 +187,7 @@ function Facts() {
       <button type="button" title="Switch between 5 times and real speed" onClick={() => withTheater((theater) => theater.toggleSpeed())}>
         {speed === 1 ? 'real speed' : `${speed}× speed`}
       </button>
-      <button type="button" role="switch" aria-checked={careful} className="switch" title="The planner decides which drone flies where, so that no two ever come too close. Switch it off to see what would happen" onClick={() => withTheater((theater) => theater.togglePlanner())}>
+      <button type="button" role="switch" aria-checked={careful} className="switch" title="The planner decides which drone takes which place, so that no two ever come too close on the way. Switch it off to see what would happen" onClick={() => withTheater((theater) => theater.togglePlanner())}>
         planner
       </button>
       {frames > 0 && <span>{frames} fps</span>}
