@@ -25,14 +25,16 @@ function kit(name: string): string[] {
   return [...phrases, ...bare, rule(name, `"${name}" (", " (${all}))*`)];
 }
 
-function make(): string {
+/** Without `names` everything has to be drawn, because no shape of the library may be used by its name. */
+function make(names: boolean): string {
+  const orName = names ? ' | name' : '';
   const props = Object.keys({ ...PROPS, ...SKETCHED_PROPS });
   const forms = [...Object.keys(FORMS), ...Object.keys(DETAILS), ...BORROWED].filter((name) => name !== 'text');
   const kits = Object.keys(SAID);
   return [
     rule('root', 'idea "\\n" first ("\\n" more)*'),
     rule('idea', '[a-zA-Z0-9] [a-zA-Z0-9 ,\'!?&+.:%-]*'),
-    rule('first', 'many? (known | words | object | building | flag | ' + kits.join(' | ') + ')'),
+    rule('first', `many? (${names ? 'known | ' : ''}words | object | building | flag | ${kits.join(' | ')})`),
     rule('more', '("right " | "left " | "close " | "leash " | "above " ("left " | "right ")? | "top " | "behind " | "front " | "around " | "carrying " | "below " | "on " | "in ") (first | (size " ")? ride) | "below " ground'),
     rule('many', `(count " ")? (size " ")? `),
     rule('count', oneOf(Object.keys(COUNTS))),
@@ -40,24 +42,23 @@ function make(): string {
     rule('color', oneOf(Object.keys(COLORS))),
     rule('ground', oneOf(Object.keys(GROUNDS))),
     rule('ride', oneOf(Object.keys(RIDES))),
-    rule('name', '"the " [a-z0-9] [a-z0-9\' -]*'),
-    rule('known', `name (", " (color | ${oneOf(POSE_WORDS)} | shared))*`),
+    ...(names ? [rule('name', '"the " [a-z0-9] [a-z0-9\' -]*'), rule('known', `name (", " (color | ${oneOf(POSE_WORDS)} | shared))*`)] : []),
     rule('letters', '[A-Z0-9!?&\'+.:-] [A-Z0-9!?&\'+.: -]*'),
     rule('words', '(color " ")? "text " letters (", " shared)*'),
     rule('hat', `(color " ")? (${oneOf(Object.keys(HATS))})`),
     rule('prop', `(color " ")? (${oneOf(props)})`),
-    rule('shared', `"wearing " hat | "holding " (prop | name | part) | "carrying " (name | part) | "breathing " (color " ")? "fire" | "facing left" | "tilted left" | "tilted right" | "lying" | "upside-down"`),
+    rule('shared', `"wearing " hat | "holding " (prop | part) | "carrying " part | "breathing " (color " ")? "fire" | "facing left" | "tilted left" | "tilted right" | "lying" | "upside-down"`),
     rule('object', '"object, " part (", " (part | shared))*'),
     rule('looks', `count | size | color | ${oneOf(ADJECTIVES)} | ${oneOf(STATES)}`),
     rule('place', oneOf(PLACES)),
     rule('form', oneOf(forms)),
-    rule('after', `place | ${oneOf(CORNERS)} | ${oneOf(STATES)} | "tilted left" | "tilted right" | size | "of " (form | name | "text" | "the")`),
-    rule('part', '(looks " ")* (form | name | "text " letters) (" " after)*'),
+    rule('after', `place | ${oneOf(CORNERS)} | ${oneOf(STATES)} | "tilted left" | "tilted right" | size | "of " (form${orName} | "text" | "the")`),
+    rule('part', `(looks " ")* (form${orName} | "text " letters) (" " after)*`),
     rule('building', `"building" (", " (${oneOf(BUILDING_WORDS.extras)} | shared | ((color | ${oneOf(BUILDING_WORDS.before)}) " ")* (${oneOf(BUILDING_WORDS.nouns)})))*`),
     rule('flag', `"flag" (", " ((color " ")+ (${oneOf(FLAG_WORDS.cloths)}) | (color " ")? (${oneOf(FLAG_WORDS.signs)}) | shared))*`),
     ...kits.flatMap(kit),
   ].join('\n');
 }
 
-let made: string | undefined;
-export const grammar = (): string => (made ??= make());
+const made = new Map<boolean, string>();
+export const grammar = (names = true): string => made.get(names) ?? made.set(names, make(names)).get(names)!;

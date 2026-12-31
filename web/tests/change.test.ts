@@ -6,6 +6,7 @@ import { readExamples } from '../../training/read';
 import { spell } from '../src/designer/answer';
 import { cook } from '../src/kits/recipe';
 import { followUp, inOne, readable } from '../src/match/change';
+import { simply } from '../src/match/simply';
 import { Library } from '../src/match/library';
 
 const HEART = 'panel heart red smooth: 0,-1.9 -1.6,-.1 -1.9,.9 -1.4,1.7 -.6,1.7 0,1 .6,1.7 1.4,1.7 1.9,.9 1.6,-.1;ball dot white: 0,0 .4,.4';
@@ -60,6 +61,29 @@ describe('talking about what is in the sky', () => {
   });
 });
 
+describe('changes that need no AI', () => {
+  const CAT = 'animal, sitting, orange body, pointed ears, wearing gold crown';
+  it.each([
+    ['make it blue', 'animal, sitting, blue body, pointed ears, wearing gold crown'],
+    ['the crown should be red please', 'animal, sitting, orange body, pointed ears, wearing red crown'],
+    ['without the crown', 'animal, sitting, orange body, pointed ears'],
+    ['give him a red balloon', `${CAT}, holding red balloon`],
+    ['add a moon above it', `${CAT}\nabove small object, gold moon`],
+    ['now add a red heart on the left', `${CAT}\nleft the heart`],
+    ['make it rain', `${CAT}\nabove object, grey cloud, cyan drops`],
+    ['put her on a skateboard', `${CAT}\non skateboard`],
+    ['two of them', `two ${CAT}`],
+    ['let it sleep', CAT.replace('sitting', 'sleeping')],
+    ['turn it around', `${CAT}, facing left`],
+    ['write hello anna above it', `${CAT}\nabove gold text HELLO ANNA`],
+    ['make it blue and add a moon', `${CAT.replace('orange', 'blue')}\nabove small object, gold moon`],
+    ['with longer legs', `${CAT}, long legs`],
+    ['a teddy bear instead of the cat', 'the teddy bear, wearing gold crown'],
+  ])('%s', (wish, after) => expect(simply(CAT, wish, library, 'cat')).toBe(after));
+
+  it.each(['he looks too happy', 'make it more festive', 'make it orange', 'remove the hat', 'replace the dog with a cat', 'in red and green', 'something for my grandma', 'add a flux capacitor'])('leaves "%s" to the AI', (wish) => expect(simply(CAT, wish, library, 'cat with a dog')).toBeUndefined());
+});
+
 describe('spelling', () => {
   it.each([
     ['pink text HAPPY ANNIHNEER', 'happy anniversary', 'pink text HAPPY ANNIVERSARY'],
@@ -81,11 +105,16 @@ describe('examples of changes for the small model', () => {
     const pick = <T>(list: readonly T[]): T => list[Math.floor(roll() * list.length)]!;
     const sources = files('data').flatMap((file) => readExamples(text(`data/${file}`))).filter(({ recipe }) => !recipe.includes('the ')).map(({ prompts, recipe }) => ({ title: prompts[0]!, recipe }));
     const extras = [{ name: 'cat', line: 'the cat', group: 'animal' }, { name: 'heart', line: 'the heart', group: 'object' }];
-    const made = Array.from({ length: 600 }, () => change(pick(sources), { roll, pick, chance: (p) => roll() < p }, extras)).filter((one) => one !== undefined);
+    const made = Array.from({ length: 600 }, () => pick(sources)).flatMap((source) => { const one = change(source, { roll, pick, chance: (p) => roll() < p }, extras); return one ? [{ ...one, title: source.title }] : []; });
     expect(made.length).toBeGreaterThan(300);
     const broken = made.filter(({ after }) => { try { cook('x', after, library.known); return false; } catch { return true; } });
     expect(broken.length).toBeLessThan(6);
     expect(made.filter(({ say, before }) => followUp(say, before) !== 'change').length).toBeLessThan(12);
+    // Nearly all of them are simple enough for the rules, and those do the same.
+    const same = (one: string, other: string) => { try { return JSON.stringify(cook('x', one, library.known).parts) === JSON.stringify(cook('x', other, library.known).parts); } catch { return false; } };
+    const plainText = (recipe: string) => recipe.replace(/\S+ text/g, 'text'); // the color of the letters is a matter of taste
+    const right = made.filter(({ say, before, after, title }) => { const got = simply(before, say, library, title); return got !== undefined && (same(got, after) || plainText(got) === plainText(after)); });
+    expect(right.length / made.length).toBeGreaterThan(0.85);
   });
 
   it.each(files('changes'))('keeps what nobody wanted to change, in %s', (file) => {

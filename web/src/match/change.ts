@@ -1,7 +1,8 @@
 // Follow-ups to what is in the sky: "make it blue", "add a moon", "without the hat". The small model then gets the recipe
 // of the present shape together with the wish, and writes a new one.
 import { COLORS, isColor } from '../kits/pen.ts';
-import { inPhrases, isPhrases } from '../kits/thing.ts';
+import { isPhrases } from '../kits/lines.ts';
+import { inPhrases } from '../kits/thing.ts';
 import type { Library } from './library.ts';
 
 const IT = '(?:it|him|her|them|this|that|these|those|everything|everyone|all|the|its|his|their)';

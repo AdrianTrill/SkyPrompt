@@ -10,6 +10,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 
 - `a wizard fighting a dragon`, `storm in a teacup`, `when pigs fly`, `a trash can monster`
 - `happy birthday anna`, `la mulți ani maria`
+- then say what should be different: `make it blue`, `add a moon`, `put it on a skateboard`, `undo`
 - `"marry me"`: text in quotes is written in the sky
 - a picture: drop your logo on the page
 - [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with more than 8,700 shapes
@@ -17,7 +18,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 
 > **The AI isn't on the public site yet.** It is switched on last, when the rest of the app is finished. Until then the site shows
 > its 8,759 shapes, puts them together, and finds the closest one. [On your own computer](#run-it-yourself) the AI already
-> works: it designs what nobody has drawn before, and you can talk to it: `make the dragon tiny`, `he looks too happy`.
+> works: it designs what nobody has drawn before, and it understands more than simple changes: `he looks too happy`.
 > It also understands some Romanian, German, French, Spanish and Italian: `ein Hund im Regen`.
 
 ## In numbers
@@ -27,7 +28,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 | Drones | 2,000, at least 2.2 m apart when they form a shape, also while wings flap and wheels turn |
 | Near-crashes | **0**, checked over whole flights. With random places it would be more than 6,000 |
 | Planning a flight | 0.12 s in the browser, more than 20 times faster than SciPy's exact solver, with the same total distance |
-| From Enter to the first movement | 0.4 to 1.4 s on the public site, with an Apple M4 |
+| From Enter to the first movement | 0.2 s if the drones are at rest, and up to 2 s if they are still on their way, with an Apple M4 |
 | Shapes | 8,759 recipes, each formed once by the real flight code before it gets on the page |
 | The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [How good is it?](#how-good-is-the-ai) |
 | Page | 0.9 MB. The text model for new words (about 40 MB) only loads when you start to type, and later the AI (465 MB) only if you say yes |
@@ -102,6 +103,7 @@ An independent judge, Qwen3-VL-8B, sees only the drones. It picks the right wish
 picture clearly shows the wish. No model has seen any of these wishes in its training.
 
 <!-- small-model -->
+*The numbers follow when the last training is finished.*
 <!-- /small-model -->
 
 - **It learned from 6,456 examples** that a large language model wrote and checked by looking at the pictures, and from

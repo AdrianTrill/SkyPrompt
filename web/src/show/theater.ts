@@ -1,7 +1,7 @@
 // Runs the show: takes wishes, has the flights planned in the background, and moves the drones in every frame.
 import { Show, type Plan, type Target } from '../core/core';
 import { cook, type Known } from '../kits/recipe.ts';
-import { readAnswer, unfinished, type Answer } from '../designer/answer.ts';
+import { makesUpNames, readAnswer, repeats, unfinished, type Answer } from '../designer/answer.ts';
 import { Critic } from '../designer/critic.ts';
 import { Model, canRun, modelAddress } from '../designer/model.ts';
 import { DesignProblem, design } from '../live';
@@ -10,6 +10,7 @@ import { decide } from '../match/decide.ts';
 import { greeting } from '../match/greetings.ts';
 import { Library, type Entry } from '../match/library.ts';
 import { refusal, REFUSALS } from '../match/manners.ts';
+import { simply } from '../match/simply.ts';
 import { Meaning, siteAddress, type Nearest } from '../match/meaning';
 import { beside, knownIn, plainName, question } from '../match/question.ts';
 import { isForeign } from '../match/words.ts';
@@ -24,6 +25,7 @@ import { getState, setState } from './state';
 
 const DRONES = 2000;
 const FAST = 5; // times real speed
+const HURRY = 15; // a flight can't be broken off safely, so the rest of it goes faster while something new is waiting
 const CLOSE = 0.5; // how much the names of shapes have to mean the same to be a hint for the small model
 const CAPITALS = /^[a-z0-9!?&'.:+ -]{1,24}$/i; // what the letters of the small model can write
 const REST = 8; // seconds that a shape stays before the next one, as long as nobody asks for anything
@@ -34,7 +36,7 @@ const isLive = () => document.documentElement.dataset.live !== undefined;
 const TRIES = [0, 0.7, 0.9]; // how daring the small model is, if its first answer can't be drawn
 const DARING = [0.9, 1, 0.7]; // if somebody wants to see another idea
 const REMEMBERED = 20; // shows that one can go back to
-const MORE = 3; // ideas that the model tries while the drones show the first one
+const MORE = [2, 7] as const; // so many more ideas the model tries at least and at most. It has time until the drones have arrived
 const BETTER = 0.03; // how much better one of them has to look. Then a large model agrees 6 to 20 times as often as not
 const LOOK = 2.5; // seconds that everybody gets to see the first one
 const REMEMBER = 'skyprompt:ai'; // whoever has downloaded the model once gets it from the browser's memory
@@ -65,6 +67,7 @@ export class Theater {
   private rested = 0;
   private next = 0;
   private speed = FAST;
+  private waiting = false; // for the drones to arrive, because there is a new wish
   private model: Model | undefined;
   private critic: Critic | undefined;
   private readonly past: Wish[] = [];
@@ -110,7 +113,7 @@ export class Theater {
     const tick = (now: number) => {
       const seconds = Math.min((now - last) / 1000, 0.25);
       last = now;
-      this.show.advance(seconds * this.speed);
+      this.show.advance(seconds * (this.waiting && this.show.flying ? Math.max(this.speed, HURRY) : this.speed));
       this.noticeTakeoff();
       this.stage.draw(this.show.positions, this.show.flying ? this.show.flown : 1, seconds);
       if (now - measured > 90) {
@@ -158,10 +161,18 @@ export class Theater {
     const known = this.library.answer(input);
     if (follow === 'again' && now && canDesign) return this.model ? this.think(now.title, signal, undefined, DARING, now.recipe) : this.offer(input);
     if (follow === 'change' && now && (wished || !known?.exact)) {
-      const simple = this.library.answer(inOne(now.title, input) ?? '');
-      if (simple?.exact) return void (await this.fly(this.fromRecipe(simple.title, simple.recipe)));
+      // Simple changes need no AI. "Cat with a crown" is a better title than "cat", but only if nothing else has changed yet.
+      const whole = this.library.answer(now.title)?.recipe === now.recipe ? this.library.answer(inOne(now.title, input) ?? '') : undefined;
+      if (whole?.exact) return void (await this.fly(this.fromRecipe(whole.title, whole.recipe)));
+      const phrases = readable(now.title, now.recipe, this.library);
+      const changed = phrases && simply(phrases, input, this.library, now.title);
+      if (changed) return void (await this.fly(this.fromRecipe(now.title, changed, `“${input}”`)));
       if (canDesign && !this.model) return this.offer(input);
       if (this.model) return this.think(input, signal, now);
+      if (!known?.exact) {
+        this.stay();
+        return this.say('Without the AI the drones only understand simple changes, such as “make it blue”, “add a moon” or “without the hat”.');
+      }
     }
     if (known?.exact) return void (await this.fly(this.fromRecipe(known.title, known.recipe)));
     if (isLive()) return this.flyDesigns(input, signal);
@@ -169,8 +180,10 @@ export class Theater {
     const message = greeting(input);
     const found = message ? this.fromRecipe(input, message) : await this.closestTo(input);
     if (signal.aborted) return;
-    if (!found) this.say('The drones have never seen that. Try an animal, a vehicle, or "any text in quotes".');
-    else await this.fly(found);
+    if (!found) {
+      this.stay();
+      this.say('The drones have never seen that. Try an animal, a vehicle, or "any text in quotes".');
+    } else await this.fly(found);
     if (!signal.aborted) setState({ wanted: input });
   }
 
@@ -229,7 +242,7 @@ export class Theater {
 
   /** Only the model can do this. */
   private offer(wish: string): void {
-    this.show.carryOn();
+    this.stay();
     setState({ wanted: wish });
   }
 
@@ -255,7 +268,7 @@ export class Theater {
     for (const daring of tries) {
       if (signal.aborted) return;
       try {
-        const text = await this.model!.write(there ? beside(asked, now.title, there) : asked, daring, signal, (sofar) => {
+        const text = await this.write(there ? beside(asked, now.title, there) : asked, daring, signal, (sofar) => {
           const { idea, shape } = unfinished(sofar, known);
           setState({ idea, message: '', ...(shape && { sketch: shape }) });
         });
@@ -277,22 +290,37 @@ export class Theater {
     if (now && followUp(wish, there) === 'change') return this.say('The drones did not understand that. Please try it in other words.');
     const message = greeting(wish);
     const found = message ? this.fromRecipe(wish, message) : await this.closestTo(wish);
-    if (!signal.aborted && found) await this.fly(found);
+    if (signal.aborted) return;
+    if (found) return void (await this.fly(found));
+    this.stay();
+    this.say('The AI has no idea how to draw that. Please try it in other words.');
   }
 
   /**
-   * While the drones show the first idea, the model draws a few more, and a small vision model looks at all of them. If one
-   * shows clearly better what was asked for, the drones change into it.
+   * An answer of the small model. It stops when it goes round in circles. If it uses a shape that the library doesn't have, it
+   * has to start again and draw it by itself.
+   */
+  private async write(asked: string, daring: number, signal: AbortSignal, say: (text: string) => void = () => {}, names = true): Promise<string> {
+    const { known } = this.library;
+    const halt = new AbortController();
+    const madeUp = (text: string) => names && makesUpNames(text, known);
+    const text = await this.model!.write(asked, daring, AbortSignal.any([signal, halt.signal]), (sofar) => (madeUp(sofar) || repeats(sofar) ? halt.abort() : say(sofar)), names);
+    return madeUp(`${text}\n`) ? this.write(asked, daring, signal, say, false) : text;
+  }
+
+  /**
+   * While the drones show the first idea, the model draws a few more, and a small vision model looks at all of them, and at
+   * the closest shape of the library. If one shows clearly better what was asked for, the drones change into it.
    */
   private async lookAgain(wish: string, asked: string, first: Answer, signal: AbortSignal): Promise<void> {
     const { critic, model } = this;
     if (!critic || !model || isForeign(wish)) return; // the critic only reads English
     const { known } = this.library;
-    const ideas = [{ ...first, shape: cook('idea', first.recipe, known) }];
+    const ideas: (Answer & { shape: Shape; known?: Wish })[] = [{ ...first, shape: cook('idea', first.recipe, known) }];
     setState({ looking: true });
     try {
-      for (let k = 0; k < MORE; k++) {
-        const text = await model.write(asked, DARING[k % DARING.length]!, signal);
+      for (let k = 0; k < MORE[0] || (k < MORE[1] && this.rested < LOOK); k++) {
+        const text = await this.write(asked, DARING[k % DARING.length]!, signal);
         try {
           const answer = readAnswer(text, known, wish);
           if (ideas.every(({ recipe }) => recipe !== answer.recipe)) ideas.push({ ...answer, shape: cook('idea', answer.recipe, known) });
@@ -300,12 +328,14 @@ export class Theater {
           // This one can't be drawn.
         }
       }
+      const closest = await this.closestTo(wish, true);
+      if (closest?.now) ideas.push({ idea: '', recipe: closest.now.recipe, shape: cook('idea', closest.now.recipe, known), known: closest });
       const alike = await critic.alike(wish, ideas.map(({ shape }) => shape));
       while (!signal.aborted && this.rested < LOOK) await new Promise((resolve) => setTimeout(resolve, 150));
       const best = alike.indexOf(Math.max(...alike));
       if (signal.aborted || alike[best]! < alike[0]! + BETTER) return;
-      const { recipe, idea } = ideas[best]!;
-      if (await this.fly(this.fromRecipe(wish, recipe, idea))) this.say('The AI looked at it and has a better idea.', 4);
+      const { recipe, idea, known: shape } = ideas[best]!;
+      if (await this.fly(shape ?? this.fromRecipe(wish, recipe, idea))) this.say(shape ? 'The AI looked at it. A shape that the drones know fits better.' : 'The AI looked at it and has a better idea.', 4);
     } catch (error) {
       if (!signal.aborted) console.warn('The second look failed.', error);
     } finally {
@@ -314,9 +344,9 @@ export class Theater {
   }
 
   /** What the library has for a wish, without any language model. */
-  private async closestTo(input: string): Promise<Wish | null> {
+  private async closestTo(input: string, quietly = false): Promise<Wish | null> {
     const found = await decide(input, this.library, (words) => {
-      this.say('Looking for the closest shape …', Infinity, true);
+      if (!quietly) this.say('Looking for the closest shape …', Infinity, true);
       return this.meaning.closest(words).then(
         ([best]) => best,
         (error: unknown) => void console.warn('The text model is not available.', error),
@@ -390,6 +420,7 @@ export class Theater {
     performance.mark('skyprompt:enter');
     this.touched = true;
     this.wished = true;
+    this.waiting = true;
     this.latest++;
     this.upcoming = null;
     this.show.dropNext();
@@ -430,8 +461,14 @@ export class Theater {
       console.error(error);
       this.say(error instanceof PictureError ? `${error.message}.` : 'Something went wrong. Please try again.');
     }
-    this.show.carryOn();
+    this.stay();
     return false;
+  }
+
+  /** Nothing new comes, so the drones go on with what they did. */
+  private stay(): void {
+    this.waiting = false;
+    this.show.carryOn();
   }
 
   /** Sets the lights and the camera for a flight that has just begun. */
@@ -440,6 +477,7 @@ export class Theater {
     const { plan, wish } = this.upcoming;
     this.upcoming = null;
     this.flights = this.show.flights;
+    this.waiting = false;
     this.stage.aim(plan);
     if (performance.getEntriesByName('skyprompt:enter').length) performance.measure('skyprompt:first-movement', 'skyprompt:enter');
     performance.clearMarks('skyprompt:enter');

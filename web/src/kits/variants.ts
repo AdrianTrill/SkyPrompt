@@ -1,4 +1,5 @@
 // The same recipe in another color or pose.
+import { isPhrases, posed, readLines, recolored, writeLines, type Line } from './lines.ts';
 import { isColor } from './pen.ts';
 import { isSketch } from './sketch.ts';
 
@@ -14,7 +15,16 @@ const DARKER: Readonly<Record<string, string>> = {
   blue: 'navy', violet: 'purple', magenta: 'purple', pink: 'rose', white: 'silver', grey: 'black', cream: 'tan', brown: 'rust',
 }; // prettier-ignore
 
+/** Changes the first line of a recipe in phrases. Nothing if the recipe has another notation. */
+function inPhrases(recipe: string, change: (line: Line) => Line | undefined): string | undefined {
+  if (!isPhrases(recipe.split(/[;\n]/)[0]!)) return undefined;
+  const [first, ...rest] = readLines(recipe.replace(/\s*;\s*/g, '\n')) as [Line, ...Line[]];
+  return writeLines([change(first) ?? first, ...rest]);
+}
+
 export function recolor(recipe: string, color: string): string {
+  const said = inPhrases(recipe, (line) => recolored(line, color));
+  if (said) return said;
   const [first, ...rest] = recipe.split(';').map((line) => line.trim());
   const words = first!.split(':')[0]!.split(/\s+/);
   const main = words.find(isColor)!;
@@ -31,6 +41,9 @@ export function recolor(recipe: string, color: string): string {
 
 /** Adds an option to the first line. */
 export const withOption = (recipe: string, option: string): string => recipe.replace(/^[^;]*/, (first) => `${first.trim()} ${option}`);
+
+/** The same in another pose, "run" in the short notation and "running" in phrases. */
+export const inPose = (recipe: string, pose: string, doing = DOING[pose]!): string => inPhrases(recipe, (line) => posed(line, doing)) ?? withOption(recipe, `pose ${pose}`);
 
 /** Animals and people sit on some things and stand on others. Everything else stays as it is. */
 export function onRide(recipe: string, sits: boolean): string {

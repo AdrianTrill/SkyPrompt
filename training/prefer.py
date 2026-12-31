@@ -20,9 +20,11 @@ import mlx.nn as nn
 import mlx.optimizers as optim
 import numpy as np
 from choose import cheats
+from mlx.nn.utils import value_and_grad
 from mlx.utils import tree_flatten
 from mlx_lm import load
 from skyprompt.settings import ROOT
+from train import ExactAdamW
 
 APART = 0.04  # how much better a drawing has to fit its wish. CLIP is a good judge only of clear differences
 EACH = 3  # pairs per wish
@@ -33,7 +35,7 @@ LONGEST = 360  # tokens
 def choose_pairs(rows: list[dict[str, Any]]) -> list[tuple[str, str, str]]:
     """The question, a better answer and a worse one."""
     chance = random.Random(7)
-    out = []
+    out: list[tuple[str, str, str]] = []
     for row in rows:
         tries = [one for one in row["tries"] if not cheats(row["wish"], one["recipe"])]
         pairs = [(a, b) for a in tries for b in tries if a["alike"] >= b["alike"] + APART]
@@ -41,7 +43,8 @@ def choose_pairs(rows: list[dict[str, Any]]) -> list[tuple[str, str, str]]:
         # Most useful are mistakes in what the model finds likeliest, because that is what everybody sees.
         pairs.sort(key=lambda pair: not pair[1]["first"])
         for a, b in pairs[:EACH]:
-            out.append((row["question"], *(f"{one['idea']}\n{one['recipe']}" for one in (a, b))))
+            better, worse = (f"{one['idea']}\n{one['recipe']}" for one in (a, b))
+            out.append((row["question"], better, worse))
     chance.shuffle(out)
     return out
 
@@ -102,19 +105,19 @@ def main() -> None:
     rate = optim.join_schedules(
         [optim.linear_schedule(0, chosen.rate, 20), optim.cosine_decay(chosen.rate, max(1, steps - 20))], [20]
     )
-    optimizer = optim.AdamW(rate, weight_decay=0.0)
+    optimizer = ExactAdamW(rate, weight_decay=0.0)
 
     def loss(ids: mx.array, mask: mx.array, first: mx.array) -> tuple[mx.array, mx.array]:
         change = likely(ids, mask) - first
         half = len(ids) // 2
         prefers = change[:half] - change[half:]
-        return -nn.log_sigmoid(chosen.strength * prefers).mean(), (prefers > 0).mean()
+        return mx.logaddexp(mx.array(0.0), -chosen.strength * prefers).mean(), (prefers > 0).mean()
 
     state = [model.state, optimizer.state]
 
     @partial(mx.compile, inputs=state, outputs=state)
     def step(ids: mx.array, mask: mx.array, first: mx.array) -> tuple[mx.array, mx.array]:
-        (value, right), gradients = nn.value_and_grad(model, loss)(ids, mask, first)
+        (value, right), gradients = value_and_grad(model, loss)(ids, mask, first)
         gradients, _ = optim.clip_grad_norm(gradients, 1.0)
         optimizer.update(model, gradients)
         return value, right

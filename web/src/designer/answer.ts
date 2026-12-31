@@ -29,6 +29,21 @@ export function spell(text: string, asked: string): string {
   });
 }
 
+const NAMED = /\bthe ([a-z0-9' -]+?)(?=[,\n]| (?:top|bottom|left|right|sides|front|back|inside|around|of|tilted|upper|lower)\b)/g;
+/** If an answer uses a shape by a name that the library doesn't have. The last word may still be on its way. */
+export function makesUpNames(text: string, known: Known): boolean {
+  const recipe = text.slice(text.indexOf('\n') + 1);
+  return text.includes('\n') && [...recipe.matchAll(NAMED)].some(([, name]) => !known(name!) && !known(name!.replace(/s$/, '')));
+}
+
+/** If an answer goes round in circles. The same phrase twice in one thing would only draw the same part again. */
+export function repeats(text: string): boolean {
+  return text.split('\n').slice(1).some((line) => {
+    const phrases = line.split(', ').slice(0, -1); // the last one isn't finished
+    return new Set(phrases).size < phrases.length;
+  });
+}
+
 export function readAnswer(text: string, known: Known, asked = ''): Answer {
   const [idea = '', ...lines] = (asked ? spell(text, asked.split('\n')[0]!) : text).split('\n').map((line) => line.trim());
   return { idea, recipe: mend(lines.filter(Boolean).join('\n'), known) };

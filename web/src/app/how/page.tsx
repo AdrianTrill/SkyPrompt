@@ -49,7 +49,7 @@ export default function Page() {
         <p>
           For everything else there is a small language model. It says in one sentence what it has in mind, then it writes the recipe, and you can watch its sketch grow. While the drones fly, it tries a few more ideas, looks at a picture of each, and changes the show if one of them is clearly better.
         </p>
-        <p>You can also talk to it. “Make it blue”, “he looks too happy”, “add a moon”: it knows what is in the sky, and changes only what you asked for.</p>
+        <p>You can also talk to it. The page itself understands “make it blue”, “add a moon” or “without the hat”. The AI also understands “he looks too happy”. It knows what is in the sky, and changes only what you asked for.</p>
         <p>
           It has 0.6 billion numbers, about a thousandth of a large model, and was trained on a MacBook in two hours. A large model wrote the 6,500 examples that it learned from, looked at every picture, and fixed what nobody would recognize. It runs on your own graphics card, so what you type stays with you. It still gets things wrong, above all what a rare thing looks like.
         </p>

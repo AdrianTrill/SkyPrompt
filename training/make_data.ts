@@ -17,7 +17,7 @@ import { embed, SIZE } from '../web/library/embed.ts';
 import { without } from '../web/library/keep-out.ts';
 import { asEntries, handwritten } from '../web/library/examples.ts';
 import { mashups } from '../web/library/mashups.ts';
-import { readLibrary, type Entry } from '../web/library/read.ts';
+import { readLibrary } from '../web/library/read.ts';
 import { readChanges, readShapes } from './read_changes.ts';
 import { COLORS } from '../web/src/kits/pen.ts';
 import { HATS, PROPS, SKETCHED_PROPS } from '../web/src/kits/people.ts';

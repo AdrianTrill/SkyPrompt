@@ -3,7 +3,7 @@
 import { CreateMLCEngine, type MLCEngine } from '@mlc-ai/web-llm';
 import { grammar } from '../kits/grammar.ts';
 
-export type Order = { load: string } | { id: number; question: string; daring: number } | { stop: true };
+export type Order = { load: string } | { id: number; question: string; daring: number; names: boolean } | { stop: true };
 export type News = { progress: number } | { ready: true } | { failed: string } | { id: number; text: string; done: boolean } | { id: number; error: string };
 
 const NAME = 'skyprompt';
@@ -16,17 +16,17 @@ async function load(address: string): Promise<MLCEngine> {
     appConfig: { model_list: [{ model: address, model_id: NAME, model_lib: `${address}/resolve/main/model.wasm`, overrides: { context_window_size: 1024 } }] },
     initProgressCallback: ({ progress }) => scope.postMessage({ progress }),
   });
-  await write(made, 'a star', 0, 1, () => {}); // the first answer takes a second longer, so nobody has to wait for it
+  for (const names of [true, false]) await write(made, 'a star', 0, names, 1, () => {}); // the first answer takes a second longer, so nobody has to wait for it
   return made;
 }
 
-async function write(model: MLCEngine, question: string, daring: number, longest: number, say: (text: string) => void): Promise<string> {
+async function write(model: MLCEngine, question: string, daring: number, names: boolean, longest: number, say: (text: string) => void): Promise<string> {
   const answer = await model.chat.completions.create({
     messages: [{ role: 'user', content: question }],
     temperature: daring,
     top_p: 0.95,
     max_tokens: longest,
-    response_format: { type: 'grammar', grammar: grammar() },
+    response_format: { type: 'grammar', grammar: grammar(names) },
     extra_body: { enable_thinking: false },
     stream: true,
   });
@@ -50,9 +50,9 @@ scope.onmessage = async ({ data }) => {
   }
   const model = await engine!;
   if ('stop' in data) return void (await model.interruptGenerate());
-  const { id, question, daring } = data;
+  const { id, question, daring, names } = data;
   try {
-    const text = await write(model, question, daring, LONGEST, (so) => scope.postMessage({ id, text: so, done: false }));
+    const text = await write(model, question, daring, names, LONGEST, (so) => scope.postMessage({ id, text: so, done: false }));
     scope.postMessage({ id, text, done: true });
   } catch (error) {
     scope.postMessage({ id, error: String(error) });

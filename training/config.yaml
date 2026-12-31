@@ -1,9 +1,9 @@
-# uv run --group train python -m mlx_lm lora --config training/config.yaml
-# To continue after a stop, add: --resume-adapter-file work/training/adapter/adapters.safetensors
+# uv run --group train python training/train.py --config training/config.yaml
+# To continue after a stop, add: --resume-adapter-file work/training/exact/adapters.safetensors
 model: Qwen/Qwen3-0.6B
 train: true
 data: work/training
-adapter_path: work/training/adapter
+adapter_path: work/training/exact
 # The recipes are a language that the model has never seen, so whole layers learn it, not just a small addition (LoRA).
 # The upper half of the 28 layers learned just as fast as all of them, in 60% of the time.
 fine_tune_type: full
@@ -14,13 +14,13 @@ batch_size: 16
 max_seq_length: 256
 # Every example once. The second time the model only learns them by heart: it draws new wishes worse again.
 iters: 2500
-learning_rate: 1.4e-4
+learning_rate: 1.0e-4
 lr_schedule:
   name: cosine_decay
   warmup: 100
-  arguments: [1.4e-4, 2500, 1.0e-6]
+  arguments: [1.0e-4, 2500, 1.0e-6]
 steps_per_report: 50
 steps_per_eval: 250
 val_batches: -1
-save_every: 250
+save_every: 500
 seed: 7

@@ -14,7 +14,7 @@ import re
 import shutil
 import urllib.request
 from pathlib import Path
-from typing import Any
+from typing import Any, cast
 
 import mlx.core as mx
 import numpy as np
@@ -54,10 +54,10 @@ def trained(base: str, adapter: Path | None) -> dict[str, mx.array]:
     folder = Path(snapshot_download(base, allow_patterns=["*.safetensors", "*.json"]))
     weights: dict[str, mx.array] = {}
     for file in sorted(folder.glob("*.safetensors")):
-        weights.update(mx.load(str(file)))
+        weights.update(cast(dict[str, mx.array], mx.load(str(file))))
     if adapter is None:
         return weights
-    learned = mx.load(str(adapter / "adapters.safetensors"))
+    learned = cast(dict[str, mx.array], mx.load(str(adapter / "adapters.safetensors")))
     config = json.loads((adapter / "adapter_config.json").read_text())
     scale = (config.get("lora_parameters") or {}).get("scale", 0)
     for name, value in learned.items():

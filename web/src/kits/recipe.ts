@@ -16,10 +16,11 @@
 // Lines can also be separated by ";".
 import { parseShape, type Shape } from '../shape.ts';
 import { KITS, readOptions } from './kits.ts';
+import { isPhrases } from './lines.ts';
 import { area, finish, panel, placeModel, shade, tube, type Model, type Piece, type Point } from './pen.ts';
 import { RIDES, SEATS } from './rides.ts';
 import { RecipeError, isSketch, sketch } from './sketch.ts';
-import { READ, amount, hold, isPhrases, measure, readShort, readThing, wear, works, type Known } from './thing.ts';
+import { READ, amount, hold, measure, readShort, readThing, wear, works, type Known } from './thing.ts';
 
 export { KITS } from './kits.ts';
 export { inPhrases, type Known } from './thing.ts';
@@ -216,7 +217,7 @@ export function mend(recipe: string, known: Known = unknown): string {
       const start = line.slice(0, line.length - thing.length);
       const [kind, ...phrases] = thing.split(',').map((phrase) => phrase.trim()).filter(Boolean) as [string, ...string[]];
       const good: string[] = [];
-      for (const phrase of phrases) if (works(() => readThing([kind, ...good, phrase].join(', '), known))) good.push(phrase);
+      for (const phrase of phrases) if (!good.includes(phrase) && works(() => readThing([kind, ...good, phrase].join(', '), known))) good.push(phrase);
       return start + [kind, ...good].join(', ');
     }
     const [name, ...words] = line.split(' ') as [string, ...string[]];

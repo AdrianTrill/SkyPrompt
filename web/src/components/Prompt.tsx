@@ -38,9 +38,8 @@ export function Prompt() {
   const [suggestions, setSuggestions] = useState<readonly Entry[]>([]);
   const [chosen, setChosen] = useState(-1);
   const last = useRef('');
-  const { changeable, ai } = useShow();
-  const canChange = changeable && ai === 'ready';
-  const example = useExample(!text && !focused, canChange ? CHANGES : EXAMPLES);
+  const { changeable } = useShow();
+  const example = useExample(!text && !focused, changeable ? CHANGES : EXAMPLES);
   const router = useRouter();
   const home = usePathname() === '/';
 
@@ -106,7 +105,7 @@ export function Prompt() {
       <input
         ref={input} type="text" value={text} maxLength={200} autoComplete="off" autoCapitalize="none" spellCheck={false} enterKeyHint="go"
         role="combobox" aria-expanded={focused && suggestions.length > 0} aria-controls="suggestions" aria-activedescendant={chosen >= 0 ? `suggestion-${chosen}` : undefined}
-        aria-label="What should the drones form?" placeholder={!focused ? example : canChange ? 'Type anything, or “make it blue”' : 'Type anything, or "text in quotes"'}
+        aria-label="What should the drones form?" placeholder={!focused ? example : changeable ? 'Type anything, or “make it blue”' : 'Type anything, or "text in quotes"'}
         onChange={(event) => change(event.target.value)} onKeyDown={move}
         onFocus={(event) => (setFocused(true), event.target.select(), withTheater((theater) => theater.expectWords()))} onBlur={() => setFocused(false)}
       />

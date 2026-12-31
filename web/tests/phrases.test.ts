@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { readLibrary } from '../library/read';
-import { readAnswer, unfinished } from '../src/designer/answer';
+import { makesUpNames, readAnswer, repeats, unfinished } from '../src/designer/answer';
 import { grammar } from '../src/kits/grammar';
 import { bounds } from '../src/kits/sketch';
 import { cook, inPhrases, mend } from '../src/kits/recipe';
@@ -120,6 +120,28 @@ describe('scenes', () => {
   });
 });
 
+describe('names that a small model makes up', () => {
+  it.each([
+    ['the samovar in my head', false], // still the idea
+    ['a samovar\nthe samo', false], // it may still become a known name
+    ['a samovar\nthe samovar,', true],
+    ['a samovar\nthe cat, running\nright small the samovar\n', true],
+    ['a samovar\nobject, red ball, big the samovar top', true],
+    ['a cat\nthe cat, running\nright two the dogs, facing left', false],
+    ['a cat\nobject, red ball, big the cat top right', false],
+    ['a cat\nobject, red ball, tiny gold star top of the', false],
+  ])('%s: %s', (text, made) => expect(makesUpNames(text, known)).toBe(made));
+});
+
+describe('an answer that goes round in circles', () => {
+  it('is noticed, and drawn without the repetition', () => {
+    const start = 'a toaster\nobject, silver block, red disc front, black bar top';
+    expect([start, `${start}, red disc front`, `${start}, red disc front, `].map(repeats)).toEqual([false, false, true]);
+    expect(repeats('a pair\nperson, red shirt\nright person, red shirt, blue trousers')).toBe(false);
+    expect(readAnswer(`${start}, red disc front, red disc fr`, known).recipe).toBe('object, silver block, red disc front, black bar top');
+  });
+});
+
 /** Reads the simple kind of EBNF that grammar() writes: text, [letters], names, ( ), |, *, + and ?. */
 function acceptor(source: string): (text: string) => boolean {
   type Node = { ends(text: string, at: number): number[] };
@@ -184,6 +206,12 @@ describe('the grammar', () => {
     const refused = examples.filter(({ idea, recipe }) => !accepts(`${idea}\n${recipe}`)).map(({ file, line, recipe }) => `${file}:${line} ${recipe}`);
     expect(refused).toEqual([]);
   }, 120_000);
+
+  it('can forbid the shapes of the library, for things that it doesn\'t have', () => {
+    const drawn = acceptor(grammar(false));
+    for (const recipe of ['the snail', 'object, the snail top', 'person, holding the snail', 'object, red ball\nright the snail']) expect([accepts(`a snail\n${recipe}`), drawn(`a snail\n${recipe}`)], recipe).toEqual([true, false]);
+    expect(drawn('a snail\nobject, brown spiral, long tan oval bottom, two tan antenna right')).toBe(true);
+  });
 
   it.each(['a dog\nthe', 'a dog\nanimal, seven legs', 'a dog\nobject, red', 'a dog', 'a dog\nperson, wearing tinfoil', 'a dog\nalert(1)'])('forbids "%s"', (answer) => expect(accepts(answer)).toBe(false));
 });

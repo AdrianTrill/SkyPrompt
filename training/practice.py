@@ -87,8 +87,8 @@ def main() -> None:
                 sure = float(1 / (1 + rest))
                 first = i < len(some)
                 tries[i % len(some)].append({**made, "alike": own, "sure": sure, "first": first})
-            for one, made in zip(some, tries, strict=True):
-                ranked = sorted(made, key=lambda t: t["alike"], reverse=True)
+            for one, drawings in zip(some, tries, strict=True):
+                ranked = sorted(drawings, key=lambda t: t["alike"], reverse=True)
                 file.write(json.dumps({**one, "tries": ranked}) + "\n")
             file.flush()
             ready = at + len(some)

@@ -28,13 +28,19 @@ select = ["E", "F", "I", "B", "C4", "UP", "SIM", "RUF", "PTH", "N"]
 
 [tool.mypy]
 strict = true
-mypy_path = "python:scripts:eval"
-files = ["python", "scripts", "eval"]
-untyped_calls_exclude = ["mlx_vlm", "mlx_lm"]
+mypy_path = "python:scripts:eval:training"
+files = ["python", "scripts", "eval", "training"]
+untyped_calls_exclude = ["mlx", "mlx_vlm", "mlx_lm"]
 
 [[tool.mypy.overrides]]
-module = ["scipy.*", "mlx.*", "mlx_vlm.*", "mlx_lm.*", "PIL.*"]
+module = ["scipy.*", "mlx.*", "mlx_vlm.*", "mlx_lm.*", "PIL.*", "huggingface_hub.*", "transformers.*"]
 ignore_missing_imports = true
+
+# Without an Apple chip there is no MLX, and then its classes have no types.
+[[tool.mypy.overrides]]
+module = ["train"]
+disallow_subclassing_any = false
+warn_unused_ignores = false
 
 [tool.pytest.ini_options]
 testpaths = ["python/tests"]

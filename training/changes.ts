@@ -1,10 +1,13 @@
 // Makes examples of how people change a shape: "make it blue", "give him a crown", "add a moon above it". It takes a
 // recipe, changes one thing in it, and says how somebody would have asked for that.
 import { HATS, PROPS, SKETCHED_PROPS } from '../web/src/kits/people.ts';
+import { DOES, SHARED, colorsIn, isPose, posed, readLines, recolored, replaceColor, writeLines, type Line } from '../web/src/kits/lines.ts';
 import { COUNTS, SIZES, readPhrase } from '../web/src/kits/object.ts';
 import { isColor } from '../web/src/kits/pen.ts';
 import { SAID } from '../web/src/kits/phrases.ts';
 import { GROUNDS } from '../web/src/kits/recipe.ts';
+import { nameOf } from '../web/src/match/simply.ts';
+import { MOODS, PLACES, SETTINGS, VERBS, WAYS } from '../web/src/match/requests.ts';
 import { plural } from '../web/src/match/words.ts';
 import { a } from './describe.ts';
 
@@ -22,29 +25,12 @@ export interface Extra {
   line: string; // "the red fox" or "animal, rust body, ..."
   group: string;
 }
-interface Line {
-  where: string; // empty for the first one
-  many: string; // "three", "small", "three small"
-  kind: string;
-  phrases: string[];
-}
 interface Change {
   say: string;
   idea: string;
   lines: Line[];
 }
 type Maker = (lines: Line[], it: It, title: string, dice: Dice, extras: readonly Extra[]) => Change | undefined;
-
-const WHERE = ['on', 'in', 'right', 'left', 'close', 'leash', 'above left', 'above right', 'above', 'top', 'below', 'behind', 'front', 'around', 'carrying'];
-const AMOUNT = new RegExp(`^((?:(?:${Object.keys(COUNTS).join('|')}) )?(?:(?:${Object.keys(SIZES).join('|')}) )?)(.*)$`);
-export const readLines = (recipe: string): Line[] =>
-  recipe.split('\n').map((line, i) => {
-    const where = i > 0 ? (WHERE.find((word) => line.startsWith(`${word} `)) ?? '') : '';
-    const [, many, thing] = AMOUNT.exec(where ? line.slice(where.length + 1) : line)!;
-    const [kind, ...phrases] = thing!.split(', ');
-    return { where, many: many!.trim(), kind: kind!, phrases };
-  });
-export const writeLines = (lines: readonly Line[]): string => lines.map(({ where, many, kind, phrases }) => [where, many, [kind, ...phrases].join(', ')].filter(Boolean).join(' ')).join('\n');
 
 // How to talk about it -----------------------------------------------------------------------------------------------
 interface It {
@@ -72,79 +58,8 @@ const are = (noun: string) => (/(s|teeth)$/.test(noun) && !/(dress|glass|cactus|
 /** "a red hat", but "red wings" and "red hair". */
 const one = (words: string) => (are(words) === 'are' || /hair$/.test(words) ? words : a(words));
 const TINTS = ['red', 'blue', 'green', 'yellow', 'pink', 'purple', 'orange', 'white', 'gold', 'cyan', 'silver', 'lime', 'teal', 'magenta', 'brown', 'grey', 'black', 'violet', 'mint', 'sky'];
-const SHARED = /^(wearing|holding|carrying|breathing|facing|tilted|upside-down|lying)\b/;
-const replaceColor = (phrase: string, from: string, to: string) => phrase.split(' ').map((word) => (word === from ? to : word)).join(' ');
-const colorsIn = (phrase: string) => phrase.split(' ').filter(isColor);
 const copy = (lines: readonly Line[]): Line[] => lines.map((line) => ({ ...line, phrases: [...line.phrases] }));
 
-/** The phrase that has the color of the whole thing, for every kit. */
-const MAIN: Readonly<Record<string, RegExp>> = {
-  animal: /\bbody$/, cub: /\bbody$/, biped: /\bbody$/, bird: /\b(body|wings)$/, flyer: /\b(body|wings)$/, fish: /\bbody$/, bug: /\bbody$/, octopus: /\b(head|body|arms)$/,
-  car: /\bbody$/, train: /\bbody$/, bike: /\b(frame|body)$/, ship: /\bhull$/, plane: /\b(body|wings)$/, rocket: /\bbody$/, tree: /\b(crown|leaves)$/, flower: /\bpetals$/, face: /^(?!.*ears).*\bface$/,
-}; // prettier-ignore
-const NOUN: Readonly<Record<string, string>> = { bike: 'frame', ship: 'hull', tree: 'crown', flower: 'petals', face: 'face', octopus: 'head' };
-const GARMENT = /\b(dress|gown|suit|robe|armor|coat|spacesuit|kimono|shirt|top|sweater|jacket)$/;
-const isPose = (kind: string, phrase: string) => phrase.split(' ').every((word) => Object.hasOwn(SAID[kind]?.poses ?? {}, word));
-
-/** The whole thing in another color. */
-function recolored(line: Line, color: string): Line | undefined {
-  const { kind, phrases } = line;
-  if (kind.startsWith('the ')) return { ...line, phrases: [color, ...phrases.filter((phrase) => !isColor(phrase))] };
-  const text = /^(?:(\S+) )?text (.+)$/.exec(kind);
-  if (text) return { ...line, kind: `${color} text ${text[2]}` };
-  if (kind === 'object' || kind === 'building') {
-    const from = colorsIn(phrases[0]!)[0];
-    if (from === color) return undefined;
-    if (from) return { ...line, phrases: phrases.map((phrase) => (SHARED.test(phrase) ? phrase : replaceColor(phrase, from, color))) };
-    if (kind === 'building') return undefined;
-    const words = phrases[0]!.split(' ');
-    const at = words.findIndex((word) => !Object.hasOwn(COUNTS, word) && !Object.hasOwn(SIZES, word) && !['wide', 'narrow', 'tall', 'low', 'flat', 'long', 'short', 'thin', 'thick'].includes(word));
-    return { ...line, phrases: [[...words.slice(0, at), color, ...words.slice(at)].join(' '), ...phrases.slice(1)] };
-  }
-  const main = kind === 'person' ? GARMENT : MAIN[kind];
-  if (!main) return undefined;
-  let found = false;
-  const changed = phrases.map((phrase) => {
-    if (SHARED.test(phrase) || !main.test(phrase)) return phrase;
-    found = true;
-    const from = colorsIn(phrase)[0];
-    if (from) return replaceColor(phrase, from, color);
-    const words = phrase.split(' ');
-    return [...words.slice(0, -1), color, words.at(-1)].join(' ');
-  });
-  if (found) return { ...line, phrases: changed };
-  const at = phrases.findIndex((phrase) => !isPose(kind, phrase));
-  const added = `${color} ${kind === 'person' ? 'shirt' : (NOUN[kind] ?? 'body')}`;
-  return { ...line, phrases: [...phrases.slice(0, at < 0 ? phrases.length : at), added, ...phrases.slice(at < 0 ? phrases.length : at)] };
-}
-
-/** What somebody would call another thing of the scene. */
-function nameOf({ kind, phrases }: Line): string | undefined {
-  if (kind.startsWith('the ')) return kind.slice(4);
-  if (kind === 'object') {
-    const main = phrases.filter((phrase) => !SHARED.test(phrase));
-    if (main.length > 2) return undefined;
-    try {
-      const { form, text, colors } = readPhrase(main[0]!);
-      if (form === 'text' || ['box', 'block', 'ball', 'disc', 'bar', 'pole', 'oval', 'ring'].includes(form)) return undefined;
-      return form === 'the' ? text : form === 'cloud' && phrases.some((phrase) => /drops|water/.test(phrase)) ? 'rain cloud' : colors.length > 0 || form ? form : undefined;
-    } catch {
-      return undefined;
-    }
-  }
-  if (/text /.test(kind)) return 'text';
-  if (Object.hasOwn(GROUNDS, kind)) return kind;
-  return /^(tree|flower|flag|ship|plane|rocket|train|car|bird|fish)$/.test(kind) ? kind : /^[a-z ]+$/.test(kind) && !Object.hasOwn(SAID, kind) && phrases.length === 0 && kind !== 'building' ? kind : undefined;
-}
-const PLACES: Readonly<Record<string, readonly [ask: readonly string[], now: string]>> = {
-  above: [['above IT', 'over IT', 'in the sky', 'above', 'on top'], 'above IT'],
-  right: [['next to IT', 'on the right', 'beside IT', 'to the right', 'right of IT'], 'next to IT'],
-  left: [['on the left', 'to the left of IT', 'on ITS left', 'left of IT'], 'to the left'],
-  behind: [['behind IT', 'in the background', 'in the back'], 'behind IT'],
-  front: [['in front of IT', 'at ITS feet', 'in the front'], 'in front of IT'],
-  below: [['under IT', 'below IT', 'underneath', 'at the bottom'], 'below IT'],
-  around: [['around IT', 'all around IT', 'everywhere'], 'all around IT'],
-};
 const fill = (text: string, { him, his }: It) => text.replace('ITS', his).replace('IT', him);
 
 // The changes --------------------------------------------------------------------------------------------------------
@@ -247,47 +162,13 @@ const add: Maker = (lines, it, _, { pick, chance }, extras) => {
   const line = { where, many: [several, size].filter(Boolean).join(' '), kind: kind!, phrases: where === 'right' && chance(0.4) && LIVING.test(kind!) ? [...phrases, 'facing left'] : phrases };
   return { say, idea: `now with ${some} ${fill(now, it)}`, lines: [...lines, line] };
 };
-const RIDES: Readonly<Record<string, readonly [says: readonly string[], now: string]>> = {
-  'on skateboard': [['on a skateboard', 'put IT on a skateboard', 'let IT ride a skateboard'], 'on a skateboard'], 'on surfboard': [['on a surfboard', 'put IT on a surfboard', 'let IT surf'], 'on a surfboard'],
-  'on skis': [['put IT on skis', 'let IT ski'], 'on skis'], 'on sled': [['put IT on a sled'], 'on a sled'], 'on cloud': [['put IT on a cloud', 'let IT stand on a cloud'], 'on a cloud'],
-  'on moon': [['put IT on the moon', 'let IT sit on the moon'], 'on the moon'], 'on swing': [['put IT on a swing', 'let IT swing'], 'on a swing'], 'on rocket': [['put IT on a rocket', 'let IT ride a rocket'], 'on a rocket'],
-  'on ball': [['put IT on a ball', 'let IT balance on a ball'], 'on a ball'], 'on magic carpet': [['put IT on a flying carpet', 'let IT fly on a magic carpet'], 'on a flying carpet'], 'on broom': [['put IT on a broom', 'let IT ride a broom'], 'on a broom'],
-  'in hot air balloon': [['put IT in a hot air balloon'], 'in a hot air balloon'], 'in bathtub': [['put IT in a bathtub', 'let IT take a bath'], 'in a bathtub'], 'in teacup': [['put IT in a teacup', 'put IT in a cup'], 'in a teacup'],
-  'in boat': [['put IT in a boat'], 'in a boat'], 'in shopping cart': [['put IT in a shopping cart'], 'in a shopping cart'], 'in box': [['put IT in a box'], 'in a box'], 'in bucket': [['put IT in a bucket'], 'in a bucket'],
-};
 const ride: Maker = (lines, it, _, { pick }) => {
   if (/^(building|tree|ship|train)$|text /.test(lines[0]!.kind)) return undefined;
-  const [line, [says, now]] = pick(Object.entries(RIDES));
+  const [line, [says, now]] = pick(Object.entries(WAYS));
   const [where, ...kind] = line.split(' ');
   const say = pick(says);
   return { say: say.includes('IT') ? fill(say, it) : `put ${it.him} ${say}`, idea: `now ${it.he} ${it.is} ${now}`, lines: [...lines.filter((other) => other.where !== 'on' && other.where !== 'in'), { where: where!, many: '', kind: kind.join(' '), phrases: [] }] };
 };
-const SETTINGS: readonly (readonly [says: readonly string[], now: string, line: string])[] = [
-  [['add a moon', 'put a moon above IT', 'at night', 'make it night', 'with a moon in the sky'], 'a golden moon shines above IT', 'above small object, gold moon'],
-  [['add some stars', 'add stars', 'with stars above IT', 'put three stars above IT'], 'three golden stars shine above IT', 'above three tiny object, gold star'],
-  [['add stars around IT', 'stars all around', 'surround IT with stars'], 'white stars shine all around IT', 'around eight tiny object, white star'],
-  [['add a rainbow', 'with a rainbow', 'put a rainbow over IT'], 'a big rainbow stands above IT', 'above huge object, rainbow'],
-  [['make it rain', 'add rain', 'in the rain', 'add a rain cloud', 'let it rain on IT'], 'it rains on IT from a grey cloud', 'above object, grey cloud, cyan drops'],
-  [['add snow', 'make it snow', 'with snowflakes around IT'], 'white snowflakes fall all around IT', 'around eight tiny object, white disc'],
-  [['add a sun', 'put the sun above IT', 'make it sunny', 'with sunshine'], 'a yellow sun shines above IT', 'above small object, yellow ball, rays'],
-  [['at sunset', 'put a sunset behind IT', 'with a big sun behind IT'], 'a big orange sun goes down behind IT', 'behind object, orange disc'],
-  [['put IT on the beach', 'at the beach', 'on sand'], 'IT stands on golden sand', 'below sand'],
-  [['put IT in the snow', 'on snow', 'on the snow'], 'IT stands on white snow', 'below snow'],
-  [['put IT on grass', 'on a meadow', 'add some grass'], 'IT stands on green grass', 'below grass'],
-  [['put IT on a road', 'on the street', 'add a road'], 'IT stands on a grey road', 'below road'],
-  [['put IT in the sea', 'on the water', 'on the ocean', 'add waves', 'add water'], 'blue waves roll below IT', 'below sea'],
-  [['in the city', 'put a city behind IT', 'add a skyline'], 'tall buildings with yellow windows stand behind IT', 'behind building, tall blue block, left narrow towering indigo block, right narrow tall purple block, yellow windows'],
-  [['put mountains behind IT', 'in the mountains', 'add a mountain'], 'a mountain with a white top stands behind IT', 'behind object, wide mountain'],
-  [['add a tree', 'put a tree next to IT', 'with a tree'], 'a green tree stands next to IT', 'right tree, green round crown'],
-  [['in the forest', 'add trees', 'put IT in a forest'], 'green fir trees stand on both sides', 'left tree, green pine crown\nright tree, forest pine crown'],
-  [['add hearts', 'with hearts around IT', 'put hearts around IT', 'make it romantic', 'more love'], 'red hearts float all around IT', 'around six tiny object, red heart'],
-  [['add a heart', 'put a heart above IT', 'with a heart over IT'], 'a red heart floats above IT', 'above small object, red heart'],
-  [['add balloons', 'with balloons', 'add some balloons'], 'colorful balloons float next to IT', 'left small object, red balloon\nright small object, blue balloon'],
-  [['add fireworks', 'with fireworks', 'put fireworks in the sky'], 'golden fireworks burst above IT', 'above object, gold firework'],
-  [['add a birthday cake', 'with a birthday cake', 'put a cake next to IT'], 'a birthday cake with candles stands next to IT', 'right small object, wide cream box, pink icing, three thin red pole top, three tiny yellow flame top of pole'],
-  [['add a christmas tree', 'make it christmas', 'more christmas'], 'a christmas tree with lights stands next to IT', 'right tree, green pine crown, lights'],
-  [['add lightning', 'with a thunderstorm', 'make it stormy'], 'a dark cloud with a yellow bolt hangs above IT', 'above object, grey cloud, yellow bolt bottom'],
-];
 const setting: Maker = (lines, it, _, { pick }) => {
   const [says, now, added] = pick(SETTINGS);
   const more = readLines(`x\n${added}`).slice(1);
@@ -387,27 +268,16 @@ const other: Maker = (lines, it, _, { pick }) => {
   return { say: `${pick(['put', 'move', 'put'])} the ${said} ${fill(pick(asked.slice(0, 2)), it)}`, idea: `now the ${said} ${verb} ${fill(now, it)}`, lines: changed };
 };
 
-const POSES: Readonly<Record<string, readonly string[]>> = {
-  animal: ['running', 'walking', 'jumping', 'sitting', 'sleeping', 'lying', 'standing', 'howling', 'rearing'],
-  person: ['waving', 'dancing', 'running', 'jumping', 'cheering', 'sitting', 'walking', 'kneeling', 'kicking', 'meditating', 'pointing', 'swimming', 'flying', 'climbing', 'bowing', 'saluting', 'praying', 'thinking'],
-  cub: ['waving', 'hugging', 'cheering', 'standing', 'sitting'],
-};
-const VERBS: Readonly<Record<string, string>> = { running: 'run', walking: 'walk', jumping: 'jump', sitting: 'sit', sleeping: 'sleep', lying: 'lie down', standing: 'stand', howling: 'howl', rearing: 'rear up', waving: 'wave', dancing: 'dance', cheering: 'cheer', kneeling: 'kneel', kicking: 'kick', meditating: 'meditate', pointing: 'point', swimming: 'swim', flying: 'fly', climbing: 'climb', bowing: 'bow', saluting: 'salute', praying: 'pray', thinking: 'think', hugging: 'hug' };
 const pose: Maker = (lines, it, title, { pick }) => {
   const first = lines[0]!;
   const known = first.kind.startsWith('the ');
-  const poses = POSES[known ? (HE.test(title) || SHE.test(title) ? 'person' : 'animal') : first.kind];
+  const poses = DOES[known ? (HE.test(title) || SHE.test(title) ? 'person' : 'animal') : first.kind]?.filter((word) => VERBS[word]);
   if (!poses || (known && !/^the (cat|dog|horse|lion|tiger|wolf|fox|bear|cow|sheep|pig|rabbit|elephant|deer|zebra|leopard|man|woman|king|queen|wizard|knight|ninja|robot|pirate|astronaut|princess|witch|boy|girl)/.test(first.kind))) return undefined;
-  const old = new Set(Object.values(POSES).flat());
   const word = pick(poses.filter((word) => !first.phrases.some((phrase) => phrase.split(' ').includes(word))));
-  const phrases = first.phrases.map((phrase) => (SHARED.test(phrase) && phrase !== 'lying' ? phrase : isPose(known ? 'person' : first.kind, phrase) || old.has(phrase) ? phrase.split(' ').filter((said) => !old.has(said) && !['reaching', 'grazing', 'heroic', 'punching', 'lifting', 'riding', 'pushing', 'hugging'].includes(said)).join(' ') : phrase)).filter(Boolean);
-  // The pose comes first, and a mood stays behind it: "running smiling".
-  const mood = phrases[0] && !known && isPose(first.kind, phrases[0]) ? phrases.shift()! : '';
   const verb = VERBS[word]!;
   const say = pick([`make ${it.him} ${verb}`, `let ${it.him} ${verb}`, `${it.he} should ${verb}`, `now ${word}`, `make ${it.him} ${verb}`, `can ${it.he} ${verb}`, `let ${it.him} be ${word}`, `${it.he} should be ${word}`]);
-  return { say, idea: `now ${it.he} ${it.is} ${word}`, lines: [{ ...first, phrases: [[word, mood].filter(Boolean).join(' '), ...phrases] }, ...lines.slice(1)] };
+  return { say, idea: `now ${it.he} ${it.is} ${word}`, lines: [posed(first, word)!, ...lines.slice(1)] };
 };
-const MOODS: Readonly<Record<string, readonly string[]>> = { smiling: ['smile', 'happy'], sad: ['sad', 'look sad'], angry: ['angry', 'look angry'], surprised: ['surprised', 'look surprised'], crying: ['cry'], laughing: ['laugh'], loving: ['fall in love', 'look in love'], asleep: ['fall asleep'] };
 const mood: Maker = (lines, it, _, { pick }) => {
   const first = lines[0]!;
   if (first.kind !== 'person') return undefined;

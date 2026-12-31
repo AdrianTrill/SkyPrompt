@@ -17,7 +17,7 @@ COLUMNS, ROWS, CELL = 6, 5, 230
 def picture(drones: NDArray[np.float32], size: int) -> Image.Image:
     """Every drone is a soft spot of light. One row has x, y, z, the color, and the brightness."""
     x, y = drones[:, 0], drones[:, 1]
-    span = max(np.ptp(x), np.ptp(y), 1.0) * 1.06
+    span = max(float(np.ptp(x)), float(np.ptp(y)), 1.0) * 1.06
     scale = 2 * size  # twice as large, for smooth edges
     px = (x - (x.min() + x.max()) / 2) / span * scale + scale / 2
     py = scale / 2 - (y - (y.min() + y.max()) / 2) / span * scale

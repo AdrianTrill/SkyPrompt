@@ -4,7 +4,8 @@ import { COLORS, isColor } from '../kits/pen.ts';
 import { HATS, PROPS, SKETCHED_PROPS } from '../kits/people.ts';
 import { cook } from '../kits/recipe.ts';
 import { RIDES } from '../kits/rides.ts';
-import { DOING, inRide, onRide, recolor, withOption } from '../kits/variants.ts';
+import { DOING, inPose, inRide, onRide, recolor, withOption } from '../kits/variants.ts';
+import { isPhrases } from '../kits/lines.ts';
 import { plain, plainWords, plural } from './words.ts';
 
 export interface Entry {
@@ -198,7 +199,8 @@ export class Library {
     let name = entry.names[0]!;
     const kit = recipe.split(/[ ;]/)[0]!;
     if (pose) {
-      if (POSING[kit]?.includes(pose)) [recipe, name] = [withOption(recipe, `pose ${pose}`), `${DOING[pose]} ${name}`];
+      const changed = isPhrases(recipe.split(/[;\n]/)[0]!) || POSING[kit]?.includes(pose) ? inPose(recipe, pose) : recipe;
+      if (changed !== recipe) [recipe, name] = [changed, `${DOING[pose]} ${name}`];
       else exact = false;
     }
     if (color) [recipe, name] = [recolor(recipe, color), `${color} ${name}`];

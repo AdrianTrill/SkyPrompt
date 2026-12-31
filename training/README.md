@@ -59,7 +59,7 @@ Needs a Mac with an Apple chip.
 ```sh
 uv sync --group judge --group train
 cd web && npm run library && npm run training-data && cd ..
-uv run python -m mlx_lm lora --config training/config.yaml             # 2 to 3 hours
+uv run python training/train.py --config training/config.yaml          # 2 to 3 hours
 uv run python training/checkup.py work/training/adapter                # how good is it? 2 minutes
 uv run python training/to_browser.py work/training/adapter work/browser/model
 ```
@@ -68,8 +68,13 @@ What I found out on the way:
 
 - **Whole layers learn it**, not just a small addition (LoRA). The upper 14 of 28 layers are as good as all of them, in 60% of the time.
 - **Once is enough.** When it saw the same examples a second time, it learned them by heart and drew new wishes worse: CLIP recognized 27%
-  of 160 new drawings after 600 steps, 36% after 1,200, and 32% after 1,500, when the second round had begun. More different examples help,
-  more rounds don't.
+  of 160 new drawings after 600 steps, 36% after 1,200, and 32% after 1,500, when the second round had begun.
+- **A larger model wasn't worth it.** Qwen3-1.7B learned for a whole night ([its settings](config-large.yaml)) and its error on new examples is
+  lower (1.07 instead of 1.17). But on the real page, with the second look, both are equally good: CLIP recognizes 28 of 40 open
+  wishes with the small one and 27 with the large one, and 15 and 13 of 34 unknown things. So visitors download 335 MB and not 968.
+- **Small steps got lost.** The model computes with 16 bits, and such a number can only change in steps of about 0.8%. At the highest
+  learning rate 54% of the typical steps were rounded away, at the end of the training 97%. [`train.py`](train.py) keeps an exact copy of the
+  weights in 32 bits.
 
 ## In the browser
 
@@ -81,9 +86,10 @@ A [grammar](../web/src/kits/grammar.ts), made from the same tables that read the
 
 ## The second look
 
-The drones fly the first idea at once. Meanwhile the model writes three more, and a small vision model
-([TinyCLIP](https://github.com/wkcn/TinyCLIP), 117 MB) looks at a picture of each. If one fits the wish clearly better, the drones change into
-it. How much better is "clearly"? I compared it with the judge, a vision model that is 90 times larger, on 379 pictures: from a
+The drones fly the first idea at once. While they are on their way, the model writes two to seven more, and a small vision model
+([TinyCLIP](https://github.com/wkcn/TinyCLIP), 117 MB) looks at a picture of each, and of the closest shape in the library. If one fits the
+wish clearly better, the drones change into it. The library is a good candidate for rare things: of 34 that the model had never seen, the judge
+recognized 21 when the model was alone, 21 when the library was alone, and 26 when the best of both was shown. How much better is "clearly"? I compared it with the judge, a vision model that is 90 times larger, on 379 pictures: from a
 difference of 0.03 on, the judge finds the preferred picture better 6 to 20 times as often as worse.
 
 ## Use it

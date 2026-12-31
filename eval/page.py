@@ -12,6 +12,7 @@ import argparse
 import base64
 import json
 import re
+import socket
 import threading
 import time
 import zlib
@@ -24,7 +25,6 @@ from playwright.sync_api import Page, Route, sync_playwright
 from skyprompt import live
 from skyprompt.settings import ROOT
 
-PORT = 8034
 MEANING = 384  # numbers per name in names.bin
 GPU = ["--enable-unsafe-webgpu", "--enable-gpu", "--ignore-gpu-blocklist", "--use-angle=metal"]
 
@@ -70,9 +70,13 @@ def ask(page: Page, wish: str) -> list[dict[str, Any]]:
     box.fill(wish)
     start = time.perf_counter()
     box.press("Enter")
-    page.wait_for_function(f"(before) => {link} && {link} !== before", arg=before)
+    # Either the drones leave for something new, or the page says that it has no idea.
+    lost = "/no idea|never seen|no safe way|do not fit/.test(document.querySelector('.message').innerText)"
+    page.wait_for_function(f"(before) => ({link} && {link} !== before) || {lost}", arg=before)
     first = page.evaluate(link)
     seconds = [time.perf_counter() - start]
+    if first == before:
+        return []
     page.wait_for_function("!document.querySelector('.show').dataset.thinking")
     page.wait_for_timeout(700)
     looked = page.locator(".looking").count() > 0
@@ -92,25 +96,31 @@ def main() -> None:
     options.add_argument("prompts", choices=["dev", "final", "new", "unseen", "wild"])
     options.add_argument("folder", type=Path)
     options.add_argument("--unseen", action="store_true")
+    options.add_argument("--model", type=Path, default=live.OWN, help="made by training/to_browser.py")
     chosen = options.parse_args()
     chosen.folder.mkdir(parents=True, exist_ok=True)
     prompts = choices.load(chosen.prompts)
-    app = live.create_app(model=live.OWN)
-    server = uvicorn.Server(uvicorn.Config(app, host="127.0.0.1", port=PORT, log_level="error"))
-    threading.Thread(target=server.run, daemon=True).start()
+    app = live.create_app(model=chosen.model)
+    # A port of its own, so that a second test never talks to the server of the first one, and its model.
+    door = socket.create_server(("127.0.0.1", 0))
+    server = uvicorn.Server(uvicorn.Config(app, log_level="error"))
+    threading.Thread(target=server.run, kwargs={"sockets": [door]}, daemon=True).start()
     with sync_playwright() as play:
         browser = play.chromium.launch(channel="chrome", args=GPU)
         page = browser.new_page(viewport={"width": 1280, "height": 800})
         page.set_default_timeout(180_000)
         if chosen.unseen:
             without(page, [prompt["text"] for prompt in prompts])
-        address = f"http://127.0.0.1:{PORT}/"
+        address = f"http://127.0.0.1:{door.getsockname()[1]}/"
         page.goto(address)
         page.evaluate("localStorage.setItem('skyprompt:ai', 'yes')")
         page.reload()
         page.wait_for_selector(".facts [title*='looks at the result']")
         page.locator(".prompt > input[type=text]").click()  # loads the text model for the hints
         page.wait_for_timeout(15_000)
+        served = "fetch('/model/resolve/main/ndarray-cache.json').then((reply) => reply.json())"
+        size = page.evaluate(f"{served}.then((made) => made.metadata.ParamBytes)")
+        print(f"the model in the browser has {size / 1e6:.0f} MB", flush=True)
         for prompt in prompts:
             path = chosen.folder / f"{prompt['id']}.json"
             if path.exists():
@@ -119,6 +129,9 @@ def main() -> None:
             path.write_text(
                 json.dumps({"id": prompt["id"], "prompt": prompt["text"], "versions": versions}, indent=1)
             )
+            if not versions:
+                print(f"{prompt['text']}: no idea", flush=True)
+                continue
             better = " and had a better idea" if len(versions) > 1 else ""
             what = f"looked{better}" if versions[0]["looked"] else "no second look"
             print(f"{prompt['text']}: after {versions[0]['seconds']} s, {what}", flush=True)

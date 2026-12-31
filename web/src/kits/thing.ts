@@ -8,6 +8,7 @@
 //   red text HELLO                                      letters
 import { KITS, readOptions } from './kits.ts';
 import { letters } from './letters.ts';
+import { SHARED, isPhrases } from './lines.ts';
 import { COUNTS, SIZES, buildObject, type Lookup } from './object.ts';
 import { BOTH_HANDS, HATS, PROPS, SKETCHED_PROPS } from './people.ts';
 import type { Vec3 } from '../shape.ts';
@@ -15,7 +16,7 @@ import { ball, hex, isColor, mirroredModel, place, placeModel, tiltedModel, towa
 import { NATURAL, SAID, readPhrases, say, type Options } from './phrases.ts';
 import { RIDES } from './rides.ts';
 import { RecipeError, bounds, isSketch, sketch } from './sketch.ts';
-import { DOING, recolor, withOption } from './variants.ts';
+import { DOING, inPose, recolor } from './variants.ts';
 
 /** Finds the recipe of a known shape by its name. */
 export type Known = (name: string) => string | undefined;
@@ -133,8 +134,9 @@ function readKnown(name: string, phrases: readonly string[], known: Known): [Mod
   const rest: string[] = [];
   for (const phrase of phrases) {
     const pose = POSES[phrase];
-    if (isColor(phrase)) recipe = recipe.includes(',') && Object.hasOwn(SAID, kit) ? recipe : recolor(recipe, phrase);
-    else if (pose) recipe = KITS[kit] && 'pose' in KITS[kit].defaults && KITS[kit].words.pose!.includes(pose) ? withOption(recipe, `pose ${pose}`) : recipe;
+    const does: boolean = isPhrases(recipe.split(/[;\n]/)[0]!) || (KITS[kit] !== undefined && 'pose' in KITS[kit].defaults && KITS[kit].words.pose!.includes(pose ?? ''));
+    if (isColor(phrase)) recipe = recolor(recipe, phrase);
+    else if (pose) recipe = does ? inPose(recipe, pose, phrase) : recipe;
     else rest.push(phrase);
   }
   return [READ.scene(recipe, known), rest];
@@ -168,8 +170,6 @@ function build(kind: string, phrases: string[], known: Known): [Model, rest: str
   return [KITS[name]!.build(options as never), rest];
 }
 
-const SHARED = /^(wearing|holding|carrying|breathing|facing|tilted|upside-down|lying)\b/;
-export const isPhrases = (line: string): boolean => /^(the |object\b|(\S+ )?text )|,/.test(line) && !isSketch(line);
 
 /** Reads one thing: how many, how large, what, and phrases that say more. */
 export function readThing(line: string, known: Known = nothing): Model {

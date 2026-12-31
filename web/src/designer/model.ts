@@ -45,8 +45,11 @@ export class Model {
     this.worker.postMessage(order);
   }
 
-  /** Writes an answer, and says after every word what it has so far. With `daring` at 0 it is always the same one. */
-  async write(question: string, daring: number, signal: AbortSignal, say: (text: string) => void = () => {}): Promise<string> {
+  /**
+   * Writes an answer, and says after every word what it has so far. With `daring` at 0 it is always the same one. Without
+   * `names` it may not use any shape of the library.
+   */
+  async write(question: string, daring: number, signal: AbortSignal, say: (text: string) => void = () => {}, names = true): Promise<string> {
     await this.ready;
     signal.throwIfAborted();
     const id = this.next++;
@@ -59,7 +62,7 @@ export class Model {
         else if (!signal.aborted) say(news.text);
       }),
     );
-    this.tell({ id, question, daring });
+    this.tell({ id, question, daring, names });
     try {
       return await answer;
     } finally {
