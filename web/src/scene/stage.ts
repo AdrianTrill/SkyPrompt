@@ -9,7 +9,8 @@ const EYE = 5; // metres above the water
 const FLOOR = 30; // metres between the water and the lowest drone
 const TEXT_BOX = 0.16; // of the height
 const LAMP = 0.6; // metres, the radius of a drone's light
-const CLOSE_LAMP = 0.075; // metres, when somebody rides along and sees the drones from close by
+const MIRRORED_LAMP = 0.38; // smaller, because the waves stretch it, and phones have to paint all that
+const CLOSE_LAMP = 0.1; // metres, when somebody rides along and sees the drones from close by
 const ALARM = [3.4, 0.05, 0.04] as const; // linear light of a drone that nearly crashed
 const BRIGHT = 1.5; // the outlines shine, and the inside of a shape still has its full color
 
@@ -64,7 +65,7 @@ export class Stage {
   private readonly bodies: Bodies;
   private rider: number | null = null;
   private readonly riding = new Glide(0); // 0 on the shore, 1 on board
-  private readonly seat = { at: new Vector3(), look: new Vector3(), speed: new Vector3(), last: new Vector3(), ahead: new Vector3(0, 0, -1), turn: 0 };
+  private readonly seat = { at: new Vector3(), look: new Vector3(), speed: new Vector3(), last: new Vector3(), ahead: new Vector3(0, 0, -1), turn: 0, side: 1 };
   /** Called with the number of a drone that somebody clicked on. */
   onPick: (drone: number) => void = () => {};
   /** For photos: a fixed camera, turned by some radians, and if plain nothing but the drones. */
@@ -80,7 +81,7 @@ export class Stage {
     this.to = new Float32Array(3 * count);
     const options = { positions: this.positions, colors: this.colors, radius: LAMP, leastPixels: 1.3, twinkle: 0.14 };
     this.drones = new Lights(options);
-    this.reflections = new Lights({ ...options, mirrored: true });
+    this.reflections = new Lights({ ...options, radius: MIRRORED_LAMP, mirrored: true });
     this.bodies = new Bodies(count);
     this.scene.add(this.bodies.mesh, this.drones.mesh);
     this.lake.reflect(this.reflections);
@@ -248,6 +249,22 @@ export class Stage {
     return best;
   }
 
+  /** A drone with a good view: one of many that shine, right in the middle of them. */
+  goodSeat(): number {
+    const { positions, colors } = this;
+    const near = (a: number, b: number) => Math.hypot(positions[a]! - positions[b]!, positions[a + 1]! - positions[b + 1]!, positions[a + 2]! - positions[b + 2]!) < 11;
+    const shines = (i: number) => colors[i]! + colors[i + 1]! + colors[i + 2]! > 0.35;
+    let [best, most] = [0, -1];
+    for (let k = 0; k < 24; k++) {
+      const i = 3 * Math.floor((Math.random() * positions.length) / 3);
+      if (!shines(i)) continue;
+      let friends = 0;
+      for (let j = 0; j < positions.length; j += 3) if (near(i, j) && shines(j)) friends++;
+      if (friends > most) [best, most] = [i / 3, friends];
+    }
+    return best;
+  }
+
   /** Takes a seat on a drone, or goes back to the shore. */
   ride(drone: number | null): void {
     if (drone !== null) {
@@ -255,12 +272,21 @@ export class Stage {
       if (this.rider === null && this.riding.value < 0.02) seat.at.copy(camera.position), camera.getWorldDirection(seat.look).multiplyScalar(60).add(camera.position);
       seat.last.fromArray(this.positions, 3 * drone);
       seat.speed.set(0, 0, 0);
+      seat.turn = 0;
+      seat.side = this.outerSide(seat.last.x);
     }
     this.rider = drone;
     this.riding.goal = drone === null ? 0 : 1;
   }
 
-  /** The camera flies behind the drone. If the drone hovers, it looks at it from the front, with all the others around it. */
+  /** 1 if most drones are left of this place, and -1 if they are right of it. From the outer side one sees most of them. */
+  private outerSide(x: number): number {
+    let middle = 0;
+    for (let i = 0; i < this.positions.length; i += 3) middle += this.positions[i]!;
+    return x > (3 * middle) / this.positions.length ? 1 : -1;
+  }
+
+  /** The camera flies behind the drone. If the drone hovers, it looks past it, along all the others. */
   private followRider(drone: number, seconds: number): void {
     const { seat } = this;
     const at = new Vector3().fromArray(this.positions, 3 * drone);
@@ -271,8 +297,9 @@ export class Stage {
     // Looking straight down there is only dark water, so the view stays near the horizon and leans towards the far shore.
     if (speed > 0.8) seat.ahead.lerp(new Vector3(seat.speed.x, 0.3 * seat.speed.y, seat.speed.z - 0.5 * speed).normalize(), ease(2.5)).normalize();
     const flying = Math.min(1, Math.max(0, (speed - 1) / 6));
-    const turn = seat.turn + (this.calm.matches ? 0.5 : 0.75 * Math.sin(this.clock * 0.21));
-    const around = new Vector3(Math.sin(turn), 0.16 + 0.12 * Math.sin(this.clock * 0.17), Math.cos(turn)).multiplyScalar(4.4);
+    seat.side += (this.outerSide(at.x) - seat.side) * ease(1.2);
+    const turn = seat.turn + seat.side * (1.12 + (this.calm.matches ? 0 : 0.2 * Math.sin(this.clock * 0.21)));
+    const around = new Vector3(Math.sin(turn), 0.1 + 0.08 * Math.sin(this.clock * 0.17), Math.cos(turn)).multiplyScalar(5);
     const behind = seat.ahead.clone().multiplyScalar(-3.1).add(new Vector3(0, 0.8, 0));
     // Whoever follows with a delay stays behind by speed times delay, so aim ahead by the same amount.
     const [follow, turnTo] = [4 + 8 * this.riding.value * flying, 7];
@@ -303,7 +330,7 @@ export class Stage {
       camera.position.lerpVectors(shore, seat.at, aboard);
       camera.quaternion.copy(new Quaternion().slerpQuaternions(view, camera.quaternion, aboard));
     }
-    for (const lights of [this.drones, this.reflections]) lights.radius.value = LAMP * (CLOSE_LAMP / LAMP) ** aboard;
+    this.drones.radius.value = LAMP * (CLOSE_LAMP / LAMP) ** aboard;
     const side = this.side.step(seconds, 0.5);
     if (side > 1e-3) camera.setViewOffset(innerWidth, innerHeight, (side / 2) * innerWidth, 0, innerWidth, innerHeight);
     else if (camera.view?.enabled) camera.clearViewOffset();

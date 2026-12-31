@@ -167,8 +167,8 @@ export class Theater {
     if (aboard !== null) this.onBoard(p[1]!, speed);
   }
 
-  /** Takes the visitor along with a drone, any drone, or back to the shore. */
-  ride(drone: number | null = Math.floor(Math.random() * DRONES)): void {
+  /** Takes the visitor along with a drone, or back to the shore. */
+  ride(drone: number | null = this.stage.goodSeat()): void {
     this.touched ||= drone !== null;
     this.stage.ride(drone);
     setState({ aboard: drone });

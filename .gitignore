@@ -25,6 +25,7 @@ node_modules/
 /web/public/library/
 /web/public/ort/
 /web/public/progress/
+/web/public/skyprompt.mp4
 
 # Python
 __pycache__/

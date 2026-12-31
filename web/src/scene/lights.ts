@@ -80,7 +80,7 @@ export class Lights {
         const x = across.x.mul(across.x).mul(GLOW * GLOW);
         const fade = float(1).sub(across.y.mul(across.y)).max(0);
         const streak = float(1).div(x.mul(1.1).add(1)).mul(fade.mul(fade)).mul(across.x.abs().oneMinus().max(0));
-        return vec4(light.mul(streak).mul(0.05), 1);
+        return vec4(light.mul(streak).mul(0.06), 1);
       }
       const edge = float(0.7).div(size); // crisp at any size, without jagged edges
       const core = smoothstep(edge.add(1), edge.oneMinus(), r);

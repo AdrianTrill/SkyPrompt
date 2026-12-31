@@ -1,0 +1,263 @@
+"""Films the real page for the README: docs/skyprompt.mp4, half a minute with sound, and docs/show.webp.
+
+    cd web && npm run build && cd ..
+    PYTHONPATH=python uv run python scripts/film.py
+
+The page gets a clock of its own that only moves on after every picture, so the film is smooth everywhere.
+Needs Google Chrome and ffmpeg.
+"""
+
+import argparse
+import functools
+import http.server
+import subprocess
+import threading
+import wave
+from pathlib import Path
+
+import numpy as np
+from PIL import Image
+from playwright.sync_api import Page, sync_playwright
+from skyprompt.settings import ROOT
+
+GPU = ["--enable-unsafe-webgpu", "--enable-gpu", "--ignore-gpu-blocklist", "--use-angle=metal"]
+RATE = 44_100  # samples per second
+
+# Chance always decides in the same way, and there is a mouse pointer to look at.
+SETUP = """
+let seed = 5;
+Math.random = () => {
+  seed = (seed * 16807) % 2147483647;
+  return seed / 2147483647;
+};
+addEventListener('DOMContentLoaded', () => {
+  const add = (html) => {
+    const element = document.createElement('div');
+    element.innerHTML = html;
+    document.body.append(element.firstElementChild);
+  };
+  add(`<svg id="film-mouse" viewBox="0 0 24 24" style="position:fixed;z-index:9;left:0;top:0;width:26px;
+    opacity:0;pointer-events:none;filter:drop-shadow(0 1px 3px #000)">
+    <path d="M5 3l14 8-6 1.6L9.6 19z" fill="#fff" stroke="#111" stroke-linejoin="round"/></svg>`);
+  add(`<div id="film-title" style="position:fixed;z-index:8;inset:0;display:grid;place-content:center;
+    justify-items:center;gap:10px;text-align:center;opacity:0;pointer-events:none;
+    text-shadow:0 2px 30px #000,0 0 12px #000"><b style="font:650 54px/1.15 system-ui;letter-spacing:-.02em">
+    </b><span style="font:400 23px system-ui;opacity:.8"></span></div>`);
+});
+"""
+TITLE = """([big, small, seen]) => {
+  const title = document.getElementById('film-title');
+  title.style.background = `radial-gradient(closest-side, rgb(1 3 11 / ${0.62 * seen}), transparent)`;
+  title.style.opacity = seen;
+  title.children[0].textContent = big;
+  title.children[1].textContent = small;
+}"""
+POINT = """([x, y]) => {
+  const mouse = document.getElementById('film-mouse');
+  mouse.style.opacity = 1;
+  mouse.style.transform = `translate(${x - 5}px, ${y - 3}px)`;
+}"""
+# Fades and slides belong to the browser's own clock, so they are moved on by hand.
+STEP = """(ms) => {
+  for (const fade of document.getAnimations()) {
+    if (fade.playState === 'finished') continue;
+    fade.pause();
+    fade.currentTime = (fade.currentTime ?? 0) + ms;
+    if (fade.currentTime >= fade.effect.getComputedTiming().endTime) fade.finish();
+  }
+}"""
+
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, format: str, *args: object) -> None:
+        pass
+
+
+class Film:
+    def __init__(self, page: Page, path: Path, fps: int) -> None:
+        self.page, self.fps, self.frames = page, fps, 0
+        self.arrivals: list[float] = []  # when a shape is finished, in seconds
+        self._flying = True
+        self._mouse = (0.0, 0.0)
+        encode = ["-c:v", "libx264", "-crf", "27", "-preset", "slow", "-pix_fmt", "yuv420p"]
+        source = ["-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(fps), "-i", "-"]
+        self._ffmpeg = subprocess.Popen(
+            ["ffmpeg", "-y", "-loglevel", "error", *source, *encode, str(path)], stdin=subprocess.PIPE
+        )
+
+    @property
+    def seconds(self) -> float:
+        return self.frames / self.fps
+
+    def frame(self) -> None:
+        self.page.clock.run_for(round(1000 / self.fps))
+        self.page.evaluate(STEP, 1000 / self.fps)
+        assert self._ffmpeg.stdin
+        self._ffmpeg.stdin.write(self.page.screenshot(type="jpeg", quality=95))
+        self.frames += 1
+
+    def wait(self, seconds: float) -> None:
+        for _ in range(round(seconds * self.fps)):
+            self.frame()
+
+    def title(self, big: str, small: str, seconds: float, fade: float = 0.5) -> None:
+        count = round(seconds * self.fps)
+        for i in range(count):
+            seen = min(1.0, (i + 1) / (fade * self.fps), (count - i - 1) / (fade * self.fps))
+            self.page.evaluate(TITLE, [big, small, seen])
+            self.frame()
+
+    def click(self, selector: str, seconds: float = 0.7) -> None:
+        box = self.page.locator(selector).first.bounding_box()
+        assert box, f"{selector} is not on the page"
+        to = (box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+        start = self._mouse if any(self._mouse) else (to[0] - 160, to[1] - 190)
+        count = round(seconds * self.fps)
+        for i in range(1, count + 1):
+            k = (i / count) ** 2 * (3 - 2 * i / count)
+            x, y = (a + (b - a) * k for a, b in zip(start, to, strict=True))
+            self.page.evaluate(POINT, [x, y])
+            self.page.mouse.move(x, y)
+            self.frame()
+        self.page.mouse.click(*to)
+        self._mouse = to
+
+    def hide_mouse(self) -> None:
+        self.page.evaluate("document.getElementById('film-mouse').style.opacity = 0")
+        self._mouse = (0.0, 0.0)
+
+    def type(self, text: str) -> None:
+        self.hide_mouse()
+        self.page.locator(".prompt > input[type=text]").focus()
+        for letter in text:
+            self.page.keyboard.type(letter)
+            self.wait(0.04)
+        self.wait(0.25)
+        self.page.keyboard.press("Enter")
+
+    def until_there(self, name: str, longest: float = 9) -> None:
+        """Films until the drones have formed what this title says."""
+        self.wait(1)
+        for _ in range(round(longest * self.fps)):
+            self.frame()
+            closest = self.page.inner_text(".facts output")
+            if name in self.page.inner_text(".caption").lower() and closest == "2.20 m":
+                break
+        self.arrivals.append(self.seconds)
+
+    def finish(self) -> None:
+        assert self._ffmpeg.stdin
+        self._ffmpeg.stdin.close()
+        self._ffmpeg.wait()
+
+
+def story(film: Film) -> None:
+    film.title("Type anything", "and 2,000 drones form it", 3.0)
+    film.type("a cat with a crown on a skateboard")
+    film.until_there("skateboard", 5)
+    film.wait(0.7)
+    film.type("add a moon above it")
+    film.wait(3.2)
+    film.arrivals.append(film.seconds)
+    film.click(".switch", 0.6)  # without the planner
+    film.wait(3.4)
+    film.click(".switch", 0.1)  # with it, the drones go on to the next shape of the programme
+    film.hide_mouse()
+    film.until_there("pirate", 5)
+    film.wait(0.5)
+    film.click(".tools button:first-child", 0.6)  # ride along
+    film.hide_mouse()
+    film.wait(3.6)
+    film.page.keyboard.press("Escape")
+    film.page.evaluate("document.activeElement.blur()")
+    film.wait(1.4)
+    film.arrivals.append(film.seconds)
+    film.title("SkyPrompt", "adriantrill.github.io/SkyPrompt", 2.6, 0.6)
+
+
+def music(path: Path, seconds: float, arrivals: list[float]) -> None:
+    """What the page sounds like: propellers, water, and a chord whenever a shape is finished."""
+    chance = np.random.default_rng(4)
+    t = np.arange(int(seconds * RATE)) / RATE
+    noise = np.cumsum(chance.standard_normal(len(t)))
+    noise -= np.convolve(noise, np.ones(4000) / 4000, "same")
+    out = 0.05 * noise / np.abs(noise).max() * (1 + 0.5 * np.sin(2 * np.pi * 0.13 * t))
+    for pitch in (92, 95, 138, 141, 184, 189, 276):
+        wobble = 1 + 0.004 * np.sin(2 * np.pi * chance.uniform(0.1, 0.4) * t + chance.uniform(0, 6))
+        out += 0.006 * np.sin(2 * np.pi * np.cumsum(pitch * wobble) / RATE)
+    for start in [0.4, *arrivals]:
+        since = np.clip(t - start, 0, None)
+        swell = (1 - np.exp(-since / 0.25)) * np.exp(-since / 2.2) * (t >= start)
+        for k, tone in enumerate((110, 220, 277.18, 329.63, 415.3, 493.88)):
+            out += 0.05 / (1 + 0.25 * k) * swell * np.sin(2 * np.pi * tone * since)
+        for k in range(6):
+            late = np.clip(since - 0.3 - 0.15 * k, 0, None)
+            bell = float(chance.choice([880, 987.77, 1108.73, 1318.51, 1661.22]))
+            out += 0.012 * np.exp(-late / 0.4) * (late > 0) * np.sin(2 * np.pi * bell * late)
+    out *= np.minimum(1, np.minimum(t / 0.8, (seconds - t) / 1.5))
+    samples = (np.clip(out / max(1, np.abs(out).max()), -1, 1) * 0.8 * 32767).astype(np.int16)
+    with wave.open(str(path), "wb") as file:
+        file.setnchannels(1)
+        file.setsampwidth(2)
+        file.setframerate(RATE)
+        file.writeframes(samples.tobytes())
+
+
+def animation(video: Path, path: Path, size: tuple[int, int] = (880, 495), fps: int = 12) -> None:
+    """The same without sound, because GitHub shows pictures in a README, but no videos."""
+    shrink = [
+        "-vf",
+        f"fps={fps},scale={size[0]}:{size[1]}:flags=lanczos",
+        "-f",
+        "rawvideo",
+        "-pix_fmt",
+        "rgb24",
+    ]
+    raw = subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-i", video, *shrink, "-"], check=True, capture_output=True
+    )
+    pixels = np.frombuffer(raw.stdout, np.uint8).reshape(-1, size[1], size[0], 3)
+    first, *others = (Image.fromarray(frame) for frame in pixels)
+    first.save(
+        path, save_all=True, append_images=others, duration=round(1000 / fps), loop=0, quality=58, method=4
+    )
+
+
+def main() -> None:
+    options = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
+    options.add_argument("--fps", type=int, default=30)
+    options.add_argument("--folder", type=Path, default=ROOT / "docs")
+    options.add_argument("--site", type=Path, default=ROOT / "web" / "out")
+    chosen = options.parse_args()
+    serve = functools.partial(Quiet, directory=str(chosen.site))
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), serve)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    silent, sound = (ROOT / "work" / name for name in ("film.mp4", "film.wav"))
+    with sync_playwright() as play:
+        browser = play.chromium.launch(channel="chrome", args=GPU)
+        page = browser.new_page(viewport={"width": 1280, "height": 720}, device_scale_factor=1.5)
+        page.add_init_script(SETUP)
+        page.clock.install()
+        page.goto(f"http://127.0.0.1:{server.server_address[1]}/")
+        for _ in range(400):  # until the drones are on their way
+            page.clock.run_for(30)
+            if page.locator(".show[data-ready]").count():
+                break
+        film = Film(page, silent, chosen.fps)
+        story(film)
+        film.finish()
+        browser.close()
+    music(sound, film.seconds, film.arrivals)
+    video = chosen.folder / "skyprompt.mp4"
+    join = ["-i", str(silent), "-i", str(sound), "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest"]
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", *join, "-movflags", "+faststart", video], check=True
+    )
+    moving = chosen.folder / "show.webp"
+    animation(video, moving)
+    sizes = " and ".join(f"{path.name} {path.stat().st_size / 1e6:.1f} MB" for path in (video, moving))
+    print(f"{film.seconds:.0f} seconds: {sizes}")
+
+
+if __name__ == "__main__":
+    main()

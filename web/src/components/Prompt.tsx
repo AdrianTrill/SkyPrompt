@@ -8,6 +8,9 @@ import { Icon } from './Icon';
 import { Ideas } from './Ideas';
 import { useShow, withTheater } from './useShow';
 
+/** How a change to the shape that is there begins. Nobody who types that wants to see names of shapes. */
+const CHANGE = /^(add|and|bigger|change|give|go|he|her|his|it|its|make|more|no|now|paint|put|remove|she|smaller|take|they|turn|undo|with|without|write)\b/i;
+
 /** Writes examples into the empty text box, letter by letter. */
 function useExample(active: boolean): string {
   const [text, setText] = useState('');
@@ -54,7 +57,7 @@ export function Prompt() {
   const change = (value: string) => {
     setText(value);
     setChosen(-1);
-    if (value.trim().length < 2 || /["“”„«»]/.test(value)) return setSuggestions([]);
+    if (value.trim().length < (changeable ? 4 : 2) || /["“”„«»]/.test(value) || (changeable && CHANGE.test(value.trim()))) return setSuggestions([]);
     withTheater((theater) => setSuggestions(theater.library.suggest(value, 6)));
   };
   const leave = () => {

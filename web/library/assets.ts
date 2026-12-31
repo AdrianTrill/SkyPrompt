@@ -8,8 +8,9 @@ const copy = (from: string, to: string, wanted: RegExp) => {
   for (const file of readdirSync(source).filter((name) => wanted.test(name))) copyFileSync(new URL(file, source), new URL(file, target));
 };
 
-/** The program that runs the small text model, and the pictures of how the project got better. */
+/** The program that runs the small text model, the film, and the pictures of how the project got better. */
 export function copyAssets(): void {
   copy('node_modules/onnxruntime-web/dist/', 'public/ort/', /^ort-wasm-simd-threaded\.(mjs|wasm)$/);
+  copy('../docs/', 'public/', /^skyprompt\.mp4$/);
   copy('../docs/progress/', 'public/progress/', /^(sky|designs-short|redrawn-short)\.jpg$/);
 }

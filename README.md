@@ -4,7 +4,9 @@
 
 ### [Open it: adriantrill.github.io/SkyPrompt](https://adriantrill.github.io/SkyPrompt/)
 
-[![A dragon, a cat with a crown on a skateboard, and "hello world", formed by 2,000 drones above a lake](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
+[![2,000 drones form a dragon, a cat with a crown on a skateboard, and a pirate ship above a lake](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
+
+[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (28 seconds)
 
 There is nothing to install and no server: everything runs in your browser. Try
 
