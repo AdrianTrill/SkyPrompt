@@ -19,6 +19,9 @@ declare module '*/build/skyprompt.js' {
     _sky_closest_in_shape(): number;
 
     _sky_plan(from: number, drones: number): number;
+    _sky_plan_nothing(from: number, drones: number): number;
+    _sky_crash_of(): number;
+    _sky_crash_times(): number;
     _sky_total(): number;
     _sky_proven_minimum(): number;
     _sky_closest_in_flight(): number;

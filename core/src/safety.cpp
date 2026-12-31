@@ -1,6 +1,7 @@
 #include "safety.h"
 
 #include <algorithm>
+#include <cmath>
 #include <limits>
 #include <numeric>
 #include <vector>
@@ -45,6 +46,30 @@ Approach closest_in_flight(std::span<const Vec3> from, std::span<const Vec3> to)
   }
   const float squared = std::min({lowest[0], lowest[1], lowest[2], lowest[3]});
   return {std::sqrt(squared), close[0] + close[1] + close[2] + close[3]};
+}
+
+std::vector<NearCrash> near_crashes(std::span<const Vec3> from, std::span<const Vec3> to) {
+  const int n = int(std::min(from.size(), to.size()));
+  constexpr float kClose = kTooClose * kTooClose;
+  std::vector<NearCrash> found;
+  for (int i = 0; i < n; i++) {
+    const Vec3 p = from[i], move = to[i] - from[i];
+    for (int j = i + 1; j < n; j++) {
+      const Vec3 d = from[j] - p, e = (to[j] - from[j]) - move;
+      const float toward = -dot(d, e), speed = dot(e, e), apart = dot(d, d) - kClose;
+      if (apart <= 0) {
+        found.push_back({0, i, j});
+        continue;
+      }
+      // The moment when the distance between them has shrunk to kTooClose.
+      const float reach = toward * toward - speed * apart;
+      if (toward <= 0 || reach <= 0) continue;
+      const float at = (toward - std::sqrt(reach)) / speed;
+      if (at <= 1) found.push_back({at, i, j});
+    }
+  }
+  std::sort(found.begin(), found.end(), [](const NearCrash& a, const NearCrash& b) { return a.at < b.at; });
+  return found;
 }
 
 ClosestPair closest_pair(std::span<const Vec3> positions) {

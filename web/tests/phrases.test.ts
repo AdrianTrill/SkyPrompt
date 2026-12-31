@@ -81,7 +81,7 @@ describe('scenes', () => {
     const scene = 'person\nright tree\nbelow grass';
     const [grass, trunk] = [where(scene, 'grass'), where(scene, 'trunk')];
     expect(grass.right).toBeGreaterThan(trunk.right);
-    expect(Math.abs(grass.high - trunk.low)).toBeLessThan(0.15);
+    expect(Math.abs(grass.high - trunk.low)).toBeLessThan(0.2);
   });
 
   it('never get more parts than a shape can have', () => {

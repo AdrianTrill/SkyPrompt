@@ -6,6 +6,7 @@ import { readExamples } from '../../training/read';
 import { spell } from '../src/designer/answer';
 import { cook } from '../src/kits/recipe';
 import { followUp, inOne, readable } from '../src/match/change';
+import { changes } from '../src/match/ideas';
 import { simply } from '../src/match/simply';
 import { Library } from '../src/match/library';
 
@@ -14,8 +15,19 @@ const library = Library.from([
   [['cat'], 'Animals', 'beast legs .5 .14 tail up color orange'],
   [['heart', 'red heart'], 'Signs and symbols', HEART],
   [['teddy bear'], 'Things', 'cub color brown'],
+  [['king'], 'People', 'person outfit robe color red;wears crown;holds staff gold'],
   [['two friends'], 'Stories', 'person, waving, red shirt\nright person, blue shirt, facing left'],
 ]);
+
+describe('suggested changes', () => {
+  it.each(['cat', 'heart', 'teddy bear', 'two friends', 'king'])('all work for a %s', (name) => {
+    const { recipe } = library.named(name)!;
+    const found = [...changes(name, recipe, library)].filter((change) => change !== undefined);
+    expect(found.length).toBeGreaterThan(1);
+    for (const change of found) expect(followUp(change, recipe), change).toBe('change'); // or the page would take it for a new wish
+    if (name === 'king') expect(found.filter((change) => change.startsWith('give'))).toEqual([]); // he has all he needs
+  });
+});
 
 describe('talking about what is in the sky', () => {
   it.each([

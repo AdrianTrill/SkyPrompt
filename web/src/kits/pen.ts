@@ -75,6 +75,28 @@ export function panel(name: string, color: string, corners: readonly Point[], ex
   return { kind: 'panel', ...common(name, color, extra), corners: corners.map(vec), ...(extra.smooth && { smooth: true }) };
 }
 
+/** A smooth outline through these points. */
+export const smooth = (name: string, color: string, corners: readonly Point[], extra: Extra = {}): Piece => panel(name, color, corners, { ...extra, smooth: true });
+/** A flat ellipse, with bumps if one wants curls or fur. */
+export function blob(name: string, color: string, [x, y, z = 0]: Point, [w, h]: Point, turn = 0, extra: Extra = {}, bumps = 0): Piece {
+  const count = bumps ? 30 : 10;
+  const t = (turn * Math.PI) / 180;
+  return smooth(name, color, Array.from({ length: count }, (_, k): Point => {
+    const a = (2 * Math.PI * k) / count;
+    const r = 1 + bumps * (k % 2 ? -1 : 1 + 0.5 * Math.sin(5 * k));
+    const [u, v] = [(w / 2) * r * Math.cos(a), (h / 2) * r * Math.sin(a)];
+    return [x + u * Math.cos(t) - v * Math.sin(t), y + u * Math.sin(t) + v * Math.cos(t), z];
+  }), extra);
+}
+/** A flat strip with round ends along a bent line. Every point has its own width. */
+export function strip(name: string, color: string, line: readonly Point[], widths: readonly number[], extra: Extra = {}): Piece {
+  const last = line.length - 1;
+  const way = (i: number) => { const [a, b] = [line[Math.max(0, i - 1)]!, line[Math.min(last, i + 1)]!]; return Math.atan2(b[1] - a[1], b[0] - a[0]); };
+  const beside = (i: number, turn: number): Point => [line[i]![0] + (Math.cos(way(i) + turn) * widths[i]!) / 2, line[i]![1] + (Math.sin(way(i) + turn) * widths[i]!) / 2, line[i]![2] ?? 0];
+  const [left, right] = [line.map((_, i) => beside(i, Math.PI / 2)), line.map((_, i) => beside(i, -Math.PI / 2))];
+  return smooth(name, color, [beside(0, Math.PI), ...left, beside(last, 0), ...right.reverse()], extra);
+}
+
 export const spin = (at: Point, turns = 1): Move => ({ type: 'spin', axis: [0, 0, 1], pivot: vec(at), turns });
 export const swing = (at: Point, angle: number, start = 0, times = 1): Move => ({
   type: 'swing', axis: [0, 0, 1], pivot: vec(at), angle, ...(times !== 1 && { times }), ...(start !== 0 && { start }),
@@ -180,11 +202,31 @@ export function tiltedModel(m: Model, degrees: number): Model {
   return { ...m, pieces: tilted(m.pieces, degrees, [0, 0]), head: { ...m.head, at: turn(m.head.at) }, back: turn(m.back), hand: turn(m.hand) };
 }
 
-const LINE = 0.09; // a line of drones takes as much room as a strip of this width
+const LINE = 0.06; // a line of drones takes about as much room as a strip of this width, if the whole shape is 4 wide
 const distance = (a: Vec3, b: Vec3) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 
+/** The outline of something flat. A smooth one is the same curve that the core draws through the corners. */
+export function outlineOf({ corners, smooth: round }: Extract<Piece, { kind: 'panel' }>): readonly Vec3[] {
+  if (!round) return corners;
+  const count = corners.length;
+  return corners.flatMap((_, i) => {
+    const p = [-1, 0, 1, 2].map((k) => corners[(i + k + count) % count]!) as [Vec3, Vec3, Vec3, Vec3];
+    const t = [0, 0, 0, 0];
+    for (let k = 1; k < 4; k++) t[k] = t[k - 1]! + Math.max(Math.sqrt(distance(p[k]!, p[k - 1]!)), 1e-3);
+    const between = (a: Vec3, b: Vec3, from: number, to: number, at: number): Vec3 => {
+      const k = (at - t[from]!) / (t[to]! - t[from]!);
+      return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+    };
+    return [0, 1, 2, 3].map((step) => {
+      const at = t[1]! + ((t[2]! - t[1]!) * step) / 4;
+      const [a, b, c] = [between(p[0], p[1], 0, 1, at), between(p[1], p[2], 1, 2, at), between(p[2], p[3], 2, 3, at)];
+      return between(between(a, b, 0, 2, at), between(b, c, 1, 3, at), 1, 2, at);
+    });
+  });
+}
+
 /** The surface that the drones of a piece have to cover, with all its copies. */
-export function area(piece: Piece): number {
+export function area(piece: Piece, line = LINE): number {
   const times = (piece.copies?.count ?? 1) * (piece.mirror ? 2 : 1);
   switch (piece.kind) {
     case 'ball': {
@@ -197,22 +239,22 @@ export function area(piece: Piece): number {
     }
     case 'tube':
     case 'cone': {
-      const line = [piece.from, ...(piece.via ?? []), piece.to];
-      const length = line.reduce((sum, p, i) => sum + (i > 0 ? distance(p, line[i - 1]!) : 0), 0);
+      const points = [piece.from, ...(piece.via ?? []), piece.to];
+      const length = points.reduce((sum, p, i) => sum + (i > 0 ? distance(p, points[i - 1]!) : 0), 0);
       const end = piece.kind === 'cone' ? 0 : (piece.end_radius ?? piece.radius);
-      return times * length * Math.max(LINE, Math.PI * (piece.radius + end));
+      return times * length * Math.max(line, Math.PI * (piece.radius + end));
     }
     case 'ring': {
       const turn = piece.arc ? (piece.arc[1] - piece.arc[0]) / 360 : 1;
-      return times * 2 * Math.PI * piece.radius * turn * Math.max(LINE, Math.PI * piece.thickness);
+      return times * 2 * Math.PI * piece.radius * turn * Math.max(line, Math.PI * piece.thickness);
     }
     case 'panel': {
-      const c = piece.corners;
+      const c = outlineOf(piece);
       const [x, y, z] = [0, 1, 2].map((k) => {
         const [i, j] = [(k + 1) % 3, (k + 2) % 3];
         return c.reduce((sum, p, n) => sum + p[i]! * c[(n + 1) % c.length]![j]! - c[(n + 1) % c.length]![i]! * p[j]!, 0) / 2;
       }) as [number, number, number];
-      return times * Math.max(0.01, Math.hypot(x, y, z));
+      return times * Math.max(1e-4, Math.hypot(x, y, z));
     }
   }
 }
@@ -222,13 +264,22 @@ const tidy = (value: Record<string, unknown>): Record<string, unknown> =>
   Object.fromEntries(Object.entries(value).map(([key, v]) => [key, v !== null && typeof v === 'object' && !Array.isArray(v) ? tidy(v as Record<string, unknown>) : round(v)]));
 
 /** Shares out the drones and rounds all numbers, which makes the shape short enough for a link. */
-export function finish(name: string, pieces: readonly Piece[]): Shape {
-  const wanted = pieces.map((piece) => piece.share * area(piece));
-  const all = wanted.reduce((a, b) => a + b, 0);
-  return { name, parts: pieces.map((piece, i) => ({ ...tidy(solid(piece) as unknown as Record<string, unknown>), share: Math.max(0.2, Math.round((1000 * wanted[i]!) / all) / 10) }) as unknown as Part) };
+export function finish(name: string, all: readonly Piece[]): Shape {
+  const pieces = all.map(solid);
+  const isLine = (piece: Piece) => (piece.kind === 'tube' && !piece.radius && !piece.end_radius) || (piece.kind === 'ring' && !piece.thickness);
+  // A line needs one drone after the other, so how many it gets depends on how close they are in this shape.
+  let line = LINE;
+  let wanted: number[] = [];
+  for (let round = 0; round < 4; round++) {
+    wanted = pieces.map((piece) => (isLine(piece) ? Math.min(piece.share, 1.25) : piece.share) * area(piece, line));
+    line = Math.sqrt((0.87 * wanted.reduce((a, b) => a + b, 0)) / 2000);
+  }
+  const sum = wanted.reduce((a, b) => a + b, 0);
+  return { name, parts: pieces.map((piece, i) => ({ ...tidy(piece as unknown as Record<string, unknown>), share: Math.max(0.1, Math.round((1000 * wanted[i]!) / sum) / 10) }) as unknown as Part) };
 }
-/** What is tiny in a large scene would be rounded to nothing. */
+/** What is tiny in a large scene would be rounded to nothing, and a pipe thinner than a drone needs is a line. */
 const solid = (piece: Piece): Piece =>
   piece.kind === 'ball' || piece.kind === 'box' ? { ...piece, size: piece.size.map((side) => Math.max(0.01, side)) as unknown as typeof piece.size }
-  : piece.kind === 'ring' ? { ...piece, radius: Math.max(0.01, piece.radius) }
+  : piece.kind === 'ring' ? { ...piece, radius: Math.max(0.01, piece.radius), thickness: piece.thickness < 0.05 ? 0 : piece.thickness }
+  : piece.kind === 'tube' && Math.max(piece.radius, piece.end_radius ?? 0) < 0.025 ? { ...piece, radius: 0, ...(piece.end_radius !== undefined && { end_radius: 0 }) }
   : piece;

@@ -21,8 +21,8 @@ export class PlannerClient {
   }
 
   /** The plan is null if the shape has no room for the drones. */
-  plan(from: Float32Array, target: Target): Promise<Plan | null> {
-    const request: PlanRequest = { id: this.next++, from, target };
+  plan(from: Float32Array, target: Target, careful = true): Promise<Plan | null> {
+    const request: PlanRequest = { id: this.next++, from, target, careful };
     return new Promise((resolve, reject) => {
       this.waiting.set(request.id, { resolve, reject });
       this.worker.postMessage(request);

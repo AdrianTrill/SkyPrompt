@@ -64,7 +64,20 @@ describe('a whole show in the browser build', () => {
     });
     let hash = 2166136261;
     for (const byte of new Uint8Array(planner.form(500, shape)!.spots.buffer)) hash = Math.imul(hash ^ byte, 16777619);
-    expect(hash >>> 0).toBe(1320145979);
+    expect(hash >>> 0).toBe(894448000);
+  });
+
+  it('counts what goes wrong without the planner', () => {
+    show.restart();
+    const from = show.stop();
+    const [careful, careless] = [planner.plan(from, parts(motorcycle))!, planner.plan(from, parts(motorcycle), false)!];
+    expect(careful.crashes).toBeUndefined();
+    const { of, times } = careless.crashes!;
+    expect(times).toHaveLength(careful.unplannedNearCrashes);
+    expect(careless.nearCrashes).toBe(times.length);
+    expect([...times]).toEqual([...times].sort((a, b) => a - b));
+    expect(Math.min(...of)).toBe(times[0]);
+    expect([...careless.spots].sort((a, b) => a - b)).toEqual([...careful.spots].sort((a, b) => a - b)); // the same shape in the end
   });
 
   it('refuses shapes that make no sense', () => {

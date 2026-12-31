@@ -3,22 +3,19 @@
 import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react';
 import type { Entry } from '../match/library';
+import { EXAMPLES } from '../match/ideas';
 import { Icon } from './Icon';
+import { Ideas } from './Ideas';
 import { useShow, withTheater } from './useShow';
 
-const EXAMPLES = ['a wizard fighting a dragon', 'a phone crying because its battery is empty', '"marry me"', 'a cat with a crown on a skateboard', 'storm in a teacup', 'happy birthday anna', 'when pigs fly', 'an astronaut riding a horse', 'a trash can monster', 'a man proposing to his girlfriend'];
-
-/** What one can say to a shape that is there. */
-const CHANGES = ['make it blue', 'add a moon above it', 'give it a crown', 'put it on a skateboard', 'write hello above it', 'make it rain', 'turn it around', 'undo'];
-
 /** Writes examples into the empty text box, letter by letter. */
-function useExample(active: boolean, examples: readonly string[]): string {
+function useExample(active: boolean): string {
   const [text, setText] = useState('');
   useEffect(() => {
     if (!active) return;
     let [example, letters, timer] = [0, 0, 0];
     const type = () => {
-      const all = examples[example % examples.length]!;
+      const all = EXAMPLES[example % EXAMPLES.length]!;
       setText(all.slice(0, letters));
       const done = letters++ >= all.length;
       if (done) [example, letters] = [example + 1, 0];
@@ -26,7 +23,7 @@ function useExample(active: boolean, examples: readonly string[]): string {
     };
     type();
     return () => clearTimeout(timer);
-  }, [active, examples]);
+  }, [active]);
   return active ? text : '';
 }
 
@@ -39,7 +36,7 @@ export function Prompt() {
   const [chosen, setChosen] = useState(-1);
   const last = useRef('');
   const { changeable } = useShow();
-  const example = useExample(!text && !focused, changeable ? CHANGES : EXAMPLES);
+  const example = useExample(!text && !focused && !changeable);
   const router = useRouter();
   const home = usePathname() === '/';
 
@@ -92,41 +89,44 @@ export function Prompt() {
   };
 
   return (
-    <form className="prompt" onSubmit={submit}>
-      {focused && suggestions.length > 0 && (
-        <ul className="suggestions" id="suggestions" role="listbox" aria-label="Shapes">
-          {suggestions.map((entry, i) => (
-            <li key={entry.index} id={`suggestion-${i}`} role="option" aria-selected={i === chosen} onPointerDown={(event) => (event.preventDefault(), pick(entry))}>
-              {entry.names[0]}
-            </li>
-          ))}
-        </ul>
-      )}
-      <input
-        ref={input} type="text" value={text} maxLength={200} autoComplete="off" autoCapitalize="none" spellCheck={false} enterKeyHint="go"
-        role="combobox" aria-expanded={focused && suggestions.length > 0} aria-controls="suggestions" aria-activedescendant={chosen >= 0 ? `suggestion-${chosen}` : undefined}
-        aria-label="What should the drones form?" placeholder={!focused ? example : changeable ? 'Type anything, or “make it blue”' : 'Type anything, or "text in quotes"'}
-        onChange={(event) => change(event.target.value)} onKeyDown={move}
-        onFocus={(event) => (setFocused(true), event.target.select(), withTheater((theater) => theater.expectWords()))} onBlur={() => setFocused(false)}
-      />
-      <button type="button" title="Surprise me" aria-label="Surprise me" onClick={() => (setText(''), withTheater((theater) => theater.surprise()), !home && router.push('/'))}>
-        <Icon name="surprise" />
-      </button>
-      <button type="button" title="Use a picture" aria-label="Use a picture" onClick={() => file.current?.click()}>
-        <Icon name="picture" />
-      </button>
-      <button type="submit" className="go" title="Fly" aria-label="Fly" disabled={!text.trim()}>
-        <Icon name="go" />
-      </button>
-      <input
-        ref={file} type="file" accept="image/*" hidden
-        onChange={(event) => {
-          const picture = event.target.files?.[0];
-          withTheater((theater) => theater.picture(picture));
-          event.target.value = '';
-          leave();
-        }}
-      />
-    </form>
+    <>
+      <Ideas onPick={leave} />
+      <form className="prompt" onSubmit={submit}>
+        {focused && suggestions.length > 0 && (
+          <ul className="suggestions" id="suggestions" role="listbox" aria-label="Shapes">
+            {suggestions.map((entry, i) => (
+              <li key={entry.index} id={`suggestion-${i}`} role="option" aria-selected={i === chosen} onPointerDown={(event) => (event.preventDefault(), pick(entry))}>
+                {entry.names[0]}
+              </li>
+            ))}
+          </ul>
+        )}
+        <input
+          ref={input} type="text" value={text} maxLength={200} autoComplete="off" autoCapitalize="none" spellCheck={false} enterKeyHint="go"
+          role="combobox" aria-expanded={focused && suggestions.length > 0} aria-controls="suggestions" aria-activedescendant={chosen >= 0 ? `suggestion-${chosen}` : undefined}
+          aria-label="What should the drones form?" placeholder={focused ? (changeable ? 'A new wish, or a change' : 'Anything, or "in quotes"') : changeable ? 'What next?' : example}
+          onChange={(event) => change(event.target.value)} onKeyDown={move}
+          onFocus={(event) => (setFocused(true), event.target.select(), withTheater((theater) => theater.expectWords()))} onBlur={() => setFocused(false)}
+        />
+        <button type="button" title="Surprise me" aria-label="Surprise me" onClick={() => (setText(''), withTheater((theater) => theater.surprise()), !home && router.push('/'))}>
+          <Icon name="surprise" />
+        </button>
+        <button type="button" title="Use a picture" aria-label="Use a picture" onClick={() => file.current?.click()}>
+          <Icon name="picture" />
+        </button>
+        <button type="submit" className="go" title="Fly" aria-label="Fly" disabled={!text.trim()}>
+          <Icon name="go" />
+        </button>
+        <input
+          ref={file} type="file" accept="image/*" hidden
+          onChange={(event) => {
+            const picture = event.target.files?.[0];
+            withTheater((theater) => theater.picture(picture));
+            event.target.value = '';
+            leave();
+          }}
+        />
+      </form>
+    </>
   );
 }

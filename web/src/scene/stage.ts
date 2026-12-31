@@ -1,12 +1,17 @@
 // The renderer, the camera and the drones on screen.
-import { NoToneMapping, PerspectiveCamera, Scene, WebGPURenderer } from 'three/webgpu';
+import { NoToneMapping, PerspectiveCamera, Quaternion, Scene, Vector3, WebGPURenderer } from 'three/webgpu';
 import type { Plan } from '../core/core';
+import { Bodies } from './bodies';
 import { Lake } from './lake';
 import { Lights } from './lights';
 
 const EYE = 5; // metres above the water
 const FLOOR = 30; // metres between the water and the lowest drone
 const TEXT_BOX = 0.16; // of the height
+const LAMP = 0.6; // metres, the radius of a drone's light
+const CLOSE_LAMP = 0.075; // metres, when somebody rides along and sees the drones from close by
+const ALARM = [3.4, 0.05, 0.04] as const; // linear light of a drone that nearly crashed
+const BRIGHT = 1.5; // the outlines shine, and the inside of a shape still has its full color
 
 /** sRGB to linear light. */
 const linear = (c: number) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
@@ -53,6 +58,15 @@ export class Stage {
   /** Shares of the screen that are covered: by the text box at the bottom, and by a panel at the right. */
   private covered = TEXT_BOX;
   private readonly side = new Glide(0);
+  /** When every drone comes too close to another one, as a share of the flight. Only without the planner. */
+  private alarm: Float32Array | null = null;
+  private calming = 0; // how much of the red is left after such a flight
+  private readonly bodies: Bodies;
+  private rider: number | null = null;
+  private readonly riding = new Glide(0); // 0 on the shore, 1 on board
+  private readonly seat = { at: new Vector3(), look: new Vector3(), speed: new Vector3(), last: new Vector3(), ahead: new Vector3(0, 0, -1), turn: 0 };
+  /** Called with the number of a drone that somebody clicked on. */
+  onPick: (drone: number) => void = () => {};
   /** For photos: a fixed camera, turned by some radians, and if plain nothing but the drones. */
   photo: { turn: number; plain: boolean } | null = null;
 
@@ -64,10 +78,11 @@ export class Stage {
     this.colors = new Float32Array(3 * count);
     this.from = new Float32Array(3 * count);
     this.to = new Float32Array(3 * count);
-    const options = { positions: this.positions, colors: this.colors, radius: 0.38, leastPixels: 1.2, twinkle: 0.14 };
+    const options = { positions: this.positions, colors: this.colors, radius: LAMP, leastPixels: 1.3, twinkle: 0.14 };
     this.drones = new Lights(options);
     this.reflections = new Lights({ ...options, mirrored: true });
-    this.scene.add(this.drones.mesh);
+    this.bodies = new Bodies(count);
+    this.scene.add(this.bodies.mesh, this.drones.mesh);
     this.lake.reflect(this.reflections);
     for (let i = 0; i < count; i++) this.to.set([0.5, 0.72, 1], 3 * i);
     this.from.set(this.to);
@@ -103,13 +118,15 @@ export class Stage {
   /** Called when a flight begins: where the lights and the camera should go. */
   aim(plan: Plan): void {
     const { positions, colors, from, to } = this;
+    this.alarm = plan.crashes?.of ?? null;
+    this.calming = 1;
     from.set(colors);
     let top = 0;
     let bottom = Infinity;
     for (let i = 0; i < positions.length; i += 3) {
       top = Math.max(top, plan.spots[i + 1]!);
       bottom = Math.min(bottom, plan.spots[i + 1]!);
-      for (let k = 0; k < 3; k++) to[i + k] = linear(plan.colors[i + k]!) * plan.lights[i / 3]!;
+      for (let k = 0; k < 3; k++) to[i + k] = BRIGHT * linear(plan.colors[i + k]!) * plan.lights[i / 3]!;
     }
     const first = !this.box;
     this.box = { bottom, top, spots: plan.spots };
@@ -121,6 +138,12 @@ export class Stage {
     }
   }
 
+  /** The drones are back on the ground, where their lights are low. */
+  land(): void {
+    for (let i = 0; i < this.colors.length; i += 3) this.colors.set([0.1, 0.15, 0.22], i);
+    this.alarm = null;
+  }
+
   /** Draws the drones where the show says they are. flown is 0 to 1. */
   draw(positions: Float32Array, flown: number, seconds: number): void {
     this.positions.set(positions);
@@ -130,12 +153,16 @@ export class Stage {
     // Lights sink a little on the way and swell on arrival, which makes the shape pop.
     const level = 1 - 0.35 * Math.sin(Math.PI * flown) ** 2;
     for (let i = 0; i < this.colors.length; i++) this.colors[i] = (this.from[i]! + (this.to[i]! - this.from[i]!) * blend) * level;
+    if (this.alarm) this.paintAlarm(this.alarm, flown, seconds);
+    if (this.rider !== null) this.colors.set([1.2, 1.3, 1.5], 3 * this.rider); // so that one doesn't lose sight of it
     this.drones.update('colors');
     this.reflections.update('colors');
 
     this.clock += seconds;
     this.lake.time.value = this.clock;
     this.moveCamera(seconds);
+    this.bodies.mesh.visible = this.riding.value > 0.02;
+    if (this.bodies.mesh.visible) this.bodies.show(this.positions, this.colors);
     const plain = this.photo?.plain ?? false;
     if (this.photo) this.drones.twinkle.value = 0; // the same shape must always give the same photo
     this.lake.show(!plain);
@@ -195,6 +222,64 @@ export class Stage {
     return [far, pitch];
   }
 
+  /** Drones that nearly crashed flash, and stay red until all have arrived. */
+  private paintAlarm(alarm: Float32Array, flown: number, seconds: number): void {
+    if (flown >= 1) this.calming = Math.max(0, this.calming - seconds / 3);
+    for (let i = 0; i < alarm.length; i++) {
+      if (alarm[i]! > flown) continue;
+      const flash = 1 + 2.5 * Math.exp(-22 * (flown - alarm[i]!));
+      for (let k = 0; k < 3; k++) this.colors[3 * i + k] = this.colors[3 * i + k]! * (1 - this.calming) + ALARM[k]! * flash * this.calming;
+    }
+    if (this.calming === 0) this.alarm = null;
+  }
+
+  /** The drone nearest to a point on the screen, if there is one close by. */
+  private droneAt(x: number, y: number, reach: number): number | null {
+    const { camera, positions } = this;
+    const p = new Vector3();
+    let [best, nearest]: [number | null, number] = [null, reach];
+    for (let i = 0; i < positions.length; i += 3) {
+      if (this.colors[i]! + this.colors[i + 1]! + this.colors[i + 2]! < 0.1) continue; // nobody can click on what is dark
+      p.set(positions[i]!, positions[i + 1]!, positions[i + 2]!).project(camera);
+      if (p.z > 1) continue;
+      const away = Math.hypot(((p.x + 1) / 2) * innerWidth - x, ((1 - p.y) / 2) * innerHeight - y);
+      if (away < nearest) [best, nearest] = [i / 3, away];
+    }
+    return best;
+  }
+
+  /** Takes a seat on a drone, or goes back to the shore. */
+  ride(drone: number | null): void {
+    if (drone !== null) {
+      const { seat, camera } = this;
+      if (this.rider === null && this.riding.value < 0.02) seat.at.copy(camera.position), camera.getWorldDirection(seat.look).multiplyScalar(60).add(camera.position);
+      seat.last.fromArray(this.positions, 3 * drone);
+      seat.speed.set(0, 0, 0);
+    }
+    this.rider = drone;
+    this.riding.goal = drone === null ? 0 : 1;
+  }
+
+  /** The camera flies behind the drone. If the drone hovers, it looks at it from the front, with all the others around it. */
+  private followRider(drone: number, seconds: number): void {
+    const { seat } = this;
+    const at = new Vector3().fromArray(this.positions, 3 * drone);
+    const ease = (rate: number) => 1 - Math.exp(-rate * seconds);
+    if (seconds > 0) seat.speed.lerp(at.clone().sub(seat.last).divideScalar(seconds), ease(5));
+    seat.last.copy(at);
+    const speed = seat.speed.length();
+    // Looking straight down there is only dark water, so the view stays near the horizon and leans towards the far shore.
+    if (speed > 0.8) seat.ahead.lerp(new Vector3(seat.speed.x, 0.3 * seat.speed.y, seat.speed.z - 0.5 * speed).normalize(), ease(2.5)).normalize();
+    const flying = Math.min(1, Math.max(0, (speed - 1) / 6));
+    const turn = seat.turn + (this.calm.matches ? 0.5 : 0.75 * Math.sin(this.clock * 0.21));
+    const around = new Vector3(Math.sin(turn), 0.16 + 0.12 * Math.sin(this.clock * 0.17), Math.cos(turn)).multiplyScalar(4.4);
+    const behind = seat.ahead.clone().multiplyScalar(-3.1).add(new Vector3(0, 0.8, 0));
+    // Whoever follows with a delay stays behind by speed times delay, so aim ahead by the same amount.
+    const [follow, turnTo] = [4 + 8 * this.riding.value * flying, 7];
+    seat.at.lerp(at.clone().add(around.lerp(behind, flying)).addScaledVector(seat.speed, this.riding.value / follow), ease(follow));
+    seat.look.lerp(at.clone().addScaledVector(seat.ahead, 1.2 * flying).addScaledVector(seat.speed, 1 / turnTo).add(new Vector3(0, -0.3, 0)), ease(turnTo));
+  }
+
   private moveCamera(seconds: number): void {
     const { camera } = this;
     if (this.photo) {
@@ -208,6 +293,17 @@ export class Stage {
     const pitch = this.pitch.step(seconds, 1.6);
     camera.position.set(distance * Math.sin(turn), EYE, distance * Math.cos(turn));
     camera.rotation.set(pitch, turn, 0, 'YXZ');
+    if (this.rider !== null) this.followRider(this.rider, seconds);
+    const aboard = this.riding.step(seconds, 1.1);
+    if (aboard > 1e-3) {
+      const { seat } = this;
+      const [shore, view] = [camera.position.clone(), camera.quaternion.clone()];
+      camera.position.copy(seat.at);
+      camera.lookAt(seat.look);
+      camera.position.lerpVectors(shore, seat.at, aboard);
+      camera.quaternion.copy(new Quaternion().slerpQuaternions(view, camera.quaternion, aboard));
+    }
+    for (const lights of [this.drones, this.reflections]) lights.radius.value = LAMP * (CLOSE_LAMP / LAMP) ** aboard;
     const side = this.side.step(seconds, 0.5);
     if (side > 1e-3) camera.setViewOffset(innerWidth, innerHeight, (side / 2) * innerWidth, 0, innerWidth, innerHeight);
     else if (camera.view?.enabled) camera.clearViewOffset();
@@ -226,7 +322,7 @@ export class Stage {
     const focal = down / 2 / Math.tan((this.camera.fov * Math.PI) / 360);
     this.drones.focal.value = focal;
     this.lake.setFocal(focal);
-    for (const lights of [this.drones]) lights.leastPixels.value = 1.2 * this.pixelRatio;
+    for (const lights of [this.drones]) lights.leastPixels.value = 1.3 * this.pixelRatio;
     this.frame();
   }
 
@@ -242,13 +338,21 @@ export class Stage {
 
   private listen(canvas: HTMLCanvasElement): void {
     let last: number | null = null;
+    let down = { x: 0, y: 0, at: 0 };
     canvas.addEventListener('pointerdown', (event) => {
       last = event.clientX;
+      down = { x: event.clientX, y: event.clientY, at: event.timeStamp };
       canvas.setPointerCapture(event.pointerId);
+    });
+    canvas.addEventListener('pointerup', (event) => {
+      if (event.timeStamp - down.at > 400 || Math.hypot(event.clientX - down.x, event.clientY - down.y) > 8) return; // that was a drag
+      const drone = this.droneAt(event.clientX, event.clientY, event.pointerType === 'mouse' ? 26 : 44);
+      if (drone !== null) this.onPick(drone);
     });
     canvas.addEventListener('pointermove', (event) => {
       if (last === null) return;
-      this.turn.goal -= ((event.clientX - last) / innerWidth) * 3;
+      if (this.rider === null) this.turn.goal -= ((event.clientX - last) / innerWidth) * 3;
+      else this.seat.turn -= ((event.clientX - last) / innerWidth) * 4;
       last = event.clientX;
     });
     for (const end of ['pointerup', 'pointercancel'] as const) canvas.addEventListener(end, () => (last = null));

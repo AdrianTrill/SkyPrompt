@@ -14,7 +14,9 @@ There is nothing to install and no server: everything runs in your browser. Try
 - `"marry me"`: text in quotes is written in the sky
 - a picture: drop your logo on the page
 - [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with more than 8,700 shapes
-- **Share**: the link contains the whole show
+- **Ride along**: click on a drone and fly with it
+- the **planner** switch: without it, thousands of drones nearly crash, and turn red
+- **Video** saves a short clip, and **Share** copies a link that contains the whole show
 
 > **The AI isn't on the public site yet.** It is switched on last, when the rest of the app is finished. Until then the site shows
 > its 8,700 shapes, puts them together, and finds the closest one. [On your own computer](#run-it-yourself) the AI already
@@ -71,10 +73,11 @@ page plays it at 5 times real speed, and one click switches to real speed.
 
 ## How it got better
 
-![Four prompts in four stages, from a purple ball to a mug](docs/progress/designs-short.jpg)
+![Fourteen shapes, before and after](docs/progress/redrawn.jpg)
 
 First a large language model wrote every coordinate of a shape itself. It got better with better instructions, but it
-can't see, so heads got lost and legs floated. Now the coordinates come from kits, and a recipe only says what to build.
+can't see, so heads got lost and legs floated. Now the coordinates come from kits, and a recipe only says what to build. The latest
+step, in the picture above, came from looking at photos of real shows: bright edges, soft insides and dark gaps.
 [All stages with their original pictures, and what did not help](docs/progress/README.md)
 
 ## Measured

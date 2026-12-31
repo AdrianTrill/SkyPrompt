@@ -25,7 +25,14 @@ export interface Plan extends Formation {
   closestInFlight: number;
   nearCrashes: number; // pairs that get closer than 1.5 m
   unplannedNearCrashes: number; // the same without the planner
+  crashes?: Crashes; // if the planner is switched off
   milliseconds: { form: number; plan: number };
+}
+
+/** What goes wrong in a flight without the planner. Times are shares of the flight. */
+export interface Crashes {
+  of: Float32Array; // when each drone first comes too close to another one, 2 if never
+  times: Float32Array; // when each of these near-crashes begins, the first one first
 }
 
 const MOTION_FLOATS = 10;
@@ -62,21 +69,25 @@ export class Planner {
     return this.arrange(drones, target) ? this.read(drones) : null;
   }
 
-  /** Forms the target and plans the flight there, or returns null if the shape has no room for the drones. */
-  plan(from: Float32Array, target: Target): Plan | null {
+  /**
+   * Forms the target and plans the flight there, or returns null if the shape has no room for the drones. Without care
+   * every drone just takes any spot, to show what the planner is for.
+   */
+  plan(from: Float32Array, target: Target, careful = true): Plan | null {
     const { core } = this.memory;
     const drones = from.length / 3;
     const begin = performance.now();
     if (!this.arrange(drones, target)) return null;
     const middle = performance.now();
-    const nearCrashes = this.memory.with(from, (pointer) => core._sky_plan(pointer, drones));
+    const nearCrashes = this.memory.with(from, (pointer) => (careful ? core._sky_plan(pointer, drones) : core._sky_plan_nothing(pointer, drones)));
     const end = performance.now();
     return {
       ...this.read(drones),
-      aboveMinimum: core._sky_total() / core._sky_proven_minimum() - 1,
+      aboveMinimum: careful ? core._sky_total() / core._sky_proven_minimum() - 1 : Infinity,
       closestInFlight: core._sky_closest_in_flight(),
       nearCrashes,
       unplannedNearCrashes: core._sky_unplanned_close_pairs(),
+      ...(!careful && { crashes: { of: this.memory.floats(core._sky_crash_of(), drones), times: this.memory.floats(core._sky_crash_times(), nearCrashes) } }),
       milliseconds: { form: middle - begin, plan: end - middle },
     };
   }

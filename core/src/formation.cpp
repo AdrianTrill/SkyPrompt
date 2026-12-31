@@ -15,7 +15,7 @@ constexpr float kHexagon = 0.8660254f;     // area per drone of a perfect grid w
 constexpr float kDensest = 0.72f;          // no part may be spaced tighter than this times the average
 constexpr float kThin = 0.3f;              // tubes thinner than this times the spacing become lines
 constexpr float kFloor = 30;               // metres between the water and the lowest drone
-constexpr float kWidest = 500;             // metres
+constexpr float kWidest = 900;             // metres
 constexpr float kWide = 220;               // metres. Thin drawings that would get wider than this get thicker lines
 constexpr int kSoftRounds = 150, kHardRounds = 240;
 constexpr float kApart = 0.9f;             // closest pair on a surface, compared with a perfect grid
@@ -110,6 +110,7 @@ struct Skin {
   Vec3 middle;        // of a sphere around the whole part at rest
   float around = 0;   // the radius of that sphere
   int entry = 0;
+  bool dark = false;  // its lights are off
   int count = 0;      // drones
   float spacing = 0;  // that a perfect grid of `count` drones would have
 
@@ -135,9 +136,9 @@ class Sampler {
 
   bool too_much() const { return looks_ > kMostLooks; }
 
-  void add(std::unique_ptr<Surface> surface, const Motion& motion, float share, int entry) {
+  void add(std::unique_ptr<Surface> surface, const Motion& motion, float share, int entry, bool dark = false) {
     Skin& skin = skins.emplace_back();
-    skin.surface = std::move(surface), skin.motion = motion_index(motion), skin.share = share, skin.entry = entry;
+    skin.surface = std::move(surface), skin.motion = motion_index(motion), skin.share = share, skin.entry = entry, skin.dark = dark;
   }
 
   int motion_index(const Motion& motion) {
@@ -174,7 +175,13 @@ class Sampler {
     std::stable_sort(order.begin(), order.end(), [&](int a, int b) {
       return wanted[a] - float(skins[a].count) > wanted[b] - float(skins[b].count);
     });
-    for (size_t k = 0; given < drones; k++, given++) skins[order[k % order.size()]].count++;
+    // What is left after rounding goes to the parts that miss it most. But a second drone on something tiny would be so close
+    // to the first that the whole shape had to grow.
+    for (size_t k = 0; given < drones; k++) {
+      Skin& skin = skins[order[k % order.size()]];
+      if (k < 3 * order.size() && float(skin.count + 1) > std::max(1.f, skin.room(kDensest * even))) continue;
+      skin.count++, given++;
+    }
     for (Skin& skin : skins) skin.spacing = skin.spacing_for(float(skin.count));
   }
 
@@ -313,7 +320,7 @@ class Sampler {
     }
   }
 
-  bool place(int drones, float clearance) {
+  bool place(int drones, float clearance, float even) {
     std::vector<int> tried(skins.size(), 0);
     const auto fill = [&](int i, int wanted) {
       const int limit = tried[i] + 400 * wanted + 4000;
@@ -331,13 +338,17 @@ class Sampler {
       const int missing = fill(i, skins[i].count);
       skins[i].count -= missing, left += missing;
     }
-    // Drones that found no room on a nearly hidden part go to the largest ones.
-    for (size_t round = 0; left > 0 && round < skins.size(); round++) {
-      size_t best = 0;
-      for (size_t i = 0; i < skins.size(); i++)
-        if (skins[i].spacing_for(float(skins[i].count)) > skins[best].spacing_for(float(skins[best].count))) best = i;
-      const int missing = fill(int(best), left);
-      skins[best].count += left - missing, left = missing;
+    // Drones that found no room on a nearly hidden part go to where most more would fit.
+    std::vector<char> full(skins.size(), 0);
+    for (size_t round = 0; left > 0 && round < 4 * skins.size(); round++) {
+      int best = -1;
+      const auto room = [&](int i) { return skins[i].room(kDensest * even) - float(skins[i].count); };
+      for (int i = 0; i < int(skins.size()); i++)
+        if (!full[i] && (best < 0 || room(i) > room(best))) best = i;
+      if (best < 0) break;
+      const int some = std::min(left, std::max(4, int(0.3f * room(best))));
+      const int missing = fill(best, some);
+      skins[best].count += some - missing, left -= some - missing, full[best] = missing > 0;
     }
     for (Skin& skin : skins) skin.spacing = skin.spacing_for(float(skin.count));
     return int(points.size()) == drones;
@@ -492,43 +503,66 @@ class Sampler {
     return best;
   }
 
-  // The drones make up only the surface of things, so one would see right through them. As in a real
-  // show, the lights are set for the audience: the far side of a solid part is dim, and what is
-  // behind another part is nearly dark.
+  // The lights are set for the audience, as in a real show. Shows are drawn with lines, because from far away the outline
+  // says what something is: the edge of every part is bright, and its inside is softer. Where one part passes in front of
+  // another, a dark gap follows its edge, or a leg would melt into the body behind it. The drones make up only the surface
+  // of things, so what is behind another part is nearly dark, and so is the far side of a solid one.
   float light(Vec3 p, int me, float step) const {
-    constexpr float kFarSide = 0.13f, kHidden = 0.03f;
+    constexpr float kFarSide = 0.05f, kHidden = 0.005f, kInside = 0.5f, kGap = 0.08f;
     const Vec3 audience = normalize({0, -0.22f, 1});  // in front, and a little lower
-    const Vec3 normal = skins[me].surface->normal(p);
-    const float facing = normal == Vec3{} ? 1 : std::clamp((dot(normal, audience) + 0.3f) / 0.5f, 0.f, 1.f);
+    const Surface& surface = *skins[me].surface;
+    const Vec3 normal = surface.normal(p);
+    const bool flat = surface.flat();
+    const bool line = !flat && normal == Vec3{};
+    const float towards = flat || line ? 1 : dot(normal, audience);
+    const float facing = std::clamp((towards + 0.3f) / 0.5f, 0.f, 1.f);
     if (facing == 0) return kFarSide;
     const Motion& mine = motions[skins[me].motion];
+    float beside = kInfinity;  // how far this drone is from the edge of a part in front of it
     for (int other = 0; other < int(skins.size()); other++) {
       const Skin& it = skins[other];
       if (other == me) continue;
+      float gap = 0;
       if (it.motion == skins[me].motion) {
-        if (hides(it, p, audience, step)) return kHidden;
-      } else if (it.motion == 0) {
-        // Legs that walk behind a table are only hidden if the table is in the way all the time.
-        bool always = true;
-        for (double phase = 0; phase < 1 && always; phase += 0.25) always = hides(it, mine.moved(p, phase), audience, step);
-        if (always) return kHidden;
+        gap = covers(it, p, audience, step);
+        // Something flat that is painted on something flat has no depth, but the later one is on top.
+        if (gap > 0 && flat && other > me && it.surface->flat()) gap = std::min(gap, std::max(0.f, look(it, p)));
+      } else {
+        // What moves differently is only in the way if it is there all the time, like a table that legs walk behind. For
+        // something that hardly moves, like a cape behind a leg, most of the time is enough.
+        const Motion& its = motions[it.motion];
+        float gaps[4], travel = 0;
+        for (int k = 0; k < 4; k++) {
+          const Vec3 now = mine.moved(p, k / 4.0), from = rest_of(its, now, k / 4.0);
+          gaps[k] = covers(it, from, normalize(rest_of(its, now + audience, k / 4.0) - from), step);
+          travel = std::max(travel, length(from - p));
+        }
+        std::sort(gaps, gaps + 4);
+        gap = travel < 5 * step ? gaps[1] : gaps[3];
       }
+      if (gap <= 0) return kHidden;
+      if (!it.dark) beside = std::min(beside, gap);  // what is dark needs no gap around it
     }
-    return kFarSide + (1 - kFarSide) * facing;
+    const float edge = line ? 1 : flat ? 1 - std::clamp((surface.border(p) / step - 0.45f) / 0.5f, 0.f, 1.f) : std::pow(1 - std::max(0.f, towards), 1.5f);
+    const float shine = (kInside + (1 - kInside) * edge) * (kFarSide + (1 - kFarSide) * facing);
+    return shine * (kGap + (1 - kGap) * std::clamp((beside / step - 0.35f) / 0.5f, 0.f, 1.f));
   }
 
-  // Is this part between p and the audience?
-  bool hides(const Skin& it, Vec3 p, Vec3 audience, float step) const {
+  // How far this part is from the line between p and the audience: 0 if it is in the way. Only what is clearly in front
+  // counts, because parts that grow out of each other have no gap between them.
+  float covers(const Skin& it, Vec3 p, Vec3 audience, float step) const {
     const Vec3 to_middle = it.middle - p;
     const float ahead = dot(to_middle, audience);
-    if (ahead < -it.around || length(to_middle - audience * ahead) > it.around) return false;
+    if (ahead < -it.around || length(to_middle - audience * ahead) > it.around + step) return kInfinity;
     // Walk towards the audience, always as far as nothing can be in the way.
-    for (float s = 0.6f * step; s < ahead + it.around;) {
+    float closest = kInfinity;
+    for (float s = 0.6f * step; s < ahead + it.around + step;) {
       const float gap = look(it, p + audience * s);
-      if (gap < 0.05f * step || too_much()) return true;
+      if (gap < 0.05f * step || too_much()) return 0;
+      if (s > step) closest = std::min(closest, gap);
       s += std::max(gap, 0.05f * step);
     }
-    return false;
+    return closest;
   }
 
   // `calm` is the shortest time in seconds that a cycle of the movement may take.
@@ -659,15 +693,25 @@ std::optional<Formation> form(std::span<const Part> given, int drones) {
   std::vector<Part> parts(given.begin(), given.end());
   Sampler sampler;
   // Moving parts come later in the list of motions, so still parts give way to them.
-  for (const Part& part : parts) sampler.add(make_surface(part, 0), part.motion, part.share, part.entry);
+  for (const Part& part : parts) sampler.add(make_surface(part, 0), part.motion, part.share, part.entry, part.color == Vec3{});
   sampler.measure_reach();
   sampler.measure_visible(0);
   float even = sampler.even_spacing(drones);
-  // Lines have little room for drones. A drawing with nothing but thin lines would have to be huge, so its lines get
-  // thicker until it isn't.
+  // Lines have little room for drones. A drawing of hardly anything but thin lines would have to be huge, so its lines get
+  // thicker until it isn't. In something slim that is filled, like a swordfish, that would only ruin the few lines it has.
+  std::vector<char> thin;
+  for (const Skin& skin : sampler.skins) thin.push_back(skin.surface->length > 0);
+  const auto drawn = [&] {
+    float lines = 0, all = 0;
+    for (size_t i = 0; i < parts.size(); i++) {
+      const float room = sampler.skins[i].room(even);
+      all += room, lines += thin[i] ? room : 0;
+    }
+    return lines > 0.3f * all;
+  };
   const float widest = kWide * kApart / kSpacing;
   float thick = 0.5f * sampler.width() / widest;
-  for (int k = 0; k < 12 && sampler.width() > widest * even; k++, thick *= 1.3f) {
+  for (int k = 0; k < 12 && sampler.width() > widest * even && drawn(); k++, thick *= 1.3f) {
     for (size_t i = 0; i < parts.size(); i++) {
       if (!thicken(parts[i], thick)) continue;
       sampler.skins[i].surface = make_surface(parts[i], 0);
@@ -683,7 +727,7 @@ std::optional<Formation> form(std::span<const Part> given, int drones) {
   even = sampler.even_spacing(drones);
   sampler.count(drones);
   const float clearance = 1.02f * sampler.apart(even);
-  if (!sampler.place(drones, clearance)) return {};
+  if (!sampler.place(drones, clearance, even)) return {};
   sampler.relax(clearance, sampler.apart(even));
   auto formation = sampler.finish(even, 3);
   if (!formation) return {};
@@ -698,8 +742,9 @@ std::optional<Formation> form(const Picture& picture, int drones) {
   sampler.add(make_surface(picture), sway, 1, 0);
   if (sampler.skins[0].surface->area < 16) return {};
   sampler.count(drones);
-  if (!sampler.place(drones, 0)) return {};
-  sampler.relax(0, sampler.apart(sampler.even_spacing(drones)));
+  const float even = sampler.even_spacing(drones);
+  if (!sampler.place(drones, 0, even)) return {};
+  sampler.relax(0, sampler.apart(even));
   auto formation = sampler.finish(1, 45);
   if (!formation) return {};
   for (Vec3 p : sampler.points) formation->colors.push_back(picture.color_at(p));

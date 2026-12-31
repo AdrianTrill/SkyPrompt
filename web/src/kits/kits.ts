@@ -4,7 +4,8 @@ import { bird, birdDefaults, flyer, flyerDefaults } from './birds.ts';
 import { plane, planeDefaults, rocket, rocketDefaults, ship, shipDefaults } from './craft.ts';
 import { biped, bipedDefaults, bug, bugDefaults, cub, cubDefaults, fish, fishDefaults, octopus, octopusDefaults } from './creatures.ts';
 import { isColor, type Model } from './pen.ts';
-import { face, faceDefaults, flag, flagDefaults, person, personDefaults } from './people.ts';
+import { face, faceDefaults, flag, flagDefaults } from './people.ts';
+import { person, personDefaults } from './person.ts';
 import type { Options } from './phrases.ts';
 import { building, buildingDefaults, flower, flowerDefaults, tree, treeDefaults } from './places.ts';
 import { RecipeError } from './sketch.ts';
@@ -124,6 +125,7 @@ export function readOptions(name: string, words: string[]): Options {
     }
     if (!values.every(isNumber) || values.some((v) => Math.abs(Number(v)) > 400)) throw new RecipeError(`${name} ${key} needs numbers`);
     const numbers = values.map(Number);
+    if ((key === 'body' || key === 'head') && numbers.slice(0, 2).some((size) => size <= 0)) throw new RecipeError(`${name} ${key} needs a size above 0`);
     if (lists.includes(key)) options[key] = numbers;
     else options[key] = Array.isArray(before) ? (before as number[]).map((v, i) => numbers[i] ?? v) : numbers[0]!;
   }

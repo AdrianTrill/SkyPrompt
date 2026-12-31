@@ -6,8 +6,9 @@ import { useEffect, useRef, useState } from 'react';
 import { BASE } from '../base';
 import { Offer, Sketch } from './Designer';
 import { usePictures } from './files';
-import { Icon } from './Icon';
+import { Icon, Logo } from './Icon';
 import { Prompt } from './Prompt';
+import { ClipCard, Tools } from './Tools';
 import { useShow, withTheater } from './useShow';
 
 export function Sky() {
@@ -17,7 +18,7 @@ export function Sky() {
 
 function Show() {
   const canvas = useRef<HTMLCanvasElement>(null);
-  const { ready, title, note, message, busy, idea, sketch, ai, changeable, looking } = useShow();
+  const { ready, title, note, message, busy, idea, sketch, looking, aboard, careful } = useShow();
   const thinking = idea !== '' || sketch !== null;
   const home = usePathname() === '/';
   const dropping = usePictures();
@@ -30,6 +31,7 @@ function Show() {
       <Sketch />
       <header>
         <Link className="name" href="/">
+          <Logo />
           SkyPrompt
         </Link>
         <nav>
@@ -46,26 +48,25 @@ function Show() {
       </header>
       <main>
         <div className="caption" aria-hidden={!!message || thinking}>
-          {message || thinking ? null : (
+          {message || thinking ? null : aboard !== null ? (
+            <OnBoard drone={aboard} />
+          ) : (
             <>
-              <strong>{title}</strong>
-              {note && <span>{note}</span>}
+              <strong key={title}>{title}</strong>
+              {careful ? note && <span>{note}</span> : <Crashes />}
               {looking && <span className="looking">Trying more ideas</span>}
-              {changeable && !looking && ai !== 'none' && (
-                <button type="button" onClick={() => withTheater((theater) => void theater.ask('another idea'))}>
-                  <Icon name="again" /> Another idea
-                </button>
-              )}
             </>
           )}
         </div>
-        <p className="message" role="status" aria-live="polite" data-busy={(busy && !thinking) || undefined}>
-          {message || (thinking && `${idea} …`)}
+        <p className="message" role="status" aria-live="polite" data-busy={(busy && !thinking) || (!ready && !message) || undefined}>
+          {message || (thinking ? `${idea} …` : !ready && '2,000 drones are getting ready')}
         </p>
         <Offer />
         <Prompt />
         <Facts />
       </main>
+      <Tools />
+      <ClipCard />
       {dropping && <div className="drop">Drop it into the sky</div>}
     </div>
   );
@@ -90,23 +91,61 @@ function Share() {
   );
 }
 
+/** What somebody who rides along gets to know. */
+function OnBoard({ drone }: { drone: number }) {
+  const where = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    withTheater((theater) => {
+      theater.onBoard = (height, speed) => void (where.current && (where.current.textContent = `${Math.round(height)} m above the water, ${Math.round(3.6 * speed)} km/h`));
+    });
+  }, []);
+  return (
+    <>
+      <strong>On board drone {(drone + 1).toLocaleString('en')}</strong>
+      <span ref={where}>…</span>
+    </>
+  );
+}
+
+/** Counts what goes wrong without the planner. */
+function Crashes() {
+  const count = useRef<HTMLOutputElement>(null);
+  useEffect(() => {
+    withTheater((theater) => {
+      theater.onCrashes = (crashes) => void (count.current && (count.current.value = crashes.toLocaleString('en')));
+    });
+  }, []);
+  return (
+    <span className="alarm">
+      <output ref={count}>0</output> near-crashes without the planner
+    </span>
+  );
+}
+
 function Facts() {
-  const { speed, ai, eyes } = useShow();
+  const { speed, ai, eyes, careful } = useShow();
   const closest = useRef<HTMLOutputElement>(null);
   useEffect(() => {
     withTheater((theater) => {
       // Straight to the page, because this changes ten times a second.
-      theater.onClosest = (metres) => void (closest.current && (closest.current.value = `${metres.toFixed(2)} m`));
+      theater.onClosest = (metres) => {
+        if (!closest.current) return;
+        closest.current.value = `${metres.toFixed(2)} m`;
+        closest.current.toggleAttribute('data-close', metres < 1.5);
+      };
     });
   }, []);
   return (
     <p className="facts">
-      <span>2,000 drones</span>
+      <span className="count">2,000 drones</span>
       <span title="The smallest distance between any two drones right now. Below 1.5 m would be too close.">
         closest two <output ref={closest}>–</output>
       </span>
       <button type="button" title="Switch between 5 times and real speed" onClick={() => withTheater((theater) => theater.toggleSpeed())}>
         {speed === 1 ? 'real speed' : `${speed}× speed`}
+      </button>
+      <button type="button" role="switch" aria-checked={careful} className="switch" title="The planner decides which drone flies where, so that no two ever come too close. Switch it off to see what would happen" onClick={() => withTheater((theater) => theater.togglePlanner())}>
+        planner
       </button>
       {ai === 'ready' && <span title={`A small AI in your browser designs whatever the drones don't know yet${eyes ? ', looks at the result, and tries again if it can do better' : ''}`}>AI on</span>}
     </p>

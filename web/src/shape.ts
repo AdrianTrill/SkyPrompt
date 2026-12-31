@@ -46,7 +46,7 @@ export class ShapeError extends Error {}
 
 const MAX_ENTRIES = 64;
 const MAX_PARTS = 128; // with mirrored parts and copies
-const MAX_CORNERS = 16;
+const MAX_CORNERS = 32;
 const MAX_VIA = 10;
 const FARTHEST = 100;
 const LARGEST = 200;
@@ -172,7 +172,7 @@ export function parseShape(value: unknown): Shape {
 }
 
 /** Numbers per part, in the order that read_parts() in core/src/shape.cpp expects. */
-export const PART_FLOATS = 80;
+export const PART_FLOATS = 128;
 const KIND_ORDER: readonly Part['kind'][] = ['ball', 'box', 'tube', 'cone', 'ring', 'panel'];
 
 function encodeMove(move: Move, middle: Vec3): number[] {

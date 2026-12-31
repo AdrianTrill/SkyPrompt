@@ -1,9 +1,9 @@
-# uv run --group train python training/train.py --config training/config.yaml
-# To continue after a stop, add: --resume-adapter-file work/training/exact/adapters.safetensors
+# uv run --group train python -m mlx_lm lora --config training/config.yaml
+# To continue after a stop, add: --resume-adapter-file work/training/adapter/adapters.safetensors
 model: Qwen/Qwen3-0.6B
 train: true
 data: work/training
-adapter_path: work/training/exact
+adapter_path: work/training/adapter
 # The recipes are a language that the model has never seen, so whole layers learn it, not just a small addition (LoRA).
 # The upper half of the 28 layers learned just as fast as all of them, in 60% of the time.
 fine_tune_type: full

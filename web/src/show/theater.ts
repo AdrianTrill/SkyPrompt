@@ -1,11 +1,12 @@
 // Runs the show: takes wishes, has the flights planned in the background, and moves the drones in every frame.
-import { Show, type Plan, type Target } from '../core/core';
+import { Show, type Crashes, type Plan, type Target } from '../core/core';
 import { cook, type Known } from '../kits/recipe.ts';
 import { makesUpNames, readAnswer, repeats, unfinished, type Answer } from '../designer/answer.ts';
 import { Critic } from '../designer/critic.ts';
 import { Model, canRun, modelAddress } from '../designer/model.ts';
 import { DesignProblem, design } from '../live';
 import { followUp, inOne, readable } from '../match/change.ts';
+import { changes } from '../match/ideas.ts';
 import { decide } from '../match/decide.ts';
 import { greeting } from '../match/greetings.ts';
 import { Library, type Entry } from '../match/library.ts';
@@ -20,7 +21,9 @@ import { quoted, LONGEST_TEXT } from '../prompt';
 import { Stage } from '../scene/stage';
 import { encodeShape, type Shape } from '../shape';
 import { pack, unpack, type Shared } from '../share';
+import { Clip } from './clip.ts';
 import { PROGRAMME } from './programme.ts';
+import { Sound } from './sound.ts';
 import { getState, setState } from './state';
 
 const DRONES = 2000;
@@ -35,6 +38,8 @@ const fromRaster = ({ data, width, height }: Raster): Target => ({ kind: 'pictur
 const isLive = () => document.documentElement.dataset.live !== undefined;
 const TRIES = [0, 0.7, 0.9]; // how daring the small model is, if its first answer can't be drawn
 const DARING = [0.9, 1, 0.7]; // if somebody wants to see another idea
+const TOP_SPEED = 13; // metres per second, about what the fastest drones reach
+const FILMED = 8; // times real speed, or a video would be mostly take-off
 const REMEMBERED = 20; // shows that one can go back to
 const MORE = [2, 7] as const; // so many more ideas the model tries at least and at most. It has time until the drones have arrived
 const BETTER = 0.03; // how much better one of them has to look. Then a large model agrees 6 to 20 times as often as not
@@ -72,10 +77,19 @@ export class Theater {
   private critic: Critic | undefined;
   private readonly past: Wish[] = [];
   private wished = false; // what is in the sky was asked for by the visitor
+  private careful = true; // the planner is on
+  private crashes: Crashes | undefined; // of the flight that is under way
+  private sound: Sound | undefined;
+  private clip: Clip | undefined;
   /** Shows the distance between the two closest drones, several times a second. */
   onClosest: (metres: number) => void = () => {};
+  /** How many near-crashes there were so far, in a flight without the planner. */
+  onCrashes: (count: number) => void = () => {};
+  /** How high the visitor's drone is in metres, and how fast in metres per second. */
+  onBoard: (height: number, speed: number) => void = () => {};
 
   private constructor(
+    private readonly canvas: HTMLCanvasElement,
     private readonly stage: Stage,
     private readonly show: Show,
     private readonly planner: PlannerClient,
@@ -92,7 +106,7 @@ export class Theater {
       () => Promise.reject(new Offline()),
     );
     const [stage, show, library] = await Promise.all([Stage.create(canvas, DRONES, forceWebGL), Show.load(DRONES), rows.then((r) => Library.from(r))]);
-    const theater = new Theater(stage, show, planner, library, new Meaning(library, base), base);
+    const theater = new Theater(canvas, stage, show, planner, library, new Meaning(library, base), base);
     setState({ shapes: library.entries.length });
     await theater.begin();
     void theater.offerModel();
@@ -105,6 +119,8 @@ export class Theater {
     if (!shared || !(await this.fly(this.fromLink(shared)))) await this.playNext();
     this.show.advance(0);
     this.show.advance(3.5); // the page opens with the drones already on their way up
+    this.stage.onPick = (drone) => this.ride(drone);
+    addEventListener('keydown', ({ key }) => key === 'Escape' && getState().aboard !== null && this.ride(null));
     addEventListener('hashchange', () => void unpack(location.hash).then((show) => show && this.wish(this.fromLink(show))));
     setState({ ready: true });
 
@@ -113,12 +129,18 @@ export class Theater {
     const tick = (now: number) => {
       const seconds = Math.min((now - last) / 1000, 0.25);
       last = now;
-      this.show.advance(seconds * (this.waiting && this.show.flying ? Math.max(this.speed, HURRY) : this.speed));
+      const played = seconds * (this.clip ? FILMED : this.waiting && this.show.flying ? Math.max(this.speed, HURRY) : this.speed);
+      const flying = this.show.flying;
+      this.show.advance(played);
       this.noticeTakeoff();
       this.stage.draw(this.show.positions, this.show.flying ? this.show.flown : 1, seconds);
+      this.clip?.frame();
+      if (flying && !this.show.flying) this.sound?.arrive();
+      this.listen(played);
       if (now - measured > 90) {
         measured = now;
         this.onClosest(this.show.closest);
+        if (this.crashes) this.onCrashes(this.show.flying ? this.crashes.times.findLastIndex((at) => at <= this.show.flown) + 1 : this.crashes.times.length);
       }
       this.rested = this.show.flying || this.upcoming ? 0 : this.rested + seconds;
       if (!this.touched && this.rested > REST) {
@@ -128,6 +150,79 @@ export class Theater {
       requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
+  }
+
+  // --- on board, sound and clips ---
+
+  private readonly before = { at: [0, 0, 0], drone: -1 };
+  /** How fast it is where the visitor listens: on the shore, or on board. */
+  private listen(seconds: number): void {
+    const { aboard } = getState();
+    const drone = aboard ?? 0;
+    const p = this.show.positions.subarray(3 * drone, 3 * drone + 3);
+    const [x, y, z] = this.before.at as [number, number, number];
+    const speed = this.before.drone === drone && seconds > 0 ? Math.hypot(p[0]! - x, p[1]! - y, p[2]! - z) / seconds : 0;
+    this.before.at = [...p], this.before.drone = drone;
+    this.sound?.update(Math.min(1, speed / TOP_SPEED), aboard === null ? 0 : 1);
+    if (aboard !== null) this.onBoard(p[1]!, speed);
+  }
+
+  /** Takes the visitor along with a drone, any drone, or back to the shore. */
+  ride(drone: number | null = Math.floor(Math.random() * DRONES)): void {
+    this.touched ||= drone !== null;
+    this.stage.ride(drone);
+    setState({ aboard: drone });
+  }
+
+  toggleSound(): void {
+    if (this.sound) this.sound.close(), (this.sound = undefined);
+    else this.sound = new Sound();
+    setState({ sound: this.sound !== undefined });
+  }
+
+  /** Records how the drones rise from the ground and form what is in the sky. */
+  async record(): Promise<void> {
+    const wish = this.past.at(-1);
+    if (this.clip || !wish) return;
+    this.ride(null);
+    this.newWish(false);
+    setState({ recording: true, clip: null });
+    try {
+      this.show.restart();
+      this.stage.land();
+      if (!(await this.fly(wish, false))) return;
+      const title = wish.title.charAt(0).toUpperCase() + wish.title.slice(1);
+      const clip = (this.clip = new Clip(this.canvas, title));
+      const mine = this.latest;
+      while (mine === this.latest && (this.show.flying || this.upcoming || this.rested < 3.2)) await new Promise((resolve) => setTimeout(resolve, 60));
+      this.clip = undefined;
+      const video = await clip.finish();
+      if (mine === this.latest) setState({ clip: video });
+    } catch (error) {
+      console.error(error);
+      this.say('This browser could not record the show.');
+    } finally {
+      this.clip = undefined;
+      setState({ recording: false });
+    }
+  }
+  forgetClip(): void {
+    setState({ clip: null });
+  }
+
+  /**
+   * Without the planner every drone takes any spot. The drones show at once what that means: they form the same shape again,
+   * and those that nearly crash turn red. With the planner they go back to the shape before.
+   */
+  togglePlanner(): void {
+    this.careful = !this.careful;
+    setState({ careful: this.careful });
+    const now = this.past.at(-1);
+    if (!now) return;
+    this.newWish(this.wished);
+    if (!this.careful) void this.fly(now, false);
+    else if (this.past.length > 1 && this.past.at(-2)!.title !== now.title) this.past.pop(), void this.fly(this.past.pop()!);
+    else void this.playNext();
   }
 
   private async playNext(): Promise<void> {
@@ -416,10 +511,10 @@ export class Theater {
   }
 
   /** A new wish calls off everything that was still planned for the one before. */
-  private newWish(): AbortSignal {
+  private newWish(wished = true): AbortSignal {
     performance.mark('skyprompt:enter');
     this.touched = true;
-    this.wished = true;
+    this.wished = wished || this.wished;
     this.waiting = true;
     this.latest++;
     this.upcoming = null;
@@ -436,7 +531,7 @@ export class Theater {
   }
 
   /** Sends the drones to a new target. They leave as soon as the flight is planned and checked. Returns whether they do. */
-  private async fly(wish: Wish): Promise<boolean> {
+  private async fly(wish: Wish, isNew = true): Promise<boolean> {
     const mine = ++this.latest;
     const overtaken = () => mine !== this.latest; // by a newer wish
     this.say('');
@@ -444,11 +539,11 @@ export class Theater {
       const target = await wish.prepare();
       if (overtaken()) return false;
       // The drones come to rest while the flight is planned from where that will be.
-      const plan = await this.planner.plan(this.show.stop(), target);
+      const plan = await this.planner.plan(this.show.stop(), target, this.careful);
       if (overtaken()) return false;
-      if (plan?.nearCrashes === 0) {
+      if (plan && (plan.nearCrashes === 0 || plan.crashes)) {
         this.upcoming = { plan, wish };
-        this.past.push(wish);
+        if (isNew) this.past.push(wish);
         if (this.past.length > REMEMBERED) this.past.shift();
         this.show.fly(plan);
         void this.offerLink(wish);
@@ -479,9 +574,25 @@ export class Theater {
     this.flights = this.show.flights;
     this.waiting = false;
     this.stage.aim(plan);
+    this.crashes = plan.crashes;
+    if (plan.crashes) this.onCrashes(0);
     if (performance.getEntriesByName('skyprompt:enter').length) performance.measure('skyprompt:first-movement', 'skyprompt:enter');
     performance.clearMarks('skyprompt:enter');
-    setState({ title: wish.title, note: wish.note ?? '', idea: '', sketch: null, changeable: this.wished && wish.now !== undefined });
+    const now = this.wished ? wish.now : undefined;
+    setState({ title: wish.title, note: wish.note ?? '', idea: '', sketch: null, changeable: now !== undefined, changes: [], back: this.wished && this.past.length > 1 });
+    if (now) void this.findChanges(now);
+  }
+
+  /** Finds out what one could change, one try after the other, so that no frame has to wait. */
+  private async findChanges({ title, recipe }: Now): Promise<void> {
+    const mine = this.flights;
+    const found: string[] = [];
+    for (const change of changes(title, recipe, this.library)) {
+      if (change) found.push(change);
+      await new Promise((resolve) => setTimeout(resolve, 60));
+      if (mine !== this.flights) return;
+    }
+    setState({ changes: found });
   }
 
   /** The link changes as soon as a flight is certain, so whoever copies it gets what they asked for last. */

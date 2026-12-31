@@ -40,6 +40,20 @@ it, because nothing else on its list looked like one, but the clear match was 0%
 there because it was missing here. So this only shows that kits can build such things well. The fair test comes with the
 100 final prompts, which nobody looked at and which a program keeps out of the library.
 
+## The drawings
+
+![Fourteen shapes, before and after](redrawn.jpg)
+
+*Photos of both versions of the page. The recipes are the same, except for the eagle, the football and the skull.*
+
+Photos of real drone shows have one thing in common: they are drawn with lines. So the core now sets the lights like that. The
+edge of every part is bright and its inside softer, a dark gap follows whatever passes in front of something else, and black
+means that a light is off. Animals, people, birds and flowers were drawn again as smooth outlines that lie on top of each other
+like cut paper, which also puts all 2,000 drones where the audience can see them.
+
+It looks much better to people. The judge hardly notices, because it recognized most things before: see the numbers in
+[`eval`](../../eval/README.md).
+
 ## A small model of our own
 
 ![A barber with a red balloon, a butler and a dentist, designed by the small model](small-model-1.jpg)

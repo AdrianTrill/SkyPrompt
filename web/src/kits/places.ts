@@ -1,6 +1,6 @@
 // Buildings, trees and flowers, seen from the front.
 import { rotor } from './craft.ts';
-import { ball, box, cone, isColor, panel, ring, shade, swing, toward, tube, type Model, type Piece, type Point } from './pen.ts';
+import { ball, blob, box, cone, isColor, panel, ring, shade, smooth, strip, swing, toward, tube, type Model, type Piece, type Point } from './pen.ts';
 import { RecipeError } from './sketch.ts';
 
 const flat = (points: readonly (readonly [number, number])[], z = 0): Point[] => points.map(([x, y]) => [x, y, z]);
@@ -66,7 +66,8 @@ export function building(o: Building): Model {
   switch (o.extra) {
     case 'chimney': {
       const [x, w, h] = (o.block as string[][])[0]!.map(Number) as [number, number, number];
-      pieces.push(panel('chimney', o.accent, flat([[x + w * 0.22, h + w * 0.12], [x + w * 0.22, h + w * 0.5], [x + w * 0.36, h + w * 0.5], [x + w * 0.36, h + w * 0.12]], 0.08), { weight: 1.4 }), ...[0, 1, 2].map((k) => ball('smoke', 'silver', [x + w * (0.31 + k * 0.07), h + w * (0.62 + k * 0.15)], [0.26 + k * 0.12, 0.22 + k * 0.09, 0.2], 0, { weight: 1, move: { type: 'pulse', growth: 0.14, start: k / 3 } })));
+      pieces.unshift(panel('chimney', 'rust', flat([[x + w * 0.22, h + w * 0.02], [x + w * 0.22, h + w * 0.5], [x + w * 0.36, h + w * 0.5], [x + w * 0.36, h + w * 0.02]], -0.2), {}));
+      pieces.push( ...[0, 1, 2].map((k) => ball('smoke', 'silver', [x + w * (0.31 + k * 0.07), h + w * (0.62 + k * 0.15)], [0.26 + k * 0.12, 0.22 + k * 0.09, 0.2], 0, { weight: 1, move: { type: 'pulse', growth: 0.14, start: k / 3 } })));
       break;
     }
     case 'cross': pieces.push(box('cross', 'gold', [px, py + 0.3], [0.1, 0.62, 0.08], 0, { weight: 2 }), box('cross bar', 'gold', [px, py + 0.4], [0.4, 0.1, 0.08], 0, { weight: 2 })); break;
@@ -147,11 +148,11 @@ export function tree(o: Tree): Model {
   const spots: Point[] = [[-0.28, 0.16], [0.02, 0.32], [0.29, 0.12], [-0.14, -0.1], [0.16, -0.14], [-0.34, -0.12], [0.36, -0.14], [0.14, 0.18]].map(([x, y]) => [x! * w, middle + y! * h, w * 0.3]);
   switch (o.crown) {
     case 'pine': {
-      trunk([[0, 0], [0, tall + h * 0.2]]);
+      trunk([[0, 0], [0, tall + h * 0.02]]);
       for (let k = 0; k < 3; k++) {
         const [low, r] = [tall + h * (0.27 * k), w * (0.5 - k * 0.13)];
-        pieces.push(panel('branches', k % 2 ? shade(o.color, 0.82) : o.color, flat([[-r, low], [-r * 0.36, low + h * 0.22], [0, low + h * 0.46], [r * 0.36, low + h * 0.22], [r, low], [r * 0.5, low + h * 0.03], [0, low - h * 0.02], [-r * 0.5, low + h * 0.03]], k * 0.06), { weight: 1.1 }));
-        if (o.extra === 'snow') pieces.push(panel('snow', 'white', flat([[-r * 0.62, low + h * 0.1], [-r * 0.36, low + h * 0.24], [0, low + h * 0.47], [r * 0.36, low + h * 0.24], [r * 0.62, low + h * 0.1], [r * 0.2, low + h * 0.24], [0, low + h * 0.18], [-r * 0.2, low + h * 0.24]], k * 0.06 + 0.1), { weight: 1.3 }));
+        pieces.push(panel('branches', k % 2 ? shade(o.color, 0.82) : o.color, flat([[-r, low], [-r * 0.36, low + h * 0.22], [0, low + h * 0.46], [r * 0.36, low + h * 0.22], [r, low], [r * 0.5, low + h * 0.03], [0, low - h * 0.02], [-r * 0.5, low + h * 0.03]], 0.2), {}));
+        if (o.extra === 'snow') pieces.push(panel('snow', 'white', flat([[-r * 0.62, low + h * 0.1], [-r * 0.36, low + h * 0.24], [0, low + h * 0.47], [r * 0.36, low + h * 0.24], [r * 0.62, low + h * 0.1], [r * 0.2, low + h * 0.24], [0, low + h * 0.18], [-r * 0.2, low + h * 0.24]], 0.2), { weight: 1.2 }));
       }
       if (o.extra === 'lights') pieces.push(star('star', 'gold', [0, tall + h * 1.06, 0.1], 0.36), ...[[-0.26, 0.1], [0.12, 0.06], [0.34, 0.03], [-0.12, 0.36], [0.17, 0.34], [-0.02, 0.62], [-0.05, 0.16], [0.08, 0.5]].map(([x, y], i) => ball('bauble', ['red', 'gold', 'blue', 'magenta'][i % 4]!, [x! * w, tall + y! * h, 0.3], [0.22, 0.22, 0.14], 0, { weight: 1.8 })));
       break;
@@ -215,11 +216,11 @@ export function flower(o: Flower): Model {
   const n = Math.max(3, Math.min(20, Math.round(count)));
   const pieces: Piece[] = [];
   const at: Point = [0, 0, 0.15];
-  if (o.stem > 0) pieces.push(tube('stem', o.accent, [[0, -0.1], [0.06, -o.stem * 0.6], [0, -o.stem - long * 0.6]], 0.08, 0.09, { weight: 1.2 }));
+  if (o.stem > 0) pieces.push(strip('stem', o.accent, [[0, -0.1], [0.06, -o.stem * 0.6], [0, -o.stem - long * 0.6]], [0.16, 0.18, 0.2], {}));
   const y = -o.stem * 0.55 - long * 0.5;
   if (o.leaves === 'wide' && o.stem > 0) pieces.push(panel('leaf', o.accent, flat([[0.03, y], [0.45, y + 0.4], [1.0, y + 0.42], [0.62, y + 0.06]], 0.05), { smooth: true }), panel('leaf', shade(o.accent, 0.85), flat([[0, y - 0.3], [-0.42, y + 0.08], [-0.98, y + 0.12], [-0.6, y - 0.26]], 0.05), { smooth: true }));
   if (o.leaves === 'long' && o.stem > 0) for (const [s, h] of [[1, 1.1], [-1, 0.9]] as const) pieces.push(panel('leaf', s > 0 ? o.accent : shade(o.accent, 0.85), flat([[0, -o.stem - long * 0.6], [s * 0.42, -o.stem * 0.9 + h * 0.3], [s * 0.62, -o.stem - long * 0.6 + h * o.stem * 0.7], [s * 0.2, -o.stem * 0.9 + h * 0.12]], 0.05), { smooth: true }));
-  if (o.leaves === 'pads') pieces.push(ball('leaf', o.accent, [0, -long * 0.55, -0.1], [long * 3.4, long * 0.4, 0.4]), tube('water', 'cyan', [-1.8, -1.1, -0.4, 0.4, 1.1, 1.8].map((x, i): Point => [x, -long * 0.9 + (i % 2 ? 0.05 : -0.05)]), 0, 0, { weight: 1.5 }));
+  if (o.leaves === 'pads') pieces.push(ball('leaf', o.accent, [0, -long * 0.6, -0.2], [long * 3.4, long * 0.44, 0.1]), tube('water', 'cyan', [-1.8, -1.1, -0.4, 0.4, 1.1, 1.8].map((x, i): Point => [x, -long * 0.9 + (i % 2 ? 0.05 : -0.05)]), 0, 0, { weight: 1.5 }));
   switch (o.form) {
     case 'cup':
       pieces.push(panel('back petal', shade(o.color, 0.72), flat([[-wide * 1.0, 0.2], [-wide * 0.9, long * 1.05], [0, long * 1.35], [wide * 0.9, long * 1.05], [wide * 1.0, 0.2]], -0.08), { weight: 1.1 }), panel('petals', o.color, flat([[-0.05, -0.12], [-wide * 1.25, 0.18], [-wide * 1.3, long * 0.8], [-wide * 0.9, long * 1.2], [-wide * 0.34, long * 0.62]], 0.02), { mirror: 'x', smooth: true }), panel('front petal', shade(o.color, 0.88), flat([[0, -0.16], [-wide * 0.72, 0.24], [-wide * 0.5, long * 0.72], [0, long * 1.05], [wide * 0.5, long * 0.72], [wide * 0.72, 0.24]], 0.1), { smooth: true, weight: 1.1 }));
@@ -228,8 +229,10 @@ export function flower(o: Flower): Model {
       for (const [x, s, k] of [[-0.75, 0.9, 0], [-0.3, 1, 1], [0.2, 1, 2], [0.68, 0.9, 3]] as const) pieces.push(tube('stalk', o.accent, [[x * 0.6, 0.3 - k * 0.02], [x, 0.24], [x, 0.02]], 0.04, 0.04, { weight: 1.3 }), panel('bell', o.color, flat([[x - 0.1, 0.05], [x - wide * 0.55 * s, -long * 0.42 * s], [x - wide * 0.8 * s, -long * 0.8 * s], [x, -long * 0.66 * s], [x + wide * 0.8 * s, -long * 0.8 * s], [x + wide * 0.55 * s, -long * 0.42 * s], [x + 0.1, 0.05]], 0.1), { smooth: true, weight: 1.2, move: swing([x, 0.05, 0.1], 6, k / 4) }));
       break;
     case 'spiral':
-      for (let k = 0; k < 5; k++) pieces.push(ball('outer petal', k % 2 ? shade(o.color, 0.78) : o.color, toward(at, 90 + k * 72, long * 0.62, 0), [long * 1.05, long * 0.95, 0.3], k * 72, { weight: 1 }));
-      pieces.push(ball('middle', o.color, at, [long * 1.4, long * 1.35, 0.5], 0, { weight: 1 }), ...[0.62, 0.42, 0.22].map((r, k) => ring('fold', k % 2 ? o.second : shade(o.color, 0.6), [0.03 * k, 0.02 * k, 0.42], long * r, 0.05, { arc: [40 + k * 120, 330 + k * 120], weight: 1.8 })));
+      // A rose: every ring of petals is smaller, and turned a little.
+      for (const [s, from, light] of [[1, 90, 0.85], [0.74, 126, 1], [0.5, 95, 0.85]] as const)
+        for (let k = 0; k < 5; k++) pieces.push(blob('petal', shade(o.color, light - (k % 2) * 0.1), toward([0, 0], from + k * 72, long * 0.62 * s), [long * 1.02 * s, long * 1.12 * s], from + k * 72));
+      pieces.push(blob('middle', o.color, [0, 0], [long * 0.66, long * 0.64]), ring('fold', o.second, [0, 0, 0.06], long * 0.18, 0, { arc: [40, 330], weight: 1.6 }));
       break;
     case 'puff':
       for (let k = 0; k < 22; k++) {
@@ -244,9 +247,12 @@ export function flower(o: Flower): Model {
     default:
       for (let layer = Math.max(1, Math.min(3, o.layers)) - 1; layer >= 0; layer--) {
         const s = 1 - (Math.max(1, o.layers) - 1 - layer) * 0.32;
-        pieces.push(ball('petals', layer % 2 ? shade(o.color, 0.78) : o.color, toward([0, 0], 90 + (layer % 2) * (180 / n), o.center * 0.34 + long * 0.5 * s, 0.05 + (o.layers - layer) * 0.05), [wide * s, long * s, 0.12], (layer % 2) * (180 / n), { copies: { count: n, center: [0, 0, 0], angle: 360 }, weight: 1 }));
+        const [root, end] = [o.center * 0.34, o.center * 0.34 + long * s];
+        const turn = (layer % 2) * (180 / n);
+        const petal = ([[0.14, 0], [0.42, 0.42], [0.46, 0.72], [0.24, 0.96], [0, 1], [-0.24, 0.96], [-0.46, 0.72], [-0.42, 0.42], [-0.14, 0]] as const).map(([x, y]): Point => toward(toward([0, 0], 90 + turn, root + (end - root) * y), turn, x * wide * s));
+        pieces.push(smooth('petals', layer % 2 ? shade(o.color, 0.78) : o.color, petal, { copies: { count: n, center: [0, 0, 0], angle: 360 } }));
       }
-      if (o.center > 0) pieces.push(ball('center', o.second, [0, 0, 0.26], [o.center, o.center, 0.2], 0, { weight: 1.4 }));
+      if (o.center > 0) pieces.push(blob('center', o.second, [0, 0], [o.center, o.center], 0, { weight: 1.2 }));
   }
   return { pieces, head: { at: [0, 0.2, 0], size: long }, back: [0, long, 0], hand: [long, 0, 0], ground: -o.stem - long * 0.6 };
 }

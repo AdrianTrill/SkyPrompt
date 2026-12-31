@@ -74,6 +74,7 @@ export default function Page() {
           </li>
         </ul>
         <p>Speed and acceleration stay within what real show drones can do. The page plays it 5 times faster, because a real flight takes a minute. You can switch that off below the text box.</p>
+        <p>You can also switch off the planner. Then every drone takes any spot, and those that nearly crash turn red. Or click on a drone and ride along.</p>
 
         <h2>5. How it got better</h2>
         <p>These are the original pictures from every stage. Nothing was made again later to look worse.</p>
@@ -90,6 +91,13 @@ export default function Page() {
             <p>First a large language model wrote every coordinate itself. Better instructions helped, but it can&apos;t see, so heads got lost and legs floated. Now kits know how a dog, a ship or a house is built, and a recipe only says which one.</p>
             <figure>
               <img src={`${BASE}/progress/designs-short.jpg`} alt="Four prompts in five stages, from the first designs of a language model to kits" loading="lazy" />
+            </figure>
+          </li>
+          <li>
+            <h3>The drawings</h3>
+            <p>Real drone shows draw with lines: bright edges, a softer inside, and dark gaps where one thing passes in front of another. So the lights work like that now, and animals and people were drawn again with smooth outlines, faces, and eyes that are really dark.</p>
+            <figure>
+              <img src={`${BASE}/progress/redrawn-short.jpg`} alt="A lion, a king, an eagle, a kangaroo, Santa Claus and a rose, before and after" loading="lazy" />
             </figure>
           </li>
         </ol>

@@ -31,6 +31,8 @@ export class Lights {
   readonly focal = uniform(1000);
   readonly leastPixels = uniform(1);
   readonly twinkle = uniform(0);
+  /** Metres, of the bright core. */
+  readonly radius = uniform(1);
 
   constructor({ positions, colors, radius, leastPixels, twinkle, mirrored = false }: LightsOptions) {
     const geometry = new InstancedBufferGeometry();
@@ -43,6 +45,7 @@ export class Lights {
     geometry.setAttribute('light', this.colors);
 
     this.leastPixels.value = leastPixels;
+    this.radius.value = radius;
     this.twinkle.value = twinkle;
     const GLOW = 4.5; // size of the glow compared with the core
     const corner = attribute<'vec3'>('position', 'vec3').xy;
@@ -64,7 +67,7 @@ export class Lights {
     material.vertexNode = Fn(() => {
       const world = mirrored ? spot.mul(vec3(1, -1, 1)) : spot;
       const clip = cameraProjectionMatrix.mul(cameraViewMatrix.mul(vec4(world, 1))).toVar();
-      const pixels = max(this.focal.mul(radius).div(max(clip.w, 0.1)), this.leastPixels);
+      const pixels = max(this.focal.mul(this.radius).div(max(clip.w, 0.1)), this.leastPixels);
       size.assign(pixels);
       // Waves smear a reflection up and down, more so for lights that are low above the horizon.
       const stretch = mirrored ? vec2(1.15, 11) : vec2(1, 1);
@@ -77,12 +80,12 @@ export class Lights {
         const x = across.x.mul(across.x).mul(GLOW * GLOW);
         const fade = float(1).sub(across.y.mul(across.y)).max(0);
         const streak = float(1).div(x.mul(1.1).add(1)).mul(fade.mul(fade)).mul(across.x.abs().oneMinus().max(0));
-        return vec4(light.mul(streak).mul(0.075), 1);
+        return vec4(light.mul(streak).mul(0.05), 1);
       }
       const edge = float(0.7).div(size); // crisp at any size, without jagged edges
       const core = smoothstep(edge.add(1), edge.oneMinus(), r);
       const glow = r.mul(r).mul(1.6).add(1).reciprocal().sub(1 / (1.6 * GLOW * GLOW + 1)).max(0);
-      const white = smoothstep(0.9, 0.1, r).mul(0.42); // a bright lamp looks white in the middle
+      const white = smoothstep(0.9, 0.1, r).mul(0.26); // a bright lamp looks white in the middle
       const strongest = max(light.x, max(light.y, light.z));
       return vec4(light.mul(core.mul(1.1).add(glow.mul(0.3))).add(strongest.mul(white)), 1);
     })();

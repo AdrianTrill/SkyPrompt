@@ -285,9 +285,76 @@ int main() {
   two.insert(two.end(), crowd.begin(), crowd.end());
   CHECK(read_parts(crowd.data(), 1) && !read_parts(two.data(), 2), "too many parts in total");
 
+  // The lights: a sheet has a bright edge and a softer inside, a dark gap follows whatever is painted on it, and what is behind
+  // something else is nearly dark.
+  const auto sheet = [](float size, float z, Vec3 middle = {}, Motion motion = {}) {
+    Part part;
+    part.kind = Kind::panel, part.motion = motion;
+    for (Vec3 p : {Vec3{-1, -1, 0}, Vec3{1, -1, 0}, Vec3{1, 1, 0}, Vec3{-1, 1, 0}}) part.corners.push_back(p * (size / 2) + Vec3{middle.x, middle.y, z});
+    return part;
+  };
+  const auto lit = [](const Formation& f, int part, auto where) {
+    float sum = 0, count = 0;
+    for (int i = 0; i < f.size(); i++)
+      if (f.part_of[i] == part && where(f.spots[i])) sum += f.lights[i], count++;
+    return count > 0 ? sum / count : -1;
+  };
+  const auto everywhere = [](Vec3) { return true; };
+  const auto painted = form(list({sheet(4, 0), sheet(1.5f, 0)}), 900);
+  CHECK(painted.has_value());
+  if (painted) {
+    float half = 0;
+    Vec3 middle{};
+    for (Vec3 p : painted->spots) middle += p * (1.f / float(painted->size()));
+    for (Vec3 p : painted->spots) half = std::max(half, std::abs(p.x - middle.x));
+    const auto out = [&](Vec3 p) { return std::max(std::abs(p.x - middle.x), std::abs(p.y - middle.y)) / half; };
+    const float edge = lit(*painted, 0, [&](Vec3 p) { return out(p) > 0.98f; }), inside = lit(*painted, 0, [&](Vec3 p) { return out(p) > 0.6f && out(p) < 0.8f; });
+    const float gap = lit(*painted, 0, [&](Vec3 p) { return out(p) < 0.42f; });
+    CHECK(edge > 0.9f && inside > 0.4f && inside < 0.6f, "the edge shines with %f, the inside with %f", edge, inside);
+    CHECK(gap >= 0 && gap < 0.6f * inside, "next to the square that is painted on it, the light is %f", gap);
+  }
+  // Lights that are off need no gap around them, or eyes would look hollow.
+  auto pupil = list({sheet(4, 0), sheet(1.5f, 0)});
+  pupil[1].color = {};
+  const auto eye = form(pupil, 900);
+  float darkest = 1;
+  if (eye) for (int i = 0; i < eye->size(); i++) if (eye->part_of[i] == 0) darkest = std::min(darkest, eye->lights[i]);
+  CHECK(eye && darkest > 0.45f, "next to the pupil the light is %f", darkest);
+  const auto stacked = form(list({sheet(1.5f, -1), sheet(4, 0)}), 900);
+  CHECK(stacked && lit(*stacked, 0, everywhere) < 0.02f && lit(*stacked, 1, everywhere) > 0.4f);
+  // An arm that swings a little in front of a body hides it, even if it moves away for a moment.
+  const Motion sway{Move::swing, {0, 0, 1}, {0, 0.9f, 0}, 0.02f, 1, 0};
+  const auto waving = form(list({sheet(1, 0), sheet(2, 0.4f, {}, sway)}), 900);
+  CHECK(waving && lit(*waving, 0, everywhere) < 0.1f, "behind the arm it is %f", waving ? lit(*waving, 0, everywhere) : 0);
+
+  // Only pure black is a light that is switched off. Anything else that is dark becomes a dim light.
+  auto black = ball;
+  black[2] = black[3] = black[4] = 0;
+  const auto off = read_parts(black.data(), 1);
+  CHECK(off && (*off)[0].color == Vec3{});
+  black[4] = 0.05f;
+  const auto dim = read_parts(black.data(), 1);
+  CHECK(dim && (*dim)[0].color.z > 0.4f);
+
+  // The mouth of a slim fish stays a thin line, although the whole fish gets large. But a drawing of nothing but lines gets
+  // thicker ones, or it would have to be huge.
+  Part fish = sheet(1, 0);
+  fish.corners = {{-2, -0.15f, 0}, {2, -0.15f, 0}, {2, 0.15f, 0}, {-2, 0.15f, 0}}, fish.share = 95;
+  const auto slim = form(list({fish, tube({1.2f, 0, 0}, {1.5f, 0, 0}, 0, 1)}), 2000);
+  CHECK(slim && std::count(slim->part_of.begin(), slim->part_of.end(), 1) < 40, "%ld drones in a short line", slim ? long(std::count(slim->part_of.begin(), slim->part_of.end(), 1)) : 0);
+  // Two drones on something tiny would be so close together that everything else had to grow.
+  std::vector<Part> freckles{sheet(4, 0)};
+  freckles[0].share = 90;
+  for (int k = 0; k < 40; k++) freckles.push_back(tube({-1.8f + 0.09f * float(k), 1, 0.3f}, {-1.79f + 0.09f * float(k), 1, 0.3f}, 0, 0.25f));
+  const auto spotted = form(list(freckles), 700);
+  CHECK(spotted && spotted->closest < 2.4f * kSpacing);
+  float left = 1e9f, right = -1e9f;
+  if (spotted) for (Vec3 p : spotted->spots) left = std::min(left, p.x), right = std::max(right, p.x);
+  CHECK(right - left < 40 * kSpacing, "the shape is %f m wide", right - left);
+
   // The browser build must get the same result. web/tests/core.test.ts has the same shape.
   const auto same = form(std::vector{ring({}, {0, 0, 1}, 1, 0.25f, 2, spin), solid(Kind::ball, {2.5f, 0.5f, 0}, {1.5f, 1, 0.75f}, 1),
                                      tube({1, 0, 0.5f}, {2, 0.5f, 0.25f}, 0.125f, 1)}, 500);
-  CHECK(same && fingerprint(same->spots) == 1320145979u, "fingerprint %u", same ? fingerprint(same->spots) : 0);
+  CHECK(same && fingerprint(same->spots) == 894448000u, "fingerprint %u", same ? fingerprint(same->spots) : 0);
   return finish();
 }

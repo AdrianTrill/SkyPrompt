@@ -30,6 +30,20 @@ int main() {
     CHECK(exact <= stepped + 1e-3f && exact > stepped - 0.05f, "seed %u: %f, stepped %f", seed, exact, stepped);
   }
 
+  // Every near-crash is found, at the moment when it begins.
+  const auto list = near_crashes(left_right, std::vector<Vec3>{{10, 0, 0}, {0, 0, 0}});
+  CHECK(list.size() == 1 && std::abs(list[0].at - (10 - kTooClose) / 20) < 1e-4f && list[0].a == 0 && list[0].b == 1);
+  for (unsigned seed = 0; seed < 10; seed++) {
+    const auto from = random_points(300, 40, seed), to = random_points(300, 40, seed + 50);
+    const auto crashes = near_crashes(from, to);
+    CHECK(int(crashes.size()) == closest_in_flight(from, to).close_pairs, "seed %u: %zu", seed, crashes.size());
+    CHECK(std::is_sorted(crashes.begin(), crashes.end(), [](const NearCrash& a, const NearCrash& b) { return a.at < b.at; }));
+    for (const NearCrash& c : crashes) {
+      const auto apart = [&](float t) { return length(from[c.a] + (to[c.a] - from[c.a]) * t - from[c.b] - (to[c.b] - from[c.b]) * t); };
+      CHECK(c.at >= 0 && c.at <= 1 && apart(c.at) < kTooClose + 1e-2f && (c.at == 0 || std::abs(apart(c.at) - kTooClose) < 1e-2f), "%f m at %f", apart(c.at), c.at);
+    }
+  }
+
   const auto points = random_points(500, 30, 9);
   float nearest = 1e9f;
   for (size_t i = 0; i < points.size(); i++)

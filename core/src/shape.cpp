@@ -57,10 +57,10 @@ namespace {
 
 constexpr float kDarkest = 0.42f;
 
-// Lights can't be black, so dark colors become dim ones.
+// Lights can't be black, so dark colors become dim ones. Only pure black is a light that is switched off, like the pupil of an eye.
 Vec3 visible(Vec3 color) {
   const float strongest = std::max({color.x, color.y, color.z});
-  if (strongest >= kDarkest) return color;
+  if (strongest >= kDarkest || strongest == 0) return color;
   return strongest > 0.08f ? color * (kDarkest / strongest) : Vec3{0.36f, 0.38f, kDarkest};
 }
 

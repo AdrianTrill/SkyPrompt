@@ -11,5 +11,5 @@ const copy = (from: string, to: string, wanted: RegExp) => {
 /** The program that runs the small text model, and the pictures of how the project got better. */
 export function copyAssets(): void {
   copy('node_modules/onnxruntime-web/dist/', 'public/ort/', /^ort-wasm-simd-threaded\.(mjs|wasm)$/);
-  copy('../docs/progress/', 'public/progress/', /^(sky|designs-short)\.jpg$/);
+  copy('../docs/progress/', 'public/progress/', /^(sky|designs-short|redrawn-short)\.jpg$/);
 }

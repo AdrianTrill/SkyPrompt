@@ -191,19 +191,24 @@ export class Lake {
       const large = texture(waves, at.div(61).add(vec2(t.mul(0.009), t.mul(0.014)))).xyz.sub(0.5);
       const small = texture(waves, at.div(17).add(vec2(t.mul(-0.026), t.mul(0.021)))).xyz.sub(0.5);
       const fine = texture(waves, at.div(4.3).add(vec2(t.mul(0.05), t.mul(-0.043)))).xyz.sub(0.5);
-      const slope = large.xy.mul(0.8).add(small.xy.mul(0.7)).add(fine.xy.mul(0.7));
+      const waviness = smoothstep(150, 900, distance).mul(smoothstep(15, 70, cameraPosition.y)).mul(0.85).oneMinus();
+      const slope = large.xy.mul(0.8).add(small.xy.mul(0.7)).add(fine.xy.mul(0.7)).mul(waviness);
       // The farther away, the flatter we see the water, and the more a small slope moves the image.
       const reach = smoothstep(10, 900, distance).oneMinus().mul(0.75).add(0.25);
       const from = screenUV.add(vec2(slope.x.mul(0.035), slope.y.mul(0.16)).mul(reach));
       const image = mirror.sample(from);
-      const glint = large.z.mul(1.3).add(small.z.mul(1.8)).add(fine.z.mul(1.5)).add(0.85).clamp(0.08, 2.6);
+      // From high above, the repeating waves far away would look like a grid.
+      const calm = smoothstep(150, 900, distance).mul(smoothstep(15, 70, cameraPosition.y));
+      const glint = large.z.mul(1.3).add(small.z.mul(1.8)).add(fine.z.mul(1.5)).mul(calm.oneMinus()).add(0.85).clamp(0.08, 2.6);
       const facing = max(view.y.negate(), 0);
       const mirroring = pow(float(1).sub(facing), 5).mul(0.94).add(0.05);
       const up = facing.add(slope.y.mul(0.12)).max(0.004);
       const sky = skyColor(up).mul(0.8);
       // Hills hide the sky behind them (alpha), lights shine on top.
       const behind = sky.mul(image.a.oneMinus()).mul(mirroring);
-      return vec4(behind.add(vec3(0.0005, 0.0013, 0.0023)).add(image.rgb.mul(glint).mul(mirroring.mul(1.5).add(0.04))), 1);
+      // Seen from above, the water mirrors little and shows its own deep blue.
+      const deep = mix(vec3(0.0005, 0.0013, 0.0023), vec3(0.0022, 0.0062, 0.0125), smoothstep(0.03, 0.4, facing)).mul(glint.mul(0.35).add(0.65));
+      return vec4(behind.add(deep).add(image.rgb.mul(glint).mul(mirroring.mul(1.5).add(0.04))), 1);
     })();
     const water = new Mesh(new PlaneGeometry(14000, 14000), material);
     water.rotation.x = -Math.PI / 2;

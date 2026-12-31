@@ -21,7 +21,7 @@ from pydantic import (
 )
 
 MAX_ENTRIES, MAX_PARTS = 64, 128
-PART_FLOATS = 80
+PART_FLOATS = 128
 
 
 class ShapeError(ValueError):
@@ -186,7 +186,7 @@ class Ring(Common):
 
 class Panel(Common):
     kind: Literal["panel"]
-    corners: Annotated[list[Point], Field(min_length=3, max_length=16)]
+    corners: Annotated[list[Point], Field(min_length=3, max_length=32)]
     smooth: bool = False  # draws a curve through the corners
 
 

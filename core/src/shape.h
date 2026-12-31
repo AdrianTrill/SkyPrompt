@@ -40,7 +40,7 @@ struct Part {
 };
 
 // Every entry of the list arrives as kPartFloats numbers, in the order that shape.cpp reads them.
-constexpr int kMaxEntries = 64, kMaxParts = 128, kMaxCorners = 16, kMaxLine = 12, kPartFloats = 80;
+constexpr int kMaxEntries = 64, kMaxParts = 128, kMaxCorners = 32, kMaxLine = 12, kPartFloats = 128;
 
 // Checks every number against strict limits, and returns nothing if one is outside. Then adds the
 // mirrored parts and the copies.

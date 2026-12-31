@@ -59,7 +59,7 @@ Needs a Mac with an Apple chip.
 ```sh
 uv sync --group judge --group train
 cd web && npm run library && npm run training-data && cd ..
-uv run python training/train.py --config training/config.yaml          # 2 to 3 hours
+uv run --group train python -m mlx_lm lora --config training/config.yaml   # 2 to 3 hours
 uv run python training/checkup.py work/training/adapter                # how good is it? 2 minutes
 uv run python training/to_browser.py work/training/adapter work/browser/model
 ```
@@ -72,9 +72,9 @@ What I found out on the way:
 - **A larger model wasn't worth it.** Qwen3-1.7B learned for a whole night ([its settings](config-large.yaml)) and its error on new examples is
   lower (1.07 instead of 1.17). But on the real page, with the second look, both are equally good: CLIP recognizes 28 of 40 open
   wishes with the small one and 27 with the large one, and 15 and 13 of 34 unknown things. So visitors download 335 MB and not 968.
-- **Small steps got lost.** The model computes with 16 bits, and such a number can only change in steps of about 0.8%. At the highest
-  learning rate 54% of the typical steps were rounded away, at the end of the training 97%. [`train.py`](train.py) keeps an exact copy of the
-  weights in 32 bits.
+- **Exact numbers didn't help.** The model computes with 16 bits, so most small learning steps are rounded away: 54% at the highest
+  learning rate, 97% at the end. That looked like a serious flaw, so I trained again with an exact copy of the weights in 32 bits
+  ([`train.py`](train.py)). It made no difference: CLIP likes the drawings of 977 new wishes equally well (+0.0007 ± 0.0018).
 
 ## In the browser
 

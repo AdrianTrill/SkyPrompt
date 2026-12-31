@@ -19,6 +19,7 @@ import { KITS, readOptions } from './kits.ts';
 import { isPhrases } from './lines.ts';
 import { area, finish, panel, placeModel, shade, tube, type Model, type Piece, type Point } from './pen.ts';
 import { RIDES, SEATS } from './rides.ts';
+import { paint } from './paint.ts';
 import { RecipeError, isSketch, sketch } from './sketch.ts';
 import { READ, amount, hold, measure, readShort, readThing, wear, works, type Known } from './thing.ts';
 
@@ -269,5 +270,5 @@ function fit(pieces: readonly Piece[]): Piece[] {
 export function cook(name: string, recipe: string, known: Known = unknown): Shape {
   const model = readScene(recipe, known);
   // The core moves every shape to its place, so only the size matters here: 4 units keep two decimals precise enough.
-  return parseShape(finish(name, fit(placeModel(model, 4 / measure(model).size).pieces)));
+  return parseShape(finish(name, paint(fit(placeModel(model, 4 / measure(model).size).pieces))));
 }

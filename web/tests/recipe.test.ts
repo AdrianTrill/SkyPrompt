@@ -2,8 +2,9 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { mashups } from '../library/mashups';
 import { readLibrary } from '../library/read';
-import { ball, place, swing, type Piece } from '../src/kits/pen';
+import { COLORS, ball, place, swing, type Piece } from '../src/kits/pen';
 import { cook, mend, shortest } from '../src/kits/recipe';
+import { bounds } from '../src/kits/sketch';
 import { recolor } from '../src/kits/variants';
 
 const folder = new URL('../library/', import.meta.url);
@@ -23,7 +24,7 @@ describe('recipes', () => {
     ['beast ears purple', /can't be "purple"/],
     ['beast color #zzz', /can't be/],
     ['beast body 1e9 1', /needs numbers/],
-    ['beast body 0 -5', /./],
+    ['beast body 0 -5', /above 0/],
     ['constructor', /no kit/],
     ['beast __proto__ 1', /not an option/],
     ['ball eye red: 1,2', /size/],
@@ -47,9 +48,24 @@ describe('recipes', () => {
   it.each(['', 'dragon', 'a nice cat', 'wears crown', 'ball', 'constructor', 'holds __proto__'])('cannot save "%s"', (recipe) => expect(() => mend(recipe)).toThrow());
 
   it('puts a hat on the head and a rider on the back', () => {
-    const height = (recipe: string, name: string) => (cook('x', recipe).parts.find((part) => part.name === name) as unknown as { at: number[] }).at[1]!;
+    const height = (recipe: string, name: string) => { const { low, high } = bounds(cook('x', recipe).parts.filter((part) => part.name === name)); return (low + high) / 2; };
     expect(height('cub;wears top hat', 'brim')).toBeGreaterThan(height('cub;wears top hat', 'eyes'));
     expect(height('cub;on skateboard', 'wheel')).toBeLessThan(height('cub;on skateboard', 'body'));
+  });
+
+  it('switches lights off for what is black on something bright, and only there', () => {
+    const color = (recipe: string) => cook('x', recipe).parts.at(-1)!.color;
+    expect(color('ball face yellow: 0,0 4,4;ball eye black: 1,1,1 .5,.5,.1')).toBe('#000000');
+    expect(color('ball face yellow: 0,0 4,4;ball hat black: 1.8,1.8,1 .5,.5,.1')).toBe(COLORS.black);
+    expect(color('panel wall white: -2,-2 -2,2 2,2 2,-2;panel door black: 0,0 0,2 1,2 1,0')).toMatch(/^#0[1-9a-f]/); // it touches the edge
+    expect(color('ball cat black: 0,0 4,4')).toBe(COLORS.black);
+  });
+
+  it('sends no drones to what is painted over', () => {
+    const square = (name: string, half: number) => `panel ${name} red: -${half},-${half} -${half},${half} ${half},${half} ${half},-${half}`;
+    expect(cook('x', `${square('small', 1)};${square('large', 1.2)}`).parts.map(({ name }) => name)).toEqual(['large']);
+    const [large, small] = cook('x', `${square('large', 2)};${square('small', Math.SQRT2)}`).parts;
+    expect(large!.share / small!.share).toBeCloseTo(1, 0); // half of the large one is hidden
   });
 
   it('takes the mirror image along when something moves aside', () => {

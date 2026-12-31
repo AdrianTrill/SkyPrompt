@@ -1,5 +1,6 @@
 #pragma once
 #include <span>
+#include <vector>
 
 #include "vec.h"
 
@@ -18,6 +19,14 @@ struct Approach {
 // All pairs, over a whole flight in which every drone flies straight at the same relative pace.
 // Uses the exact moment each pair is closest, not samples in time.
 Approach closest_in_flight(std::span<const Vec3> from, std::span<const Vec3> to);
+
+// Two drones that come closer than kTooClose, and when that begins, as a share of the flight.
+struct NearCrash {
+  float at = 0;
+  int a = 0, b = 0;
+};
+// All of them, the first one first.
+std::vector<NearCrash> near_crashes(std::span<const Vec3> from, std::span<const Vec3> to);
 
 struct ClosestPair {
   float distance = 0;

@@ -28,7 +28,7 @@ Formation formation;
 sky::Assignment assignment;
 sky::Approach planned, unplanned;
 std::vector<Vec3> positions, goals;
-std::vector<float> motions;
+std::vector<float> motions, crash_of, crash_times;
 std::unique_ptr<sky::Show> show;
 
 const float* floats(const std::vector<Vec3>& v) { return v.empty() ? nullptr : &v[0].x; }
@@ -94,6 +94,26 @@ SKY_API int sky_plan(const float* from, int drones) {
   planned = sky::closest_in_flight(start, goals);
   return planned.close_pairs;
 }
+// The same flight without the planner: every drone takes the spot that has its number. Returns how many pairs nearly crash.
+SKY_API int sky_plan_nothing(const float* from, int drones) {
+  if (drones != formation.size() || drones == 0) return -1;
+  const auto start = points(from, drones);
+  goals.resize(drones);
+  for (int i = 0; i < drones; i++) goals[i] = formation.at(i, 0);
+  planned = unplanned = sky::closest_in_flight(start, goals);
+  assignment = {};
+  crash_of.assign(drones, 2), crash_times.clear();
+  for (const auto& [at, a, b] : sky::near_crashes(start, goals)) {
+    crash_times.push_back(at);
+    for (int i : {a, b}) crash_of[i] = std::min(crash_of[i], at);
+  }
+  return int(crash_times.size());
+}
+// When every drone nearly crashes for the first time, as a share of the flight, or 2 if it never does.
+SKY_API const float* sky_crash_of() { return crash_of.data(); }
+// When every near-crash begins, the first one first.
+SKY_API const float* sky_crash_times() { return crash_times.data(); }
+
 SKY_API double sky_total() { return assignment.total; }
 SKY_API double sky_proven_minimum() { return assignment.proven_minimum; }
 SKY_API float sky_closest_in_flight() { return planned.closest; }
