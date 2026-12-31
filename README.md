@@ -35,7 +35,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 | Planning a flight | 0.12 s in the browser, more than 20 times faster than SciPy's exact solver, with the same total distance |
 | From Enter to the first movement | 0.2 s if the drones are at rest, and up to 2 s if they are still on their way, with an Apple M4 |
 | Shapes | nearly 10,000 recipes, each formed once by the real flight code before it gets on the page |
-| Frames per second | 57 at laptop size and 60 at phone size, on an Apple M4 whose graphics chip was busy with another job |
+| Frames per second | 60 at laptop size and at phone size, on an Apple M4, and still 57 while another program kept its graphics chip busy |
 | The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [82 of 100 new wishes are recognized](#how-good-is-the-ai) |
 | Page | 1 MB. The text model for new words (about 40 MB) only loads when you start to type, and later the AI (465 MB) only if you say yes |
 
