@@ -17,7 +17,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 - **Share**: the link contains the whole show
 
 > **The AI isn't on the public site yet.** It is switched on last, when the rest of the app is finished. Until then the site shows
-> its 8,759 shapes, puts them together, and finds the closest one. [On your own computer](#run-it-yourself) the AI already
+> its 8,700 shapes, puts them together, and finds the closest one. [On your own computer](#run-it-yourself) the AI already
 > works: it designs what nobody has drawn before, and it understands more than simple changes: `he looks too happy`.
 > It also understands some Romanian, German, French, Spanish and Italian: `ein Hund im Regen`.
 
@@ -29,7 +29,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 | Near-crashes | **0**, checked over whole flights. With random places it would be more than 6,000 |
 | Planning a flight | 0.12 s in the browser, more than 20 times faster than SciPy's exact solver, with the same total distance |
 | From Enter to the first movement | 0.2 s if the drones are at rest, and up to 2 s if they are still on their way, with an Apple M4 |
-| Shapes | 8,759 recipes, each formed once by the real flight code before it gets on the page |
+| Shapes | more than 8,700 recipes, each formed once by the real flight code before it gets on the page |
 | The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [How good is it?](#how-good-is-the-ai) |
 | Page | 0.9 MB. The text model for new words (about 40 MB) only loads when you start to type, and later the AI (465 MB) only if you say yes |
 
