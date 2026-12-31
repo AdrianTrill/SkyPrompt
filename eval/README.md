@@ -20,7 +20,7 @@ node --experimental-transform-types library/ask.ts ../eval/prompts/final.json ..
 PYTHONPATH=python uv run python eval/page.py final work/final-page                            # the AI on the real page
 PYTHONPATH=python uv run python -m skyprompt.apprentice work/final-site work/final-untrained --untrained
 PYTHONPATH=python uv run python eval/judge.py final work/final-site work/final-page work/final-untrained
-PYTHONPATH=python uv run python eval/small.py                                                # results/small-model.json
+PYTHONPATH=python uv run python eval/final.py                                                # results/final.json
 ```
 
 The untrained model gets the whole description of the language and three examples with every question, because it has never seen it.
@@ -92,5 +92,4 @@ PYTHONPATH=python uv run python eval/page.py new work/new-page --unseen
 PYTHONPATH=python uv run python eval/judge.py wild work/wild-site work/wild-v1 work/wild-page
 PYTHONPATH=python uv run python eval/judge.py new work/new-site work/new-v1 work/new-page
 PYTHONPATH=python uv run python eval/changes.py
-PYTHONPATH=python uv run python eval/small.py                                       # results/small-model.json
 ```

@@ -6,7 +6,7 @@
 
 [![2,000 drones form a dragon, a cat with a crown on a skateboard, and a pirate ship above a lake](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
 
-[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (28 seconds)
+[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (27 seconds)
 
 There is nothing to install and no server: everything runs in your browser. Try
 
@@ -35,8 +35,9 @@ There is nothing to install and no server: everything runs in your browser. Try
 | Planning a flight | 0.12 s in the browser, more than 20 times faster than SciPy's exact solver, with the same total distance |
 | From Enter to the first movement | 0.2 s if the drones are at rest, and up to 2 s if they are still on their way, with an Apple M4 |
 | Shapes | nearly 10,000 recipes, each formed once by the real flight code before it gets on the page |
-| The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [How good is it?](#how-good-is-the-ai) |
-| Page | 0.9 MB. The text model for new words (about 40 MB) only loads when you start to type, and later the AI (465 MB) only if you say yes |
+| Frames per second | 57 at laptop size and 60 at phone size, on an Apple M4 whose graphics chip was busy with another job |
+| The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [82 of 100 new wishes are recognized](#how-good-is-the-ai) |
+| Page | 1 MB. The text model for new words (about 40 MB) only loads when you start to type, and later the AI (465 MB) only if you say yes |
 
 ## How it works
 
@@ -105,17 +106,26 @@ A near-crash is a pair of drones that gets closer than 1.5 m. All numbers are in
 
 ## How good is the AI?
 
-An independent judge, Qwen3-VL-8B, sees only the drones. It picks the right wish out of 10, and says how sure it is that the
-picture clearly shows the wish. No model has seen any of these wishes in its training.
+An independent judge, Qwen3-VL-8B, sees only the drones. It picks the right wish out of 10, so guessing gives 10 of 100, and says how
+sure it is that the picture clearly shows the wish. Nothing near these 100 wishes was in the library or in the AI's training.
 
-<!-- small-model -->
-*The numbers follow when the last training is finished.*
-<!-- /small-model -->
+<!-- final-test -->
+| What the drones show | Recognized | Single things | Odd combinations | Clear match |
+| --- | ---: | ---: | ---: | ---: |
+| The AI, after its second look | 82 of 100 | 53 of 70 | 29 of 30 | 43% |
+| The AI, its first idea | 73 of 100 | 46 of 70 | 27 of 30 | 34% |
+| Without the AI: the closest shape in the library | 71 of 100 | 45 of 70 | 26 of 30 | 28% |
+| The same model without training, with the language explained | 2 of 100 | 1 of 70 | 1 of 30 | 1% |
+<!-- /final-test -->
 
+- **The second look makes the difference.** The AI's first idea is no better than the closest shape in the library. But while the drones
+  fly, it tries more ideas and looks at a picture of each. It changed 35 of the 100 shows, which helped ten times and hurt once.
+- **All 100 wishes got a shape that can fly,** 3.1 seconds after Enter (median), at no cost, because the visitor's own graphics card does
+  the work. Without its training, the same model wrote 2 shapes that can be drawn at all.
 - **It learned from 6,456 examples** that a large language model wrote and checked by looking at the pictures, and from
   thousands of scenes and changes made of their parts. [What it learned, and what I found out on the way](training/README.md)
-- **It is good at scenes:** who does what, with what, and where. It is weaker at what a rare thing looks like, because it knows
-  much less about the world than a large model.
+- **It is good at scenes,** who does what, with what, and where: 29 of the 30 odd combinations were recognized. It is weaker at single
+  things that it has never seen, because it knows much less about the world than a large model.
 - **The library doesn't need it.** Without the AI the page shows known shapes, puts them together, or finds the closest one.
 
 How shapes are judged was fixed before the first one existed, in [`eval/`](eval/README.md), and so were the 100 prompts of the final
@@ -160,7 +170,7 @@ have, and only the local server knows where it is.
 | [`web/src`](web/src) | The page: Next.js, TypeScript, three.js. `kits` build shapes, `match` finds them, `designer` invents them, `scene` draws them |
 | [`web/library`](web/library) | All shapes as text, and the builder that forms and checks them |
 | [`python`](python) | Live mode, photos and films of the page, language models as designers |
-| [`training`](training) | How the small model learns, and its 7,434 examples |
+| [`training`](training) | How the small model learns, and its examples |
 | [`eval`](eval), [`results`](results) | How shapes are judged, and all numbers |
 
 ## Tests

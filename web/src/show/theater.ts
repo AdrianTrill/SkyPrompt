@@ -222,14 +222,15 @@ export class Theater {
     const now = this.past.at(-1);
     if (!now) return;
     this.newWish(this.wished);
-    if (!this.careful) void this.fly(now, false);
-    else if (this.past.length > 1 && this.past.at(-2)!.title !== now.title) this.past.pop(), void this.fly(this.past.pop()!);
-    else void this.playNext();
+    if (!this.careful) return void this.fly(now, false);
+    const note = '0 near-crashes with the planner';
+    if (this.past.length > 1 && this.past.at(-2)!.title !== now.title) this.past.pop(), void this.fly({ ...this.past.pop()!, note });
+    else void this.playNext(note);
   }
 
-  private async playNext(): Promise<void> {
+  private async playNext(note = ''): Promise<void> {
     const entry = this.library.named(PROGRAMME[this.next++ % PROGRAMME.length]!)!;
-    await this.fly(this.fromEntry(entry));
+    await this.fly(this.fromEntry(entry, note));
   }
 
   // --- wishes ---

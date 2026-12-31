@@ -9,13 +9,16 @@ tags: [webllm, webgpu, mlc, drawing, drones]
 
 # SkyPrompt 0.6B
 
-A small model that designs shapes for a drone show. Somebody types "a snail carrying a house", it says in one sentence what it
+A small model that designs shapes for a drone show. Somebody types "a pirate feeding his parrot", it says in one sentence what it
 has in mind, and then it writes a recipe of a few phrases. [SkyPrompt](https://adriantrill.github.io/SkyPrompt/) draws the recipe with
 2,000 simulated drones in the night sky, right in the browser.
 
 ```
-a snail carrying a house
-> a yellow snail with a small red house on its back instead of a shell
+a pirate feeding his parrot
+
+a pirate with a black hat and a red coat holds a big silver spoon next to a red and white parrot
+person, reaching smiling, red coat, brown trousers, short black beard, wearing pirate hat, holding silver spoon
+right small the parrot
 ```
 
 - **Base:** [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B), Apache 2.0. The upper 14 of its 28 layers were trained.
@@ -23,7 +26,9 @@ a snail carrying a house
 - **Training:** about 40,000 questions and answers, once, in two hours on a MacBook with an M4. They are made from 6,456 examples that a
   large language model wrote and checked by looking at the drawings. The examples, the language and the code are in the
   [repository](https://github.com/AdrianTrill/SkyPrompt/tree/main/training).
-- **How good it is** and how that was measured: [README](https://github.com/AdrianTrill/SkyPrompt#how-good-is-the-ai).
+- **How good it is:** an independent vision model saw only the drones and recognized 82 of 100 new wishes, with 10 to choose from. That is with
+  SkyPrompt's second look, where a small vision model picks the best of several tries. The first try alone reaches 73, and the base model
+  without this training 2. [How that was measured](https://github.com/AdrianTrill/SkyPrompt#how-good-is-the-ai)
 
 It only knows this one language of recipes, so it is of no use for anything else. It is good at who does what, with what, and where. It
 often gets wrong what a rare thing looks like. The page refuses sexual and hateful wishes before they reach the model; the model itself

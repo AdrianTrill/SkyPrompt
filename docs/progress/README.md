@@ -37,8 +37,8 @@ In stage 5 the cupcake is just a cupcake: the library knows no rocket engines, a
 it, because nothing else on its list looked like one, but the clear match was 0%.
 
 **Stage 5 is not a fair race.** The library was written with these 20 prompts in view. The wind turbine, for example, is
-there because it was missing here. So this only shows that kits can build such things well. The fair test comes with the
-100 final prompts, which nobody looked at and which a program keeps out of the library.
+there because it was missing here. So this only shows that kits can build such things well. The fair test was done at the
+end, with [100 other prompts](../../README.md#how-good-is-the-ai) that nobody had looked at.
 
 ## The drawings
 
@@ -62,8 +62,9 @@ which leg is in front.
 *"A barber with a red balloon", "a butler carrying a cake" and "a skiing dentist": wishes that the library doesn't know,
 designed in about 2 seconds by a model with 0.6 billion numbers on a MacBook. The cake and the skis got lost.*
 
-Its first version is recognized 16 times out of 20 on the development prompts, with a clear match of 62%. More about it
-and about what comes next is in [`training`](../../training/README.md).
+That was its first version. Then its language got words instead of numbers ("short thick legs"), it learned from 6,456 examples instead
+of the library alone, it learned to change what is in the sky, and it got a second look at its own drawings. In the final test,
+the judge recognized 82 of 100 wishes that were new to it. [How it learned](../../training/README.md)
 
 ## What did not help
 
@@ -72,6 +73,9 @@ and about what comes next is in [`training`](../../training/README.md).
   try.
 - **Thinking longer from the start.** With three designs per prompt, a quick design followed by a second look reached 83%,
   a slow and careful first design 80%. The quick one also lets the drones take off about 10 seconds earlier.
+
+- **More training.** Exact numbers, a larger model, and learning from its own best drawings: all three are described in
+  [`training`](../../training/README.md#train-it), and none made the small model better.
 
 ## More from the days of the language model
 

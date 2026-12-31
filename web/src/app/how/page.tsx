@@ -18,12 +18,18 @@ interface Flight {
   near_crashes: number;
   near_crashes_random_spots: number;
 }
+interface Designer {
+  recognized: number;
+  of: number;
+}
 const number = (value: number) => Math.round(value).toLocaleString('en');
 
 export default function Page() {
   const flights = read<{ flights: Flight[] }>('../results/planner.json').flights.filter(({ drones }) => drones === 2000);
   const shapes = read<[string[], string, string][]>('public/library/shapes.json');
   const example = shapes.findIndex(([names]) => names[0] === 'wizard fighting a dragon');
+  // In the order of eval/final.py: after the second look, the first idea, and without the AI.
+  const [second, first, without] = read<{ results: Designer[] }>('../results/final.json').results as [Designer, Designer, Designer];
   const slowest = Math.max(...flights.map((flight) => flight.browser_ms));
   const closest = Math.min(...flights.map((flight) => flight.closest_m));
   const random = Math.min(...flights.map((flight) => flight.near_crashes_random_spots));
@@ -52,6 +58,9 @@ export default function Page() {
         <p>You can also talk to it. The page itself understands “make it blue”, “add a moon” or “without the hat”. The AI also understands “he looks too happy”. It knows what is in the sky, and changes only what you asked for.</p>
         <p>
           It has 0.6 billion numbers, about a thousandth of a large model, and was trained on a MacBook in two hours. A large model wrote the 6,500 examples that it learned from, looked at every picture, and fixed what nobody would recognize. It runs on your own graphics card, so what you type stays with you. It still gets things wrong, above all what a rare thing looks like.
+        </p>
+        <p>
+          How good is it? It got {second.of} wishes that nobody had looked at before. An independent model saw only the drones and had to pick the right wish out of 10. It recognized <strong>{second.recognized} of {second.of}</strong>. With the AI&apos;s first idea alone it was {first.recognized}, and without any AI, just with the closest shape that the page knows, {without.recognized}. Guessing would give {second.of / 10}.
         </p>
 
         <h2>3. A recipe becomes 2,000 places</h2>

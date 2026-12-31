@@ -4,19 +4,21 @@ Qwen3-0.6B, trained on a MacBook to turn anything that somebody types into a dro
 
 ```
 what is typed   a wizard fighting a dragon
-the idea        an angry wizard with a long white beard raises his staff against a green dragon with red wings
-the recipe      person, reaching angry, purple robe, long white beard, wearing purple wizard hat, holding staff
+the idea        a purple wizard with a long white beard raises his staff against a green dragon with red wings
+the recipe      person, reaching angry, purple robe, gold shoes, long white beard, wearing purple wizard hat, holding staff
                 right big the dragon, facing left
 ```
 
 And it can be talked to. It sees what is in the sky, and decides by itself if a wish is about that:
 
 ```
-what is typed   he looks too friendly
-in the sky      person, reaching smiling, purple robe, long white beard, wearing purple wizard hat, holding staff
-the idea        now he looks angry
-the recipe      person, reaching angry, purple robe, long white beard, wearing purple wizard hat, holding staff
+what is typed   he looks too happy
+in the sky      person, standing smiling, purple robe, long white beard, wearing purple wizard hat, holding staff
+the idea        now the purple wizard looks sad
+the recipe      person, standing sad, purple robe, long white beard, wearing purple wizard hat, holding staff
 ```
+
+These are its real answers. It doesn't always get it: 17 of [24 changes](../eval/prompts/changes.json), in other words than in its training, are right.
 
 ## Why a small model can do this
 
@@ -94,7 +96,10 @@ A [grammar](../web/src/kits/grammar.ts), made from the same tables that read the
 The drones fly the first idea at once. While they are on their way, the model writes two to seven more, and a small vision model
 ([TinyCLIP](https://github.com/wkcn/TinyCLIP), 117 MB) looks at a picture of each, and of the closest shape in the library. If one fits the
 wish clearly better, the drones change into it. The library is a good candidate for rare things: of 34 that the model had never seen, the judge
-recognized 21 when the model was alone, 21 when the library was alone, and 26 when the best of both was shown. How much better is "clearly"? I compared it with the judge, a vision model that is 90 times larger, on 379 pictures: from a
+recognized 21 when the model was alone, 21 when the library was alone, and 26 when the best of both was shown. In the
+[final test](../README.md#how-good-is-the-ai) it changed 35 of 100 shows. The judge recognized ten more shapes after that, and one less.
+
+How much better is "clearly"? I compared it with the judge, a vision model that is 90 times larger, on 379 pictures: from a
 difference of 0.03 on, the judge finds the preferred picture better 6 to 20 times as often as worse.
 
 ## Use it

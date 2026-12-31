@@ -1,0 +1,2853 @@
+{
+  "notes": "judge: Qwen3-VL-8B-Instruct, 4 bit, sees only the drones. recognized: it picked the right prompt out of 10, so guessing gives 10%. clear_match: how sure it is, on average, that the picture clearly shows the prompt. Everything near the 100 prompts was kept out of the library and out of the training. The AI was measured on the real page in Chrome on an Apple M4 that also had other work to do. seconds: from Enter to the first movement.",
+  "results": [
+    {
+      "designer": "The AI, after its second look",
+      "drawn": 100,
+      "recognized": 82,
+      "of": 100,
+      "plain": "53 of 70",
+      "odd": "29 of 30",
+      "clear_match": 0.434,
+      "seconds": 3.1,
+      "each": [
+        {
+          "prompt": "an elephant",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a giraffe",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a butterfly",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "an octopus",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9948
+        },
+        {
+          "prompt": "a sea turtle",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0953
+        },
+        {
+          "prompt": "a snail",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a penguin",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a flamingo",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a shark",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a spider",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a rabbit",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a cobra",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9933
+        },
+        {
+          "prompt": "a bumblebee",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9707
+        },
+        {
+          "prompt": "a crab",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a peacock",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a camel",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a long-necked dinosaur",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a helicopter",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a sailboat",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a steam train",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a hot air balloon",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0015
+        },
+        {
+          "prompt": "a bicycle",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a submarine",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a space rocket",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a fire truck",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.148
+        },
+        {
+          "prompt": "an excavator",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a satellite with solar panels",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9968
+        },
+        {
+          "prompt": "a lighthouse",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9959
+        },
+        {
+          "prompt": "a windmill",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "the Eiffel Tower",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a medieval castle",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.999
+        },
+        {
+          "prompt": "a suspension bridge",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a Ferris wheel",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0015
+        },
+        {
+          "prompt": "a Greek temple",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an igloo",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an open umbrella",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a pair of glasses",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.6225
+        },
+        {
+          "prompt": "an acoustic guitar",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9994
+        },
+        {
+          "prompt": "a grand piano",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.011
+        },
+        {
+          "prompt": "a teapot",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a desk lamp",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9997
+        },
+        {
+          "prompt": "a pair of scissors",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "an hourglass",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.7311
+        },
+        {
+          "prompt": "an old door key",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.977
+        },
+        {
+          "prompt": "an anchor",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a telescope on a tripod",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "an alarm clock",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0474
+        },
+        {
+          "prompt": "a light bulb",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "a king's crown",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9975
+        },
+        {
+          "prompt": "a gold trophy",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a rocking chair",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0293
+        },
+        {
+          "prompt": "a hammer",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "an ice cream cone",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "a pineapple",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0759
+        },
+        {
+          "prompt": "a slice of pizza",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "a birthday cake with candles",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a mushroom",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.4378
+        },
+        {
+          "prompt": "two cherries on a stem",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9914
+        },
+        {
+          "prompt": "a hamburger",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.982
+        },
+        {
+          "prompt": "a palm tree",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cactus",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a sunflower",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0006
+        },
+        {
+          "prompt": "a snowflake",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "a crescent moon with stars",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.6225
+        },
+        {
+          "prompt": "an erupting volcano",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9998
+        },
+        {
+          "prompt": "a planet with rings",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0953
+        },
+        {
+          "prompt": "a ballet dancer",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0041
+        },
+        {
+          "prompt": "a snowman",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9859
+        },
+        {
+          "prompt": "a person playing tennis",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a DNA double helix",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9997
+        },
+        {
+          "prompt": "a penguin riding a scooter",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an elephant balancing on a ball",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a frog playing a banjo",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a giraffe wearing a scarf",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "a shark holding an umbrella",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0012
+        },
+        {
+          "prompt": "an octopus playing the drums",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0015
+        },
+        {
+          "prompt": "a snail with a rocket on its back",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0012
+        },
+        {
+          "prompt": "a teapot with wings",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0032
+        },
+        {
+          "prompt": "a cactus wearing a cowboy hat",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0007
+        },
+        {
+          "prompt": "a whale carrying a castle",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.977
+        },
+        {
+          "prompt": "a snake climbing a ladder",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9998
+        },
+        {
+          "prompt": "a fish inside a light bulb",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9997
+        },
+        {
+          "prompt": "a pineapple wearing headphones",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0052
+        },
+        {
+          "prompt": "a rabbit flying a kite",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0601
+        },
+        {
+          "prompt": "a hamburger with legs",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0012
+        },
+        {
+          "prompt": "a bear on a unicycle",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a sailboat lifted by balloons",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a dinosaur on roller skates",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "an owl reading a book",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0006
+        },
+        {
+          "prompt": "a house on chicken legs",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.6225
+        },
+        {
+          "prompt": "a snowman on a surfboard",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0009
+        },
+        {
+          "prompt": "a crab lifting a barbell",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9981
+        },
+        {
+          "prompt": "a pig with butterfly wings",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.2227
+        },
+        {
+          "prompt": "a banana with a sail",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a moose in a canoe",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.3208
+        },
+        {
+          "prompt": "a duck wearing a top hat",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0009
+        },
+        {
+          "prompt": "a cow jumping over the moon",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.3775
+        },
+        {
+          "prompt": "a tree growing out of a boot",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9988
+        },
+        {
+          "prompt": "a turtle carrying a lighthouse",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bicycle with square wheels",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        }
+      ]
+    },
+    {
+      "designer": "The AI, its first idea",
+      "drawn": 100,
+      "recognized": 73,
+      "of": 100,
+      "plain": "46 of 70",
+      "odd": "27 of 30",
+      "clear_match": 0.3415,
+      "seconds": 3.1,
+      "each": [
+        {
+          "prompt": "an elephant",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a giraffe",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a butterfly",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "an octopus",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9948
+        },
+        {
+          "prompt": "a sea turtle",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a snail",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a penguin",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a flamingo",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a shark",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0012
+        },
+        {
+          "prompt": "a spider",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a rabbit",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cobra",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a bumblebee",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9707
+        },
+        {
+          "prompt": "a crab",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a peacock",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a camel",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a long-necked dinosaur",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a helicopter",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a sailboat",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a steam train",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a hot air balloon",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0015
+        },
+        {
+          "prompt": "a bicycle",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a submarine",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a space rocket",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9241
+        },
+        {
+          "prompt": "a fire truck",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.148
+        },
+        {
+          "prompt": "an excavator",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a satellite with solar panels",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9968
+        },
+        {
+          "prompt": "a lighthouse",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.7311
+        },
+        {
+          "prompt": "a windmill",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0601
+        },
+        {
+          "prompt": "the Eiffel Tower",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a medieval castle",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0601
+        },
+        {
+          "prompt": "a suspension bridge",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.011
+        },
+        {
+          "prompt": "a Ferris wheel",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0041
+        },
+        {
+          "prompt": "a Greek temple",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an igloo",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an open umbrella",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a pair of glasses",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0759
+        },
+        {
+          "prompt": "an acoustic guitar",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9994
+        },
+        {
+          "prompt": "a grand piano",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0601
+        },
+        {
+          "prompt": "a teapot",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a desk lamp",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a pair of scissors",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.977
+        },
+        {
+          "prompt": "an hourglass",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.7311
+        },
+        {
+          "prompt": "an old door key",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.977
+        },
+        {
+          "prompt": "an anchor",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a telescope on a tripod",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an alarm clock",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.2227
+        },
+        {
+          "prompt": "a light bulb",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "a king's crown",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9975
+        },
+        {
+          "prompt": "a gold trophy",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a rocking chair",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.4378
+        },
+        {
+          "prompt": "a hammer",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "an ice cream cone",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.2227
+        },
+        {
+          "prompt": "a pineapple",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0759
+        },
+        {
+          "prompt": "a slice of pizza",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "a birthday cake with candles",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a mushroom",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.4378
+        },
+        {
+          "prompt": "two cherries on a stem",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9914
+        },
+        {
+          "prompt": "a hamburger",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0141
+        },
+        {
+          "prompt": "a palm tree",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a cactus",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a sunflower",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0006
+        },
+        {
+          "prompt": "a snowflake",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "a crescent moon with stars",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0007
+        },
+        {
+          "prompt": "an erupting volcano",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9998
+        },
+        {
+          "prompt": "a planet with rings",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0953
+        },
+        {
+          "prompt": "a ballet dancer",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0041
+        },
+        {
+          "prompt": "a snowman",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9859
+        },
+        {
+          "prompt": "a person playing tennis",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a DNA double helix",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0067
+        },
+        {
+          "prompt": "a penguin riding a scooter",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an elephant balancing on a ball",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a frog playing a banjo",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a giraffe wearing a scarf",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "a shark holding an umbrella",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0012
+        },
+        {
+          "prompt": "an octopus playing the drums",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0015
+        },
+        {
+          "prompt": "a snail with a rocket on its back",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0012
+        },
+        {
+          "prompt": "a teapot with wings",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cactus wearing a cowboy hat",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a whale carrying a castle",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a snake climbing a ladder",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9998
+        },
+        {
+          "prompt": "a fish inside a light bulb",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9959
+        },
+        {
+          "prompt": "a pineapple wearing headphones",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0052
+        },
+        {
+          "prompt": "a rabbit flying a kite",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0601
+        },
+        {
+          "prompt": "a hamburger with legs",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.3208
+        },
+        {
+          "prompt": "a bear on a unicycle",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a sailboat lifted by balloons",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a dinosaur on roller skates",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "an owl reading a book",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0006
+        },
+        {
+          "prompt": "a house on chicken legs",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.6225
+        },
+        {
+          "prompt": "a snowman on a surfboard",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0009
+        },
+        {
+          "prompt": "a crab lifting a barbell",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a pig with butterfly wings",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.2227
+        },
+        {
+          "prompt": "a banana with a sail",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9997
+        },
+        {
+          "prompt": "a moose in a canoe",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.3208
+        },
+        {
+          "prompt": "a duck wearing a top hat",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0009
+        },
+        {
+          "prompt": "a cow jumping over the moon",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.3775
+        },
+        {
+          "prompt": "a tree growing out of a boot",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9988
+        },
+        {
+          "prompt": "a turtle carrying a lighthouse",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bicycle with square wheels",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0009
+        }
+      ]
+    },
+    {
+      "designer": "Without the AI: the closest shape in the library",
+      "drawn": 100,
+      "recognized": 71,
+      "of": 100,
+      "plain": "45 of 70",
+      "odd": "26 of 30",
+      "clear_match": 0.278,
+      "seconds": null,
+      "each": [
+        {
+          "prompt": "an elephant",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a giraffe",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a butterfly",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "an octopus",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0007
+        },
+        {
+          "prompt": "a sea turtle",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0953
+        },
+        {
+          "prompt": "a snail",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.852
+        },
+        {
+          "prompt": "a penguin",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a flamingo",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a shark",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a spider",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a rabbit",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cobra",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9933
+        },
+        {
+          "prompt": "a bumblebee",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9959
+        },
+        {
+          "prompt": "a crab",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a peacock",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a camel",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0019
+        },
+        {
+          "prompt": "a long-necked dinosaur",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a helicopter",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a sailboat",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a steam train",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0003
+        },
+        {
+          "prompt": "a hot air balloon",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bicycle",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a submarine",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a space rocket",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.1824
+        },
+        {
+          "prompt": "a fire truck",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an excavator",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a satellite with solar panels",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9968
+        },
+        {
+          "prompt": "a lighthouse",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9968
+        },
+        {
+          "prompt": "a windmill",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "the Eiffel Tower",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a medieval castle",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0601
+        },
+        {
+          "prompt": "a suspension bridge",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a Ferris wheel",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0015
+        },
+        {
+          "prompt": "a Greek temple",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "an igloo",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an open umbrella",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.2227
+        },
+        {
+          "prompt": "a pair of glasses",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.6225
+        },
+        {
+          "prompt": "an acoustic guitar",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9975
+        },
+        {
+          "prompt": "a grand piano",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0032
+        },
+        {
+          "prompt": "a teapot",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a desk lamp",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9997
+        },
+        {
+          "prompt": "a pair of scissors",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9933
+        },
+        {
+          "prompt": "an hourglass",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.023
+        },
+        {
+          "prompt": "an old door key",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9526
+        },
+        {
+          "prompt": "an anchor",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a telescope on a tripod",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "an alarm clock",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0474
+        },
+        {
+          "prompt": "a light bulb",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.8808
+        },
+        {
+          "prompt": "a king's crown",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0601
+        },
+        {
+          "prompt": "a gold trophy",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a rocking chair",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0293
+        },
+        {
+          "prompt": "a hammer",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0759
+        },
+        {
+          "prompt": "an ice cream cone",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9993
+        },
+        {
+          "prompt": "a pineapple",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a slice of pizza",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a birthday cake with candles",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a mushroom",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0032
+        },
+        {
+          "prompt": "two cherries on a stem",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9985
+        },
+        {
+          "prompt": "a hamburger",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.982
+        },
+        {
+          "prompt": "a palm tree",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cactus",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a sunflower",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a snowflake",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0004
+        },
+        {
+          "prompt": "a crescent moon with stars",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.8808
+        },
+        {
+          "prompt": "an erupting volcano",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0032
+        },
+        {
+          "prompt": "a planet with rings",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0953
+        },
+        {
+          "prompt": "a ballet dancer",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a snowman",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a person playing tennis",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a DNA double helix",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9997
+        },
+        {
+          "prompt": "a penguin riding a scooter",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an elephant balancing on a ball",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a frog playing a banjo",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9999
+        },
+        {
+          "prompt": "a giraffe wearing a scarf",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a shark holding an umbrella",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0006
+        },
+        {
+          "prompt": "an octopus playing the drums",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a snail with a rocket on its back",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.7311
+        },
+        {
+          "prompt": "a teapot with wings",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cactus wearing a cowboy hat",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a whale carrying a castle",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a snake climbing a ladder",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a fish inside a light bulb",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0002
+        },
+        {
+          "prompt": "a pineapple wearing headphones",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a rabbit flying a kite",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hamburger with legs",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0012
+        },
+        {
+          "prompt": "a bear on a unicycle",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "a sailboat lifted by balloons",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0001
+        },
+        {
+          "prompt": "a dinosaur on roller skates",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 1.0
+        },
+        {
+          "prompt": "an owl reading a book",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0006
+        },
+        {
+          "prompt": "a house on chicken legs",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.6225
+        },
+        {
+          "prompt": "a snowman on a surfboard",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a crab lifting a barbell",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a pig with butterfly wings",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a banana with a sail",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a moose in a canoe",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.3208
+        },
+        {
+          "prompt": "a duck wearing a top hat",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0009
+        },
+        {
+          "prompt": "a cow jumping over the moon",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0474
+        },
+        {
+          "prompt": "a tree growing out of a boot",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0293
+        },
+        {
+          "prompt": "a turtle carrying a lighthouse",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bicycle with square wheels",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": false,
+          "clear": 0.0
+        }
+      ]
+    },
+    {
+      "designer": "The same model without training, with the language explained",
+      "drawn": 2,
+      "recognized": 2,
+      "of": 100,
+      "plain": "1 of 70",
+      "odd": "1 of 30",
+      "clear_match": 0.0101,
+      "seconds": null,
+      "each": [
+        {
+          "prompt": "an elephant",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a giraffe",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a butterfly",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an octopus",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a sea turtle",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a snail",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a penguin",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a flamingo",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a shark",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a spider",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a rabbit",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cobra",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bumblebee",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a crab",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a peacock",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a camel",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a long-necked dinosaur",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a helicopter",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a sailboat",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a steam train",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hot air balloon",
+          "kind": "plain",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.9996
+        },
+        {
+          "prompt": "a bicycle",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a submarine",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a space rocket",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a fire truck",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an excavator",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a satellite with solar panels",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a lighthouse",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a windmill",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "the Eiffel Tower",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a medieval castle",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a suspension bridge",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a Ferris wheel",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a Greek temple",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an igloo",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an open umbrella",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a pair of glasses",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an acoustic guitar",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a grand piano",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a teapot",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a desk lamp",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a pair of scissors",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an hourglass",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an old door key",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an anchor",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a telescope on a tripod",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an alarm clock",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a light bulb",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a king's crown",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a gold trophy",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a rocking chair",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hammer",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an ice cream cone",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a pineapple",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a slice of pizza",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a birthday cake with candles",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a mushroom",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "two cherries on a stem",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hamburger",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a palm tree",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cactus",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a sunflower",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a snowflake",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a crescent moon with stars",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an erupting volcano",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a planet with rings",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a ballet dancer",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a snowman",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a person playing tennis",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a DNA double helix",
+          "kind": "plain",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a penguin riding a scooter",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an elephant balancing on a ball",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a frog playing a banjo",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a giraffe wearing a scarf",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a shark holding an umbrella",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an octopus playing the drums",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a snail with a rocket on its back",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a teapot with wings",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cactus wearing a cowboy hat",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a whale carrying a castle",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a snake climbing a ladder",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a fish inside a light bulb",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a pineapple wearing headphones",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a rabbit flying a kite",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a hamburger with legs",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bear on a unicycle",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a sailboat lifted by balloons",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a dinosaur on roller skates",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "an owl reading a book",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a house on chicken legs",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a snowman on a surfboard",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a crab lifting a barbell",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a pig with butterfly wings",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a banana with a sail",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a moose in a canoe",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a duck wearing a top hat",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a cow jumping over the moon",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a tree growing out of a boot",
+          "kind": "odd",
+          "drawn": true,
+          "recognized": true,
+          "clear": 0.0067
+        },
+        {
+          "prompt": "a turtle carrying a lighthouse",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        },
+        {
+          "prompt": "a bicycle with square wheels",
+          "kind": "odd",
+          "drawn": false,
+          "recognized": false,
+          "clear": 0.0
+        }
+      ]
+    }
+  ]
+}
