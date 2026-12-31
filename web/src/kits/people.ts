@@ -33,6 +33,12 @@ export const HATS: Record<string, (color: string) => Piece[]> = {
     tube('stripe', 'blue', [[-0.4, 0.2, 0.05], [0, 0.3, 0.05], [0.4, 0.2, 0.05]], 0.05, 0.05, { weight: 1.7 }),
     tube('snake', 'red', [[0, 0.06, 0.1], [0.08, 0.3, 0.1], [0, 0.56, 0.1]], 0.06, 0.09, { weight: 1.8 }),
   ],
+  // Of a legionary, with a red brush.
+  'roman helmet': (c) => [
+    panel('crest', 'red', flat([[-0.5, 0.42], [-0.62, 0.9], [-0.3, 1.2], [0, 1.28], [0.3, 1.2], [0.62, 0.9], [0.5, 0.42], [0, 0.6]], 0.02), { smooth: true, weight: 1.5 }),
+    panel('helmet', c || 'gold', flat([[-0.56, -0.12], [-0.54, 0.3], [-0.26, 0.56], [0.26, 0.56], [0.54, 0.3], [0.56, -0.12], [0.3, 0.0], [-0.3, 0.0]], 0.05), { weight: 1.6 }),
+    panel('cheek guard', c || 'gold', flat([[0.36, -0.1], [0.58, -0.1], [0.56, -0.66], [0.34, -0.84]], 0.05), { mirror: 'x', weight: 1.6 }),
+  ],
   'devil horns': (c) => [panel('horn', c || 'red', flat([[0.2, 0.02], [0.34, 0.42], [0.3, 0.86], [0.62, 0.56], [0.68, 0.12], [0.56, -0.16]], 0.05), { smooth: true, mirror: 'x', weight: 1.6 })],
   'straw hat': (c) => [panel('hat', c || 'tan', flat([[-1.1, -0.06], [-0.2, 0.62], [0, 0.7], [0.2, 0.62], [1.1, -0.06], [0, 0.04]], 0.1), { weight: 1.6 })],
   headscarf: (c) => [ring('scarf', c || 'red', [0, -0.42, 0.02], 0.5, 0.2, { arc: [-50, 230], weight: 1.6 }), panel('knot', c || 'red', flat([[-0.1, -0.88], [-0.36, -1.2], [0, -1.02], [0.36, -1.2], [0.1, -0.88]], 0.2), { weight: 1.8 })],
@@ -64,6 +70,7 @@ export const SKETCHED_PROPS: Readonly<Record<string, string>> = {
   'magnifying glass': 'tube handle brown .07 *1.6: 0,-.4 0,.4;ring frame silver .12 *1.6: 0,.9 .46;ball glass cyan *1.1: 0,.9 .76,.76,.05',
   broom: 'tube stick brown .05 *1.5: 0,1.6 0,-.7;panel bristles gold *1.5: -.14,-.7 -.36,-1.3 .36,-1.3 .14,-.7;tube band red .05 *1.8: -.16,-.7 .16,-.7',
   snowflake: 'tube arms cyan .04 x6@0,.6 *1.7: 0,.6 0,1.2;tube tips white .03 x6@0,.6 *1.7: -.14,1.12 0,.96 .14,1.12',
+  scythe: 'tube handle brown .06 *1.5: -.12,-1.4 .02,.2 -.04,1.75;tube grip brown .05 *1.5: 0,.2 .3,.3;panel blade silver smooth *1.6: .06,1.8 -.5,1.92 -1.2,1.62 -1.75,.95 -1.2,1.36 -.6,1.6 .04,1.56',
   barbell: 'tube bar silver .05 *1.6: -1.9,.1 1.9,.1;ball plates red mirror *1.4: 1.5,.1 .24,1.2,.9;ball plates yellow mirror *1.4: 1.78,.1 .2,.8,.6',
   banner: 'panel banner yellow *1.3: -1.7,.1 -1.7,.9 1.7,.9 1.7,.1;tube stripe red .05 *1.7 z .1: -1.5,.5 1.5,.5',
 };
@@ -83,7 +90,8 @@ export const BOTH_HANDS: ReadonlySet<string> = new Set(['barbell', 'banner']);
 /** Things to hold. The hand is at 0,0. */
 export const PROPS: Record<string, (color: string) => Piece[]> = {
   balloon: (c) => [tube('string', 'white', [[0, 0], [0.12, 0.7], [0, 1.3]], 0, 0, { weight: 1.6 }), ball('balloon', c || 'red', [0, 1.9], [1.0, 1.25, 0.7], 0, { weight: 1.3, move: swing([0, 0], 4) })],
-  balloons: () => ([['red', -0.55, 1.8], ['yellow', 0.05, 2.15], ['cyan', 0.6, 1.75], ['magenta', 0.02, 1.45]] as const).flatMap(([c, x, y]) => [tube('string', 'white', [[0, 0], [x, y - 0.4]], 0, 0, { weight: 1.3 }), ball('balloon', c, [x, y], [0.62, 0.76, 0.5], 0, { weight: 1.3 })]),
+  // They lean to the side, or they would hide the face.
+  balloons: () => ([['red', 0.02, 1.95], ['yellow', 0.62, 2.3], ['cyan', 1.16, 1.86], ['magenta', 0.6, 1.58]] as const).flatMap(([c, x, y]) => [tube('string', 'white', [[0, 0], [x, y - 0.4]], 0, 0, { weight: 1.3 }), ball('balloon', c, [x, y], [0.62, 0.76, 0.5], 0, { weight: 1.3 })]),
   umbrella: (c) => canopy(c, [0, -0.5], [0, 1.1], 1.35),
   kite: (c) => [tube('string', 'white', [[0, 0], [0.7, 0.5], [1.3, 1.5]], 0, 0, { weight: 1.6 }), panel('kite', c || 'red', flat([[1.3, 1.3], [0.86, 2.2], [1.5, 2.9], [2.0, 2.06]]), { weight: 1.3, move: swing([0, 0], 3) }), panel('kite half', 'yellow', flat([[1.3, 1.3], [1.5, 2.9], [2.0, 2.06]]), { weight: 1.3, move: swing([0, 0], 3) }), tube('tail', 'cyan', [[1.3, 1.3, 0.1], [1.62, 1.06, 0.1], [1.42, 0.76, 0.1], [1.8, 0.5, 0.1]], 0.05, 0.05, { weight: 1.7, move: swing([0, 0], 3) })],
   sword: (c) => [panel('blade', c || 'silver', flat([[-0.1, 0.2], [-0.1, 1.7], [0, 2.0], [0.1, 1.7], [0.1, 0.2]]), { weight: 1.8 }), box('guard', 'gold', [0, 0.16], [0.6, 0.12, 0.1], 0, { weight: 1.8 }), tube('grip', 'brown', [[0, 0.1], [0, -0.3]], 0.07, 0.07, { weight: 1.6 })],

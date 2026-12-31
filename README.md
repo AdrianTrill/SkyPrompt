@@ -81,8 +81,8 @@ page plays it at 5 times real speed, and one click switches to real speed.
 
 First a large language model wrote every coordinate of a shape itself. It got better with better instructions, but it
 can't see, so heads got lost and legs floated. Now the coordinates come from kits, and a recipe only says what to build. Photos of
-real shows brought bright edges, soft insides and dark gaps. In the latest step, in the picture above, all 1,175 things that were
-drawn by hand got a critical look, and the weakest were drawn again.
+real shows brought bright edges, soft insides and dark gaps. In the latest step, in the picture above, more than 80 of nearly
+1,200 hand-drawn things were drawn again.
 [All stages with their original pictures, and what did not help](docs/progress/README.md)
 
 ## Measured

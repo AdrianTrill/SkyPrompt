@@ -58,7 +58,7 @@ export const SAID: Readonly<Record<string, Kit>> = {
       slot('back stripe', 'second', {}, {}, { coat: 'band' }, ['coat', 'band']),
       slot('legs', '', { legs: 'tiny 0.3, short 0.55, 0.82, long 1.25, towering 1.7 | thin 0.095, 0.135, thick 0.22, massive 0.3' }),
       slot('neck', '', { neck: 'no 0.1, short 0.25, 0.42, long 0.98, endless 2.25 | level 8, raised 28, 50, upright 68 | thin 0.17, 0.24, thick 0.36, massive 0.48' }),
-      slot('mane', 'second', {}, { mane: 'horse lion' }),
+      slot('mane', 'second', {}, { mane: 'horse lion shaggy' }),
       slot('neck frill', 'second', {}, {}, { mane: 'frill' }, ['mane', 'frill']),
       slot('head', '', { head: 'tiny 0.42, small 0.52, 0.65, big 0.82, huge 1' }),
       slot('snout', '', { snout: 'flat 0.1, short 0.24, 0.4, long 0.55, endless 1 | thin 0.12, 0.17, broad 0.24, massive 0.38 | straight -2, -10, drooping -34' }),
@@ -176,7 +176,7 @@ export const SAID: Readonly<Record<string, Kit>> = {
   person: {
     name: 'person',
     poses: {
-      ...each('pose', 'standing:stand waving:wave dancing:dance running:run jumping:jump sitting:sit meditating:yoga kicking:kick cheering:cheer walking:walk bowing:bow heroic:hero swimming:swim reaching:hold kneeling:kneel lying:lie flying:fly pointing:point thinking:think climbing:climb punching:punch praying:pray lifting:lift riding:ride pushing:push saluting:salute hugging:embrace'),
+      ...each('pose', 'standing:stand waving:wave dancing:dance running:run jumping:jump sitting:sit meditating:yoga kicking:kick cheering:cheer walking:walk bowing:bow heroic:hero swimming:swim reaching:hold kneeling:kneel lying:lie flying:fly pointing:point thinking:think climbing:climb punching:punch praying:pray lifting:lift riding:ride pushing:push saluting:salute hugging:embrace pirouetting:ballet'),
       ...each('look', 'smiling:smile masked:mask skull clown zombie ghost sad angry surprised laughing:laugh crying:cry loving:love asleep cyclops bull vampire:fangs'),
       child: { build: [1.15, 0.72] }, slim: { build: [0.85, 1.05] }, strong: { build: [1.32, 1] }, fat: { build: [1.6, 0.92] }, tall: { build: [1, 1.14] }, dwarf: { build: [1.35, 0.66] }, giant: { build: [1.5, 1.15] }, bald: { haircut: 'bald' },
     },

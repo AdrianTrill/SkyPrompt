@@ -29,7 +29,7 @@ export const KITS: Record<string, Kit> = {
     ears: 'pointed round floppy long big small none',
     tail: 'thin bushy plume horse curly tuft stub up long flat ringed none',
     horns: 'none cow goat ram antlers unicorn rhino spear boar',
-    mane: 'none horse lion frill',
+    mane: 'none horse lion frill shaggy',
     coat: 'plain stripes spots patches wool pompoms mask band',
     extra: 'none hump humps trunk shell spikes plates wings jaws griffin centaur bristles',
     pose: 'stand walk run jump sit lie sleep rear graze howl',
@@ -65,7 +65,7 @@ export const KITS: Record<string, Kit> = {
   bug: kit(bugDefaults, bug, { claws: 'none crab small', tail: 'none sting fan', coat: 'plain spots stripes split' }, ['body']),
   octopus: kit(octopusDefaults, octopus, { form: 'round bell arrow', eyes: 'big small none' }),
   person: kit(personDefaults, person, {
-    pose: 'stand wave dance run jump sit yoga kick cheer walk bow hero swim hold kneel lie fly point think climb punch pray lift ride push salute embrace',
+    pose: 'stand wave dance run jump sit yoga kick cheer walk bow hero swim hold kneel lie fly point think climb punch pray lift ride push salute embrace ballet',
     outfit: 'plain dress gown suit robe armor coat apron tutu shorts spacesuit cape tail skirt kimono bones bandages smoke count boxer fur half',
     haircut: 'short long bun ponytail bald afro curly beard bigbeard snakes',
     wings: 'none angel bat butterfly dragon',

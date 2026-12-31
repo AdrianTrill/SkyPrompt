@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { mashups } from '../library/mashups';
 import { readLibrary } from '../library/read';
 import { newYear } from '../src/kits/letters';
-import { COLORS, ball, place, swing, type Piece } from '../src/kits/pen';
+import { COLORS, area, ball, place, swing, type Piece } from '../src/kits/pen';
 import { cook, mend, shortest } from '../src/kits/recipe';
 import { bounds } from '../src/kits/sketch';
 import { recolor } from '../src/kits/variants';
@@ -107,6 +107,26 @@ describe('drawings', () => {
     const boat = 'person, sitting\nin boat';
     expect(edge(boat, 'foot').low).toBeGreaterThan(edge(boat, 'hull').low);
     expect(edge(boat, 'head').low).toBeGreaterThan(edge(boat, 'hull').high - 0.1);
+  });
+
+  it('show the whole head of whoever flies in a hot air balloon', () => {
+    for (const who of ['person, sitting', 'cub, brown body', 'animal, sitting']) {
+      const balloon = `${who}\nin hot air balloon`;
+      expect(edge(balloon, 'head').high, who).toBeLessThan(edge(balloon, 'balloon').low + 0.05);
+      expect(edge(balloon, 'head').high, who).toBeGreaterThan(edge(balloon, 'basket').high);
+    }
+  });
+
+  it('give small people eyes that a drone can show, and no brows over them', () => {
+    const [alone, small] = ['person, angry', 'tiny person, angry\nright huge object, red box'].map((recipe) => {
+      const all = parts(recipe);
+      const { left, right } = bounds([all.find((part) => part.name === 'eye')!]);
+      const apart = Math.sqrt((0.87 * all.reduce((sum, part) => sum + area(part), 0)) / 2000); // how far the drones are from each other
+      return { brows: all.some((part) => part.name === 'brow'), drones: (right - left) / apart };
+    });
+    expect(alone!.brows).toBe(true);
+    expect(small!.brows).toBe(false);
+    expect(small!.drones).toBeGreaterThan(1.3);
   });
 
   it('celebrate the right year', () => {

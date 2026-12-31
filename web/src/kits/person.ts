@@ -6,7 +6,7 @@ import { star } from './places.ts';
 import { blob, curls, panel, ring, shade, smooth, strip, swing, toward, tube, type Extra, type Model, type Piece, type Point } from './pen.ts';
 
 export const personDefaults = {
-  pose: 'stand', // wave, dance, run, jump, sit, yoga, kick, cheer, walk, bow, hero, swim, hold, kneel, lie, fly, point, think, climb, punch, pray, lift, ride, push, salute, embrace
+  pose: 'stand', // wave, dance, run, jump, sit, yoga, kick, cheer, walk, bow, hero, swim, hold, kneel, lie, fly, point, think, climb, punch, pray, lift, ride, push, salute, embrace, ballet
   build: [1, 1], // width and height
   outfit: 'plain', // dress, gown, suit, robe, armor, coat, apron, tutu, shorts, spacesuit, cape, tail, skirt, kimono, bones, bandages, smoke, count, boxer, fur, half
   haircut: 'short', // long, bun, ponytail, bald, afro, curly, beard, bigbeard, snakes
@@ -49,6 +49,7 @@ const POSES: Record<string, { arms: readonly (readonly [number, number])[]; legs
   ride: { arms: [[-34, 4], [-70, -10]], legs: [[-24, -98], [-46, -112]], lean: -10 },
   push: { arms: [[-6, 2], [-34, 2]], legs: [[-58, -96], [-128, -116]], lean: -18 },
   salute: { arms: [[22, 148], [-112, -98]], legs: [[-84, -88], [-96, -92]] },
+  ballet: { arms: [[56, 118], [124, 62]], legs: [[4, 10], [-90, -90]] },
   embrace: { arms: [[-12, 14], [-52, -4]], legs: [[-82, -88], [-98, -92]], lean: -5 },
 };
 

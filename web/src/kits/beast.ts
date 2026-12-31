@@ -13,7 +13,7 @@ export const beastDefaults = {
   ears: 'pointed', // round, floppy, long, big, small, none
   tail: 'thin', // bushy, plume, horse, curly, tuft, stub, up, long, flat, ringed, none
   horns: 'none', // cow, goat, ram, antlers, unicorn, rhino, spear, boar
-  mane: 'none', // horse, lion, frill
+  mane: 'none', // horse, lion, frill, shaggy
   coat: 'plain', // stripes, spots, patches, wool, pompoms, mask, band
   extra: 'none', // hump, humps, trunk, shell, spikes, plates, wings, jaws, griffin, centaur, bristles
   color: 'brown',
@@ -159,6 +159,7 @@ function headPieces(o: Beast, at: Vec3, tilt: number, wool = ''): Piece[] {
   const eye = o.accent === o.color || ['black', 'brown', 'magenta', 'pink', 'rose', 'red'].includes(o.accent) || (o.horns !== 'none' && o.accent === 'gold') ? 'white' : o.accent;
   if (o.pose === 'sleep') out.push(tube('closed eye', 'black', [[0.02, 0.16], [0.16, 0.06], [0.3, 0.14]].map(([a, u]): Point => [...on(a!, u!), Z.neck]), h * 0.05, h * 0.05, { weight: 2 }));
   else out.push(blob('eye', eye, jaws ? on(0.04, 0.46) : on(0.16, 0.14), [h * 0.27, h * 0.31], Z.neck, 0, { weight: 1.6 }), blob('pupil', 'black', jaws ? on(0.08, 0.45) : on(0.19, 0.13), [h * 0.11, h * 0.18], Z.neck, 0, { weight: 1.6 }));
+  if (o.mane === 'shaggy') out.push(shape('beard', o.second || o.color, [[-0.1, -0.3], [0.44, -0.34], [0.4, -0.84], [0.22, -1.2], [0.02, -0.86]], Z.neck, { weight: 1.3 }));
   if (wool) out.push(curls('wool', wool, on(-0.16, 0.46), [h * 0.86, h * 0.54], Z.neck, angle, 7, { weight: 1.2 }));
   out.push(...ears(false));
   if (o.coat === 'pompoms') out.push(curls('pompom', o.second || o.color, on(-0.16, 0.6), [h * 0.86, h * 0.74], Z.neck, angle, 8, { weight: 1.2 }));
@@ -355,6 +356,7 @@ export function beast(o: Beast): Model {
     ...coatPieces(o, on, h, along([root, [nape[0], nape[1]]], [Math.min(h * 0.4, slim * 1.7) * 2, slim * 2]), reach),
     ...(woolly ? [] : leg('near hind leg', -0.32, true, angles[2]!, false, 0.5)), ...leg('near front leg', 0.31, false, angles[0]!, false, 0),
     ...(woolly ? [...leg('near hind leg', -0.32, true, angles[2]!, false, 0.5), ...fleece(o, on, w, h, tilt)] : []),
+    ...(o.mane === 'shaggy' ? [curls('shaggy hair', o.second || o.color, on(0.52, 0.3), [w * 0.72, h * 1.42], Z.neck, 0, 10)] : []),
     ...(o.coat === 'pompoms' ? [curls('pompom', o.second || o.color, on(-0.72, 0.1), [h * 0.95, h * 1.0], Z.neck, 0, 9), curls('pompom', o.second || o.color, on(0.7, 0.16), [h * 0.95, h * 1.12], Z.neck, 0, 9)] : []),
     ...(onTop ? backPieces(o, on, w, h, tilt) : []),
   ];
@@ -367,7 +369,7 @@ export function beast(o: Beast): Model {
     const rider = placeModel(person({ ...personDefaults, outfit: 'half', pose: 'hold', look: 'smile', haircut: 'long', hair: o.second || 'brown', skin: o.accent === 'white' ? 'skin' : o.accent, color: o.accent === 'white' ? 'skin' : o.accent }), 0.72, at(0.36, 0)[0], at(0, 0.36)[1]);
     return { ...rider, pieces: [...pieces, ...rider.pieces], back: [...at(-0.2, 0.44), 0], ground };
   }
-  pieces.push(...headPieces(down ? { ...bare, snout: [o.snout[0]!, o.snout[1]!, Math.min(o.snout[2]!, -30) - 14] } : bare, crown, o.pose === 'rear' ? 12 : tilt * 0.5, woolly ? o.color : ''));
+  pieces.push(...headPieces(down ? { ...bare, snout: [o.snout[0]!, o.snout[1]!, Math.min(o.snout[2]!, -30) - 14] } : bare, crown, o.pose === 'rear' ? 12 : tilt * 0.5, woolly ? o.color : o.mane === 'shaggy' ? o.second || o.color : ''));
   return { pieces, head: { at: toward(crown, 100, o.head * 0.14), size: o.head * 1.08 }, back: [...at(-0.04, 0.44), 0], hand: toward(crown, o.snout[2]!, o.head * 0.6 + o.snout[0]!), ground: o.pose === 'jump' ? ground - 0.3 : o.pose === 'rear' ? -w * 0.33 * Math.sin((48 * Math.PI) / 180) - long - h * 0.3 : ground };
 }
 

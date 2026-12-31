@@ -111,7 +111,7 @@ export default function Page() {
           </li>
           <li>
             <h3>One by one</h3>
-            <p>Then all 1,175 things that were drawn by hand got a critical look, and the weakest were drawn again. Now a sheep has wool, a cyclops has one eye, and the dragon that opens the show looks like one.</p>
+            <p>Then more than 80 of nearly 1,200 hand-drawn things were drawn again. Now a sheep has wool, a cyclops has one eye, and the dragon that opens the show looks like one.</p>
             <figure>
               <img src={`${BASE}/progress/one-by-one-short.jpg`} alt="A dragon, a sheep, a gorilla, a cyclops, a centaur and a vampire, before and after" loading="lazy" />
             </figure>

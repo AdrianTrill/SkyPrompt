@@ -17,7 +17,7 @@
 import { parseShape, type Shape } from '../shape.ts';
 import { KITS, readOptions } from './kits.ts';
 import { isPhrases } from './lines.ts';
-import { area, ball, finish, panel, placeModel, shade, tube, type Model, type Piece, type Point } from './pen.ts';
+import { COLORS, area, ball, finish, panel, placeModel, shade, tube, type Model, type Piece, type Point } from './pen.ts';
 import { RIDES, SEATS } from './rides.ts';
 import { paint } from './paint.ts';
 import { RecipeError, bounds, isSketch, sketch } from './sketch.ts';
@@ -109,7 +109,8 @@ function combine(first: Scene, connector: string, lines: readonly string[], know
     const [seatX, seatY, share] = (ride && SEATS[thing]) || [second.back[0], inside && ride ? 0.1 : second.back[1], inside ? 0.62 : 0.78];
     const scale = (share * b.size) / a.size / size;
     // Nobody sits deeper than the bottom of what they sit in.
-    const hull = second.pieces.reduce((most, piece) => (area(piece) > area(most) ? piece : most));
+    const under = second.pieces.filter((piece) => bounds([piece]).low < seatY - 0.2);
+    const hull = (under.length > 0 ? under : second.pieces).reduce((most, piece) => (area(piece) > area(most) ? piece : most));
     const foot = inside ? Math.min(a.low, first.ground) : first.ground;
     const deep = inside ? Math.min(0.28 * (a.high - foot) * scale, Math.max(0.1, 0.94 * (seatY - bounds([hull]).low))) : 0.04 * b.size;
     // Whoever sits in something is behind its front.
@@ -269,14 +270,21 @@ function fit(pieces: readonly Piece[]): Piece[] {
   return kept;
 }
 
-/** In a large scene a face is only a few drones wide. Brows would cover its eyes then, and closed eyes become dots. */
+/** In a large scene a face is only a few drones wide. Its brows would cover the eyes then, and pupils that are narrower than a drone
+ * would vanish. So the brows are left out, and every pupil gets room for one. */
 function plainFaces(pieces: readonly Piece[]): Piece[] {
   const apart = Math.sqrt((0.87 * pieces.reduce((sum, piece) => sum + area(piece), 0)) / 2000); // the drones, more or less
-  return pieces.flatMap((piece) => {
-    if (piece.kind !== 'tube' || !['brow', 'eye'].includes(piece.name ?? '')) return [piece];
-    const { left, right } = bounds([piece]);
-    if (right - left > 4.5 * apart) return [piece];
-    return piece.name === 'brow' ? [] : [ball('eye', piece.color, piece.via?.[0] ?? piece.from, [1.4 * apart, 1.4 * apart, 0.02])];
+  return pieces.flatMap((piece): Piece[] => {
+    if (piece.name !== 'brow' && (piece.name !== 'eye' || piece.color !== COLORS.black)) return [piece];
+    const { left, right, low, high } = bounds([piece]);
+    if (piece.kind === 'tube') {
+      if (right - left > 4.5 * apart) return [piece];
+      return piece.name === 'brow' ? [] : [ball('eye', piece.color, piece.via?.[0] ?? piece.from, [1.4 * apart, 1.4 * apart, 0.02])];
+    }
+    const more = (1.5 * apart) / (right - left);
+    if (piece.kind !== 'panel' || more <= 1) return [piece];
+    const [x, y] = [(left + right) / 2, (low + high) / 2];
+    return [{ ...piece, corners: piece.corners.map(([u, v, z]): [number, number, number] => [x + (u - x) * more, y + (v - y) * more, z]) }];
   });
 }
 

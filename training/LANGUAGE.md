@@ -39,12 +39,12 @@ it say how that part looks. What is normal is left out: nobody says "medium".
 ### Phrases for every kind
 
 - `wearing [COLOR] HAT`: crown, top hat, party hat, santa hat, wizard hat, witch hat, cowboy hat, chef hat, graduation cap,
-  helmet, beanie, pirate hat, flower crown, baseball cap, sombrero, turban, beret, viking helmet, devil horns, nemes (of a pharaoh), straw hat, headscarf, fur hat,
+  helmet, beanie, pirate hat, flower crown, baseball cap, sombrero, turban, beret, viking helmet, devil horns, nemes (of a pharaoh), roman helmet, straw hat, headscarf, fur hat,
   headphones, halo, sunglasses
 - `holding [COLOR] THING`: balloon, balloons, umbrella, sword, flag, flower, bouquet, wand, staff, trident, spear, fishing rod,
   ice cream, torch, lantern, axe, hammer, book, gift, heart, star, carrot, shield, bow, microphone, ball, spoon, frying pan,
   cup, key, lollipop, brush, camera, laptop, pizza, fish, bone, banana, candle, guitar, trumpet, violin, racket, magnifying
-  glass, broom, snowflake, barbell, banner. Also any form of the object kit (`holding small red box`) and `holding the cat`
+  glass, broom, snowflake, scythe, kite, barbell, banner. Also any form of the object kit (`holding small red box`) and `holding the cat`
 - `breathing fire`, `breathing blue fire`
 - `facing left` (without it everything looks right), `tilted left`, `tilted right`, `lying`, `upside-down`
 
@@ -84,7 +84,7 @@ Words in brackets are choices, and all of them can be left out.
 
 - **animal** `standing walking running jumping sitting lying sleeping rearing grazing howling`; [short long] [slim stout huge]
   COLOR **body**; COLOR **stripes**, **spots**, **patches**, **pompoms**, **eye mask** or **back stripe**; **wool**; [tiny short long towering] [thin thick massive] **legs**;
-  [no short long endless] [level raised upright] [thin thick massive] **neck**; COLOR [horse lion] **mane**; COLOR **neck frill**; [tiny small big huge]
+  [no short long endless] [level raised upright] [thin thick massive] **neck**; COLOR [horse lion shaggy] **mane**; COLOR **neck frill**; [tiny small big huge]
   **head**; [flat short long endless] [thin broad massive] [straight drooping] **snout**; COLOR **muzzle**; [pointed round floppy
   long big small no] **ears**; COLOR [cow goat ram unicorn rhino spear] **horns**; COLOR **antlers**, **boar tusks**; **trunk**; **hump**, **two
   humps**; COLOR **shell**, **spikes**, **plates**, **wings**, **eagle head**, **bristles**; **open jaws**, **human body**; [thin bushy plumed flowing curly
@@ -108,7 +108,8 @@ Words in brackets are choices, and all of them can be left out.
 - **octopus** `bell` (jellyfish), `arrow` (squid); [narrow wide] [flat tall] COLOR **head**; [four six ten] [short long] [thin thick]
   [hanging spread] [straight curled] COLOR **arms**; [big small no] COLOR **eyes**
 - **person** poses: `waving dancing running jumping sitting meditating kicking cheering walking bowing heroic swimming reaching
-  kneeling lying flying pointing thinking climbing punching praying lifting riding pushing saluting hugging`; faces: `smiling sad
+  kneeling lying flying pointing thinking climbing punching praying lifting riding pushing saluting hugging
+  pirouetting`; faces: `smiling sad
   angry surprised laughing crying loving asleep masked skull clown zombie ghost cyclops bull vampire`; builds: `child slim strong fat tall dwarf
   giant`, `bald`; COLOR **dress**, **gown** (to the floor), **suit**, **robe**, **armor**, **coat**, **spacesuit**, **kimono**, **shirt**,
   **apron**, **tutu**, **cape**, **shorts**, **skirt**, **fish tail**, **bandages**, **fur**, **smoke tail**, **vampire cape**, **boxing gloves**; **bones** (skeleton); COLOR [angel bat butterfly dragon] **wings**; COLOR **trousers**, **shoes**; [short long curly bun

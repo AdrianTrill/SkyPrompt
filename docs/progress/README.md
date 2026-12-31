@@ -61,13 +61,19 @@ which leg is in front.
 
 *Photos of both versions of the page, on the same day.*
 
-Nice light doesn't help if a gorilla looks like a teddy bear. So all 1,175 things that were drawn by hand got a critical look, and the
-weakest were drawn again. The kits learned what was missing: wool, pompoms and eye masks for animals, stripes on legs and necks, open
-jaws, a head with one eye or with snakes. That helps every scene with such an animal too, 2,750 shapes in all.
+Nice light doesn't help if a gorilla looks like a teddy bear. So the things that were drawn by hand were checked again, in two rounds.
 
-**This time the judge agrees.** Of the 59 things that it saw before and after, it recognized 50 before and all 59 after, and the clear
-match rose from 43% to 94%. These were the weakest shapes, and five of them were drawn once more after its first verdict. On 73
-everyday things picked by chance, most of them unchanged, it recognized 68 both times, with a clear match of 54% and 56%.
+1. About 70 were drawn again because their recipes left out what makes them special, or because the judge didn't recognize them. The kits
+   learned what was missing: wool, pompoms and eye masks for animals, stripes on legs and necks, open jaws, a head with one eye or with
+   snakes. That helps every scene with such an animal too, 2,750 shapes in all.
+2. Then all of them, nearly 1,200, were looked at on large sheets, and 16 more were drawn again. This also found a mistake
+   from the first round, which no number had shown: everybody in a hot air balloon had their head hidden behind it. Now a
+   [test](../../web/tests/recipe.test.ts) checks that.
+
+**This time the judge agrees.** Of 59 things from the first round, which it saw before and after, it recognized 50 before and all 59 after, and the clear
+match rose from 43% to 94%. They were picked because they were likely to be weak, and five of them were drawn once more after its
+first verdict. On 73 everyday things picked by chance, most of them unchanged, it recognized 68 both times, with a clear match of 54%
+and 56%. Of the 16 from the second round it recognizes 15. It takes the robot vacuum for an octopus.
 
 ## A small model of our own
 

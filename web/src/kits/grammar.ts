@@ -13,7 +13,7 @@ import { BUILDING_WORDS, FLAG_WORDS, POSE_WORDS } from './thing.ts';
  * has to repeat them if they are in the sky already, or a vampire would lose its cape when somebody wants to see it angry. */
 const UNLEARNED = [
   'wool', 'pompoms', 'eye mask', 'back stripe', 'neck frill', 'open jaws', 'eagle head', 'human body', 'ringed', 'crouching', 'boar tusks', 'bristles',
-  'bandages', 'fur', 'smoke tail', 'vampire cape', 'boxing gloves', 'snake', 'cyclops', 'bull', 'vampire', 'devil horns', 'nemes',
+  'bandages', 'fur', 'smoke tail', 'vampire cape', 'boxing gloves', 'snake', 'cyclops', 'bull', 'vampire', 'devil horns', 'nemes', 'roman helmet', 'shaggy', 'pirouetting', 'scythe', 'kite',
 ]; // prettier-ignore
 type Hidden = ReadonlySet<string>;
 
@@ -55,7 +55,7 @@ function make(names: boolean, hidden: Hidden): string {
     rule('letters', '[A-Z0-9!?&\'+.:-] [A-Z0-9!?&\'+.: -]*'),
     rule('words', '(color " ")? "text " letters (", " shared)*'),
     rule('hat', `(color " ")? (${oneOf(Object.keys(HATS).filter((hat) => !hidden.has(hat)))})`),
-    rule('prop', `(color " ")? (${oneOf(props)})`),
+    rule('prop', `(color " ")? (${oneOf(props.filter((prop) => !hidden.has(prop)))})`),
     rule('shared', `"wearing " hat | "holding " (prop | part) | "carrying " part | "breathing " (color " ")? "fire" | "facing left" | "tilted left" | "tilted right" | "lying" | "upside-down"`),
     rule('object', '"object, " part (", " (part | shared))*'),
     rule('looks', `count | size | color | ${oneOf(ADJECTIVES)} | ${oneOf(STATES)}`),
