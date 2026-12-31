@@ -75,6 +75,11 @@ What I found out on the way:
 - **Exact numbers didn't help.** The model computes with 16 bits, so most small learning steps are rounded away: 54% at the highest
   learning rate, 97% at the end. That looked like a serious flaw, so I trained again with an exact copy of the weights in 32 bits
   ([`train.py`](train.py)). It made no difference: CLIP likes the drawings of 977 new wishes equally well (+0.0007 ± 0.0018).
+- **Learning from its own taste didn't work.** Of eight tries for the same wish, the best one is much better than the first (CLIP: 0.249
+  instead of 0.204). So the model practiced on 777 wishes and learned to prefer its better drawings ([`practice.py`](practice.py),
+  [`prefer.py`](prefer.py)). It learned that perfectly, and got worse: on 360 other wishes its answers became twice as long, and with a
+  rule against that, half as long and mostly nonsense. What does work is to make the tries when somebody asks, and to look at them. That is
+  [the second look](#the-second-look).
 
 ## In the browser
 

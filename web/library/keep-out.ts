@@ -1,5 +1,5 @@
-// The 100 prompts of the final test must not be in the library, or the test would be worth nothing. This finds every
-// entry that contains all the words of one of them, or means nearly the same. It never says which.
+// The prompts of a test must not be in the training, nor in the library while it is tested, or the test would be worth nothing.
+// This finds every entry that contains all the words of one of them, or means nearly the same. It never says which.
 import { readFileSync } from 'node:fs';
 import { plainWords } from '../src/match/words.ts';
 import { embed, SIZE } from './embed.ts';
@@ -13,6 +13,7 @@ const letters = (text: string) => text.toLowerCase().replace(/^(an?|the) /, '').
 
 /** The entries that have nothing to do with the prompts of these sets. */
 export async function without<T extends Pick<Entry, 'names'>>(entries: readonly T[], sets: readonly ('final' | 'dev' | 'wild')[]): Promise<T[]> {
+  if (sets.length === 0) return [...entries];
   const prompts = sets.flatMap((set) => {
     const file = new URL(`../../eval/prompts/${set}.json`, import.meta.url);
     return (JSON.parse(readFileSync(file, 'utf8')) as { prompts: { text: string }[] }).prompts;

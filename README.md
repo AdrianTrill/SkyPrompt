@@ -15,14 +15,14 @@ There is nothing to install and no server: everything runs in your browser. Try
 - then say what should be different: `make it blue`, `add a moon`, `put it on a skateboard`, `undo`
 - `"marry me"`: text in quotes is written in the sky
 - a picture: drop your logo on the page
-- [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with more than 8,700 shapes
+- [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with nearly 10,000 shapes
 - **Ride along**: click on a drone and fly with it
 - [the quiz](https://adriantrill.github.io/SkyPrompt/quiz/): ten secret shapes. How many do your friends recognize?
 - the **planner** switch: without it, thousands of drones nearly crash, and turn red
 - **Video** saves a short clip, and **Share** copies a link that contains the whole show
 
 > **The AI isn't on the public site yet.** It is switched on last, when the rest of the app is finished. Until then the site shows
-> its 8,700 shapes, puts them together, and finds the closest one. [On your own computer](#run-it-yourself) the AI already
+> its nearly 10,000 shapes, puts them together, and finds the closest one. [On your own computer](#run-it-yourself) the AI already
 > works: it designs what nobody has drawn before, and it understands more than simple changes: `he looks too happy`.
 > It also understands some Romanian, German, French, Spanish and Italian: `ein Hund im Regen`.
 
@@ -34,7 +34,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 | Near-crashes | **0**, checked over whole flights. With random places it would be more than 6,000 |
 | Planning a flight | 0.12 s in the browser, more than 20 times faster than SciPy's exact solver, with the same total distance |
 | From Enter to the first movement | 0.2 s if the drones are at rest, and up to 2 s if they are still on their way, with an Apple M4 |
-| Shapes | more than 8,700 recipes, each formed once by the real flight code before it gets on the page |
+| Shapes | nearly 10,000 recipes, each formed once by the real flight code before it gets on the page |
 | The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [How good is it?](#how-good-is-the-ai) |
 | Page | 0.9 MB. The text model for new words (about 40 MB) only loads when you start to type, and later the AI (465 MB) only if you say yes |
 
@@ -118,9 +118,9 @@ picture clearly shows the wish. No model has seen any of these wishes in its tra
   much less about the world than a large model.
 - **The library doesn't need it.** Without the AI the page shows known shapes, puts them together, or finds the closest one.
 
-How shapes are judged was fixed before the first one existed, in [`eval/`](eval/README.md). The final test with 100 other prompts
-is still to come. Until then everything that belongs to those 100 is left out of the library and the training, so some common
-words only find something similar.
+How shapes are judged was fixed before the first one existed, in [`eval/`](eval/README.md), and so were the 100 prompts of the final
+test. Nobody looked at them before, and a program kept everything near them out of the training, and out of the library until the test
+was over. The page that you can visit knows more than the tested one: elephants, for example, had to wait.
 
 ## Run it yourself
 

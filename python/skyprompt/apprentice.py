@@ -23,6 +23,29 @@ from skyprompt.eyes import SMALL, Eyes
 from skyprompt.settings import ROOT
 
 BASE = "Qwen/Qwen3-0.6B"
+LANGUAGE = ROOT / "training" / "LANGUAGE.md"
+# The untrained model has never seen the language, so it gets its description and these examples.
+EXPLAINED = """{language}
+
+Here are some answers:
+
+a turtle with a palm tree on its back
+a big green turtle with a round brown shell carries a small palm tree on its back
+animal, walking, huge green body, tiny legs, short neck, brown shell
+carrying small tree, green palm crown
+
+caveman riding a triceratops
+a caveman in orange fur with a beard rides on a big yellow triceratops with horns
+person, riding laughing, orange dress, short brown beard
+on the triceratops, walking
+
+toaster
+a silver toaster with two slices of brown toast that look out of the top and a black lever
+object, wide silver box, two brown slice top, small black block right
+
+Now answer in the same way, with one sentence and then the recipe, and nothing else:
+
+{question}"""
 TRAINED = ROOT / "work" / "training" / "adapter"
 LONGEST = 260  # tokens, like on the page
 SPARE = 1 << 30  # bytes that MLX may keep for later. Without a limit it takes all memory of the Mac
@@ -61,6 +84,12 @@ class Apprentice:
         return [text.strip() for text in answer.texts]
 
 
+def explained(question: str) -> str:
+    """The question for a model that doesn't know the language."""
+    wish = question.split("\n")[0]
+    return EXPLAINED.format(language=LANGUAGE.read_text(), question=wish)
+
+
 def designs(apprentice: Apprentice, camera: Camera, question: str, tries: int) -> list[Design]:
     """The first design, and `tries` more daring ones, without those that came before or can't be drawn."""
     made: list[Design] = []
@@ -83,16 +112,18 @@ def main() -> None:
     options.add_argument("folder", type=Path)
     options.add_argument("--adapter", type=Path, default=TRAINED)
     options.add_argument("--tries", type=int, default=0)
+    options.add_argument("--untrained", action="store_true", help="to compare")
     chosen = options.parse_args()
     chosen.folder.mkdir(parents=True, exist_ok=True)
-    apprentice = Apprentice(chosen.adapter)
+    apprentice = Apprentice(None if chosen.untrained else chosen.adapter)
     eyes = Eyes(SMALL) if chosen.tries else None
     with Camera() as camera:
         for asked in sorted(chosen.questions.glob("[a-z][0-9]*.json")):
             wish, path = json.loads(asked.read_text()), chosen.folder / asked.name
             if path.exists():
                 continue
-            made = designs(apprentice, camera, wish["question"], chosen.tries)
+            question = explained(wish["question"]) if chosen.untrained else wish["question"]
+            made = designs(apprentice, camera, question, chosen.tries)
             if eyes:
                 for one in made:
                     one.clear = round(eyes.agrees(one.photo, wish["prompt"]), 3)

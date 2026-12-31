@@ -8,7 +8,8 @@ const words = (list: string) => list.split(',').map((word) => word.trim());
 const RIDERS = words(`cat, dog, fox, bear, rabbit, mouse, pig, elephant, lion, tiger, panda, koala, teddy bear, wolf, unicorn, cow, sheep, goat,
   deer, giraffe, hippo, rhino, squirrel, hedgehog, turtle, crocodile, tyrannosaurus, dragon=four-legged dragon, triceratops, frog, owl, chick, rubber duck,
   rooster, flamingo, parrot, octopus, crab, snail, robot, snowman, skeleton, astronaut, pirate, knight, wizard, witch, santa claus, clown, cowboy,
-  princess, king, ninja, viking, vampire, alien, monster, sloth, hamster, llama, polar bear, seal, bee, ladybug, zombie, baby dinosaur`);
+  princess, king, ninja, viking, vampire, alien, monster, sloth, hamster, llama, polar bear, seal, bee, ladybug, zombie, baby dinosaur,
+  penguin, monkey, superhero, caveman, camel, peacock`);
 
 const HATS = words(`crown, top hat, party hat, santa hat, wizard hat, witch hat, cowboy hat, chef hat, graduation cap, beanie, pirate hat, flower crown, baseball cap, sombrero, headphones, halo, sunglasses, helmet`);
 const PROPS = words(`balloon, balloons, umbrella, sword, flag, flower, bouquet, wand, trident, fishing rod, ice cream, torch, lantern, book, gift, heart, star, lollipop, camera, laptop, pizza, cup, racket, magnifying glass, trumpet, violin, key, candle`);

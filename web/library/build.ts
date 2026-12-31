@@ -1,6 +1,8 @@
 // Makes everything the page needs to know about the library, from the text files next to this one. It forms every shape
 // once with the real C++ core, so nothing gets on the page that can't fly. Run it with: npm run library
 //
+// The final test was done with a library that had nothing near its 100 prompts: npm run library -- --final-test
+//
 //   public/library/shapes.json    names, category and recipe of every shape
 //   public/library/names.bin      what the names mean, as one row of 384 small numbers per name
 //   public/library/12.bin         gallery pictures: the drones of 48 shapes, as the audience sees them
@@ -24,6 +26,7 @@ import { readLibrary, type Entry } from './read.ts';
 const here = new URL('./', import.meta.url);
 const work = new URL('../../work/library/', here);
 const out = new URL('../public/library/', here);
+const HELD_BACK = process.argv.includes('--final-test') ? (['final'] as const) : [];
 const WORKERS = Number(process.env.WORKERS ?? Math.max(1, Math.min(6, availableParallelism() - 1)));
 
 async function entries(): Promise<Entry[]> {
@@ -35,11 +38,11 @@ async function entries(): Promise<Entry[]> {
     if (seen.has(name)) throw new Error(`two shapes are called "${name}"`);
     seen.add(name);
   }
-  const allowed = await without(all, ['final']);
+  const allowed = await without(all, HELD_BACK);
   const { known } = Library.from(allowed.map(({ names, category, recipe }) => [names, category, recipe]));
-  const examples = await without(handwritten(known).map((example) => ({ ...example, says: example.names, names: [...example.names, example.idea] })), ['final']);
+  const examples = await without(handwritten(known).map((example) => ({ ...example, says: example.names, names: [...example.names, example.idea] })), HELD_BACK);
   const kept = [...allowed, ...asEntries(examples.map((example) => ({ ...example, names: example.says })), allowed.flatMap(({ names }) => names))];
-  console.log(`${kept.length} shapes, of ${all.length + handwritten(known).length} before everything near the final test was taken out`);
+  console.log(`${kept.length} shapes${HELD_BACK.length > 0 ? ', without everything near the final test' : ''}`);
   const missing = [...PROGRAMME, ...HIGHLIGHTS].filter((name) => !kept.some((entry) => entry.names.includes(name)));
   const library = Library.from(kept.map(({ names, category, recipe }) => [names, category, recipe]));
   missing.push(...EXAMPLES.filter((wish) => !wish.startsWith('"') && !library.answer(wish)?.exact));

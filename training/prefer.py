@@ -28,6 +28,7 @@ from train import ExactAdamW
 
 APART = 0.04  # how much better a drawing has to fit its wish. CLIP is a good judge only of clear differences
 EACH = 3  # pairs per wish
+LONGER = 1.15  # the better one may only be a little longer, or the model learns to write more and more
 LAYERS = 14  # the upper half, like in config.yaml
 LONGEST = 360  # tokens
 
@@ -38,7 +39,12 @@ def choose_pairs(rows: list[dict[str, Any]]) -> list[tuple[str, str, str]]:
     out: list[tuple[str, str, str]] = []
     for row in rows:
         tries = [one for one in row["tries"] if not cheats(row["wish"], one["recipe"])]
-        pairs = [(a, b) for a in tries for b in tries if a["alike"] >= b["alike"] + APART]
+        pairs = [
+            (a, b)
+            for a in tries
+            for b in tries
+            if a["alike"] >= b["alike"] + APART and len(a["recipe"]) <= LONGER * len(b["recipe"])
+        ]
         chance.shuffle(pairs)
         # Most useful are mistakes in what the model finds likeliest, because that is what everybody sees.
         pairs.sort(key=lambda pair: not pair[1]["first"])

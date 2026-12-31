@@ -16,13 +16,13 @@ import choices
 from skyprompt.settings import ROOT
 
 WORK = ROOT / "work"
-SETS = {"wild": "40 open wishes", "new": "34 things that no model has seen"}
+SETS = {"final": "100 prompts of the final test", "wild": "40 open wishes", "new": "34 unknown things"}
 # What is shown, in which folder, and if the first or the last version counts.
 RACES = [
     ("Without the AI: known, put together, or the closest shape", "site", 0),
-    ("The first small model", "v1", 0),
-    ("The small model, its first idea", "page", 0),
-    ("The small model, after its second look", "page", -1),
+    ("The AI, its first idea", "page", 0),
+    ("The AI, after its second look", "page", -1),
+    ("The same model without training, with the language explained", "untrained", 0),
 ]
 
 
@@ -41,10 +41,17 @@ def result(prompts: list[dict[str, str]], folder: Path, which: int) -> dict[str,
             if took:
                 seconds.append(took)
         rows.append(row)
+    kinds: dict[str, str] = {}
+    for kind in sorted({prompt["kind"] for prompt in prompts}):
+        some = [
+            row["recognized"] for row, prompt in zip(rows, prompts, strict=True) if prompt["kind"] == kind
+        ]
+        kinds[kind] = f"{sum(some)} of {len(some)}"
     return {
         "prompts": len(prompts),
         "designed": sum(row["clear"] > 0 for row in rows),
         "recognized": sum(row["recognized"] for row in rows),
+        "recognized_by_kind": kinds,
         "clear_match": round(mean(row["clear"] for row in rows), 4),
         "seconds": round(mean(seconds), 1) if seconds else None,
         "each": rows,

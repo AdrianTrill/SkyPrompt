@@ -9,6 +9,22 @@ These rules were written before any shape existed.
   guessing gives 10%. [`choices.py`](choices.py) fixes the nine wrong answers and their order in advance.
 - Every prompt counts, including those where no valid shape was made.
 
+## The final test
+
+It was done once, on December 31, 2026, with commit `45b8896`. Afterwards the shapes that had been held back came into the library, so to
+repeat it, build the library without them:
+
+```sh
+cd web && npm run library -- --final-test && npx next build && node library/tidy.mjs
+node --experimental-transform-types library/ask.ts ../eval/prompts/final.json ../work/final-site && cd ..
+PYTHONPATH=python uv run python eval/page.py final work/final-page                            # the AI on the real page
+PYTHONPATH=python uv run python -m skyprompt.apprentice work/final-site work/final-untrained --untrained
+PYTHONPATH=python uv run python eval/judge.py final work/final-site work/final-page work/final-untrained
+PYTHONPATH=python uv run python eval/small.py                                                # results/small-model.json
+```
+
+The untrained model gets the whole description of the language and three examples with every question, because it has never seen it.
+
 ## Details added with milestone 2, before the final test
 
 - The judge is Qwen3-VL-8B-Instruct with 4-bit weights, on a Mac. It gets a photo of 768 × 768 pixels with only the

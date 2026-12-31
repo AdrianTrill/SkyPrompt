@@ -6,7 +6,7 @@ import { Critic } from '../designer/critic.ts';
 import { Model, canRun, modelAddress } from '../designer/model.ts';
 import { DesignProblem, design } from '../live';
 import { followUp, inOne, readable } from '../match/change.ts';
-import { changes } from '../match/ideas.ts';
+import type { IdeasReply, IdeasRequest } from '../match/ideas.worker.ts';
 import { decide } from '../match/decide.ts';
 import { greeting } from '../match/greetings.ts';
 import { Library, type Entry } from '../match/library.ts';
@@ -82,6 +82,7 @@ export class Theater {
   private crashes: Crashes | undefined; // of the flight that is under way
   private sound: Sound | undefined;
   private clip: Clip | undefined;
+  private ideas: Worker | undefined;
   /** Shows the distance between the two closest drones, several times a second. */
   onClosest: (metres: number) => void = () => {};
   /** How many near-crashes there were so far, in a flight without the planner. */
@@ -597,19 +598,16 @@ export class Theater {
     performance.clearMarks('skyprompt:enter');
     const now = this.wished ? wish.now : undefined;
     setState({ title: wish.title, note: wish.note ?? '', idea: '', sketch: null, changeable: now !== undefined, changes: [], back: this.wished && this.past.length > 1 });
-    if (now) void this.findChanges(now);
+    if (now) this.findChanges(now);
   }
 
-  /** Finds out what one could change, one try after the other, so that no frame has to wait. */
-  private async findChanges({ title, recipe }: Now): Promise<void> {
-    const mine = this.flights;
-    const found: string[] = [];
-    for (const change of changes(title, recipe, this.library)) {
-      if (change) found.push(change);
-      await new Promise((resolve) => setTimeout(resolve, 60));
-      if (mine !== this.flights) return;
+  /** Asks what one could change, and shows it if the drones still form the same thing then. */
+  private findChanges({ title, recipe }: Now): void {
+    if (!this.ideas) {
+      this.ideas = new Worker(new URL('../match/ideas.worker.ts', import.meta.url), { type: 'module' });
+      this.ideas.onmessage = ({ data }: MessageEvent<IdeasReply>) => data.id === this.flights && setState({ changes: data.changes });
     }
-    setState({ changes: found });
+    this.ideas.postMessage({ id: this.flights, base: this.base, title, recipe } satisfies IdeasRequest);
   }
 
   /** The link changes as soon as a flight is certain, so whoever copies it gets what they asked for last. */

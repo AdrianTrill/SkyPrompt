@@ -22,9 +22,10 @@ const library = Library.from([
 describe('suggested changes', () => {
   it.each(['cat', 'heart', 'teddy bear', 'two friends', 'king'])('all work for a %s', (name) => {
     const { recipe } = library.named(name)!;
-    const found = [...changes(name, recipe, library)].filter((change) => change !== undefined);
+    const found = changes(name, recipe, library);
     expect(found.length).toBeGreaterThan(1);
     for (const change of found) expect(followUp(change, recipe), change).toBe('change'); // or the page would take it for a new wish
+    expect(found.join()).not.toMatch(new RegExp(name.split(' ').at(-1)!)); // no hearts around a heart
     if (name === 'king') expect(found.filter((change) => change.startsWith('give'))).toEqual([]); // he has all he needs
   });
 });

@@ -16,15 +16,13 @@ const CHANGES: readonly (readonly string[])[] = [
 
 export const mixed = <T>(list: readonly T[], random = Math.random): T[] => list.map((one) => [random(), one] as const).sort(([a], [b]) => a - b).map(([, one]) => one);
 
-/** Changes that the page can make by itself, without the AI. It takes a while to find out, so somebody can do something else in between. */
-export function* changes(title: string, recipe: string, library: Library, random = Math.random): Generator<string | undefined> {
+/** Changes that the page can make by itself, without the AI: one of every row, if it works for this shape. */
+export function changes(title: string, recipe: string, library: Library, random = Math.random): string[] {
   const phrases = readable(title, recipe, library);
-  if (!phrases) return;
-  const dressed = /\b(wearing|holding|crown|hat|cap|helmet)\b/.test(`${title} ${phrases}`);
-  for (const row of CHANGES)
-    for (const change of dressed && row[0]!.startsWith('give') ? [] : mixed(row, random).slice(0, 3)) {
-      const works = simply(phrases, change, library, title) !== undefined;
-      yield works ? change : undefined;
-      if (works) break;
-    }
+  if (!phrases) return [];
+  const there = `${title} ${phrases}`.toLowerCase();
+  const dressed = /\b(wearing|holding|crown|hat|cap|helmet)\b/.test(there);
+  // The moon on the moon isn't a good idea.
+  const fits = (change: string) => !(/\b(moon|rainbow|hearts?|cloud|skateboard|boat|rain|balloon)\b/.exec(change) ?? []).some((thing) => there.includes(thing.replace(/s$/, '')));
+  return CHANGES.filter((row) => !dressed || !row[0]!.startsWith('give')).flatMap((row) => mixed(row.filter(fits), random).slice(0, 3).find((change) => simply(phrases, change, library, title) !== undefined) ?? []);
 }

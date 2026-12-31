@@ -1,0 +1,30 @@
+---
+license: apache-2.0
+base_model: Qwen/Qwen3-0.6B
+pipeline_tag: text-generation
+library_name: web-llm
+language: [en, ro, de, fr, es, it]
+tags: [webllm, webgpu, mlc, drawing, drones]
+---
+
+# SkyPrompt 0.6B
+
+A small model that designs shapes for a drone show. Somebody types "a snail carrying a house", it says in one sentence what it
+has in mind, and then it writes a recipe of a few phrases. [SkyPrompt](https://adriantrill.github.io/SkyPrompt/) draws the recipe with
+2,000 simulated drones in the night sky, right in the browser.
+
+```
+a snail carrying a house
+> a yellow snail with a small red house on its back instead of a shell
+```
+
+- **Base:** [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B), Apache 2.0. The upper 14 of its 28 layers were trained.
+- **Format:** 4 bits per number, for [WebLLM](https://github.com/mlc-ai/web-llm) and WebGPU with `shader-f16`. 335 MB.
+- **Training:** about 40,000 questions and answers, once, in two hours on a MacBook with an M4. They are made from 6,456 examples that a
+  large language model wrote and checked by looking at the drawings. The examples, the language and the code are in the
+  [repository](https://github.com/AdrianTrill/SkyPrompt/tree/main/training).
+- **How good it is** and how that was measured: [README](https://github.com/AdrianTrill/SkyPrompt#how-good-is-the-ai).
+
+It only knows this one language of recipes, so it is of no use for anything else. It is good at who does what, with what, and where. It
+often gets wrong what a rare thing looks like. The page refuses sexual and hateful wishes before they reach the model; the model itself
+has no such filter.
