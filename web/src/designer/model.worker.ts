@@ -26,7 +26,7 @@ async function write(model: MLCEngine, question: string, daring: number, names: 
     temperature: daring,
     top_p: 0.95,
     max_tokens: longest,
-    response_format: { type: 'grammar', grammar: grammar(names) },
+    response_format: { type: 'grammar', grammar: grammar(names, question) },
     extra_body: { enable_thinking: false },
     stream: true,
   });

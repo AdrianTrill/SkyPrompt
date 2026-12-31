@@ -221,6 +221,9 @@ describe('the grammar', () => {
       expect(() => cook('x', recipe.replace('white wool', 'wool')), recipe).not.toThrow();
       expect(accepts(`a dog\n${recipe}`), recipe).toBe(false);
     }
+    // But it can repeat what is in the sky.
+    const vampire = 'person, vampire, red vampire cape';
+    expect(acceptor(grammar(true, `he looks too happy\nbefore: vampire\n${vampire}`))(`an angry vampire\n${vampire}, angry`)).toBe(true);
   });
 
   it.each(['a dog\nthe', 'a dog\nanimal, seven legs', 'a dog\nobject, red', 'a dog', 'a dog\nperson, wearing tinfoil', 'a dog\nalert(1)'])('forbids "%s"', (answer) => expect(accepts(answer)).toBe(false));
