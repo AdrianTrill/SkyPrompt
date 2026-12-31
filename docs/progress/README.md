@@ -51,8 +51,9 @@ edge of every part is bright and its inside softer, a dark gap follows whatever 
 means that a light is off. Animals, people, birds and flowers were drawn again as smooth outlines that lie on top of each other
 like cut paper, which also puts all 2,000 drones where the audience can see them.
 
-It looks much better to people. The judge hardly notices, because it recognized most things before: see the numbers in
-[`eval`](../../eval/README.md).
+**The judge doesn't care.** It saw photos of both pages for 73 everyday things from the library, picked by chance. It recognized
+64 before and 68 after, and the clear match stayed the same (53% and 54%). So this step is for people: they see faces now, and
+which leg is in front.
 
 ## A small model of our own
 

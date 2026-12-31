@@ -162,15 +162,13 @@ def story(film: Film) -> None:
     film.click(".switch", 0.6)  # without the planner
     film.wait(3.4)
     film.click(".switch", 0.1)  # with it, the drones go on to the next shape of the programme
+    film.wait(0.6)
+    film.click(".tools button:first-child", 0.5)  # ride along
     film.hide_mouse()
-    film.until_there("pirate", 5)
-    film.wait(0.5)
-    film.click(".tools button:first-child", 0.6)  # ride along
-    film.hide_mouse()
-    film.wait(3.6)
+    film.wait(5.6)
     film.page.keyboard.press("Escape")
     film.page.evaluate("document.activeElement.blur()")
-    film.wait(1.4)
+    film.wait(2.4)
     film.arrivals.append(film.seconds)
     film.title("SkyPrompt", "adriantrill.github.io/SkyPrompt", 2.6, 0.6)
 

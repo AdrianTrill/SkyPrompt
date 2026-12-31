@@ -73,6 +73,7 @@ export class Theater {
   private next = 0;
   private speed = FAST;
   private waiting = false; // for the drones to arrive, because there is a new wish
+  private hidden: Wish | undefined; // what the quiz asks for
   private model: Model | undefined;
   private critic: Critic | undefined;
   private readonly past: Wish[] = [];
@@ -454,6 +455,22 @@ export class Theater {
   /** A shape from the gallery. */
   pick(entry: Entry): void {
     void this.wish(this.fromEntry(entry));
+  }
+
+  /** For the quiz: forms something and doesn't say what it is. */
+  secret(entry: Entry): void {
+    this.newWish();
+    this.hidden = { title: '', prepare: this.fromEntry(entry).prepare };
+    void this.fly(this.hidden, false);
+  }
+  /** Says it. Somebody can be faster than the drones, so this also changes what is still being planned. */
+  reveal(entry: Entry): void {
+    if (!this.hidden) return;
+    const wish = Object.assign(this.hidden, this.fromEntry(entry));
+    this.hidden = undefined;
+    this.past.push(wish);
+    setState({ title: wish.title });
+    void this.offerLink(wish);
   }
 
   surprise(): void {

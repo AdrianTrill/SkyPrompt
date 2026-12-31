@@ -8,6 +8,7 @@ import { Offer, Sketch } from './Designer';
 import { usePictures } from './files';
 import { Icon, Logo } from './Icon';
 import { Prompt } from './Prompt';
+import { Quiz } from './Quiz';
 import { ClipCard, Tools } from './Tools';
 import { useShow, withTheater } from './useShow';
 
@@ -20,7 +21,9 @@ function Show() {
   const canvas = useRef<HTMLCanvasElement>(null);
   const { ready, title, note, message, busy, idea, sketch, looking, aboard, careful } = useShow();
   const thinking = idea !== '' || sketch !== null;
-  const home = usePathname() === '/';
+  const path = usePathname();
+  const quiz = path.startsWith('/quiz');
+  const home = path === '/' || quiz; // there is no panel over the sky
   const dropping = usePictures();
   useEffect(() => {
     void import('../show/theater').then(({ openTheater }) => openTheater(canvas.current!, BASE));
@@ -38,6 +41,10 @@ function Show() {
           <Link href="/gallery/" title="Gallery" aria-label="Gallery">
             <Icon name="gallery" />
             <span>Gallery</span>
+          </Link>
+          <Link href="/quiz/" title="Quiz" aria-label="Quiz">
+            <Icon name="quiz" />
+            <span>Quiz</span>
           </Link>
           <Link href="/how/" title="How it works" aria-label="How it works">
             <Icon name="how" />
@@ -61,11 +68,17 @@ function Show() {
         <p className="message" role="status" aria-live="polite" data-busy={(busy && !thinking) || (!ready && !message) || undefined}>
           {message || (thinking ? `${idea} …` : !ready && '2,000 drones are getting ready')}
         </p>
-        <Offer />
-        <Prompt />
-        <Facts />
+        {quiz ? (
+          <Quiz />
+        ) : (
+          <>
+            <Offer />
+            <Prompt />
+            <Facts />
+          </>
+        )}
       </main>
-      <Tools />
+      {!quiz && <Tools />}
       <ClipCard />
       {dropping && <div className="drop">Drop it into the sky</div>}
     </div>
@@ -122,9 +135,30 @@ function Crashes() {
   );
 }
 
+/** Frames per second, for whoever adds ?fps to the address. */
+function useFrames(): number {
+  const [frames, setFrames] = useState(0);
+  useEffect(() => {
+    if (!new URLSearchParams(location.search).has('fps')) return;
+    let [count, since, next] = [0, performance.now(), 0];
+    const tick = (now: number) => {
+      count++;
+      if (now - since > 1000) {
+        setFrames(Math.round((1000 * count) / (now - since)));
+        [count, since] = [0, now];
+      }
+      next = requestAnimationFrame(tick);
+    };
+    next = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(next);
+  }, []);
+  return frames;
+}
+
 function Facts() {
   const { speed, ai, eyes, careful } = useShow();
   const closest = useRef<HTMLOutputElement>(null);
+  const frames = useFrames();
   useEffect(() => {
     withTheater((theater) => {
       // Straight to the page, because this changes ten times a second.
@@ -147,6 +181,7 @@ function Facts() {
       <button type="button" role="switch" aria-checked={careful} className="switch" title="The planner decides which drone flies where, so that no two ever come too close. Switch it off to see what would happen" onClick={() => withTheater((theater) => theater.togglePlanner())}>
         planner
       </button>
+      {frames > 0 && <span>{frames} fps</span>}
       {ai === 'ready' && <span title={`A small AI in your browser designs whatever the drones don't know yet${eyes ? ', looks at the result, and tries again if it can do better' : ''}`}>AI on</span>}
     </p>
   );

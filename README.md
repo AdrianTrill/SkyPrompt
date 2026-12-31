@@ -17,6 +17,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 - a picture: drop your logo on the page
 - [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with more than 8,700 shapes
 - **Ride along**: click on a drone and fly with it
+- [the quiz](https://adriantrill.github.io/SkyPrompt/quiz/): ten secret shapes. How many do your friends recognize?
 - the **planner** switch: without it, thousands of drones nearly crash, and turn red
 - **Video** saves a short clip, and **Share** copies a link that contains the whole show
 

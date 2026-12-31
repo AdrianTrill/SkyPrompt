@@ -55,6 +55,7 @@ export class Lights {
     const light = varying(attribute<'vec3'>('light', 'vec3').mul(waver.mul(this.twinkle).oneMinus()));
     const across = varying(corner);
     const size = varying(float(1), 'coreSize'); // radius of the core in pixels
+    const seen = varying(float(1), 'seen'); // a lamp right in front of the camera would only blind
 
     const material = new NodeMaterial();
     material.transparent = true;
@@ -69,6 +70,7 @@ export class Lights {
       const clip = cameraProjectionMatrix.mul(cameraViewMatrix.mul(vec4(world, 1))).toVar();
       const pixels = max(this.focal.mul(this.radius).div(max(clip.w, 0.1)), this.leastPixels);
       size.assign(pixels);
+      seen.assign(smoothstep(0.8, 2.6, clip.w));
       // Waves smear a reflection up and down, more so for lights that are low above the horizon.
       const stretch = mirrored ? vec2(1.15, 11) : vec2(1, 1);
       clip.xy.addAssign(corner.mul(stretch).mul(pixels).mul(GLOW * 2).div(screenSize).mul(clip.w));
@@ -87,7 +89,7 @@ export class Lights {
       const glow = r.mul(r).mul(1.6).add(1).reciprocal().sub(1 / (1.6 * GLOW * GLOW + 1)).max(0);
       const white = smoothstep(0.9, 0.1, r).mul(0.26); // a bright lamp looks white in the middle
       const strongest = max(light.x, max(light.y, light.z));
-      return vec4(light.mul(core.mul(1.1).add(glow.mul(0.3))).add(strongest.mul(white)), 1);
+      return vec4(light.mul(core.mul(1.1).add(glow.mul(0.3))).add(strongest.mul(white)).mul(seen), 1);
     })();
 
     this.mesh = new Mesh(geometry, material);
