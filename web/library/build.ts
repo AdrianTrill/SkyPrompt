@@ -51,7 +51,7 @@ async function entries(): Promise<Entry[]> {
   return kept;
 }
 
-/** Forms all shapes that weren't formed before, and returns a file with the drones of each. */
+/** Forms all shapes that weren't formed before, throws away those that nobody needs anymore, and returns a file with the drones of each. */
 async function formAll(shapes: readonly Shape[]): Promise<URL[]> {
   mkdirSync(work, { recursive: true });
   const core = createHash('sha1').update(readFileSync(new URL('../src/core/build/skyprompt.wasm', here))).digest('hex');
@@ -76,6 +76,8 @@ async function formAll(shapes: readonly Shape[]): Promise<URL[]> {
     }),
   );
   if (problems.length > 0) throw new Error(`These shapes can't fly:\n${problems.join('\n')}`);
+  const needed = new Set(files.map((file) => file.pathname.split('/').at(-1)));
+  for (const name of readdirSync(work)) if (name.endsWith('.f32') && !needed.has(name)) rmSync(new URL(name, work));
   return files;
 }
 
