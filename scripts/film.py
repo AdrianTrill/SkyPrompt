@@ -1,10 +1,11 @@
-"""Films the real page for the README: docs/skyprompt.mp4, about 35 seconds with sound, and docs/show.webp.
+"""Films the real page for the README: docs/skyprompt.mp4, about 35 seconds with sound, and docs/show.webp
+with the best moments.
 
     cd web && npm run build && cd ..
     PYTHONPATH=python uv run python scripts/film.py
 
-The page gets a clock of its own that only moves on after every picture. So the film is smooth everywhere. It
-plays everything 1.5 times faster than the page.
+The page gets a clock of its own that only moves on after every picture, always by the same time. So the film
+is smooth everywhere. It plays everything 1.5 times faster than the page.
 Needs Google Chrome and ffmpeg.
 """
 
@@ -14,6 +15,8 @@ import http.server
 import subprocess
 import threading
 import wave
+from collections.abc import Iterator
+from contextlib import contextmanager
 from pathlib import Path
 
 import numpy as np
@@ -24,7 +27,26 @@ from skyprompt.settings import ROOT
 GPU = ["--enable-unsafe-webgpu", "--enable-gpu", "--ignore-gpu-blocklist", "--use-angle=metal"]
 RATE = 44_100  # samples per second
 PACE = 1.5  # times faster than the page
+# Colors as in every other video, and nothing that the video chip of a phone could stutter at.
+COLORS = (
+    "scale=in_color_matrix=bt601:in_range=pc:out_color_matrix=bt709:out_range=tv,format=yuv420p,"
+    "setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709"
+)
+PLAYABLE = ["-vf", COLORS, "-profile:v", "high", "-level:v", "4.2", "-refs", "4", "-g", "120"]
 
+# The page draws exactly once for every picture of the film. Playwright's clock would let it draw every 16 ms,
+# so some steps would be longer than others, and the film would stutter.
+CLOCK = """
+const waiting = new Map();
+let calls = 0;
+window.requestAnimationFrame = (call) => (waiting.set(++calls, call), calls);
+window.cancelAnimationFrame = (id) => waiting.delete(id);
+window.drawPicture = () => {
+  const due = [...waiting.values()];
+  waiting.clear();
+  for (const call of due) call(performance.now());
+};
+"""
 # Chance always decides in the same way, and there is a mouse pointer to look at.
 SETUP = """
 let seed = 5;
@@ -79,10 +101,11 @@ class Film:
     def __init__(self, page: Page, path: Path, fps: int) -> None:
         self.page, self.fps, self.frames = page, fps, 0
         self.arrivals: list[float] = []  # when a shape is finished, in seconds
+        self.best: list[tuple[float, float]] = []  # from when to when the best moments are, in seconds
         self._flying = True
         self._mouse = (0.0, 0.0)
-        encode = ["-c:v", "libx264", "-crf", "27", "-preset", "slow", "-pix_fmt", "yuv420p"]
         source = ["-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(fps), "-i", "-"]
+        encode = ["-c:v", "libx264", "-crf", "26", "-preset", "slow", *PLAYABLE]
         self._ffmpeg = subprocess.Popen(
             ["ffmpeg", "-y", "-loglevel", "error", *source, *encode, str(path)], stdin=subprocess.PIPE
         )
@@ -91,9 +114,18 @@ class Film:
     def seconds(self) -> float:
         return self.frames / self.fps
 
+    @contextmanager
+    def highlight(self) -> Iterator[None]:
+        """Whatever is filmed meanwhile is also shown in the README."""
+        start = self.seconds
+        yield
+        self.best.append((start, self.seconds))
+
     def frame(self) -> None:
-        self.page.clock.run_for(round(1000 * PACE / self.fps))
-        self.page.evaluate(STEP, 1000 * PACE / self.fps)
+        step = 1000 * PACE / self.fps
+        self.page.clock.run_for(round(step))
+        self.page.evaluate("drawPicture()")
+        self.page.evaluate(STEP, step)
         assert self._ffmpeg.stdin
         self._ffmpeg.stdin.write(self.page.screenshot(type="jpeg", quality=95))
         self.frames += 1
@@ -181,11 +213,12 @@ def story(film: Film) -> None:
     keys = film.page.keyboard
     film.title("Type anything", "and 2,000 drones form it", 2.8)
     film.wait(0.8)
-    film.type("a cat with a crown on a skateboard")
-    film.until_there("skateboard")
-    film.drag(0.3, 1.1)  # walk around it
-    film.wait(0.4)
-    film.drag(-0.3, 0.9)
+    with film.highlight():
+        film.type("a cat with a crown on a skateboard")
+        film.until_there("skateboard")
+        film.drag(0.3, 1.1)  # walk around it
+        film.wait(0.4)
+        film.drag(-0.3, 0.9)
     film.page.mouse.up()
     film.type("add a moon above it")
     film.wait(1.6)
@@ -197,17 +230,19 @@ def story(film: Film) -> None:
     keys.up("ArrowUp")
     film.wait(1.8)
     film.arrivals.append(film.seconds)
-    keys.down("ArrowUp")
-    film.wait(3.4)
-    keys.down("ArrowLeft")
-    film.wait(1.75)
+    with film.highlight():
+        keys.down("ArrowUp")
+        film.wait(3.4)
+        keys.down("ArrowLeft")
+        film.wait(1.75)
     keys.up("ArrowLeft")
     film.wait(0.8)
     keys.up("ArrowUp")
     keys.press("Escape")
     film.wait(2.2)
-    film.click(".switch", 0.5)  # without the planner
-    film.wait(3.4)
+    with film.highlight():
+        film.click(".switch", 0.5)  # without the planner
+        film.wait(3.4)
     film.click(".switch", 0.1)  # with it, the drones go on to the next shape of the programme
     film.hide_mouse()
     film.until_there("ship")
@@ -242,29 +277,32 @@ def music(path: Path, seconds: float, arrivals: list[float]) -> None:
         file.writeframes(samples.tobytes())
 
 
-def animation(video: Path, path: Path, size: tuple[int, int] = (800, 450), fps: int = 10) -> None:
-    """The same without sound, because GitHub shows pictures in a README, but no videos."""
-    shrink = [
-        "-vf",
-        f"fps={fps},scale={size[0]}:{size[1]}:flags=lanczos",
-        "-f",
-        "rawvideo",
-        "-pix_fmt",
-        "rgb24",
-    ]
-    raw = subprocess.run(
-        ["ffmpeg", "-loglevel", "error", "-i", video, *shrink, "-"], check=True, capture_output=True
-    )
+def animation(
+    video: Path, fps: int, best: list[tuple[float, float]], path: Path, size: tuple[int, int] = (800, 450)
+) -> None:
+    """The best moments without sound, because GitHub shows pictures in a README, but no videos."""
+    every = max(1, round(fps / 30))  # pictures. 30 per second are smooth, and load twice as fast as 60
+    seen = "+".join(f"between(n,{round(start * fps)},{round(end * fps) - 1})" for start, end in best)
+    shrink = f"select='not(mod(n,{every}))*({seen})',scale={size[0]}:{size[1]}:flags=lanczos"
+    read = ["ffmpeg", "-loglevel", "error", "-i", str(video), "-vf", shrink, "-fps_mode", "passthrough"]
+    write = ["-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+    raw = subprocess.run([*read, *write], check=True, capture_output=True)
     pixels = np.frombuffer(raw.stdout, np.uint8).reshape(-1, size[1], size[0], 3)
     first, *others = (Image.fromarray(frame) for frame in pixels)
     first.save(
-        path, save_all=True, append_images=others, duration=round(1000 / fps), loop=0, quality=58, method=4
+        path,
+        save_all=True,
+        append_images=others,
+        duration=round(1000 * every / fps),
+        loop=0,
+        quality=58,
+        method=4,
     )
 
 
 def main() -> None:
     options = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    options.add_argument("--fps", type=int, default=30)
+    options.add_argument("--fps", type=int, default=60)
     options.add_argument("--folder", type=Path, default=ROOT / "docs")
     options.add_argument("--site", type=Path, default=ROOT / "web" / "out")
     chosen = options.parse_args()
@@ -275,15 +313,19 @@ def main() -> None:
     with sync_playwright() as play:
         browser = play.chromium.launch(channel="chrome", args=GPU)
         page = browser.new_page(viewport={"width": 1280, "height": 720}, device_scale_factor=1.5)
-        page.add_init_script(SETUP)
         page.clock.install(time="2027-06-01T22:00:00")  # an ordinary day, without a special programme
+        page.add_init_script(CLOCK)  # after the clock, which would replace it
+        page.add_init_script(SETUP)
         page.goto(f"http://127.0.0.1:{server.server_address[1]}/")
         for _ in range(400):  # until the drones are on their way
             page.clock.run_for(30)
+            page.evaluate("drawPicture()")
             if page.locator(".show[data-ready]").count():
                 break
         page.clock.pause_at(page.evaluate("Date.now()") + 100)  # it would also run while pictures are taken
-        page.clock.run_for(3600)  # the drones are on their way already
+        for _ in range(144):  # the drones are on their way already
+            page.clock.run_for(25)
+            page.evaluate("drawPicture()")
         film = Film(page, silent, chosen.fps)
         story(film)
         film.finish()
@@ -295,7 +337,7 @@ def main() -> None:
         ["ffmpeg", "-y", "-loglevel", "error", *join, "-movflags", "+faststart", video], check=True
     )
     moving = chosen.folder / "show.webp"
-    animation(video, moving)
+    animation(video, chosen.fps, film.best, moving)
     sizes = " and ".join(f"{path.name} {path.stat().st_size / 1e6:.1f} MB" for path in (video, moving))
     print(f"{film.seconds:.0f} seconds: {sizes}")
 

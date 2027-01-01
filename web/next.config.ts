@@ -9,5 +9,7 @@ const config: NextConfig = {
   env: { NEXT_PUBLIC_BASE_PATH: basePath, NEXT_PUBLIC_MODEL: process.env.PAGES_MODEL ?? '' }, // where the small model is, if it is public
   images: { unoptimized: true },
   reactStrictMode: false, // it would start the 3D scene twice during development
+  agentRules: false, // or `npm run dev` would write a file into this folder
+  experimental: { agentUpgrade: false },
 };
 export default config;

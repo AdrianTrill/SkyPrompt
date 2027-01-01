@@ -1,6 +1,7 @@
 # The small model
 
-Qwen3-0.6B, trained on a MacBook to turn anything that somebody types into a drone show. It runs in the visitor's browser:
+Qwen3-0.6B, trained on a MacBook to turn anything that somebody types into a drone show. It runs in the visitor's browser. The finished
+model is [on Hugging Face](https://huggingface.co/AdrianTrill/skyprompt-0.6b).
 
 ```
 what is typed   a wizard fighting a dragon
@@ -127,7 +128,7 @@ The drones fly the first idea at once. While they are on their way, the model wr
 ([TinyCLIP](https://github.com/wkcn/TinyCLIP), 117 MB) looks at a picture of each, and of the closest shape in the library. If one fits the
 wish clearly better, the drones change into it. The library is a good candidate for rare things: of 34 that the model had never seen, the judge
 recognized 21 when the model was alone, 21 when the library was alone, and 26 when the best of both was shown. In the
-[final test](../README.md#how-good-is-the-ai) it changed 47 of 100 shows. The judge recognized 16 more shapes after that, and 3 less.
+[final test](../README.md#how-good-is-the-ai) it changed 56 of 100 shows. The judge recognized 25 more shapes after that, and 1 less.
 
 How much better is "clearly"? I compared it with the judge, a vision model that is 90 times larger, on 379 pictures: from a
 difference of 0.03 on, the judge finds the preferred picture better 6 to 20 times as often as worse.

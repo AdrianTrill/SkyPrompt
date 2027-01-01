@@ -4,9 +4,9 @@
 
 ### [Open it: adriantrill.github.io/SkyPrompt](https://adriantrill.github.io/SkyPrompt/)
 
-[![2,000 drones form a dragon, and a cat with a crown on a skateboard. Somebody flies through them with a drone of their own. Without the planner they nearly crash and turn red](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
+[![2,000 drones turn from a dragon into a cat with a crown on a skateboard. Somebody walks around it, and flies right through it with one of the drones. Without the planner, the drones nearly crash and turn red](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
 
-[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (37 seconds, 1.5 times faster than on the page)
+[Watch the whole video with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4): 37 seconds, 60 pictures per second, 1.5 times faster than on the page
 
 There is nothing to install and no server: everything runs in your browser. Try
 
@@ -161,12 +161,19 @@ npm run dev    # forms all shapes once, then open the address it prints
 okapi = beast legs 1.2 .13 neck .9 50 .24 horns goat coat stripes color brown second white
 ```
 
-**The AI on your own computer:** [train it](training/README.md), which takes about 4 hours on a MacBook, or use any other language
+**With the AI:** tell the page where the [finished model](https://huggingface.co/AdrianTrill/skyprompt-0.6b) is. It is only downloaded
+if you say yes.
+
+```sh
+PAGES_MODEL=https://huggingface.co/AdrianTrill/skyprompt-0.6b npm run dev
+```
+
+**With an AI of your own:** [train one](training/README.md), which takes about 4 hours on a MacBook, or use any other language
 model. A small local server ([uv](https://docs.astral.sh/uv/) starts it) hands out the page, and only its own page may use it.
 
 ```sh
 cd web && npm run build && cd ..
-PYTHONPATH=python uv run python -m skyprompt.live               # the small model, in your browser
+PYTHONPATH=python uv run python -m skyprompt.live               # the small model that you have trained
 PYTHONPATH=python uv run python -m skyprompt.live --model env   # any model with an OpenAI-compatible API
 ```
 
