@@ -66,6 +66,7 @@ export class Stage {
   private clock = 0;
   /** Shares of the screen that are covered: by the text box at the bottom, and by a panel at the right. */
   private covered = TEXT_BOX;
+  private card = 0; // the same for a card that stands between the show and the text box
   private readonly side = new Glide(0);
   /** When every drone comes too close to another one, as a share of the flight. Only without the planner. */
   private alarm: Float32Array | null = null;
@@ -132,6 +133,12 @@ export class Stage {
   cover(right: number, bottom: number): void {
     this.side.goal = right;
     this.covered = Math.max(TEXT_BOX, bottom);
+    this.frame();
+  }
+
+  /** Moves the show up, because a card of this height, as a share of the screen, stands below it. */
+  raise(card: number): void {
+    this.card = card;
     this.frame();
   }
 
@@ -210,7 +217,7 @@ export class Stage {
     if (!box) return;
     if (this.photo?.plain) this.lens(FIELD);
     const slope = Math.tan((camera.fov * Math.PI) / 360);
-    const horizon = Math.max(-0.35, Math.min(0.62, 1 - 2 * this.covered - 0.2)); // below the middle, as a share of half the height
+    const horizon = Math.max(-0.35, Math.min(0.62, 1 - 2 * (this.covered + this.card) - 0.2)); // below the middle, as a share of half the height
     const highest = 0.83;
     // From the water's edge, the shape's top must stay below the upper edge of the screen and its
     // width between the sides.

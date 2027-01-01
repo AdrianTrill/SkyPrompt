@@ -16,19 +16,30 @@ export function Sketch() {
   return <canvas ref={canvas} className="sketch" aria-hidden="true" data-seen={sketch !== null || undefined} />;
 }
 
-/** Asks before the download, and shows how far it is. */
+/** Asks before the download, and shows how far it is. The show moves up while this stands below it. */
 export function Offer() {
   const { ai, arrived, wanted } = useShow();
+  const card = useRef<HTMLDivElement>(null);
+  const open = ai === 'loading' || (ai === 'offered' && wanted !== '');
+  useEffect(() => {
+    if (!open) return;
+    const watch = new ResizeObserver(([entry]) => withTheater((theater) => theater.raise(entry!.target.getBoundingClientRect().height / innerHeight)));
+    watch.observe(card.current!);
+    return () => {
+      watch.disconnect();
+      withTheater((theater) => theater.raise(0));
+    };
+  }, [open]);
   if (ai === 'loading')
     return (
-      <div className="offer" role="status">
+      <div ref={card} className="offer" role="status">
         <p>{arrived < 1 ? `The AI is on its way: ${Math.floor(100 * arrived)}%` : 'The AI is getting ready …'}</p>
         <progress value={arrived} max={1} aria-label="Download" />
       </div>
     );
-  if (ai !== 'offered' || !wanted) return null;
+  if (!open) return null;
   return (
-    <div className="offer" role="group" aria-label="Design it with AI">
+    <div ref={card} className="offer" role="group" aria-label="Design it with AI">
       <p>
         <strong>Want exactly that?</strong> A small AI, trained for this page, can design it. It runs in your browser, so what you type stays with you. The download is {MEGABYTES + EYES} MB, once.
       </p>

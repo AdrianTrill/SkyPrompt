@@ -573,6 +573,10 @@ export class Theater {
   cover(right: number, bottom: number): void {
     this.stage.cover(right, bottom);
   }
+  /** How high a card below the show is, as a share of the screen. */
+  raise(card: number): void {
+    this.stage.raise(card);
+  }
 
   // --- what flies ---
 

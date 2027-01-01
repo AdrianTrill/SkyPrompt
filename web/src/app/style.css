@@ -503,7 +503,8 @@ nav .icon {
   opacity: 0;
   transition:
     opacity 1.2s 0.6s,
-    right 0.5s var(--ease);
+    right 0.5s var(--ease),
+    bottom 0.5s var(--ease);
 }
 .tools[data-seen] {
   opacity: 1;
@@ -1068,6 +1069,9 @@ nav .icon {
   .tools {
     right: calc(var(--panel) + 8px);
     bottom: calc(210px + env(safe-area-inset-bottom));
+  }
+  .show:has(.offer) .tools {
+    bottom: calc(360px + env(safe-area-inset-bottom)); /* above the card */
   }
   .tools span {
     display: none;
