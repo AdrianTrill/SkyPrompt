@@ -19,7 +19,8 @@ struct Drawing {
 // cheek, and an arm that waves passes in front of the whole chest. Every drone moves along the line on which the audience sees it,
 // so the picture stays the same.
 //
-// Changes the spots and the pivots, and returns where the surface faces at every drone, or 0 for what has a body of its own.
+// Changes the spots, the pivots and the smallest distance, and returns where the surface faces at every drone, or 0 for what has a body of
+// its own.
 // `drawing_of` says which part a drone belongs to, `step` is the usual distance between two drones, and `work` counts like
 // everywhere in formation.cpp.
 std::vector<Vec3> raise(Formation& formation, std::span<const Drawing> drawings, std::span<const int> drawing_of, float step, int& work);

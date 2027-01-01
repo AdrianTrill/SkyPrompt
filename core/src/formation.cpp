@@ -519,7 +519,6 @@ class Sampler {
       f.part_of.push_back(uint8_t(skins[skin_of[i]].entry));
     }
     if (too_much()) return {};
-    f.closest = closest_in_cycle(f);
     // Scale the shape until the two closest drones are far enough apart.
     const float scale = kSpacing * 1.0005f / f.closest;
     Vec3 low{kInfinity, kInfinity, kInfinity}, high{-kInfinity, -kInfinity, -kInfinity};
@@ -743,6 +742,19 @@ float closest_in_cycle(const Formation& f) {
     for (size_t b = 0; b < a; b++) any |= !members[a].empty() && !members[b].empty() && needs_steps(int(a), int(b));
   if (!any) return closest;
 
+  struct Box {
+    Vec3 low{kInfinity, kInfinity, kInfinity}, high{-kInfinity, -kInfinity, -kInfinity};
+    void add(Vec3 p) {
+      low = {std::min(low.x, p.x), std::min(low.y, p.y), std::min(low.z, p.z)};
+      high = {std::max(high.x, p.x), std::max(high.y, p.y), std::max(high.z, p.z)};
+    }
+    bool within(Vec3 p, float reach) const {
+      return p.x > low.x - reach && p.x < high.x + reach && p.y > low.y - reach && p.y < high.y + reach && p.z > low.z - reach && p.z < high.z + reach;
+    }
+  };
+  std::vector<Box> boxes(f.motions.size());
+  std::vector<int> near;
+  std::vector<Vec3> places;
   const int steps = 128 * most_repeats(f);
   int looked_at = 0;
   for (int step = 0; step < steps; step++) {
@@ -758,13 +770,25 @@ float closest_in_cycle(const Formation& f) {
     // The path strays most in the middle of a step. A little extra covers uneven speed.
     curve = 1.05f * curve + 2e-4f * longest;
     const float reach = closest + 2 * longest + 2 * curve;
-    const Grid grid(now, reach);
+    // Most drones are far from everything that moves in another way. Two that could meet are both near the box around the other's group.
+    std::fill(boxes.begin(), boxes.end(), Box{});
+    for (int i = 0; i < n; i++) boxes[f.motion_of[i]].add(now[i]);
+    near.clear(), places.clear();
     for (int i = 0; i < n; i++) {
       const int mine = f.motion_of[i];
+      for (int its = 0; its < int(boxes.size()); its++)
+        if (boxes[its].within(now[i], reach) && needs_steps(mine, its)) {
+          near.push_back(i), places.push_back(now[i]);
+          break;
+        }
+    }
+    const Grid grid(places, reach);
+    for (int i : near) {
+      const int mine = f.motion_of[i];
       if (mine == 0) continue;
-      grid.around(now[i], [&](int j) {
+      grid.around(now[i], [&](int k) {
         looked_at++;
-        const int its = f.motion_of[j];
+        const int j = near[k], its = f.motion_of[j];
         if ((its != 0 && j < i) || !needs_steps(mine, its)) return;
         const Vec3 d = now[j] - now[i];
         if (dot(d, d) >= reach * reach) return;

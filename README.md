@@ -33,11 +33,11 @@ green`, and some Romanian, German, French, Spanish and Italian: `ein Hund im Reg
 | --- | --- |
 | Drones | 2,000, at least 2.2 m apart when they form a shape, also while wings flap and wheels turn |
 | Near-crashes | **0**, checked over whole flights. With random places it would be more than 6,000 |
-| Planning a flight | 0.12 s in the browser, more than 20 times faster than SciPy's exact solver, with the same total distance |
-| From Enter to the first movement | 0.2 s if the drones are at rest, and up to 2 s if they are still on their way, with an Apple M4 |
+| Planning a flight | 0.04 s in the browser, 40 times faster than SciPy's exact solver, with the same total distance |
+| From Enter to the first movement | 0.1 to 0.4 s if the drones hover, 0.8 s if something moves that has to stop first, and up to 2 s if they are still on their way, with an Apple M4 |
 | Shapes | nearly 10,000 recipes, each formed once by the real flight code before it gets on the page |
 | Frames per second | 60 at laptop size and at phone size, on an Apple M4, and still 57 while another program kept its graphics chip busy |
-| The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [78 of 100 new wishes are recognized](#how-good-is-the-ai) |
+| The AI | 0.6 billion parameters, trained on a MacBook, runs on the visitor's graphics card. [88 of 100 new wishes are recognized](#how-good-is-the-ai) |
 | Page | 1 MB. The text model for new words (about 40 MB) only loads when you start to type, and later the AI (465 MB) only if you say yes |
 
 ## How it works
@@ -94,14 +94,14 @@ One core of an Apple M4. The planner finds the same total as SciPy, to 14 digits
 <!-- planner -->
 | Flight | Drones | Planned in the browser | SciPy | Closest two drones | Near-crashes | With random spots |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| launch to heart | 500 | 0.01 s | 0.09 s | 1.58 m | 0 | 1,422 |
-| heart to motorcycle | 500 | 0.01 s | 0.10 s | 1.57 m | 0 | 1,760 |
-| launch to heart | 1,000 | 0.03 s | 0.93 s | 1.56 m | 0 | 2,981 |
-| heart to motorcycle | 1,000 | 0.03 s | 0.53 s | 1.64 m | 0 | 3,563 |
-| launch to heart | 2,000 | 0.12 s | 2.9 s | 1.57 m | 0 | 6,164 |
-| heart to motorcycle | 2,000 | 0.07 s | 1.7 s | 1.65 m | 0 | 7,633 |
-| launch to heart | 5,000 | 0.65 s | 111 s | 1.57 m | 0 | 17,003 |
-| heart to motorcycle | 5,000 | 0.73 s | 79 s | 1.58 m | 0 | 16,621 |
+| launch to heart | 500 | 0.00 s | 0.05 s | 1.62 m | 0 | 1,348 |
+| heart to motorcycle | 500 | 0.00 s | 0.03 s | 1.65 m | 0 | 1,580 |
+| launch to heart | 1,000 | 0.01 s | 0.32 s | 1.56 m | 0 | 2,918 |
+| heart to motorcycle | 1,000 | 0.01 s | 0.18 s | 1.72 m | 0 | 3,296 |
+| launch to heart | 2,000 | 0.03 s | 2.5 s | 1.56 m | 0 | 6,021 |
+| heart to motorcycle | 2,000 | 0.04 s | 1.4 s | 1.65 m | 0 | 7,431 |
+| launch to heart | 5,000 | 0.27 s | 37 s | 1.57 m | 0 | 16,907 |
+| heart to motorcycle | 5,000 | 0.23 s | 21 s | 1.58 m | 0 | 20,957 |
 <!-- /planner -->
 
 A near-crash is a pair of drones that gets closer than 1.5 m. All numbers are in
@@ -115,15 +115,15 @@ sure it is that the picture clearly shows the wish. Nothing near these 100 wishe
 <!-- final-test -->
 | What the drones show | Recognized | Single things | Odd combinations | Clear match |
 | --- | ---: | ---: | ---: | ---: |
-| The AI, after its second look | 78 of 100 | 53 of 70 | 25 of 30 | 44% |
-| The AI, its first idea | 65 of 100 | 42 of 70 | 23 of 30 | 28% |
-| Without the AI: the closest shape in the library | 73 of 100 | 47 of 70 | 26 of 30 | 28% |
+| The AI, after its second look | 88 of 100 | 60 of 70 | 28 of 30 | 47% |
+| The AI, its first idea | 64 of 100 | 40 of 70 | 24 of 30 | 28% |
+| Without the AI: the closest shape in the library | 75 of 100 | 48 of 70 | 27 of 30 | 30% |
 | The same model without training, with the language explained | 2 of 100 | 1 of 70 | 1 of 30 | 0% |
 <!-- /final-test -->
 
 - **The second look makes the difference.** The AI's first idea is worse than the closest shape in the library. But while the drones
-  fly, it tries more ideas and looks at a picture of each, and of that closest shape too. It changed 47 of the 100 shows, which helped 16
-  times and hurt 3 times.
+  fly, it tries more ideas and looks at a picture of each, and of that closest shape too. It changed 56 of the 100 shows, which helped 25
+  times and hurt once.
 - **All 100 wishes got a shape that can fly,** 0.8 seconds after Enter (median), at no cost, because the visitor's own graphics card does
   the work. Without its training, the same model wrote 7 shapes that can be drawn at all.
 - **It learned from 6,456 examples** that a large language model wrote and checked by looking at the pictures, and from
@@ -131,11 +131,11 @@ sure it is that the picture clearly shows the wish. Nothing near these 100 wishe
 - **You can talk to it.** "He looks sad today", "our team plays in green" or "it's for Tom" is no order, but it says what should change. In
   [a test of its own](eval/README.md#talking-to-the-drones-added-after-the-final-test), it understood 10 of 24 such remarks. After two more lessons, and a rule that
   notices remarks, it understands 18.
-- **Talking cost nothing that I can measure.** Before it learned about remarks, the AI reached [82 of 100](results/final-1.json). Now 9 other wishes are
-  recognized and 13 are not. A difference like that comes by chance alone in half of all cases, and 360 more wishes are drawn equally well by
-  both. So I kept the version that people can talk to.
-- **Since then the page got better at drawing.** Known animals and people now play the parts that the AI writes, and everything has depth. These
-  numbers are from before that.
+- **The same model did better with better drawings.** The test was done three times, always with a finished version, and nothing was ever changed
+  because of these wishes: [82](results/final-1.json), then [78](results/final-2.json) with the AI that understands remarks, and now 88. Between the last two, the
+  model and the size of the library stayed the same. But everything has depth, known animals and people play the parts that the AI
+  writes, and its second look seems to judge such pictures better. 14 more wishes are recognized, and 4 are not anymore. Chance alone does that
+  in 3% of all cases, and the step from 82 to 88 in 29%.
 - **It is weakest at single things that it has never seen,** because it knows much less about the world than a large model.
 - **The library doesn't need it.** Without the AI the page shows known shapes, puts them together, or finds the closest one.
 

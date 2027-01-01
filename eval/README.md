@@ -11,12 +11,15 @@ These rules were written before any shape existed.
 
 ## The final test
 
-It was done twice, each time with a finished version:
+It was done three times, each time with a finished version:
 
 1. On December 31, 2026, with commit `45b8896`: 82 of 100 ([all results](../results/final-1.json)).
-2. A few hours later, when the model had learned to understand remarks: 78 of 100 ([all results](../results/final.json)). 9 wishes are recognized that
+2. A few hours later, when the model had learned to understand remarks: 78 of 100 ([all results](../results/final-2.json)). 9 wishes are recognized that
    weren't before, and 13 no longer. That can easily be chance (52%). The model had been chosen before this test, with other wishes. The 100
    prompts are known since the first round, but nothing was changed because of them.
+3. On January 1, 2027, with commit `c98381b`: 88 of 100 ([all results](../results/final.json)). The model is the same, but everything has depth, and known
+   animals and people play the parts that it writes. Compared with the second round, 14 more wishes are recognized, and 4 are not anymore (by chance
+   in 3% of all cases). Compared with the first round it is 14 and 8 (29%).
 
 One wish had to be asked again in the second round, because the script gave up while the page was still trying. It counts as not
 recognized, as it did before.

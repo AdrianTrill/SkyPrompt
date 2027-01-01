@@ -40,8 +40,8 @@ the frog, wearing purple wizard hat, holding staff
   remarks such as "he looks sad today". They are made from 6,456 examples that a large language model wrote and checked by looking at the
   drawings. The examples, the language and the code are in the
   [repository](https://github.com/AdrianTrill/SkyPrompt/tree/main/training).
-- **How good it is:** an independent vision model saw only the drones and recognized 78 of 100 new wishes, with 10 to choose from. That is with
-  SkyPrompt's second look, where a small vision model picks the best of several tries. The first try alone reaches 65, and the base model
+- **How good it is:** an independent vision model saw only the drones and recognized 88 of 100 new wishes, with 10 to choose from. That is with
+  SkyPrompt's second look, where a small vision model picks the best of several tries. The first try alone reaches 64, and the base model
   without this training 2. Of 24 remarks about what is in the sky, it understood 18. [How that was measured](https://github.com/AdrianTrill/SkyPrompt#how-good-is-the-ai)
 
 It only knows this one language of recipes, so it is of no use for anything else. It is good at who does what, with what, and where. It

@@ -54,14 +54,23 @@ class Modeller {
     link();
     inflate();
     find_contacts();
-    bool fits = false;
-    for (int attempt = 0; !fits && attempt < kAttempts && pairs_ < kMostPairs; attempt++) {
-      if (attempt > 0) give_way(attempt > 4);
+    for (int attempt = 0; attempt < kAttempts && pairs_ < kMostPairs; attempt++) {
       stack();
       move();
-      fits = closest_in_cycle(f_) >= kCloser * f_.closest;
+      // Looking at some moments is quick and finds nearly everything that is too close. Only what passes needs the long proof.
+      std::vector<char> crowded = crowded_layers(kCloser);
+      if (none(crowded)) {
+        const float closest = closest_in_cycle(f_);
+        if (closest >= kCloser * f_.closest) {
+          f_.closest = closest;
+          return facing();
+        }
+        crowded = crowded_layers(1.1f * kCloser);  // it must be between two of the moments
+        if (none(crowded)) crowded.assign(layers_.size(), 1);
+      }
+      give_way(crowded, attempt > 3);
     }
-    if (!fits) f_.spots = spots_, f_.motions = motions_, ahead_.assign(spots_.size(), 0);
+    f_.spots = spots_, f_.motions = motions_, ahead_.assign(spots_.size(), 0);
     return facing();
   }
 
@@ -240,25 +249,32 @@ class Modeller {
     }
   }
 
-  // Where drones are too close to each other, what is solid moves as a whole from now on. If everything does that already, the
-  // drawings get flatter there.
-  void give_way(bool flat) {
-    std::vector<char> close(layers_.size(), 0);
+  static bool none(std::span<const char> layers) { return std::find(layers.begin(), layers.end(), 1) == layers.end(); }
+
+  // The layers in which drones get too close to each other, and those that they rest on. `share` is of the distance in the flat drawing.
+  std::vector<char> crowded_layers(float share) {
+    std::vector<char> crowded(layers_.size(), 0);
     std::vector<Vec3> now(spots_.size());
+    const float close = share * f_.closest;
     const int steps = std::max(1, 2 * moments());
     for (int k = 0; k < steps; k++) {
       for (int i = 0; i < count_; i++) now[i] = f_.at(i, double(k) / steps);
-      Grid(now, f_.closest).pairs([&](int i, int j) {
+      Grid(now, close).pairs([&](int i, int j) {
         pairs_++;
-        if (length(now[i] - now[j]) >= kCloser * f_.closest) return;
-        for (int drone : {i, j}) for (; drone >= 0; drone = rests_on_[drone]) close[layer_of_[drone]] = 1;
+        if (length(now[i] - now[j]) >= close) return;
+        for (int drone : {i, j}) for (; drone >= 0; drone = rests_on_[drone]) crowded[layer_of_[drone]] = 1;
       });
     }
+    return crowded;
+  }
+
+  // In a crowded layer, what is solid moves as a whole from now on. If everything does that already, the drawings get flatter there.
+  void give_way(std::span<const char> crowded, bool flat) {
     bool stiffer = false;
     for (size_t k = 0; k < layers_.size(); k++)
-      if (close[k] && layers_[k].solid && !layers_[k].stiff) layers_[k].stiff = stiffer = true;
+      if (crowded[k] && layers_[k].solid && !layers_[k].stiff) layers_[k].stiff = stiffer = true;
     for (size_t k = 0; k < layers_.size() && !stiffer; k++)
-      if (close[k]) layers_[k].amount *= flat ? 0 : 0.5f;
+      if (crowded[k]) layers_[k].amount *= flat ? 0 : 0.5f;
   }
 
   // Where the surface faces at every drone, from how high its neighbours are.

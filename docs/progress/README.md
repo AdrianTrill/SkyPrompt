@@ -124,9 +124,12 @@ Until now nearly everything was a flat drawing in the sky. Whoever rode along wi
 like a mane. So the hedgehog is seen from the side again, and so are the badger, the bison, the corgi and the rhino. It took the wolf for
 a black panther and the husky for a cat, so dogs, wolves and bears got snouts that stick out.
 
-**All in all, the judge sees no difference.** Of 73 everyday things it recognizes 67, and 69 before, with a clear match of 64% and 63%. Of 60 animals picked
+**For known things, the judge sees no difference.** Of 73 everyday things it recognizes 67, and 69 before, with a clear match of 64% and 63%. Of 60 animals picked
 by chance it recognizes 48, and 51 before, with a clear match of 64% and 58%. All of this can be chance. So like the lights, this step is for
 people: they can walk around things now, and look a cat in the eyes.
+
+**But new wishes work better.** In the final test, the page with the same AI reaches [88 of 100](../../README.md#how-good-is-the-ai) now, and 78 before. Most of that comes
+from the second look: the AI chooses better between its own ideas, probably because it can see what they are.
 
 ## What did not help
 

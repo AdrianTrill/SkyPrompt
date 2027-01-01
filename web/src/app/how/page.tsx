@@ -53,7 +53,7 @@ export default function Page() {
         <h2>2. A small AI thinks of the rest</h2>
         <NotHereYet />
         <p>
-          For everything else there is a small language model. It says in one sentence what it has in mind, then it writes the recipe, and you can watch its sketch grow. While the drones fly, it tries a few more ideas, looks at a picture of each, and changes the show if one of them is clearly better.
+          For everything else there is a small language model. It says in one sentence what it has in mind, then it writes the recipe, and you can watch its sketch grow. If the page knows somebody in it, for example a lion, that lion plays the part. While the drones fly, it tries a few more ideas, looks at a picture of each, and changes the show if one of them is clearly better.
         </p>
         <p>You can also talk to it. The page itself understands “make it blue”, “add a moon” or “without the hat”. The AI also understands what people just say: “he looks tired”, “our team plays in green”, “somebody turned him into a frog”. It knows what is in the sky, and changes only what you mean.</p>
         <p>

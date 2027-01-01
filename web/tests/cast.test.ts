@@ -26,6 +26,11 @@ describe('the actors of the library', () => {
     expect(cast('the knight\nclose animal, green body, wings, facing left', 'a knight hugs it', 'a knight hugging a dragon', library)).toBe('the knight\nclose the dragon, facing left');
   });
 
+  it('stop walking if they have nowhere to go', () => {
+    expect(cast('animal, walking, silver body', 'a raccoon with a hat', 'a raccoon with a hat', library)).toBe('animal, silver body');
+    expect(cast('animal, running, silver body', 'a raccoon runs', 'a raccoon in a race', library)).toBe('animal, running, silver body');
+  });
+
   it('have a paw free to read a newspaper, and carry only what they are asked to carry', () => {
     expect(cast('animal, walking, amber body\ncarrying the newspaper', 'a lion with a newspaper', 'a lion reading a newspaper', library)).toBe('the lion, holding the newspaper');
     expect(cast('animal, walking, amber body\ncarrying the house', 'a lion with a house', 'a lion carrying a house', library)).toContain('\ncarrying the house');
