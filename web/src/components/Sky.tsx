@@ -120,7 +120,7 @@ function OnBoard({ drone, piloting }: { drone: number; piloting: boolean }) {
   }, []);
   return (
     <>
-      <strong key={String(piloting)}>{piloting ? 'You are flying' : `On board drone ${(drone + 1).toLocaleString('en')}`}</strong>
+      <strong key={String(piloting)}>{`${piloting ? 'You are flying' : 'On board'} drone ${(drone + 1).toLocaleString('en')}`}</strong>
       <span className="where" ref={where}>
         …
       </span>

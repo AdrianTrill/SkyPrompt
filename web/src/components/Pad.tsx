@@ -20,7 +20,7 @@ export function Pad() {
   return (
     <div className="pad" role="group" aria-label="Fly yourself">
       {WAYS.map(([way, label]) => (
-        <button type="button" key={way} data-way={way} title={`${label}. Or use the arrow keys`} aria-label={label} onPointerDown={press(way, true)} onPointerUp={press(way, false)} onPointerCancel={press(way, false)} onContextMenu={(event) => event.preventDefault()}>
+        <button type="button" key={way} data-way={way} title={`${label}. Or use the arrow keys, or W A S D`} aria-label={label} onPointerDown={press(way, true)} onPointerUp={press(way, false)} onPointerCancel={press(way, false)} onContextMenu={(event) => event.preventDefault()}>
           <Icon name="go" />
         </button>
       ))}

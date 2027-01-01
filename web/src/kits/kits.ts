@@ -33,6 +33,7 @@ export const KITS: Record<string, Kit> = {
     coat: 'plain stripes spots patches wool pompoms mask band',
     extra: 'none hump humps trunk shell spikes plates wings jaws griffin centaur bristles',
     pose: 'stand walk run jump sit lie sleep rear graze howl',
+    mood: 'calm happy sad angry sleepy surprised',
   }),
   cub: kit(cubDefaults, cub, {
     ears: 'round pointed long big floppy small side none',

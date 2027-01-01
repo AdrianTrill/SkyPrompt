@@ -1,11 +1,15 @@
 // Follow-ups to what is in the sky: "make it blue", "add a moon", "without the hat". The small model then gets the recipe
 // of the present shape together with the wish, and writes a new one.
 import { COLORS, isColor } from '../kits/pen.ts';
-import { isPhrases } from '../kits/lines.ts';
+import { SHARED, isPhrases, posed, readLines, recolored, writeLines, type Line } from '../kits/lines.ts';
+import { SAID } from '../kits/phrases.ts';
+import { cook } from '../kits/recipe.ts';
 import { RIDES } from '../kits/rides.ts';
 import { inPhrases } from '../kits/thing.ts';
 import type { Library } from './library.ts';
+import { MOODS } from './requests.ts';
 import { colorWish } from './simply.ts';
+import { plainWords } from './words.ts';
 
 const IT = '(?:it|him|her|them|this|that|these|those|everything|everyone|all|the|its|his|their)';
 const NEAR = '(?:on|in|under|behind|beside|next to|around|above|over|below|in front of|to|left of|right of)';
@@ -127,4 +131,46 @@ export function readable(title: string, recipe: string, library: Library): strin
   if (main) return [main, ...others].join('\n');
   const whole = library.named(title);
   return whole?.recipe === recipe ? `the ${whole.names[0]!}` : undefined;
+}
+
+const MOOD = new Set(Object.values(MOODS).flat().flatMap((says) => says.split(' ')).filter((word) => !['look', 'fall', 'in'].includes(word)));
+/** "The dentist" with everything that the recipe says about it: "the dentist, red, holding balloon" is a person with a red shirt and a balloon. */
+function spelledOut(line: Line, library: Library): Line[] | undefined {
+  const own = library.named(line.kind.slice(4));
+  const said = own && readable(own.names[0]!, own.recipe, library);
+  if (!said || said.startsWith('the ')) return undefined; // it is only a drawing
+  const [head, ...more] = readLines(said);
+  let changed: Line | undefined = head!;
+  for (const phrase of line.phrases) {
+    if (!changed) return undefined;
+    const worn = /^(?:wearing|holding) /.exec(phrase)?.[0];
+    if (isColor(phrase)) changed = recolored(changed, phrase);
+    else if (SHARED.test(phrase)) changed = { ...changed, phrases: [...changed.phrases.filter((other) => !worn || !other.startsWith(worn)), phrase] };
+    else changed = posed(changed, phrase);
+  }
+  if (!changed || (changed.many && line.many)) return undefined;
+  return [{ ...changed, where: line.where, many: line.many || changed.many }, ...more];
+}
+
+/**
+ * A recipe may use a shape by its name, and "the dentist" says nothing about hair. If a wish is about a part of it, or about its
+ * mood, this says what it is made of. Everything else stays as it is.
+ */
+export function inDetail(recipe: string, wish: string, library: Library): string {
+  const asked = new Set(plainWords(wish));
+  const lines = readLines(recipe);
+  const detailed = lines.flatMap((line, i): Line[] => {
+    const parts = line.kind.startsWith('the ') ? spelledOut(line, library) : undefined;
+    if (!parts || (i > 0 && parts.length > 1)) return [line];
+    const [{ kind, phrases }] = parts as [Line, ...Line[]];
+    const nouns = [...(SAID[kind]?.slots.flatMap(({ nouns }) => nouns) ?? []), ...phrases.map((phrase) => phrase.split(' ').at(-1)!)].flatMap(plainWords);
+    const feels = i === 0 && ['person', 'animal', 'cub'].includes(kind) && [...asked].some((word) => MOOD.has(word));
+    return feels || nouns.some((noun) => asked.has(noun)) ? parts : [line];
+  });
+  const text = writeLines(detailed);
+  try {
+    return detailed.length <= 6 && cook('x', text, library.known) ? text : recipe;
+  } catch {
+    return recipe;
+  }
 }

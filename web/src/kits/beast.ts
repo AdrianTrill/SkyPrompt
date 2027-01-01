@@ -20,6 +20,7 @@ export const beastDefaults = {
   second: '', // muzzle, markings, mane
   accent: 'white', // horns, eye, shell
   pose: 'stand', // walk, run, jump, sit, lie, sleep, rear, graze, howl
+  mood: 'calm', // happy, sad, angry, sleepy, surprised
 };
 export type Beast = typeof beastDefaults;
 
@@ -157,8 +158,25 @@ function headPieces(o: Beast, at: Vec3, tilt: number, wool = ''): Piece[] {
   }
   if (o.horns === 'boar') out.push(shape('tusk', o.accent, [[0.34 + r * 0.55, -k * 0.95], [0.46 + r * 0.62, -k * 0.6], [0.52 + r * 0.72, k * 0.2], [0.62 + r * 0.7, k * 1.5], [0.68 + r * 0.8, k * 0.1], [0.56 + r * 0.75, -k * 0.9]], Z.neck, { weight: 1.8 }));
   const eye = o.accent === o.color || ['black', 'brown', 'magenta', 'pink', 'rose', 'red'].includes(o.accent) || (o.horns !== 'none' && o.accent === 'gold') ? 'white' : o.accent;
-  if (o.pose === 'sleep') out.push(tube('closed eye', 'black', [[0.02, 0.16], [0.16, 0.06], [0.3, 0.14]].map(([a, u]): Point => [...on(a!, u!), Z.neck]), h * 0.05, h * 0.05, { weight: 2 }));
+  if (o.pose === 'sleep' || o.mood === 'sleepy') out.push(tube('closed eye', 'black', [[0.02, 0.16], [0.16, 0.06], [0.3, 0.14]].map(([a, u]): Point => [...on(a!, u!), Z.neck]), h * 0.05, h * 0.05, { weight: 2 }));
   else out.push(blob('eye', eye, jaws ? on(0.04, 0.46) : on(0.16, 0.14), [h * 0.27, h * 0.31], Z.neck, 0, { weight: 1.6 }), blob('pupil', 'black', jaws ? on(0.08, 0.45) : on(0.19, 0.13), [h * 0.11, h * 0.18], Z.neck, 0, { weight: 1.6 }));
+  if (!jaws && o.mood !== 'calm') {
+    const end = 0.46 + long * 0.9;
+    const mouth = (name: string, spots: readonly Spot[]) => { if (muzzled) out.push(tube(name, 'red', spots.map((p): Point => [...on(...p), Z.neck]), h * 0.05, h * 0.05, { weight: 2 })); };
+    if (o.mood === 'happy') mouth('smile', [[end, -k * 0.3], [0.42 + long * 0.45, -k * 0.78], [0.2, -k * 0.3]]);
+    if (o.mood === 'sad') {
+      mouth('frown', [[end, -k * 0.7], [0.42 + long * 0.5, -k * 0.18], [0.26, -k * 0.8]]);
+      for (const [ahead, up] of [[0.2, -0.24], [0.3, -0.86]] as const) out.push(shape('tear', 'cyan', [[ahead, up + 0.24], [ahead + 0.13, up - 0.04], [ahead, up - 0.17], [ahead - 0.13, up - 0.04]], Z.neck, { weight: 2 }));
+    }
+    if (o.mood === 'angry') {
+      // Narrow eyes and bare teeth.
+      out.push(shape('brow', o.color, [[-0.06, 0.44], [0.3, 0.4], [0.38, 0.12], [0.2, 0.16], [0.0, 0.3]], Z.neck, { weight: 1.6 }));
+      const [from, to, count] = [0.2, end, 4];
+      const teeth = Array.from({ length: count }, (_, i): Spot[] => { const at = (share: number) => from + ((to - from) * (i + share)) / count; return [[at(0), -k * 0.2], [at(0.5), -k * 1.15 - 0.06], [at(1), -k * 0.2]]; }).flat();
+      if (muzzled) out.push(shape('gums', 'red', [[from - 0.04, 0], [to, 0], [to, -k * 0.34], [from - 0.04, -k * 0.34]], Z.neck, { weight: 1.5 }), panel('teeth', 'white', [...teeth, [to, -k * 0.1], [from, -k * 0.1]].map((p): Point => [...on(...(p as [number, number])), Z.neck]), { weight: 2 }));
+    }
+    if (o.mood === 'surprised') out.push(blob('wide eye', 'white', on(0.16, 0.16), [h * 0.38, h * 0.42], Z.neck, 0, { weight: 1.6 }), blob('pupil', 'black', on(0.18, 0.15), [h * 0.13, h * 0.15], Z.neck, 0, { weight: 1.6 }));
+  }
   if (o.mane === 'shaggy') out.push(shape('beard', o.second || o.color, [[-0.1, -0.3], [0.44, -0.34], [0.4, -0.84], [0.22, -1.2], [0.02, -0.86]], Z.neck, { weight: 1.3 }));
   if (wool) out.push(curls('wool', wool, on(-0.16, 0.46), [h * 0.86, h * 0.54], Z.neck, angle, 7, { weight: 1.2 }));
   out.push(...ears(false));

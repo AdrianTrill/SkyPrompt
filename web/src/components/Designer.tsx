@@ -48,5 +48,5 @@ export function Offer() {
 export function NotHereYet() {
   const [missing, setMissing] = useState(false);
   useEffect(() => setMissing(!modelAddress()), []);
-  return missing ? <p>This part isn&apos;t on the public page yet. It is switched on last, when everything else is finished. Until then the page finds the closest shape that it knows.</p> : null;
+  return missing ? <p>This copy of the page has no AI. It finds the closest shape that it knows.</p> : null;
 }

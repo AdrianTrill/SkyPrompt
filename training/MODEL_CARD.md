@@ -34,7 +34,8 @@ the frog, wearing purple wizard hat, holding staff
 ```
 
 - **Base:** [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B), Apache 2.0. The upper 14 of its 28 layers were trained.
-- **Format:** 4 bits per number, for [WebLLM](https://github.com/mlc-ai/web-llm) and WebGPU with `shader-f16`. 335 MB.
+- **Format:** 4 bits per number, for [WebLLM](https://github.com/mlc-ai/web-llm) and WebGPU with `shader-f16`. 335 MB. `model.wasm` is the
+  program that [MLC publishes](https://github.com/mlc-ai/binary-mlc-llm-libs) for Qwen3-0.6B, unchanged.
 - **Training:** about 40,000 questions and answers in two hours on a MacBook with an M4, and then 25,000 more in 85 minutes, mostly about
   remarks such as "he looks sad today". They are made from 6,456 examples that a large language model wrote and checked by looking at the
   drawings. The examples, the language and the code are in the

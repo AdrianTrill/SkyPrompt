@@ -16,17 +16,15 @@ There is nothing to install and no server: everything runs in your browser. Try
 - `"marry me"`: text in quotes is written in the sky
 - a picture: drop your logo on the page
 - [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with nearly 10,000 shapes
-- **Ride along**: click on a drone and fly with it. Then press an arrow key, and you fly a drone of your own, through the show and
-  around it
+- **Ride along**: click on a drone. Then press an arrow key, and you fly it yourself, out of the show, through it and around it
 - [the quiz](https://adriantrill.github.io/SkyPrompt/quiz/): ten secret shapes. How many do your friends recognize?
 - the **planner** switch: the planner decides which drone takes which place, so that no two ever meet on the way. Without it,
   thousands nearly crash, and turn red
 - **Video** saves a short clip, and **Share** copies a link that contains the whole show
 
-> **The AI isn't on the public site yet.** It is switched on last, when the rest of the app is finished. Until then the site shows
-> its nearly 10,000 shapes, puts them together, and finds the closest one. [On your own computer](#run-it-yourself) the AI already
-> works: it designs what nobody has drawn before, and it understands more than simple changes: `he looks too happy`.
-> It also understands some Romanian, German, French, Spanish and Italian: `ein Hund im Regen`.
+**If nobody has drawn it yet,** the page offers you [its AI](https://huggingface.co/AdrianTrill/skyprompt-0.6b): a small model that designs new shapes right in your browser, on a computer
+with Chrome, Edge or a new Safari. It also understands what people just say about the sky, such as `he looks tired` or `our team plays in
+green`, and some Romanian, German, French, Spanish and Italian: `ein Hund im Regen`.
 
 ## In numbers
 

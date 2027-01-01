@@ -6,7 +6,7 @@ import { makesUpNames, readAnswer, repeats, unfinished, type Answer } from '../d
 import { Critic } from '../designer/critic.ts';
 import { Model, canRun, modelAddress } from '../designer/model.ts';
 import { DesignProblem, design } from '../live';
-import { followUp, inOne, isRemark, readable } from '../match/change.ts';
+import { followUp, inDetail, inOne, isRemark, readable } from '../match/change.ts';
 import type { IdeasReply, IdeasRequest } from '../match/ideas.worker.ts';
 import { decide } from '../match/decide.ts';
 import { greeting } from '../match/greetings.ts';
@@ -41,10 +41,11 @@ const fromRaster = ({ data, width, height }: Raster): Target => ({ kind: 'pictur
 const isLive = () => document.documentElement.dataset.live !== undefined;
 const TRIES = [0, 0.7, 0.9]; // how daring the small model is, if its first answer can't be drawn
 const DARING = [0.9, 1, 0.7]; // if somebody wants to see another idea
-/** Where the visitor's own drone can go, and the keys for it. With shift, the arrows go up and down. */
+/** Where the visitor's own drone can go, and the keys for it, by their place on the keyboard. With shift, the arrows go up and down. */
 export type Way = 'ahead' | 'back' | 'left' | 'right' | 'up' | 'down';
-const KEYS: Readonly<Record<string, readonly [plain: Way, shifted: Way]>> = {
-  ArrowUp: ['ahead', 'up'], ArrowDown: ['back', 'down'], ArrowLeft: ['left', 'left'], ArrowRight: ['right', 'right'], PageUp: ['up', 'up'], PageDown: ['down', 'down'],
+const KEYS: Readonly<Record<string, readonly [plain: Way, shifted?: Way]>> = {
+  ArrowUp: ['ahead', 'up'], ArrowDown: ['back', 'down'], ArrowLeft: ['left'], ArrowRight: ['right'], PageUp: ['up'], PageDown: ['down'],
+  KeyW: ['ahead', 'up'], KeyS: ['back', 'down'], KeyA: ['left'], KeyD: ['right'], KeyE: ['up'], KeyQ: ['down'],
 }; // prettier-ignore
 const OWN_SPEED = [20, 36] as const; // metres per second at 5 times real speed, at first and after a while
 const REAL_SPEED = 8; // metres per second, what a show drone can really do
@@ -182,7 +183,7 @@ export class Theater {
     this.before.at = [...p], this.before.drone = drone;
     const speed = own ? Math.hypot(...own.speed) / this.speed : moved;
     this.sound?.update(Math.min(1, speed / TOP_SPEED), aboard === null ? 0 : 1);
-    if (aboard !== null) this.onBoard(own ? own.at[1] : p[1]!, speed, own ? own.nearest(this.show.positions) : null);
+    if (aboard !== null) this.onBoard(own ? own.at[1] : p[1]!, speed, own ? own.nearest(this.stage.others) : null);
   }
 
   /** Takes the visitor along with a drone, or back to the shore. */
@@ -213,14 +214,18 @@ export class Theater {
   private press(event: KeyboardEvent, pressed: boolean): void {
     if (getState().aboard === null) return;
     if (pressed && event.key === 'Escape') return this.ride(null);
-    const ways = KEYS[event.key];
-    if (!pressed) return ways?.forEach((way) => this.steer(way, false));
+    if (!pressed && event.key === 'Meta') return this.letGo(); // a Mac doesn't tell which keys were let go meanwhile
+    const ways = KEYS[event.code];
+    if (!pressed) return ways?.forEach((way) => way && this.steer(way, false));
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
     const target = event.target instanceof Element ? event.target : null;
-    if (target?.closest('input, .sheet')) return; // somebody types, or reads
+    const box = target?.closest('input');
+    if (target?.closest('.sheet') || (box && (box.value || event.key.length === 1))) return; // somebody reads, or types a wish
     if (event.key === ' ' && !target?.closest('button, a')) return event.preventDefault(), this.ride();
     if (!ways) return;
     event.preventDefault();
-    if (!event.repeat) this.steer(ways[event.shiftKey ? 1 : 0], true);
+    const way = (event.shiftKey && ways[1]) || ways[0];
+    if (!this.held.has(way)) this.steer(way, true); // also if the key was down before somebody clicked on another drone
   }
 
   toggleSound(): void {
@@ -311,7 +316,7 @@ export class Theater {
       const whole = this.library.answer(now.title)?.recipe === now.recipe ? this.library.answer(inOne(now.title, input) ?? '') : undefined;
       if (whole?.exact) return void (await this.fly(this.fromRecipe(whole.title, whole.recipe)));
       const phrases = readable(now.title, now.recipe, this.library);
-      const changed = phrases && simply(phrases, input, this.library, now.title);
+      const changed = phrases && (simply(phrases, input, this.library, now.title) ?? simply(inDetail(phrases, input, this.library), input, this.library, now.title));
       if (changed) return void (await this.fly(this.fromRecipe(now.title, changed, `“${input}”`)));
       if (canDesign && !this.model) return this.offer(input);
       if (this.model) return this.think(input, signal, now);
@@ -410,7 +415,8 @@ export class Theater {
     const near = await Promise.race([this.meaning.closest(wish).catch((): Nearest[] => []), new Promise<Nearest[]>((resolve) => setTimeout(resolve, 1500, []))]);
     const names = near.filter(({ alike }) => alike >= CLOSE).flatMap(({ entry }) => plainName(this.library, entry) ?? []);
     const asked = question(wish, knownIn(this.library, wish), [...new Set(names)].slice(0, 2));
-    const there = now && readable(now.title, now.recipe, this.library);
+    const said = now && readable(now.title, now.recipe, this.library);
+    const there = said && inDetail(said, wish, this.library);
     const about = there !== undefined && (followUp(wish, there) === 'change' || isRemark(wish, `${now!.title} ${there}`));
     const { known } = this.library;
     for (const daring of tries) {

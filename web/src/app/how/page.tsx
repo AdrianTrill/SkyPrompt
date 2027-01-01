@@ -84,7 +84,7 @@ export default function Page() {
         </ul>
         <p>Speed and acceleration stay within what real show drones can do. The page plays it 5 times faster, because a real flight takes a minute. You can switch that off below the text box.</p>
         <p>You can also switch off the planner. Then every drone takes any spot, and those that nearly crash turn red.</p>
-        <p>Or click on a drone and ride along. The arrow keys give you a drone of your own: fly through the show and around it. All others keep their way, and yours slides around them.</p>
+        <p>Or click on a drone and ride along. With the arrow keys you fly it yourself: out of the show, through it and around it. Its place stays empty until you get off, all others keep their way, and yours slides around them.</p>
 
         <h2>5. How it got better</h2>
         <p>These are the original pictures from every stage. Nothing was made again later to look worse.</p>

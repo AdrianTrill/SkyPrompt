@@ -142,3 +142,8 @@ it('puts somebody on a broom that lies in the air, also if the small model says 
   expect(mend('person, sitting, black gown\non the broom', known)).toBe('person, sitting, black gown\non broom');
   expect(mend('person, standing, black gown\nright the broom', known)).toBe('person, standing, black gown\nright the broom');
 });
+
+it('shows how an animal feels', () => {
+  const parts = (mood: string) => cook('x', `animal, brown body${mood && `, ${mood} face`}`).parts.map(({ name }) => name);
+  expect(['sad', 'angry', 'happy', 'surprised', 'sleepy'].map((mood) => parts(mood).filter((name) => !parts('').includes(name)))).toEqual([['frown', 'tear', 'tear'], ['brow', 'gums', 'teeth'], ['smile'], ['wide eye'], ['closed eye']]);
+});

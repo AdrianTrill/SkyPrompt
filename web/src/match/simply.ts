@@ -45,6 +45,8 @@ const rule = (ask: string, change: Rule[1]): Rule => [new RegExp(`^(?:${ask})$`)
 const GIVE = '(?:add|with|put|and|how about|what about|give IT|let IT (?:wear|hold|have|carry)|make IT (?:wear|hold)|IT (?:should|must) (?:wear|hold|have|carry)|IT needs|can IT (?:wear|hold|have|carry))';
 const MAKE = '(?:make|let|have) IT(?: be| look)?|IT (?:should|must)(?: be| look)?|can IT(?: be)?|now';
 const without = (line: Line, verb: string): Line => ({ ...line, phrases: line.phrases.filter((phrase) => !phrase.startsWith(`${verb} `)) });
+/** The moods of people as the faces of animals. */
+const FACES: Readonly<Record<string, string>> = { smiling: 'happy', laughing: 'happy', sad: 'sad', crying: 'sad', angry: 'angry', surprised: 'surprised', tired: 'sleepy' };
 const first = (lines: readonly Line[], change: (line: Line) => Line | undefined): Line[] | undefined => { const changed = change(lines[0]!); return changed && [changed, ...lines.slice(1)]; };
 const toggle = (line: Line, phrase: string): Line => ({ ...line, phrases: line.phrases.includes(phrase) ? line.phrases.filter((one) => one !== phrase) : [...line.phrases, phrase] });
 /** The phrases that are about "hat", "roof" or "wings". */
@@ -153,9 +155,11 @@ const RULES: readonly Rule[] = [
   rule(`(?:make IT |make that |i want |make |what about |how about )?(${NUMBER})(?: of (?:them|it|those|these|IT))?|(?:only|just) (one)(?: of (?:them|those|these|IT))?`, (lines, [count, one]) => first(lines, (line) => ({ ...line, many: [count === 'one' || one ? '' : count!, ...line.many.split(' ').filter((word) => !Object.hasOwn(COUNTS, word))].filter(Boolean).join(' ') }))),
   rule('(?:add )?(?:another one|one more|another)', (lines) => first(lines, (line) => { const words = line.many.split(' ').filter(Boolean); const next = { one: 'two', two: 'three', three: 'four', four: 'five' }[words.find((word) => Object.hasOwn(COUNTS, word)) ?? 'one']; return next && !/text /.test(line.kind) ? { ...line, many: [next, ...words.filter((word) => !Object.hasOwn(COUNTS, word))].join(' ') } : undefined; })),
   rule(`(?:${MAKE}) (${list([...Object.keys(VERBS), ...Object.values(VERBS)])})`, (lines, [does]) => first(lines, (line) => posed(line, Object.keys(VERBS).find((word) => word === does || VERBS[word] === does)!))),
-  rule(`(?:${MAKE}) (${list(Object.values(MOODS).flat())})`, (lines, [says]) => first(lines, (line) => {
+  rule(`(?:${MAKE}) (${list(Object.values(MOODS).flat())})|IT (?:looks?|seems?|feels?|is|are) (?:so |very |really |a bit |a little )?(${list(Object.values(MOODS).flat())})(?: today| tonight)?`, (lines, [says, is]) => first(lines, (line) => {
+    const mood = Object.keys(MOODS).find((word) => MOODS[word]!.includes((says ?? is)!))!;
+    const face = FACES[mood];
+    if (['animal', 'cub'].includes(line.kind) && face) return { ...line, phrases: [...line.phrases.filter((phrase) => !/^(?:happy|sad|angry|sleepy|surprised) face$/.test(phrase)), `${face} face`] };
     if (line.kind !== 'person') return undefined;
-    const mood = Object.keys(MOODS).find((word) => MOODS[word]!.includes(says!))!;
     const phrases = line.phrases.map((phrase) => (isPose('person', phrase) ? phrase.split(' ').filter((word) => !Object.hasOwn(MOODS, word)).join(' ') : phrase)).filter(Boolean);
     const pose = phrases[0] && isPose('person', phrases[0]) ? phrases.shift()! : '';
     return { ...line, phrases: [[pose, mood].filter(Boolean).join(' '), ...phrases] };

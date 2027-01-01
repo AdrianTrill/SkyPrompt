@@ -5,7 +5,7 @@ import { readChanges, readShapes } from '../../training/read_changes';
 import { readExamples } from '../../training/read';
 import { spell } from '../src/designer/answer';
 import { cook } from '../src/kits/recipe';
-import { followUp, inOne, isRemark, readable } from '../src/match/change';
+import { followUp, inDetail, inOne, isRemark, readable } from '../src/match/change';
 import { changes } from '../src/match/ideas';
 import { simply } from '../src/match/simply';
 import { Library } from '../src/match/library';
@@ -88,6 +88,22 @@ describe('remarks', () => {
   ])('takes "%s" for a new wish', (wish) => expect(isRemark(wish, sky)).toBe(false)); // prettier-ignore
 });
 
+describe('a shape that is only there by its name', () => {
+  const clinic = Library.from([
+    [['dentist'], 'People', 'person, smiling, sky shirt, long black hair, holding red heart\nright small object, white tooth'],
+    [['squirrel'], 'Animals', 'animal, sitting, rust body, plumed tail'],
+    [['robot'], 'Things', 'panel body silver: -1,-1 -1,1 1,1 1,-1'],
+  ]);
+  const changed = (recipe: string, wish: string) => simply(inDetail(recipe, wish, clinic), wish, clinic);
+
+  it.each([
+    ['the dentist, holding balloon', 'he has red hair', 'person, smiling, sky shirt, long red hair, holding balloon\nright small object, white tooth'],
+    ['the squirrel, grey\nabove the robot', 'she looks sad', 'animal, sitting, grey body, plumed tail, sad face\nabove the robot'],
+  ])('%s, "%s"', (recipe, wish, after) => expect(changed(recipe, wish)).toBe(after));
+
+  it.each([['the dentist', 'put him on the moon'], ['the robot', 'he looks sad'], ['person, red shirt\nright the dentist', 'he has red hair']])('stays as it is for %s, "%s"', (recipe, wish) => expect(inDetail(recipe, wish, clinic)).toBe(recipe));
+});
+
 describe('changes that need no AI', () => {
   const CAT = 'animal, sitting, orange body, pointed ears, wearing gold crown';
   it.each([
@@ -110,6 +126,7 @@ describe('changes that need no AI', () => {
     ['Red is my favourite color!', 'animal, sitting, red body, pointed ears, wearing gold crown'],
     ['in the book his crown is red', 'animal, sitting, orange body, pointed ears, wearing red crown'],
     ['my cat has a silver crown', 'animal, sitting, orange body, pointed ears, wearing silver crown'],
+    ['she looks sad today', `${CAT}, sad face`],
   ])('%s', (wish, after) => expect(simply(CAT, wish, library, 'cat')).toBe(after));
 
   it.each(['he looks too happy', 'i don\'t like blue', 'she has a red balloon', 'make it more festive', 'make it orange', 'remove the hat', 'replace the dog with a cat', 'in red and green', 'something for my grandma', 'add a flux capacitor'])('leaves "%s" to the AI', (wish) => expect(simply(CAT, wish, library, 'cat with a dog')).toBeUndefined());

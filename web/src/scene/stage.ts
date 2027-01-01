@@ -14,9 +14,9 @@ const MIRRORED_LAMP = 0.38; // smaller, because the waves stretch it, and phones
 const APPROACH = 2.2; // seconds from the shore to a drone
 const [BEHIND, ABOVE] = [3.4, 0.45]; // metres, of the camera from the drone it follows
 const LAUNCH = 1.7; // seconds, from there to where the visitor's own drone sees the show
-const CLOSE_LAMP = 0.1; // metres, when somebody rides along and sees the drones from close by
+const CLOSE_LAMP = 0.055; // metres, when somebody rides along and sees the drones from close by
 const ALARM = [3.4, 0.05, 0.04] as const; // linear light of a drone that nearly crashed
-const MINE = [1.2, 1.3, 1.5] as const; // the light of the drone that the visitor is on, so that one doesn't lose sight of it
+const FAINT = [0.2, 0.23, 0.28] as const; // the light of the drone that the visitor is on, if it is switched off in this shape
 const BRIGHT = 1.5; // the outlines shine, and the inside of a shape still has its full color
 
 /** sRGB to linear light. */
@@ -69,6 +69,10 @@ export class Stage {
   private calming = 0; // how much of the red is left after such a flight
   private readonly bodies: Bodies;
   private rider: number | null = null;
+  /** The drone of the show that the visitor flies. Its place stays empty until it comes back. */
+  private borrowed: number | null = null;
+  /** Where all drones are that the visitor can fly into. */
+  readonly others: Float32Array;
   private boarding = 0; // 0 on the shore, 1 on board
   private readonly seat = { at: new Vector3(), look: new Vector3(), speed: new Vector3(), last: new Vector3(), ahead: new Vector3(0, 0, -1), turn: 0, lift: 0, side: 1 };
   private readonly reach = new Glide(1); // how far behind the drone the camera is
@@ -88,13 +92,14 @@ export class Stage {
   ) {
     this.positions = new Float32Array(3 * count + 3);
     this.colors = new Float32Array(3 * count + 3);
+    this.others = new Float32Array(3 * count);
     this.from = new Float32Array(3 * count);
     this.to = new Float32Array(3 * count);
     const options = { positions: this.positions, colors: this.colors, radius: LAMP, leastPixels: 1.3, twinkle: 0.14 };
     this.drones = new Lights(options);
     this.reflections = new Lights({ ...options, radius: MIRRORED_LAMP, mirrored: true });
     this.bodies = new Bodies(count + 1);
-    this.scene.add(this.bodies.mesh, this.drones.mesh);
+    this.scene.add(this.bodies.group, this.drones.mesh);
     this.lake.reflect(this.reflections);
     for (let i = 0; i < count; i++) this.to.set([0.5, 0.72, 1], 3 * i);
     this.from.set(this.to);
@@ -167,16 +172,15 @@ export class Stage {
     const level = 1 - 0.35 * Math.sin(Math.PI * flown) ** 2;
     for (let i = 0; i < this.from.length; i++) this.colors[i] = (this.from[i]! + (this.to[i]! - this.from[i]!) * blend) * level;
     if (this.alarm) this.paintAlarm(this.alarm, flown, seconds);
-    if (this.rider !== null) this.colors.set(MINE, 3 * this.rider);
-    this.colors.set(this.pilot ? MINE : [0, 0, 0], 3 * this.count);
+    this.lightOwn();
     this.drones.update('colors');
     this.reflections.update('colors');
 
     this.clock += seconds;
     this.lake.time.value = this.clock;
     this.moveCamera(seconds);
-    this.bodies.mesh.visible = this.boarding > 0.02;
-    if (this.bodies.mesh.visible) this.bodies.show(this.positions, this.colors, this.pilot, this.camera.position);
+    this.bodies.group.visible = this.boarding > 0.02;
+    if (this.bodies.group.visible) this.bodies.show(this.positions, this.colors, this.pilot, this.camera.position, seconds);
     const plain = this.photo?.plain ?? false;
     if (this.photo) this.drones.twinkle.value = 0; // the same shape must always give the same photo
     this.lake.show(!plain);
@@ -185,6 +189,15 @@ export class Stage {
     this.renderer.setClearColor(0x000000, 1);
     this.renderer.render(this.scene, this.camera);
     this.adapt(seconds);
+  }
+
+  /** The visitor's drone keeps its own light, also when it leaves the show. */
+  private lightOwn(): void {
+    const { colors, count } = this;
+    const mine = this.rider ?? this.borrowed;
+    if (mine !== null && colors[3 * mine]! + colors[3 * mine + 1]! + colors[3 * mine + 2]! < 0.3) colors.set(FAINT, 3 * mine);
+    colors.set(this.borrowed === null ? [0, 0, 0] : colors.subarray(3 * this.borrowed, 3 * this.borrowed + 3), 3 * count);
+    if (this.borrowed !== null) colors.set([0, 0, 0], 3 * this.borrowed);
   }
 
   /** Places the camera so that the shape fills the sky, with the water below it. */
@@ -253,7 +266,7 @@ export class Stage {
     const p = new Vector3();
     let [best, nearest]: [number | null, number] = [null, reach];
     for (let i = 0; i < 3 * this.count; i += 3) {
-      if (i / 3 === this.rider) continue;
+      if (i / 3 === this.rider || i / 3 === this.borrowed) continue;
       if (this.colors[i]! + this.colors[i + 1]! + this.colors[i + 2]! < 0.1) continue; // nobody can click on what is dark
       p.set(positions[i]!, positions[i + 1]!, positions[i + 2]!).project(camera);
       if (p.z > 1) continue;
@@ -271,7 +284,7 @@ export class Stage {
     let [best, most] = [0, -1];
     for (let k = 0; k < 24; k++) {
       const i = 3 * Math.floor(Math.random() * count);
-      if (!shines(i) || i / 3 === this.rider) continue;
+      if (!shines(i) || i / 3 === this.rider || i / 3 === this.borrowed) continue;
       let friends = 0;
       for (let j = 0; j < 3 * count; j += 3) if (near(i, j) && shines(j)) friends++;
       if (friends > most) [best, most] = [i / 3, friends];
@@ -289,16 +302,16 @@ export class Stage {
       seat.turn = seat.lift = 0;
       seat.side = this.outerSide(seat.last.x);
     }
-    this.pilot = null;
+    this.pilot = this.borrowed = null;
     this.rider = drone;
   }
 
-  /** Leaves the drone with one of one's own, and backs away from the show until there is something to see. */
+  /** The drone leaves its place, and backs away from the show until there is something to see. */
   takeOff(): void {
     const { camera, box, seat } = this;
     if (this.pilot || this.rider === null || !box) return;
     const ahead = camera.getWorldDirection(new Vector3());
-    const start = camera.position.clone().addScaledVector(ahead, BEHIND * this.reach.value).add(new Vector3(0, -ABOVE, 0));
+    const start = new Vector3().fromArray(this.positions, 3 * this.rider);
     const [low, high] = [new Vector3(Infinity, Infinity, Infinity), new Vector3(-Infinity, -Infinity, -Infinity)];
     const spot = new Vector3();
     for (let i = 0; i < box.spots.length; i += 3) spot.fromArray(box.spots, i), low.min(spot), high.max(spot);
@@ -313,12 +326,15 @@ export class Stage {
     this.pilot.pitch = Math.asin(ahead.y);
     this.pilot.launch(place.toArray(), Math.atan2(-there.x, -there.z), up, this.calm.matches ? 0.01 : LAUNCH);
     seat.last.copy(start);
+    this.borrowed = this.rider;
     this.rider = null;
   }
-  private steer(others: Float32Array, seconds: number): void {
-    const { pilot, positions, count } = this;
+  private steer(show: Float32Array, seconds: number): void {
+    const { pilot, positions, others, count, borrowed } = this;
+    others.set(show);
+    if (borrowed !== null) others[3 * borrowed + 1] = positions[3 * borrowed + 1] = -1000; // it isn't there
     pilot?.step(seconds, this.stick, this.top, others);
-    positions.set(pilot ? pilot.at : [0, -100, 0], 3 * count);
+    positions.set(pilot ? pilot.at : [0, -1000, 0], 3 * count);
   }
 
   /** 1 if most drones are left of this place, and -1 if they are right of it. From the outer side one sees most of them. */

@@ -7,6 +7,7 @@ import { EXAMPLES } from '../match/ideas';
 import { Icon } from './Icon';
 import { Ideas } from './Ideas';
 import { Pad } from './Pad';
+import { getState } from '../show/state';
 import { useShow, withTheater } from './useShow';
 
 /** How a change to the shape that is there begins. Nobody who types that wants to see names of shapes. */
@@ -49,7 +50,7 @@ export function Prompt() {
     const handle = (event: globalThis.KeyboardEvent) => {
       const letter = event.key.length === 1 && event.key !== ' ' && !event.ctrlKey && !event.metaKey && !event.altKey;
       const elsewhere = document.activeElement instanceof HTMLInputElement;
-      if (letter && !elsewhere) input.current?.focus();
+      if (letter && !elsewhere && getState().aboard === null) input.current?.focus(); // on board, letters fly the drone
     };
     addEventListener('keydown', handle);
     return () => removeEventListener('keydown', handle);
@@ -83,7 +84,7 @@ export function Prompt() {
   };
   const move = (event: KeyboardEvent) => {
     if (event.key === 'Escape') return leave();
-    if (event.key === 'ArrowUp' && !text) return change(last.current); // as in a terminal
+    if (event.key === 'ArrowUp' && !text && aboard === null) return change(last.current); // as in a terminal
     const step = { ArrowDown: 1, ArrowUp: -1 }[event.key];
     if (!step || suggestions.length === 0) return;
     event.preventDefault();

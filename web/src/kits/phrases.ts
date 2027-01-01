@@ -63,6 +63,7 @@ export const SAID: Readonly<Record<string, Kit>> = {
       slot('head', '', { head: 'tiny 0.42, small 0.52, 0.65, big 0.82, huge 1' }),
       slot('snout', '', { snout: 'flat 0.1, short 0.24, 0.4, long 0.55, endless 1 | thin 0.12, 0.17, broad 0.24, massive 0.38 | straight -2, -10, drooping -34' }),
       slot('muzzle/face/belly', 'second'),
+      slot('face', '', {}, { mood: 'happy sad angry sleepy surprised' }),
       slot('ears', '', {}, { ears: 'pointed round floppy long big small no:none' }),
       slot('horns/horn', 'accent', {}, { horns: 'cow goat ram unicorn rhino spear' }),
       slot('antlers', 'accent', {}, {}, { horns: 'antlers' }, ['horns', 'antlers']),
