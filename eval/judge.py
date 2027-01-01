@@ -3,7 +3,7 @@
 It didn't design the shapes and isn't told who did. Needs a Mac with an Apple chip:
 
     uv sync --group judge
-    uv run python eval/judge.py dev work/dev
+    PYTHONPATH=python uv run python eval/judge.py dev work/dev
 
 Judges every version of every shape in a folder of skyprompt.batch, and keeps the answers next to them in
 judged.json. Can stop and continue at any time.

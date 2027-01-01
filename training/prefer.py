@@ -1,7 +1,7 @@
 """The small model learns from its own practice. Of two drawings for the same wish, CLIP likes one clearly
 better, and the model learns to write that one more often. Nobody has to know the right answer for this.
 
-    uv run --group train python training/prefer.py work/practice/best.jsonl --out work/preferred
+    PYTHONPATH=python uv run --group train python training/prefer.py work/practice/best.jsonl
 
 This is Direct Preference Optimization (Rafailov et al., 2023).
 """

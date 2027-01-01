@@ -1,6 +1,6 @@
 """Asks the small trained model on this Mac, for the tests in eval/. On the page it runs in the browser.
 
-    uv run python -m skyprompt.apprentice work/site work/own --tries 4
+    PYTHONPATH=python uv run python -m skyprompt.apprentice work/site work/own --tries 4
 
 designs a whole folder of questions, made by web/library/ask.ts. With --tries it makes several designs of
 everything, and a small vision model picks the one that shows best what was asked for. It can be stopped and

@@ -78,7 +78,7 @@ uv run --group train python -m mlx_lm lora --config training/config-more.yaml --
 uv run --group train python -m mlx_lm lora --config training/config-natural.yaml --resume-adapter-file work/training/talk/adapters.safetensors
 uv run --group train python training/average.py work/training/adapter work/training/remarks 0.7 work/training/both
 
-uv run python training/checkup.py work/training/both                   # how good is it? 2 minutes
+PYTHONPATH=python uv run python training/checkup.py work/training/both # how good is it? 2 minutes
 uv run python training/to_browser.py work/training/both work/browser/model
 ```
 

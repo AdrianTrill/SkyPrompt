@@ -1,7 +1,7 @@
 """SkyPrompt on your own computer, with a language model that designs whatever you type.
 
-    uv run python -m skyprompt.live               the small model from this Mac, which runs in the page
-    uv run python -m skyprompt.live --model env   any other language model, from .env
+    PYTHONPATH=python uv run python -m skyprompt.live               your own small model, in the page
+    PYTHONPATH=python uv run python -m skyprompt.live --model env   any other language model, from .env
 
 Needs the built page (cd web && npm run build). Only this computer can reach the server. The page never learns
 where a model from .env is, and the public website has no server at all.

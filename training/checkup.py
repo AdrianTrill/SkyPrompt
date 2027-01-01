@@ -1,7 +1,8 @@
 """How well a small model draws wishes that it has never seen, in two minutes: it answers the wishes in
-work/checks/questions.jsonl, the answers are drawn, and CLIP says how well every picture fits its wish.
+work/training/valid.jsonl, which make_data.ts keeps out of the lessons. The answers are drawn, and CLIP says
+how well every picture fits its wish. Everything ends up in work/checks.
 
-    uv run --group train python training/checkup.py work/training/adapter work/older-model
+    PYTHONPATH=python uv run --group train python training/checkup.py work/training/adapter work/older-model
 
 "alike" is how well pictures and wishes fit on average. "found" is how often CLIP picks the right wish out of
 all of them, only from the picture. The first line is what the handwritten answers get.
@@ -22,7 +23,12 @@ TOGETHER = 40
 
 def main() -> None:
     folder = ROOT / "work" / "checks"
-    asked = [json.loads(line) for line in (folder / "questions.jsonl").read_text().splitlines()]
+    folder.mkdir(parents=True, exist_ok=True)
+    lines = (ROOT / "work" / "training" / "valid.jsonl").read_text().splitlines()
+    pairs = {
+        answer["content"]: ask["content"] for ask, answer in (json.loads(line)["messages"] for line in lines)
+    }
+    asked = [{"wish": ask.split("\n")[0], "question": ask, "answer": answer} for answer, ask in pairs.items()]
     clip, drawer = Clip(), Drawer(folder / "pictures.raw")
     wishes = clip.texts([one["wish"] for one in asked])
 

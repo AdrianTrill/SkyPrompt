@@ -1,6 +1,6 @@
 """Lets the model design a list of prompts, one after the other. Can stop and continue at any time.
 
-    uv run python -m skyprompt.batch eval/prompts/dev.json work/dev
+    PYTHONPATH=python uv run python -m skyprompt.batch eval/prompts/dev.json work/dev
 
 Every prompt gets a file with all versions of its shape, and what they cost. Prompts that already have
 one are skipped. The model's server may be shared, so there is never more than one request at a time.

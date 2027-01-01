@@ -1,6 +1,6 @@
 """Puts photos of designed shapes side by side, first version and last.
 
-uv run python -m skyprompt.sheet work/dev before-after.jpg --only d04 d06
+PYTHONPATH=python uv run python -m skyprompt.sheet work/dev before-after.jpg --only d04 d06
 """
 
 import argparse

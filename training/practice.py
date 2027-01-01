@@ -2,7 +2,7 @@
 drawing becomes a training example, if it can be recognized.
 
     node training/hints.ts work/practice/questions.jsonl work/wishes/*.txt
-    uv run --group train python training/practice.py work/practice --tries 8
+    PYTHONPATH=python uv run --group train python training/practice.py work/practice --tries 8
 
 Writes work/practice/best.jsonl. It can be stopped and continued at any time.
 """

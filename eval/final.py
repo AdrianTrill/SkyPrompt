@@ -1,6 +1,6 @@
 """The result of the final test, after eval/judge.py has judged it.
 
-    python eval/final.py
+    PYTHONPATH=python uv run python eval/final.py
 
 Writes results/final.json and the table between the final-test marks in the README. A wish without a shape
 counts as not recognized.
