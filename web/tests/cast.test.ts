@@ -17,6 +17,9 @@ const things: [string[], string, string][] = [
   [['snowman'], 'Nature', 'ball body white: 0,0 2,2;ball head white: 0,1.4 1,1'],
   [['house'], 'Buildings', 'building block 0 2 2 gable red'],
   [['tree'], 'Nature', 'tree color green'],
+  [['kid on a trampoline', 'trampoline'], 'Toys', 'person, jumping laughing child, yellow shirt\nbelow big object, wide blue oval, three black legs'],
+  [['girl in a hammock between trees'], 'People', 'person, lying smiling\non object, long red bowl\nright tree, green round crown'],
+  [['koala on a cushion'], 'Animals', 'cub color grey\non small object, wide purple pillow'],
 ];
 const library = Library.from(things);
 
@@ -68,6 +71,12 @@ describe('looks', () => {
   it('leave nobody out, and give lovers a heart', () => {
     expect(answer('two lions building a snowman').recipe.match(/mane lion/g)).toHaveLength(2);
     expect(answer('two lions in love')).toMatchObject({ exact: true, title: 'two lions in love', recipe: expect.stringMatching(/;above small object, red heart$/) as string });
+  });
+  it('know where somebody else sits or stands, and leave them out', () => {
+    expect(answer('a lion on a trampoline')).toMatchObject({ exact: true, title: 'lion on a trampoline', recipe: expect.stringMatching(/;on big object, wide blue oval, three black legs$/) as string });
+    expect(answer('a lion on a cushion').recipe).toMatch(/;on small object, wide purple pillow$/);
+    expect(answer('a trampoline').title).toBe('kid on a trampoline');
+    expect(answer('a lion on a hammock').exact).toBe(false); // no scene is called like that
   });
   it('put a glass ball on the head of an animal in a spacesuit', () => {
     expect(answer('a lion in a spacesuit').recipe).toMatch(/;wears space helmet$/);

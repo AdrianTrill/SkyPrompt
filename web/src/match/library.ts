@@ -120,10 +120,28 @@ interface Found {
   name: string;
 }
 
+const PLACED = /[;\n](?=(?:wears|holds|on|in|with|right|left|close|leash|above|top|below|behind|front|around|carrying) )/;
+/** "Kid on a trampoline", but not "kid on a trampoline with a dog". */
+const UPON = /^(.+?) (?:on|in|inside) (?:an? |the |his |her |its )?((?:(?!(?:with|and|on|in|at|of|under|from|to|who|that)\b)[a-z]+ ?){1,3})$/;
+/** Names of scenes that say where somebody is, but not on what: "love is in the air", "on the last metres". */
+const NOWHERE = new Set('it together top edge date poke sea space sky barrel garbage gym court frozen-lake snowy-wood last-meter air rain snow sun love night dark dream'.split(' ').map((word) => word.replace('-', ' ')));
+/** Where one sits. Everywhere else one stands. */
+const SITTING = /\b(?:bench|chair|armchair|sofa|couch|stool|throne|hammock|cushion|pillow|bed|branch|wall|pier|cart|boat|bath|bathtub|toilet|horse|pony|dog|bicycle|bike|tandem|trike|scooter|moped|tractor|snail|pool|soup|cup|box|nest)\b/;
+/** What somebody sits on or in, from a scene with that name. Nothing if the name isn't about that. */
+function seat({ names, recipe }: Entry): [names: string[], recipe: string] | undefined {
+  if (!LIVING.test(recipe)) return undefined;
+  const blocks = recipe.split(PLACED);
+  const [seats, below] = [/^(?:on|in) /, /^below (?:\S+ )?object, /].map((pattern) => blocks.filter((block) => pattern.test(block))) as [string[], string[]];
+  const under = seats.length > 0 ? seats : below; // somebody jumps above a trampoline
+  const called = names.flatMap((name) => UPON.exec(name)?.[2]?.trim() ?? []);
+  return under.length === 1 && called.length > 0 ? [called, under[0]!.replace(/^(?:on|in|below) /, '')] : undefined;
+}
+
 export class Library {
   private readonly byName = new Map<string, Entry>();
   private readonly byWords = new Map<string, Entry>();
   private readonly joined = new Map<string, Entry>(); // "firetruck" is a fire truck
+  private readonly seats = new Map<string, string>(); // the trampoline of "kid on a trampoline"
   constructor(readonly entries: readonly Entry[]) {
     for (const entry of entries)
       for (const name of entry.names) {
@@ -135,6 +153,10 @@ export class Library {
         const joined = words.join('');
         if (joined && !this.joined.has(joined)) this.joined.set(joined, entry);
       }
+    for (const entry of entries) {
+      const [called, recipe] = seat(entry) ?? [[], ''];
+      for (const name of called.map(plain)) if (name && !NOWHERE.has(name) && !this.seats.has(name)) this.seats.set(name, recipe);
+    }
   }
 
   static from(rows: readonly (readonly [string[], string, string])[]): Library {
@@ -303,7 +325,18 @@ export class Library {
           return true;
         }
         if (meaning === 'wears' || meaning === 'holds') return false;
-        const other = this.thing(what);
+        // "Trampoline" is also a name of "kid on a trampoline". Then it only means what is below the kid.
+        const seat = this.seats.get(plain(what));
+        const found = this.thing(what);
+        const scene = found?.exact ? this.named(what) : undefined;
+        if (seat && (!scene || (LIVING.test(scene.recipe) && plain(scene.names[0]!) !== plain(what)))) {
+          blocks[meaning] = `${meaning} ${seat}`;
+          title += `${meaning === 'with' ? ' and' : ` ${meaning}`} ${article(withoutArticle(what))}`;
+          if (meaning === 'on') body = onRide(body, SITTING.test(what));
+          if (meaning === 'in') body = inRide(body);
+          return true;
+        }
+        const other = found;
         const [second] = other?.recipe.split(/;(?=(?:wears|holds|on|in|with) )/) ?? [];
         if (!other || !second) return false;
         // An animal carries things on its back.
