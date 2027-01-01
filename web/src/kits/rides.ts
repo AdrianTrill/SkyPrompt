@@ -5,6 +5,7 @@ export const SEATS: Readonly<Record<string, readonly [x: number, y: number, size
   'magic carpet': [0, 0.22, 0.66],
   moon: [0.35, -1.12, 0.62],
   'hot air balloon': [0, 0.1, 0.36],
+  bathtub: [0, 0.62, 0.8],
 };
 
 export const RIDES: Readonly<Record<string, string>> = {

@@ -37,7 +37,8 @@ export function bird(o: Bird): Model {
         pieces.push(strip('tail feather', k % 2 ? rear : wing, [toward([-0.1, 0], a, h * 0.5), toward([-0.1, 0], a, h * 1.3), toward([-0.1, 0], a, h * 1.85)], [h * 0.12, h * 0.36, h * 0.42]), blob('eye spot', 'gold', toward([-0.1, 0], a, h * 1.72), [h * 0.22, h * 0.2], a, { weight: 1.3 }));
       }
       break;
-    case 'short': feathers('tail', [shade(rear, 0.8), rear, shade(rear, 0.8)], 188 + tilt, -9, w * 0.52, h * 0.24); break;
+    // Birds that swim have a short one that points up.
+    case 'short': o.legs < 0.5 ? feathers('tail', [shade(rear, 0.8), rear], 178 + tilt, -16, w * 0.3, h * 0.26) : feathers('tail', [shade(rear, 0.8), rear, shade(rear, 0.8)], 188 + tilt, -9, w * 0.52, h * 0.24); break;
     case 'long': feathers('tail', [shade(rear, 0.8), rear], 193 + tilt * 0.8, -7, 1.55, 0.2); break;
     case 'fork': feathers('tail', [rear, rear], 199 + tilt, -26, 1.1, 0.2); break;
     case 'rooster':

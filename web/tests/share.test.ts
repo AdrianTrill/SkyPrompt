@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { packPicture, unpackPictures } from '../src/match/pictures';
+import { asSeen } from '../src/view';
 import { pack, unpack, type Shared } from '../src/share';
 import motorcycle from '../src/shapes/motorcycle.json';
 import { parseShape } from '../src/shape';
@@ -47,10 +48,19 @@ describe('links that hold a show', () => {
 describe('pictures made of drones', () => {
   it('survive packing', () => {
     const drone = (x: number, y: number, light: number) => [x, y, 0, 1, 0, 0, light];
-    const packed = packPicture(Float32Array.from([...drone(-50, 0, 1), ...drone(50, 100, 1), ...drone(0, 50, 0.13)]));
+    const packed = packPicture(Float32Array.from([...drone(-50, 0, 1), ...drone(50, 100, 1), ...drone(0, 50, 0.05)]));
     const [picture] = unpackPictures(Uint8Array.from([...packed, ...packed]));
     expect(picture).toHaveLength(1); // the third one is on the far side
     expect(picture![0]!.color).toBe('rgb(255 0 0)');
     expect([...picture![0]!.places]).toEqual([0, 255, 255, 0]);
+  });
+
+  it('show everything from where the audience stands', () => {
+    const flat = [-40, 30, 0, 40, 100, 0, 20, 60, 0];
+    expect([...asSeen(Float32Array.from(flat))]).toEqual([-40, 30, 40, 100, 20, 60]);
+    // The last one comes closer, on the line between its place and the audience: 300 m away and 5 m above the water.
+    const way = 0.2;
+    const closer = [...flat.slice(0, 6), 20 * (1 - way), 60 + (5 - 60) * way, 300 * way];
+    [-40, 30, 40, 100, 20, 60].forEach((place, k) => expect(asSeen(Float32Array.from(closer))[k]).toBeCloseTo(place, 3));
   });
 });

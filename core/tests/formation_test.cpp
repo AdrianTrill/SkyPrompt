@@ -300,6 +300,13 @@ int main() {
     return count > 0 ? sum / count : -1;
   };
   const auto everywhere = [](Vec3) { return true; };
+  // Right next to what is painted on it.
+  const auto beside = [&](const Formation& f) {
+    return lit(f, 0, [&](Vec3 p) {
+      for (int i = 0; i < f.size(); i++) if (f.part_of[i] == 1 && length(f.spots[i] - p) < 1.3f * f.closest) return true;
+      return false;
+    });
+  };
   const auto painted = form(list({sheet(4, 0), sheet(1.5f, 0)}), 900);
   CHECK(painted.has_value());
   if (painted) {
@@ -308,24 +315,79 @@ int main() {
     for (Vec3 p : painted->spots) middle += p * (1.f / float(painted->size()));
     for (Vec3 p : painted->spots) half = std::max(half, std::abs(p.x - middle.x));
     const auto out = [&](Vec3 p) { return std::max(std::abs(p.x - middle.x), std::abs(p.y - middle.y)) / half; };
-    const float edge = lit(*painted, 0, [&](Vec3 p) { return out(p) > 0.98f; }), inside = lit(*painted, 0, [&](Vec3 p) { return out(p) > 0.6f && out(p) < 0.8f; });
-    const float gap = lit(*painted, 0, [&](Vec3 p) { return out(p) < 0.42f; });
-    CHECK(edge > 0.9f && inside > 0.4f && inside < 0.6f, "the edge shines with %f, the inside with %f", edge, inside);
-    CHECK(gap >= 0 && gap < 0.6f * inside, "next to the square that is painted on it, the light is %f", gap);
+    const auto edge = [&](Vec3 p) { return out(p) > 0.98f; };
+    const auto inside = [&](Vec3 p) { return out(p) > 0.6f && out(p) < 0.8f; };
+    const float gap = beside(*painted);
+    CHECK(lit(*painted, 0, edge) > 1.4f * lit(*painted, 0, inside), "the edge shines with %f, the inside with %f", lit(*painted, 0, edge), lit(*painted, 0, inside));
+    CHECK(gap < 0.6f * lit(*painted, 0, inside), "next to the square that is painted on it, the light is %f", gap);
+    // It is lit from the upper left, because it bulges.
+    const auto corner = [&](float side) { return lit(*painted, 0, [&, side](Vec3 p) { return out(p) < 0.9f && side * (p.x - middle.x) > 0.3f * half && side * (middle.y - p.y) > 0.3f * half; }); };
+    CHECK(corner(-1) > 1.5f * corner(1), "%f at the upper left, %f at the lower right", corner(-1), corner(1));
   }
   // Lights that are off need no gap around them, or eyes would look hollow.
   auto pupil = list({sheet(4, 0), sheet(1.5f, 0)});
   pupil[1].color = {};
   const auto eye = form(pupil, 900);
-  float darkest = 1;
-  if (eye) for (int i = 0; i < eye->size(); i++) if (eye->part_of[i] == 0) darkest = std::min(darkest, eye->lights[i]);
-  CHECK(eye && darkest > 0.45f, "next to the pupil the light is %f", darkest);
+  CHECK(eye && painted && beside(*eye) > 1.5f * beside(*painted), "%f next to a dark pupil, %f next to a bright one", eye ? beside(*eye) : 0, painted ? beside(*painted) : 0);
   const auto stacked = form(list({sheet(1.5f, -1), sheet(4, 0)}), 900);
   CHECK(stacked && lit(*stacked, 0, everywhere) < 0.02f && lit(*stacked, 1, everywhere) > 0.4f);
   // An arm that swings a little in front of a body hides it, even if it moves away for a moment.
   const Motion sway{Move::swing, {0, 0, 1}, {0, 0.9f, 0}, 0.02f, 1, 0};
   const auto waving = form(list({sheet(1, 0), sheet(2, 0.4f, {}, sway)}), 900);
   CHECK(waving && lit(*waving, 0, everywhere) < 0.1f, "behind the arm it is %f", waving ? lit(*waving, 0, everywhere) : 0);
+
+  // Whatever is drawn bulges towards the audience: its middle the most, its outline not at all. What is painted on it lies on it.
+  const auto round = [](float radius, Vec3 at, Motion motion = {}, float share = 1) {
+    Part part;
+    part.kind = Kind::panel, part.motion = motion, part.share = share;
+    for (int k = 0; k < 32; k++) part.corners.push_back(at + Vec3{radius * std::cos(0.19635f * float(k)), radius * std::sin(0.19635f * float(k)), 0});
+    return part;
+  };
+  const auto face = check_safe("a face with an eye", list({round(2, {}, {}, 10), round(0.4f, {0.8f, 0.5f, 0.1f})}), 1200);
+  if (face) {
+    float back = 1e9f, front = -1e9f, left = 1e9f, right = -1e9f, top = 0, eye_front = -1e9f, around_eye = 0, count = 0;
+    Vec3 eye_middle{};
+    for (int i = 0; i < face->size(); i++) {
+      const Vec3 p = face->spots[i];
+      if (face->part_of[i] == 1) { eye_front = std::max(eye_front, p.z), eye_middle += p, count++; continue; }
+      back = std::min(back, p.z), front = std::max(front, p.z), left = std::min(left, p.x), right = std::max(right, p.x), top = std::max(top, p.y);
+    }
+    eye_middle = eye_middle * (1 / count);
+    for (int i = 0; i < face->size(); i++)
+      if (face->part_of[i] == 0 && std::hypot(face->spots[i].x - eye_middle.x, face->spots[i].y - eye_middle.y) < 0.13f * (right - left)) around_eye = std::max(around_eye, face->spots[i].z);
+    CHECK(front - back > 0.28f * (right - left) && front - back < 0.42f * (right - left), "%f deep and %f wide", front - back, right - left);
+    CHECK(eye_front > around_eye && eye_middle.z > back + 0.2f * (right - left), "the eye is at %f, the face around it at %f", eye_middle.z - back, around_eye - back);
+  }
+  // The audience sees every drone where it was drawn, so the drawing is as even as if it was flat.
+  const auto balloon = check_safe("a balloon", list({round(2, {})}), 1200);
+  if (balloon) {
+    float back = 1e9f, widest = 0, top = 0;
+    for (Vec3 p : balloon->spots) back = std::min(back, p.z), widest = std::max(widest, p.x), top = std::max(top, p.y);
+    std::vector<Vec3> seen;
+    const Vec3 audience{0, 5, back + 3 * top};
+    for (Vec3 p : balloon->spots) seen.push_back(audience + (p - audience) * ((audience.z - back) / (audience.z - p.z)));
+    const float even = widest * std::sqrt(3.1416f * 1.1547f / 1200);
+    CHECK(closest_pair(seen).distance > 0.8f * even, "seen from the shore, two are %f m apart and not %f", closest_pair(seen).distance, even);
+  }
+  // Also where something moves in front of a bulging chest, or behind it.
+  const auto chest = check_safe("a waving arm and a swinging leg", list({round(2, {}, {}, 4), round(0.7f, {1.5f, 1, 0.3f}, {Move::swing, {0, 0, 1}, {2.2f, 1, 0}, 0.15f, 2, 0}), round(0.7f, {-1, -1.8f, -0.3f}, {Move::swing, {0, 0, 1}, {-1, -1.2f, 0}, 0.1f, 1, 0.5f})}), 1200);
+  if (chest) {
+    float chest_front = -1e9f, arm_back = 1e9f;
+    for (int i = 0; i < chest->size(); i++) {
+      if (chest->part_of[i] == 0 && std::hypot(chest->spots[i].x - chest->motions[1].pivot.x, chest->spots[i].y - chest->motions[1].pivot.y) < 20) chest_front = std::max(chest_front, chest->spots[i].z);
+      if (chest->part_of[i] == 1) arm_back = std::min(arm_back, chest->spots[i].z);
+    }
+    CHECK(arm_back > chest_front, "the arm is at %f, and the chest behind it at %f", arm_back, chest_front);
+  }
+  // A wheel that is drawn in front of a bulging body still turns around its own middle.
+  const auto cart = check_safe("a cart", list({round(3, {}, {}, 4), round(1, {1.5f, -2, 0.3f}, {Move::spin, {0, 0, 1}, {1.5f, -2, 0.3f}, 1, 1, 0})}), 1200);
+  if (cart) {
+    Vec3 middle{};
+    int count = 0;
+    for (int i = 0; i < cart->size(); i++) if (cart->part_of[i] == 1) middle += cart->spots[i], count++;
+    middle = middle * (1.f / float(count));
+    CHECK(std::hypot(middle.x - cart->motions[1].pivot.x, middle.y - cart->motions[1].pivot.y) < 0.5f, "the wheel is %f m off", std::hypot(middle.x - cart->motions[1].pivot.x, middle.y - cart->motions[1].pivot.y));
+  }
 
   // Only pure black is a light that is switched off. Anything else that is dark becomes a dim light.
   auto black = ball;
@@ -354,7 +416,7 @@ int main() {
 
   // The browser build must get the same result. web/tests/core.test.ts has the same shape.
   const auto same = form(std::vector{ring({}, {0, 0, 1}, 1, 0.25f, 2, spin), solid(Kind::ball, {2.5f, 0.5f, 0}, {1.5f, 1, 0.75f}, 1),
-                                     tube({1, 0, 0.5f}, {2, 0.5f, 0.25f}, 0.125f, 1)}, 500);
-  CHECK(same && fingerprint(same->spots) == 894448000u, "fingerprint %u", same ? fingerprint(same->spots) : 0);
+                                     tube({1, 0, 0.5f}, {2, 0.5f, 0.25f}, 0.125f, 1), sheet(1.5f, 0.25f, {-1, 1.5f, 0})}, 500);
+  CHECK(same && fingerprint(same->spots) == 1337794872u, "fingerprint %u", same ? fingerprint(same->spots) : 0);
   return finish();
 }

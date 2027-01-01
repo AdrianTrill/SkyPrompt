@@ -101,6 +101,33 @@ testing, it understood 10 before and 18 after.
 In the final test this version reaches 78 of 100, and the one before 82. The difference can easily be chance, and so can both numbers be a few
 points off.
 
+## Bodies with depth
+
+![Seven shapes from the front and seven from the side, before and after](depth.jpg)
+
+*Photos of both versions of the page, from the same places. From far to the side one can still see how it is made: the eyes of the owl float in
+front of its face.*
+
+Until now nearly everything was a flat drawing in the sky. Whoever rode along with a drone saw a wall of lights. Three things changed:
+
+1. **Every drawing bulges,** like a balloon cut in half. It is built up from the back to the front, and each part rests on the ones behind
+   it: an eye lies on the cheek, and an arm that waves passes in front of the whole chest. Every drone moves along the line on which the
+   audience sees it, so the outlines stay where they were. A lamp at the upper left makes the roundness visible. Where there is
+   no room for a body, it gets flatter: of 300 shapes picked by chance, 273 have all of their depth, and 294 more than half of it.
+   [The code](../../core/src/relief.cpp)
+2. **Animals look at you.** From the side, a cat of 2,000 lights has one eye and a tail. From the front it has a face. So whoever stands or
+   sits turns around now, unless the neck, the hump or somebody on their back needs the side.
+3. **The AI is the director, and the library has the actors.** The small model knows that a lion can read a newspaper, but it forgot the mane. Now
+   the lion of the library plays the part, in the pose and with the props that the model thought of.
+
+**The judge found mistakes again.** It had recognized the old hedgehog, and took the new one for a tiger, because from the front its spikes look
+like a mane. So the hedgehog is seen from the side again, and so are the badger, the bison, the corgi and the rhino. It took the wolf for
+a black panther and the husky for a cat, so dogs, wolves and bears got snouts that stick out.
+
+**All in all, the judge sees no difference.** Of 73 everyday things it recognizes 67, and 69 before, with a clear match of 64% and 63%. Of 60 animals picked
+by chance it recognizes 48, and 51 before, with a clear match of 64% and 58%. All of this can be chance. So like the lights, this step is for
+people: they can walk around things now, and look a cat in the eyes.
+
 ## What did not help
 
 - **More rounds of fixes.** A model that can't see pictures always finds something to change. On 20 good designs, the

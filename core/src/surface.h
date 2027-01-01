@@ -22,6 +22,7 @@ class Surface {
   virtual float distance(Vec3 p) const = 0;           // to the surface, negative inside a solid
   virtual bool flat() const { return false; }         // a sheet without any thickness
   virtual float border(Vec3) const { return 0; }      // from a point on something flat to its outline
+  virtual Vec3 facing() const { return {}; }          // where something flat looks
 
   float area = 0;    // zero for a thin line
   float edge = 0;    // length of its open borders, where drones need only half their space inside

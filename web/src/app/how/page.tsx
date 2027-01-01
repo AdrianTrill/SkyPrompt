@@ -64,7 +64,7 @@ export default function Page() {
         </p>
 
         <h2>3. A recipe becomes 2,000 places</h2>
-        <p>Kits turn the recipe into simple parts such as balls, tubes and flat outlines. C++ code spreads the drones evenly over them, at least 2.2 m apart, also while wings flap and wheels turn. The same code runs in your browser as WebAssembly.</p>
+        <p>Kits turn the recipe into simple parts such as balls, tubes and flat outlines. C++ code spreads the drones evenly over them, at least 2.2 m apart, also while wings flap and wheels turn. Then it gives every drawing a body: it bulges towards you like a balloon cut in half, and what is painted on it lies on top. Drag the sky to walk around it. The same code runs in your browser as WebAssembly.</p>
 
         <h2>4. Nobody collides</h2>
         <p>
@@ -122,6 +122,13 @@ export default function Page() {
             <p>Nobody only gives orders. “He looks sad today” is about the wizard in the sky, but the AI drew something new. It learned that from thousands of remarks. In a test with new ones, it understood 10 of 24 before, and 18 now.</p>
             <figure>
               <img src={`${BASE}/progress/remarks-short.jpg`} alt="A wizard, a wedding couple and a witch in the sky, and what three remarks about them led to, before and now" loading="lazy" />
+            </figure>
+          </li>
+          <li>
+            <h3>Bodies with depth</h3>
+            <p>Nearly everything was a flat drawing, and whoever rode along with a drone saw a wall of lights. Now things are round, and a lamp from the upper left shows it. Animals turn around and look at you, because a face says more than an outline.</p>
+            <figure>
+              <img src={`${BASE}/progress/depth-short.jpg`} alt="A cat, a lion and an elephant from the front, and a heart, an apple and a pumpkin from the side, before and after" loading="lazy" />
             </figure>
           </li>
         </ol>

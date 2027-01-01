@@ -24,6 +24,13 @@ export function shade(color: string, light = 0.62): string {
   return '#' + [1, 3, 5].map((at) => Math.round(parseInt(code.slice(at, at + 2), 16) * light).toString(16).padStart(2, '0')).join('');
 }
 
+/** How bright a color looks, from 0 to 1. */
+export function bright(color: string): number {
+  const code = hex(color);
+  const [r, g, b] = [1, 3, 5].map((at) => parseInt(code.slice(at, at + 2), 16) / 255) as [number, number, number];
+  return 0.3 * r + 0.59 * g + 0.11 * b;
+}
+
 /** What a kit draws, and where other things can be attached. */
 export interface Model {
   pieces: Piece[];

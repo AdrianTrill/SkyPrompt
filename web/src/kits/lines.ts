@@ -85,7 +85,7 @@ const POSES = new Set([...Object.values(DOES).flat(), 'reaching', 'grazing', 'he
 /** The same thing doing something else. A mood stays: "running smiling". */
 export function posed(line: Line, word: string): Line | undefined {
   const known = line.kind.startsWith('the ');
-  if (!known && !DOES[line.kind]?.includes(word)) return undefined;
+  if (!known && !DOES[line.kind]?.includes(word) && !(line.kind === 'person' && word === 'reaching')) return undefined;
   const phrases = line.phrases
     .map((phrase) => (SHARED.test(phrase) && phrase !== 'lying' ? phrase : POSES.has(phrase) || (!known && isPose(line.kind, phrase)) ? phrase.split(' ').filter((said) => !POSES.has(said)).join(' ') : phrase))
     .filter(Boolean);

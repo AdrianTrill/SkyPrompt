@@ -107,8 +107,7 @@ def test_worked_examples_are_right(name: str) -> None:
     made, plan = read_answer(Answer(text, 0, 0, 0, True))
     formation = form(made)
     assert formation is not None and plan
-    floating = [fact for fact in facts(made, formation) if "Not connected" in fact]
-    assert floating == (["Not connected to the rest: blades, hub."] if name == "table-fan" else [])
+    assert not [fact for fact in facts(made, formation) if "Not connected" in fact]
     assert all((formation.part_of == i).sum() > 5 for i in range(len(made.parts)))
 
 

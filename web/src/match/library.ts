@@ -20,6 +20,7 @@ export interface Answer {
   title: string;
   exact: boolean; // everything that was asked for is there
   unsure?: boolean; // who or what it is about is only a guess
+  looks?: readonly string[]; // all that is missing, if that is only about somebody's looks: "a pink beard"
 }
 
 type Part = 'wears' | 'holds' | 'on' | 'in';
@@ -30,6 +31,7 @@ const CALLED: Readonly<Record<Part, Readonly<Record<string, string>>>> = {
     'christmas hat': 'santa hat', 'magic hat': 'wizard hat', 'magician hat': 'top hat', 'cook hat': 'chef hat', 'straw hat': 'sombrero', tiara: 'crown',
     'mortarboard': 'graduation cap', 'sun glasses': 'sunglasses', shades: 'sunglasses', glasses: 'sunglasses', earphones: 'headphones', 'hard hat': 'helmet',
     'cowboy': 'cowboy hat', stetson: 'cowboy hat', 'crown of flowers': 'flower crown', flowers: 'flower crown', 'knight helmet': 'helmet',
+    spacesuit: 'space helmet', 'space suit': 'space helmet', 'astronaut suit': 'space helmet', 'astronaut helmet': 'space helmet',
   },
   holds: {
     present: 'gift', stick: 'staff', 'walking stick': 'staff', rod: 'fishing rod', parasol: 'umbrella', cone: 'ice cream', mic: 'microphone', candy: 'lollipop',
@@ -47,6 +49,11 @@ const CALLED: Readonly<Record<Part, Readonly<Record<string, string>>>> = {
     mug: 'teacup', ship: 'boat', 'rowing boat': 'boat', trolley: 'shopping cart', cart: 'shopping cart', 'cardboard box': 'box', pail: 'bucket',
   },
 }; // prettier-ignore
+/** What belongs to somebody, and is nothing that stands next to them: "a girl with a yellow dress". */
+const LOOKS = new Set(
+  'dress gown shirt tshirt blouse sweater jacket coat skirt shorts trouser trousers pants jeans shoe boot sock suit uniform armor cape robe glove hair beard mustache moustache eye face nose mouth ear tooth fang wing tail horn mane fur leg arm hand foot paw stripe spot belly body skin head neck'.split(' '),
+);
+const LIVING = /^(?:beast|cub|biped|bird|flyer|fish|bug|octopus|person|animal)\b/;
 const LISTS: Readonly<Record<Part, Record<string, unknown>>> = {
   wears: HATS,
   holds: { ...PROPS, ...SKETCHED_PROPS },
@@ -58,13 +65,14 @@ const STANDING = new Set(['skateboard', 'surfboard', 'skis', 'snowboard', 'ball'
 /** Words between two things, and what they can mean, the likeliest first. */
 const CUES: readonly (readonly [words: string, means: readonly (Part | 'with')[]])[] = [
   ['wearing', ['wears', 'holds']], ['dressed in', ['wears']], ['holding', ['holds', 'with']], ['carrying', ['holds', 'with']], ['playing', ['holds', 'with']],
-  ['eating', ['holds', 'with']], ['drinking', ['holds']], ['waving', ['holds']], ['reading', ['holds']], ['sitting on', ['on']], ['standing on', ['on']], ['flying on', ['on']],
+  ['eating', ['holds', 'with']], ['drinking', ['holds', 'with']], ['building', ['with']], ['feeding', ['with']], ['washing', ['with']], ['repairing', ['with']], ['waving', ['holds']], ['reading', ['holds']], ['sitting on', ['on']], ['standing on', ['on']], ['flying on', ['on']],
   ['balancing on', ['on']], ['riding on', ['on']], ['riding', ['on']], ['driving', ['on']], ['sitting in', ['in']], ['riding in', ['in']], ['flying in', ['in']],
   ['inside of', ['in']], ['inside', ['in']], ['next to', ['with']], ['beside', ['with']], ['in front of', ['with']], ['under', ['with']], ['with', ['wears', 'holds', 'with']],
   ['and', ['with', 'wears', 'holds']], ['on top of', ['on']], ['on', ['on']], ['in', ['in', 'wears']],
 ]; // prettier-ignore
 /** One word that says what somebody rides. */
 const RIDING: Readonly<Record<string, string>> = { skateboarding: 'skateboard', surfing: 'surfboard', skiing: 'skis', snowboarding: 'snowboard', sledding: 'sled', cycling: 'bicycle' };
+const LOVE = / (?:that are |who are )?in love(?: with (?:each other|one another))? $/;
 /** Where nothing needs to be drawn, because the drones are there already. */
 const SCENERY = /^(the )?(sky|night|night sky|air|space|dark|evening|background|world)$/;
 
@@ -242,6 +250,11 @@ export class Library {
     const whole = this.named(text);
     if (whole) return { recipe: whole.recipe, title: whole.names[0]!, exact: true };
 
+    if (LOVE.test(text)) {
+      const pair = this.answer(text.replace(LOVE, ''));
+      return pair && !/[;\n]above /.test(pair.recipe) ? { ...pair, recipe: `${pair.recipe};above small object, red heart`, title: `${pair.title} in love` } : undefined;
+    }
+
     // Cut the sentence at its cues: "a cat | with a crown | on a skateboard".
     const cuts: { at: number; end: number; means: readonly (Part | 'with')[] }[] = [];
     for (let at = 1; at < text.length; at++) {
@@ -252,11 +265,11 @@ export class Library {
       at += cue[0].length;
     }
     let subject = text.slice(0, cuts[0]?.at ?? text.length);
-    const wishes = cuts.map((cut, i) => ({ means: cut.means, what: text.slice(cut.end, cuts[i + 1]?.at ?? text.length).trim() }));
+    const wishes = cuts.map((cut, i) => ({ means: cut.means, cue: text.slice(cut.at, cut.end), what: text.slice(cut.end, cuts[i + 1]?.at ?? text.length).trim() }));
     const verb = plainWords(subject).find((word) => Object.hasOwn(RIDING, word));
     if (verb) {
       subject = subject.replace(new RegExp(`\\b${verb}\\b`), ' ');
-      wishes.push({ means: ['on'], what: RIDING[verb]! });
+      wishes.push({ means: ['on'], cue: verb, what: RIDING[verb]! });
     }
 
     const main = this.thing(subject);
@@ -266,11 +279,19 @@ export class Library {
     const [first, ...worn] = recipe.split(/;(?=(?:wears|holds|on|in|with) )/) as [string, ...string[]];
     const blocks: Partial<Record<Part | 'with', string>> = {};
     let body = first;
-    for (const { means, what } of wishes) {
+    const looks: string[] = [];
+    for (const { means, what, cue } of wishes) {
       if (!what || SCENERY.test(what)) continue;
-      const done = means.some((meaning) => {
+      if (means.includes('with') && LIVING.test(body) && LOOKS.has(plainWords(what).at(-1) ?? '')) {
+        looks.push(what);
+        continue;
+      }
+      // What is on a list is meant before anything that only sounds like it: "in a spacesuit" is in no spaceship.
+      const meant = [...means].sort((a, b) => Number(b !== 'with' && !!this.listed(b, what)) - Number(a !== 'with' && !!this.listed(a, what)));
+      const done = meant.some((meaning) => {
         if (blocks[meaning]) return false;
         const listed = meaning === 'with' ? undefined : this.listed(meaning, what);
+        if (listed === 'space helmet' && body.startsWith('person')) return false; // people have a whole suit
         if (listed) {
           blocks[meaning] = `${meaning} ${listed}`;
           const said = listed.split(' ').at(-1)!;
@@ -285,8 +306,12 @@ export class Library {
         const other = this.thing(what);
         const [second] = other?.recipe.split(/;(?=(?:wears|holds|on|in|with) )/) ?? [];
         if (!other || !second) return false;
-        blocks[meaning] = `${meaning} ${second}`;
-        title += `${meaning === 'with' ? ' and' : ` ${meaning}`} ${article(other.name)}`;
+        // An animal carries things on its back.
+        const loaded = cue === 'carrying' && body.startsWith('beast ');
+        // What somebody plays with or drinks is smaller than they are.
+        const small = ['playing', 'eating', 'drinking', 'feeding'].includes(cue) && other.exact && this.named(other.name);
+        blocks[meaning] = small ? `right small the ${other.name}` : `${loaded ? 'carrying' : meaning} ${second}`;
+        title += `${loaded ? ' carrying' : meaning === 'with' ? ' and' : ` ${meaning}`} ${article(other.name)}`;
         if (meaning === 'on') body = onRide(body, true);
         if (meaning === 'in') body = inRide(body);
         exact &&= other.exact;
@@ -294,7 +319,8 @@ export class Library {
       });
       if (!done) exact = false;
     }
-    const own = worn.filter((block) => !blocks[block.split(' ')[0] as Part]);
+    // "Two boys" are a boy with another boy. If a dog comes along, the other boy moves to the left.
+    const own = worn.map((block) => (blocks.with ? block.replace(/^with /, 'left ') : block)).filter((block) => !blocks[block.split(' ')[0] as Part]);
     const all = [body, ...own, ...(['wears', 'holds', 'on', 'in', 'with'] as const).flatMap((part) => blocks[part] ?? [])];
     // More than three things at once don't fit. The last ones stay on the ground.
     recipe = all.slice(0, 4).join(';');
@@ -304,7 +330,7 @@ export class Library {
     } catch {
       return { recipe: main.recipe, title: main.name, exact: false, ...unsure };
     }
-    return { recipe, title, exact, ...unsure };
+    return { recipe, title, exact: exact && looks.length === 0, ...unsure, ...(exact && !unsure && looks.length > 0 && { looks }) };
   }
 
   /** Names that fit what has been typed so far. */

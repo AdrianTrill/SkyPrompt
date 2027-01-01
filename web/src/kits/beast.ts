@@ -1,8 +1,10 @@
-// Animals on four legs, seen from the side and looking right. The body's middle is the origin. They are drawn like in a
-// picture book: every part is one smooth outline, and the near ones lie on top of the far ones.
+// Animals on four legs. Whoever stands or sits looks at the audience (front.ts). Whoever walks, runs or sleeps is seen from the side,
+// and so is everybody whose neck or back says what it is. The body's middle is the origin. They are drawn like in a picture book:
+// every part is one smooth outline, and the near ones lie on top of the far ones.
 import type { Vec3 } from '../shape.ts';
+import { front, type Front } from './front.ts';
 import { person, personDefaults } from './person.ts';
-import { blob as ellipse, curls as cloudy, panel, placeModel, ring, shade, smooth as outlined, swing, toward, tube, type Extra, type Model, type Piece, type Point } from './pen.ts';
+import { blob as ellipse, bright, curls as cloudy, panel, placeModel, ring, shade, smooth as outlined, swing, toward, tube, type Extra, type Model, type Piece, type Point } from './pen.ts';
 
 export const beastDefaults = {
   body: [2.2, 0.85], // length and height
@@ -157,9 +159,15 @@ function headPieces(o: Beast, at: Vec3, tilt: number, wool = ''): Piece[] {
     out.push(shape('tusk', o.accent, [[0.36, -0.44], [0.72, -0.94], [1.3, -0.86], [0.86, -0.72], [0.56, -0.36]], Z.neck, { weight: 1.8 }));
   }
   if (o.horns === 'boar') out.push(shape('tusk', o.accent, [[0.34 + r * 0.55, -k * 0.95], [0.46 + r * 0.62, -k * 0.6], [0.52 + r * 0.72, k * 0.2], [0.62 + r * 0.7, k * 1.5], [0.68 + r * 0.8, k * 0.1], [0.56 + r * 0.75, -k * 0.9]], Z.neck, { weight: 1.8 }));
-  const eye = o.accent === o.color || ['black', 'brown', 'magenta', 'pink', 'rose', 'red'].includes(o.accent) || (o.horns !== 'none' && o.accent === 'gold') ? 'white' : o.accent;
+  // A dark eye with a spark in it. Who has eyes in a color of their own shows it around the pupil.
+  const plain = o.accent === o.color || ['white', 'black', 'brown', 'magenta', 'pink', 'rose', 'red'].includes(o.accent) || o.horns !== 'none' || o.extra !== 'none';
   if (o.pose === 'sleep' || o.mood === 'sleepy') out.push(tube('closed eye', 'black', [[0.02, 0.16], [0.16, 0.06], [0.3, 0.14]].map(([a, u]): Point => [...on(a!, u!), Z.neck]), h * 0.05, h * 0.05, { weight: 2 }));
-  else out.push(blob('eye', eye, jaws ? on(0.04, 0.46) : on(0.16, 0.14), [h * 0.27, h * 0.31], Z.neck, 0, { weight: 1.6 }), blob('pupil', 'black', jaws ? on(0.08, 0.45) : on(0.19, 0.13), [h * 0.11, h * 0.18], Z.neck, 0, { weight: 1.6 }));
+  else {
+    const [a, u] = jaws ? [0.06, 0.46] : [0.15, 0.13];
+    if (!plain) out.push(blob('iris', o.accent, on(a, u), [h * 0.32, h * 0.36], Z.neck, 0, { weight: 1.6 }));
+    else if (jaws) out.push(blob('eye white', 'white', on(a, u), [h * 0.32, h * 0.34], Z.neck, 0, { weight: 1.6 }));
+    out.push(blob('eye', 'black', on(a, u), plain && !jaws ? [h * 0.25, h * 0.31] : [h * 0.17, h * 0.25], Z.neck, 0, { weight: 1.6 }), blob('spark', 'white', on(a + 0.045, u + 0.065), [h * 0.085, h * 0.095], Z.neck, 0, { weight: 2 }));
+  }
   if (!jaws && o.mood !== 'calm') {
     const end = 0.46 + long * 0.9;
     const mouth = (name: string, spots: readonly Spot[]) => { if (muzzled) out.push(tube(name, 'red', spots.map((p): Point => [...on(...p), Z.neck]), h * 0.05, h * 0.05, { weight: 2 })); };
@@ -325,7 +333,84 @@ function torso(o: Beast, at: (x: number, y: number) => Spot, root: Spot, nape: S
   ], Z.neck);
 }
 
-export function beast(o: Beast): Model {
+/**
+ * With 2,000 lights a head like in nature is too small to see a face in it, and thin legs are only a row of dots. So every animal is
+ * drawn like in a picture book: a larger head, a shorter and rounder body, and sturdy legs. The long ones stay long.
+ */
+function pictureBook(o: Beast): Beast {
+  const [w, h] = o.body as [number, number];
+  const [long, thick] = o.legs as [number, number];
+  const [reach, lift, slim] = o.neck as [number, number, number];
+  const [snout, wide, droop] = o.snout as [number, number, number];
+  const head = o.head * (1 + 0.42 * Math.max(0, Math.min(1, (1.15 - o.head) / 0.55)));
+  const grown = head / o.head;
+  return {
+    ...o,
+    head,
+    body: [w * (w > 2.2 ? 0.94 : 0.9), h * (h < 1 ? 1.14 : 1.03)],
+    legs: [long * (long > 1.5 ? 0.96 : 0.84), Math.max(0.15, thick * (thick < 0.2 ? 1.5 : 1.1))],
+    neck: [reach, lift, slim * (1 + (grown - 1) * 0.55)],
+    snout: [snout * (1 + (grown - 1) * 0.35), wide * grown, droop],
+  };
+}
+
+const SIDEWAYS = ['hump', 'humps', 'shell', 'spikes', 'plates', 'wings', 'jaws', 'griffin', 'centaur'];
+/** If an animal can show its face. What makes some of them special can only be seen from the side, and from the front the spikes of a
+ * hedgehog would be a mane. */
+function looksAtUs({ pose, mane, extra, tail, ears, horns, coat, body, legs, neck, snout }: Beast): boolean {
+  if (pose !== 'stand' && pose !== 'sit') return false;
+  const [reach, wide, droop] = snout as [number, number, number];
+  const special = SIDEWAYS.includes(extra) || mane === 'horse' || mane === 'frill' || horns === 'rhino' || tail === 'long' || ears === 'none' || (coat === 'mask' && tail === 'stub'); // a badger
+  const long = neck[0]! > (tail === 'stub' ? 1.3 : 0.62) || body[0]! > (legs[0]! <= 0.35 && coat !== 'mask' ? 1.8 : 2.42); // an alpaca isn't, but a dachshund is
+  const low = neck[1]! < 0; // the head of a bison
+  const nosy = reach > 0.56 || droop >= 20 || (droop <= -33 && horns === 'none') || (wide > 0.25 && tail === 'none'); // a horse, a capybara
+  return !special && !long && !low && !nosy;
+}
+
+/** The same animal from the front. */
+function facing(o: Beast): Front {
+  const [, h] = o.body as [number, number];
+  const [long] = o.legs as [number, number];
+  const [reach, wide] = o.snout as [number, number, number];
+  const second = o.second || shade(o.color, 0.8);
+  const alpaca = o.neck[0]! > 0.8 && o.neck[1]! > 70; // and everybody else with a fluffy neck that goes straight up
+  const hooves = alpaca || o.coat === 'wool' || o.extra === 'trunk' || o.tail === 'curly' || !['none', 'unicorn'].includes(o.horns) || (wide >= 0.24 && o.ears === 'small') || (long > 1.05 && o.ears !== 'round');
+  const small = long < 0.5 && !hooves && reach < 0.4;
+  const pig = o.tail === 'curly' || o.horns === 'boar';
+  const feline = reach <= 0.28 && long >= 0.6 && !hooves && o.ears !== 'floppy' && h < 1;
+  const points = o.tail === 'up' && feline && bright(o.color) > 0.8 && bright(second) < 0.6;
+  const coat = points ? 'points' : alpaca ? 'wool' : o.coat === 'patches' ? 'blotches' : o.coat !== 'plain' ? o.coat : hooves ? 'plain' : reach >= 0.3 && o.ears === 'pointed' && bright(second) > bright(o.color) ? 'cheeks' : 'belly';
+  const marked = ['stripes', 'spots', 'mask', 'band', 'blotches'].includes(coat);
+  const w = 1.78 + 0.5 * Math.max(0, Math.min(1, (o.head - 0.56) / 0.44));
+  const nose = o.extra === 'trunk' ? 'trunk' : pig ? 'pig' : hooves && wide >= 0.22 ? 'wide' : reach >= 0.36 ? 'long' : reach <= 0.14 || (reach <= 0.3 && wide <= 0.12) ? 'dot' : 'muzzle';
+  const neck = Math.max(0, o.neck[0]! - 0.62) * (alpaca ? 2.2 : 0.9);
+  const upright = o.ears === 'pointed' ? (pig ? 'flap' : coat === 'spots' && o.tail === 'stub' ? 'tufted' : reach >= 0.3 ? 'wolf' : 'pointed') : o.ears === 'long' && o.tail === 'bushy' ? 'tall' : o.ears;
+  return {
+    seat: hooves ? 'hooves' : small ? 'plush' : 'paws',
+    arms: 'down',
+    mood: o.mood === 'calm' ? 'happy' : o.mood,
+    ears: alpaca ? 'spear' : o.extra === 'trunk' && o.ears === 'big' ? 'huge' : o.ears === 'small' && wide < 0.26 && (hooves || long > 0.9) ? 'leaf' : o.ears === 'round' && small && o.tail === 'thin' ? 'big' : upright,
+    horns: o.horns,
+    mane: o.extra === 'bristles' ? 'bristles' : o.extra === 'trunk' && o.ears === 'small' ? 'shaggy' : o.mane,
+    coat,
+    nose,
+    tail: ['stub', 'none', 'horse'].includes(o.tail) ? 'none' : o.tail,
+    head: [w, w * (nose === 'long' ? 0.96 : 0.88)],
+    neck,
+    bulk: Math.max(0.86, Math.min(1.4, 0.86 + (h - 0.7) * 0.55)),
+    eyes: ['white', 'black', 'brown', 'magenta', 'pink', 'rose', 'red', 'gold', 'cream', o.color].includes(o.accent) || o.horns !== 'none' || o.extra !== 'none' ? '' : o.accent,
+    whiskers: feline || (small && ['dot', 'muzzle'].includes(nose) && o.ears !== 'pointed' && o.coat === 'plain'),
+    tongue: !hooves && reach >= 0.3 && (o.ears === 'floppy' || o.accent === 'cyan'),
+    color: o.color,
+    second,
+    light: marked ? (o.color === 'white' ? (coat === 'blotches' ? 'white' : 'silver') : 'white') : bright(second) > bright(o.color) || bright(o.color) > 0.85 || pig || hooves || ['pink', 'rose'].includes(second) ? second : 'cream',
+    accent: o.accent,
+  };
+}
+
+export function beast(given: Beast): Model {
+  if (looksAtUs(given)) return front(facing(given));
+  const o = pictureBook(given);
   const [w, h] = o.body as [number, number];
   const [long, thick] = o.legs as [number, number];
   const [reach, lift, slim] = o.neck as [number, number, number];

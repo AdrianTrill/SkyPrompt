@@ -21,7 +21,7 @@ import { COLORS, area, ball, finish, panel, placeModel, shade, tube, type Model,
 import { RIDES, SEATS } from './rides.ts';
 import { paint } from './paint.ts';
 import { RecipeError, bounds, isSketch, sketch } from './sketch.ts';
-import { READ, amount, hold, measure, readShort, readThing, wear, works, type Known } from './thing.ts';
+import { POSE_WORDS, READ, amount, hold, measure, readShort, readThing, wear, works, type Known } from './thing.ts';
 
 export { KITS } from './kits.ts';
 export { inPhrases, type Known } from './thing.ts';
@@ -81,6 +81,13 @@ const isText = (thing: string) => /^(\S+ )?text /.test(thing);
 const lettering = (words: string, { left, right }: { left: number; right: number }, wide: number, unit: number): number =>
   Math.min((words.length <= 8 ? 0.22 : 0.18) * Math.max(unit, 0.62 * wide), (1.5 * wide) / (right - left));
 
+/** Whoever stands looks at the audience, but nobody can sit on the back of an animal then. So it walks. */
+function mount(thing: string, known: Known): string {
+  const recipe = thing.startsWith('the ') ? (known(thing.slice(4).split(',')[0]!) ?? '') : thing;
+  if (/^beast /.test(thing)) return /\bpose (?!stand|sit)/.test(thing) ? thing : `${thing} pose walk`;
+  return /^(beast |animal\b)/.test(recipe) && !POSE_WORDS.some((word) => thing.includes(`, ${word}`)) ? `${thing}, walking` : thing;
+}
+
 /** Adds one more line to a scene. */
 function combine(first: Scene, connector: string, lines: readonly string[], known: Known): Scene {
   const { unit } = first;
@@ -104,7 +111,7 @@ function combine(first: Scene, connector: string, lines: readonly string[], know
   }
   if (connector === 'on' || connector === 'in') {
     const inside = connector === 'in';
-    const second = ride ? readShort([thing], true) : phrases ? readGroup(thing, count, known) : readShort(lines, true);
+    const second = ride ? readShort([thing], true) : phrases ? readGroup(mount(thing, known), count, known) : readShort([mount(lines[0]!, known), ...lines.slice(1)], true);
     const b = measure(second);
     const [seatX, seatY, share] = (ride && SEATS[thing]) || [second.back[0], inside && ride ? 0.1 : second.back[1], inside ? 0.62 : 0.78];
     const scale = (share * b.size) / a.size / size;

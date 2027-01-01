@@ -11,7 +11,7 @@ endif()
 # Without contraction, a Mac, a Linux server and a browser all compute exactly the same positions.
 add_compile_options(-Wall -Wextra -Werror -ffp-contract=off)
 
-set(SOURCES src/api.cpp src/assign.cpp src/formation.cpp src/safety.cpp src/shape.cpp src/show.cpp src/surface.cpp)
+set(SOURCES src/api.cpp src/assign.cpp src/formation.cpp src/relief.cpp src/safety.cpp src/shape.cpp src/show.cpp src/surface.cpp)
 
 if(EMSCRIPTEN)
   # One thread: GitHub Pages can't send the headers that WebAssembly threads need.

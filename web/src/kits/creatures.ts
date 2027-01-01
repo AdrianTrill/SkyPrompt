@@ -1,8 +1,9 @@
 // Fish and whales, bugs seen from above, animals with tentacles, and animals that run on two legs.
+import { front } from './front.ts';
 import type { Vec3 } from '../shape.ts';
 import { limb } from './beast.ts';
 import { eye } from './birds.ts';
-import { ball, blob, cone, panel, ring, shade, smooth, strip, swing, toward, tube, type Extra, type Model, type Piece, type Point } from './pen.ts';
+import { ball, blob, cone, panel, ring, shade, smooth, strip, swing, toward, tube, type Model, type Piece, type Point } from './pen.ts';
 
 export const fishDefaults = {
   body: [2.8, 1.1], // length and height
@@ -256,71 +257,26 @@ export type Cub = typeof cubDefaults;
 
 /** An animal that sits or stands and looks at the audience, like a teddy bear or a panda. */
 export function cub(o: Cub): Model {
-  const [w, h] = o.head as [number, number];
-  const limbs = o.coat === 'patches' ? o.second : o.color;
-  const light = o.coat === 'patches' ? o.color : o.second;
-  const pieces: Piece[] = [];
-  const both = { mirror: 'x' as const };
-  const y = (o.pose === 'ape' ? 0.42 : 0.62) + h / 2; // the middle of the head
-  if (o.tail === 'bushy') pieces.push(strip('tail', o.color, [[0.7, -1.3, -0.2], [1.6, -1.1, -0.2], [1.8, -0.2, -0.2], [1.5, 0.6, -0.2]], [0.36, 0.62, 0.7, 0.4], { move: swing([0.7, -1.3], 6) }), blob('tail tip', o.second, [1.46, 0.66, -0.2], [0.5, 0.56], 20, { move: swing([0.7, -1.3], 6) }));
-  if (o.tail === 'thin' || o.tail === 'curl') { const line: Point[] = [[0.6, -1.35, -0.2], [1.5, -1.3, -0.2], [1.76, -0.5, -0.2], [1.6, 0.2, -0.2], ...(o.tail === 'curl' ? [[1.85, 0.5, -0.2], [2.14, 0.24, -0.2]] as Point[] : [])]; pieces.push(strip('tail', o.color, line, line.map((_, i) => 0.28 - 0.02 * i), { move: swing([0.6, -1.35], 6) })); }
-  const inner = light === o.color ? shade(o.color, 0.65) : light;
-  const ear = (at: Point, size: Point, hole: number, turn = 0, color = limbs) => pieces.push(blob('ears', color, at, size, turn, both), ...(hole ? [blob('inner ears', inner, at, [size[0] * hole, size[1] * hole], turn, { ...both, weight: 1.2 })] : []));
-  switch (o.ears) {
-    case 'round': ear([w * 0.38, y + h * 0.4], [w * 0.38, w * 0.38], o.coat === 'patches' ? 0 : 0.56); break;
-    case 'small': ear([w * 0.36, y + h * 0.42], [w * 0.24, w * 0.26], 0, -20); break;
-    case 'side': ear([w * 0.52, y], [w * 0.32, w * 0.36], 0.56, 0, o.color); break;
-    case 'big': ear([w * 0.56, y + h * 0.28], [w * 0.54, w * 0.54], 0.62, 0, o.color); break;
-    case 'pointed': pieces.push(panel('ears', o.color, [[w * 0.08, y + h * 0.42], [w * 0.4, y + h * 0.96], [w * 0.49, y + h * 0.12]], both), panel('inner ears', light, [[w * 0.21, y + h * 0.5], [w * 0.37, y + h * 0.79], [w * 0.41, y + h * 0.34]], { ...both, weight: 1.2 })); break;
-    case 'long': ear([w * 0.24, y + h * 0.96], [w * 0.26, h * 1.1], 0, -8, o.color), pieces.push(blob('inner ears', inner, [w * 0.24, y + h * 0.96], [w * 0.13, h * 0.8], -8, { ...both, weight: 1.2 })); break;
-  }
-  const ape = o.pose === 'ape'; // on its fists, with huge shoulders
-  const stands = o.pose === 'stand' || o.pose === 'hug';
-  if (stands) pieces.push(blob('feet', limbs, [0.6, -2.02], [0.86, 0.44], 0, both), strip('legs', limbs, [[0.46, -1.0], [0.52, -1.92]], [0.76, 0.68], both));
-  if (ape) pieces.push(blob('feet', limbs, [0.62, -1.76], [0.8, 0.4], 0, both), strip('legs', limbs, [[0.5, -1.0], [0.62, -1.68]], [0.86, 0.7], both), smooth('body', o.color, [[0, 1.0], [0.8, 0.96], [1.36, 0.5], [1.3, -0.1], [0.98, -0.8], [0.72, -1.3], [0, -1.42], [-0.72, -1.3], [-0.98, -0.8], [-1.3, -0.1], [-1.36, 0.5], [-0.8, 0.96]]), smooth('chest', o.second, [[0, 0.3], [0.7, 0.42], [0.92, 0.02], [0.5, -0.36], [0, -0.44], [-0.5, -0.36], [-0.92, 0.02], [-0.7, 0.42]]));
-  else pieces.push(smooth('body', o.color, [[0, 0.7], [0.6, 0.5], [0.94, -0.1], [1.04, -0.76], [0.8, -1.4], [0, -1.62], [-0.8, -1.4], [-1.04, -0.76], [-0.94, -0.1], [-0.6, 0.5]]));
-  if (o.coat === 'belly' && !ape) pieces.push(blob('belly', o.second, [0, -0.66], [1.32, 1.5], 0, { weight: 1.05 }));
-  if (o.coat === 'stripes') for (const k of [0.16, -0.24, -0.64, -1.04]) pieces.push(smooth('stripe', o.second, [[0.9, k + 0.04], [0.34, k - 0.1], [0.86, k - 0.16]], { ...both, weight: 1.2 }));
-  if (!stands && !ape) pieces.push(blob('legs', limbs, [0.78, -1.2], [1.0, 0.86], -24, both), blob('paws', limbs, [1.08, -1.46], [0.9, 0.9], 0, both), blob('pads', o.coat === 'patches' ? shade(o.second, 0.65) : light, [1.1, -1.5], [0.46, 0.42], 0, { ...both, weight: 1.2 }));
-  // The arms: hanging, waving, or stretched out for a hug.
-  const left: Point[] = ape ? [[1.02, 0.42], [1.72, -0.5], [1.6, -1.66]] : o.pose === 'hug' ? [[0.76, 0.16], [1.4, 0.16], [1.96, 0.5]] : [[0.74, 0.16], [1.2, -0.3], [1.02, -0.8]];
-  const up: Point[] = [[0.76, 0.16, 0.2], [1.5, 0.34, 0.2], [1.84, 1.06, 0.2]];
-  const right: Point[] = o.pose === 'wave' || o.pose === 'cheer' ? up : left;
-  const wide = ape ? [0.86, 0.78, 0.66] : [0.56, 0.56, 0.5];
-  if (ape) pieces.push(blob('fists', shade(o.second, 0.8), [1.54, -1.76], [0.84, 0.46], 0, both));
-  if (o.pose === 'cheer') pieces.push(strip('arms', limbs, up, wide, { ...both, move: swing([0.8, 0.16, 0], 8) }));
-  else if (right === left) pieces.push(strip('arms', limbs, left, wide, both));
-  else pieces.push(strip('arm', limbs, left.map(([a, b]): Point => [-a, b]), wide), strip('arm', limbs, right, wide, { move: swing([0.8, 0.16, 0], 10) }));
-  if (o.ears === 'floppy') pieces.push(smooth('head', o.color, headShape(w, h, y)), smooth('ears', shade(o.second, 0.85), [[w * 0.3, y + h * 0.46], [w * 0.5, y + h * 0.42], [w * 0.68, y], [w * 0.64, y - h * 0.38], [w * 0.48, y - h * 0.42], [w * 0.42, y - h * 0.06]], both));
-  else pieces.push(smooth('head', o.color, headShape(w, h, y)));
-
-  // The face
-  const dot = (name: string, color: string, [a, b]: Point, size: Point, extra: Extra = {}, turn = 0) => pieces.push(blob(name, color, [a * w, y + b * h], [size[0] * w, size[1] * h], turn, { weight: 1.3, ...extra }));
-  const line = (name: string, color: string, spots: readonly Point[], extra: Extra = {}) => pieces.push(tube(name, color, spots.map(([a, b]): Point => [a * w, y + b * h]), 0.04, 0.04, { weight: 1.6, ...extra }));
-  if (o.coat === 'patches') dot('eye patches', o.second, [0.21, 0.06], [0.27, 0.36], both, 28);
-  if (o.coat === 'stripes') pieces.push(...[[0, 0.42, 0.24], [0.13, 0.4, 0.2], [-0.13, 0.4, 0.2]].map(([a, b, c]) => panel('stripe', o.second, [[(a! - 0.035) * w, y + b! * h], [(a! + 0.035) * w, y + b! * h], [a! * w * 0.8, y + (b! - c!) * h]], { weight: 1.4 })), smooth('cheek stripe', o.second, [[w * 0.47, y + h * 0.04], [w * 0.3, y - h * 0.04], [w * 0.45, y - h * 0.08]], { ...both, weight: 1.4 }));
-  const eyes = o.coat === 'patches' ? 'white' : o.accent;
-  if (o.mood === 'sleepy') line('eyes', eyes, [[0.13, 0.11], [0.2, 0.05], [0.27, 0.11]], both);
-  else {
-    if (o.mood === 'surprised') dot('eye whites', 'white', [0.2, 0.1], [0.19, 0.24], both);
-    dot('eyes', eyes, [0.2, 0.1], o.mood === 'surprised' || o.coat === 'patches' ? [0.1, 0.12] : [0.12, 0.16], both);
-    if (o.coat !== 'patches') dot('shine', 'white', [0.215, 0.135], [0.04, 0.045], both);
-  }
-  if (o.mood === 'angry') line('brows', eyes, [[0.08, 0.19], [0.3, 0.31]], both);
-  if (o.mood === 'sad') line('brows', eyes, [[0.09, 0.31], [0.29, 0.22]], both), dot('tear', 'cyan', [0.25, -0.08], [0.09, 0.15]);
-  const low = -0.18;
-  if (o.nose === 'muzzle') dot('muzzle', light, [0, low], [0.44, 0.38]);
-  if (o.nose === 'pig') dot('snout', o.second, [0, low + 0.04], [0.38, 0.29]), dot('nostrils', o.accent, [0.075, low + 0.04], [0.08, 0.12], both);
-  if (o.nose === 'big') dot('nose', o.accent, [0, low + 0.06], [0.24, 0.38]);
-  if (o.nose === 'muzzle' || o.nose === 'dot') pieces.push(smooth('nose', o.accent, [[-w * 0.08, y + (low + 0.14) * h], [0, y + (low + 0.155) * h], [w * 0.08, y + (low + 0.14) * h], [0, y + (low + 0.03) * h]], { weight: 1.4 }));
-  if (o.nose === 'beak') pieces.push(panel('beak', 'orange', [[-w * 0.17, y + (low + 0.08) * h], [0, y + (low + 0.19) * h], [w * 0.17, y + (low + 0.08) * h], [0, y + (low - 0.12) * h]], { weight: 1.4 }));
-  else if (o.nose !== 'none') {
-    const m = o.nose === 'big' ? low - 0.18 : o.nose === 'pig' ? low - 0.17 : low - 0.05;
-    if (o.mood === 'surprised') dot('mouth', 'red', [0, m - 0.04], [0.11, 0.14]);
-    else if (o.mood === 'sad' || o.mood === 'angry') line('mouth', 'red', [[-0.1, m - 0.07], [0, m - 0.01], [0.1, m - 0.07]]);
-    else line('mouth', 'red', [[-0.12, m + 0.01], [0, m - 0.06], [0.12, m + 0.01]]);
-  }
-  const paw = right.at(-1)!;
-  return { pieces, head: { at: [0, y + h * 0.5 - w * 0.36, 0], size: w * 0.8 }, back: [0, 0.4, 0], hand: [paw[0], paw[1], paw[2] ?? 0] as Vec3, ground: stands ? -2.24 : ape ? -1.98 : -1.91 };
+  const plain = ['black', 'brown', 'white', 'rose', 'pink', o.color].includes(o.accent);
+  return front({
+    seat: o.pose === 'ape' ? 'ape' : o.pose === 'stand' || o.pose === 'hug' ? 'stand' : 'plush',
+    arms: o.pose === 'wave' || o.pose === 'hug' || o.pose === 'cheer' ? o.pose : 'down',
+    mood: o.mood,
+    ears: o.ears,
+    horns: 'none',
+    mane: 'none',
+    coat: o.coat,
+    nose: o.nose,
+    tail: o.tail,
+    head: o.head as [number, number],
+    neck: 0,
+    bulk: 1,
+    eyes: plain ? '' : o.accent,
+    whiskers: o.ears === 'pointed' && o.nose === 'dot',
+    tongue: o.ears === 'floppy',
+    color: o.color,
+    second: o.second,
+    light: o.coat === 'stripes' ? (o.color === 'white' ? 'silver' : 'white') : o.second,
+    accent: plain ? o.accent : 'black',
+  });
 }
-const headShape = (w: number, h: number, y: number): Point[] => ([[0, 0.5], [0.3, 0.43], [0.48, 0.14], [0.47, -0.16], [0.28, -0.44], [0, -0.5], [-0.28, -0.44], [-0.47, -0.16], [-0.48, 0.14], [-0.3, 0.43]] as const).map(([x, v]): Point => [x * w, y + v * h]);

@@ -135,7 +135,7 @@ export function readable(title: string, recipe: string, library: Library): strin
 
 const MOOD = new Set(Object.values(MOODS).flat().flatMap((says) => says.split(' ')).filter((word) => !['look', 'fall', 'in'].includes(word)));
 /** "The dentist" with everything that the recipe says about it: "the dentist, red, holding balloon" is a person with a red shirt and a balloon. */
-function spelledOut(line: Line, library: Library): Line[] | undefined {
+export function spelledOut(line: Line, library: Library): Line[] | undefined {
   const own = library.named(line.kind.slice(4));
   const said = own && readable(own.names[0]!, own.recipe, library);
   if (!said || said.startsWith('the ')) return undefined; // it is only a drawing

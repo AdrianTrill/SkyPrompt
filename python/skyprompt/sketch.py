@@ -8,15 +8,25 @@ from string import ascii_uppercase
 
 import numpy as np
 
-from skyprompt.core import Formation
+from skyprompt.core import Formation, Points
 from skyprompt.shape import Shape
 
 LETTERS = (
     ascii_uppercase + "abcdefghijklmnopqrstuvwxyz0123456789+#"
 )  # one for every entry of the largest shape
 WIDTH = 66  # characters
-SEEN = 0.35  # drones darker than this are behind something
+SEEN = 0.12  # drones darker than this are behind something
 TOUCHING = 3  # parts look connected if their drones are this close, compared with neighbouring drones
+
+
+def as_seen(spots: Points) -> Points:
+    """x and y of every drone on the plane at the back of the shape, as the audience sees it. The core moves
+    drones towards the audience to give a drawing its depth, so it looks right from there, and only from
+    there. web/src/view.ts does the same."""
+    eye, away = 5, 3  # metres above the water, and the distance compared with the height of the shape
+    distance = away * max(float(spots[:, 1].max()), eye)
+    near = distance / (distance - (spots[:, 2] - spots[:, 2].min()))
+    return np.column_stack([spots[:, 0] * near, eye + (spots[:, 1] - eye) * near]).astype(np.float32)
 
 
 def _names(shape: Shape) -> list[str]:
@@ -25,7 +35,7 @@ def _names(shape: Shape) -> list[str]:
 
 def drawing(shape: Shape, formation: Formation) -> str:
     """The audience's view. A character is about twice as high as it is wide."""
-    spots, seen = formation.spots, formation.lights > SEEN
+    spots, seen = as_seen(formation.spots), formation.lights > SEEN
     low, high = spots.min(axis=0), spots.max(axis=0)
     size = max(float(high[0] - low[0]), float(high[1] - low[1]) / 0.9)
     cell = size / WIDTH
@@ -51,7 +61,7 @@ def islands(shape: Shape, formation: Formation) -> list[list[int]]:
     """Groups of parts that the audience sees connected, the largest first. More than one means that
     something floats. Depth doesn't count: a wing a little in front of the body looks connected."""
     count = len(shape.parts)
-    flat = formation.spots[:, :2]
+    flat = as_seen(formation.spots)
     apart = np.linalg.norm(flat[:, None] - flat[None], axis=2)
     np.fill_diagonal(apart, np.inf)
     members = [np.flatnonzero(formation.part_of == i) for i in range(count)]
@@ -72,11 +82,12 @@ def islands(shape: Shape, formation: Formation) -> list[list[int]]:
 
 
 def facts(shape: Shape, formation: Formation) -> list[str]:
-    names, spots = _names(shape), formation.spots
+    names, spots = _names(shape), as_seen(formation.spots)
     low, high = spots.min(axis=0), spots.max(axis=0)
-    width, height, depth = (float(v) for v in high - low)
+    width, height = (float(v) for v in high - low)
+    _, tall, depth = (float(v) for v in np.ptp(formation.spots, axis=0))
     whole = max(width, height)
-    if height < 0.02 * whole:
+    if tall < 0.02 * whole:
         lines = ["The whole shape is flat like a line for the audience, because it lies in x and z."]
     else:
         ratio = f"{width / height:.1f} times as wide as high"

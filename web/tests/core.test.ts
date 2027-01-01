@@ -60,11 +60,12 @@ describe('a whole show in the browser build', () => {
         { kind: 'ring', at: [0, 0, 0], axis: [0, 0, 1], radius: 1, thickness: 0.25, color: '#ffffff', share: 2, move: { type: 'spin', axis: [0, 0, 1], pivot: [0, 0, 0], turns: 1 } },
         { kind: 'ball', at: [2.5, 0.5, 0], size: [1.5, 1, 0.75], color: '#ffffff', share: 1 },
         { kind: 'tube', from: [1, 0, 0.5], to: [2, 0.5, 0.25], radius: 0.125, color: '#ffffff', share: 1 },
+        { kind: 'panel', corners: [[-1.75, 0.75, 0.25], [-0.25, 0.75, 0.25], [-0.25, 2.25, 0.25], [-1.75, 2.25, 0.25]], color: '#ffffff', share: 1 },
       ],
     });
     let hash = 2166136261;
     for (const byte of new Uint8Array(planner.form(500, shape)!.spots.buffer)) hash = Math.imul(hash ^ byte, 16777619);
-    expect(hash >>> 0).toBe(894448000);
+    expect(hash >>> 0).toBe(1337794872);
   });
 
   it('counts what goes wrong without the planner', () => {

@@ -4,6 +4,7 @@
 // It also writes down what the small model is asked. With "unseen" at the end, everything that contains one of the
 // prompts is taken out of the library first. Then this shows what happens to things that nobody has drawn before.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dressed } from '../src/match/cast.ts';
 import { decide } from '../src/match/decide.ts';
 import { Library } from '../src/match/library.ts';
 import { knownIn, plainName, question } from '../src/match/question.ts';
@@ -27,7 +28,8 @@ async function closest(text: string) {
 mkdirSync(folder, { recursive: true });
 for (const { id, text } of prompts) {
   const order = await closest(text);
-  const found = await decide(text, library, () => Promise.resolve(order[0]));
+  const known = dressed(library.answer(text), library);
+  const found = known?.exact ? known : await decide(text, library, () => Promise.resolve(order[0]));
   console.log(`${text}: ${found ? `${found.title}${found.exact ? '' : ' (closest)'}` : 'nothing'}`);
   const near = order.filter(({ alike }) => alike >= 0.5).flatMap(({ entry }) => plainName(library, entry) ?? []);
   const made = {

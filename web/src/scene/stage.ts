@@ -8,6 +8,7 @@ import { Pilot, type Stick } from './pilot';
 
 const EYE = 5; // metres above the water
 const FLOOR = 30; // metres between the water and the lowest drone
+const FIELD = 40; // degrees that the camera sees from top to bottom on a wide screen
 const TEXT_BOX = 0.16; // of the height
 const LAMP = 0.6; // metres, the radius of a drone's light
 const MIRRORED_LAMP = 0.38; // smaller, because the waves stretch it, and phones have to paint all that
@@ -56,6 +57,8 @@ export class Stage {
   private readonly pitch = new Glide(0.1);
   private readonly middle = new Glide(40);
   private readonly turn = new Glide(0);
+  /** Whether the visitor has found out that one can walk around a shape. */
+  turned = false;
   private readonly zoom = new Glide(1);
   private pixelRatio = Math.min(devicePixelRatio, 2);
   private slowFrames = 0;
@@ -146,6 +149,7 @@ export class Stage {
       for (let k = 0; k < 3; k++) to[i + k] = BRIGHT * linear(plan.colors[i + k]!) * plan.lights[i / 3]!;
     }
     const first = !this.box;
+    this.turn.goal = Math.round(this.turn.value / (2 * Math.PI)) * 2 * Math.PI; // everybody sees a new shape from the front first
     this.box = { bottom, top, spots: plan.spots };
     this.frame();
     if (first) {
@@ -204,49 +208,57 @@ export class Stage {
   private frame(): void {
     const { camera, box } = this;
     if (!box) return;
+    if (this.photo?.plain) this.lens(FIELD);
     const slope = Math.tan((camera.fov * Math.PI) / 360);
-    if (this.photo?.plain) {
-      // Fill the picture, seen from where the audience stands.
-      [this.distance.goal, this.pitch.goal] = this.closestView((low, high) => (Math.atan(low) + Math.atan(high)) / 2, 0.9);
-      return;
-    }
     const horizon = Math.max(-0.35, Math.min(0.62, 1 - 2 * this.covered - 0.2)); // below the middle, as a share of half the height
     const highest = 0.83;
     // From the water's edge, the shape's top must stay below the upper edge of the screen and its
     // width between the sides.
     const pitch = Math.atan(horizon * slope);
-    [this.distance.goal] = this.closestView(() => pitch, highest);
+    if (this.photo?.plain) {
+      // From where the audience stands, with a lens that makes the shape fill the picture.
+      this.distance.goal = this.closestView(pitch, highest, 1.6);
+      const { low, high, side } = this.angles(this.distance.goal)!;
+      this.pitch.goal = (Math.atan(low) + Math.atan(high)) / 2;
+      const half = Math.max(Math.tan(Math.atan(high) - this.pitch.goal), side / Math.cos(this.pitch.goal) / camera.aspect) / 0.9;
+      this.lens((Math.atan(half) * 360) / Math.PI);
+      return;
+    }
+    this.distance.goal = this.closestView(pitch, highest, camera.aspect);
     this.middle.goal = (Math.max(box.bottom, FLOOR / 2) + box.top) / 2;
     // On a tall screen the shape would sit too low, so look down a little.
     const centre = Math.atan((this.middle.goal - EYE) / this.distance.goal);
     this.pitch.goal = Math.min(pitch, centre - Math.atan(0.12 * slope));
   }
 
-  /** The smallest distance from which all drones stay within a share of the screen. The pitch may
-   * depend on how steeply the audience looks at the lowest and the highest drone. */
-  private closestView(pitchFor: (low: number, high: number) => number, share: number): [number, number] {
+  /** The smallest distance from which all drones stay within a share of the screen. */
+  private closestView(pitch: number, share: number, aspect: number): number {
     const slope = Math.tan((this.camera.fov * Math.PI) / 360);
-    const spots = this.box!.spots;
-    let [near, far, pitch] = [40, 3000, 0];
+    let [near, far] = [40, 3000];
     for (let step = 0; step < 18; step++) {
       const distance = (near + far) / 2;
-      let [low, high, side] = [Infinity, -Infinity, 0];
-      let inFront = true;
-      for (let i = 0; i < spots.length; i += 3) {
-        const away = distance - spots[i + 2]!;
-        if (away < 5) inFront = false;
-        const steep = (spots[i + 1]! - EYE) / away;
-        if (steep < low) low = steep;
-        if (steep > high) high = steep;
-        side = Math.max(side, Math.abs(spots[i]!) / away);
-      }
-      pitch = pitchFor(low, high);
+      const seen = this.angles(distance);
       const up = (steep: number) => Math.tan(Math.atan(steep) - pitch) / (share * slope);
-      const fits = inFront && up(high) < 1 && up(low) > -1 && side / Math.cos(pitch) < 0.93 * share * slope * this.camera.aspect * (1 - this.side.goal);
+      const fits = seen && up(seen.high) < 1 && up(seen.low) > -1 && seen.side / Math.cos(pitch) < 0.93 * share * slope * aspect * (1 - this.side.goal);
       if (fits) far = distance;
       else near = distance;
     }
-    return [far, pitch];
+    return far;
+  }
+
+  /** How steeply the audience looks at the lowest and the highest drone, and how far to the side, or null if it is too close. */
+  private angles(distance: number): { low: number; high: number; side: number } | null {
+    const spots = this.box!.spots;
+    let [low, high, side] = [Infinity, -Infinity, 0];
+    for (let i = 0; i < spots.length; i += 3) {
+      const away = distance - spots[i + 2]!;
+      if (away < 5) return null;
+      const steep = (spots[i + 1]! - EYE) / away;
+      if (steep < low) low = steep;
+      if (steep > high) high = steep;
+      side = Math.max(side, Math.abs(spots[i]!) / away);
+    }
+    return { low, high, side };
   }
 
   /** Drones that nearly crashed flash, and stay red until all have arrived. */
@@ -429,15 +441,19 @@ export class Stage {
     this.renderer.setPixelRatio(this.pixelRatio);
     this.renderer.setSize(width, height, false);
     this.camera.aspect = width / height;
-    this.camera.fov = width < height ? 52 : 40;
+    this.lake.resize(width * this.pixelRatio, height * this.pixelRatio);
+    this.lens(width < height ? 52 : FIELD);
+    this.drones.leastPixels.value = 1.3 * this.pixelRatio;
+    this.frame();
+  }
+
+  /** How much the camera sees from top to bottom, in degrees. */
+  private lens(field: number): void {
+    this.camera.fov = field;
     this.camera.updateProjectionMatrix();
-    const [across, down] = [width * this.pixelRatio, height * this.pixelRatio];
-    this.lake.resize(across, down);
-    const focal = down / 2 / Math.tan((this.camera.fov * Math.PI) / 360);
+    const focal = (innerHeight * this.pixelRatio) / 2 / Math.tan((field * Math.PI) / 360);
     this.drones.focal.value = focal;
     this.lake.setFocal(focal);
-    for (const lights of [this.drones]) lights.leastPixels.value = 1.3 * this.pixelRatio;
-    this.frame();
   }
 
   /** Slow graphics get fewer pixels, so that phones stay smooth. */
@@ -467,7 +483,7 @@ export class Stage {
       if (last === null) return;
       const [right, down] = [(event.clientX - last.x) / innerWidth, (event.clientY - last.y) / innerHeight];
       if (this.pilot) this.pilot.look(right * 3, down * 2);
-      else if (this.rider === null) this.turn.goal -= right * 3;
+      else if (this.rider === null) (this.turn.goal -= right * 3), (this.turned ||= Math.abs(this.turn.goal) > 0.3);
       else (this.seat.turn -= right * 4), (this.seat.lift = Math.max(-0.9, Math.min(1.2, this.seat.lift + down * 3)));
       last = { x: event.clientX, y: event.clientY };
     });

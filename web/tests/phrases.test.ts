@@ -28,10 +28,10 @@ describe('phrases', () => {
 
   it('mean what they say', () => {
     const size = (recipe: string, name: string) => { const { left, right, low, high } = where(recipe, name); return [right - left, high - low] as const; };
-    const [short, long] = [size('animal, short legs', 'near front leg')[1] / size('animal, short legs', 'body')[1], size('animal, towering legs', 'near front leg')[1] / size('animal, towering legs', 'body')[1]];
+    const [short, long] = [...['short', 'towering'].map((legs) => size(`animal, walking, ${legs} legs`, 'near front leg')[1] / size(`animal, walking, ${legs} legs`, 'body')[1])] as [number, number];
     expect(long).toBeGreaterThan(2 * short);
     // Stripes on the body, and on the near legs.
-    const tiger = cook('x', 'animal, orange body, black stripes').parts;
+    const tiger = cook('x', 'animal, walking, orange body, black stripes').parts;
     expect(tiger.some((part) => part.name === 'stripes')).toBe(true);
     expect(tiger.filter((part) => part.name === 'leg stripe').length).toBeGreaterThan(4);
     expect(cook('x', 'person, green shirt, long red hair').parts.find((part) => part.name === 'hair')!.color).toBe('#ff3b30');

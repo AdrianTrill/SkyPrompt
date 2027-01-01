@@ -125,6 +125,26 @@ class Film:
         self.page.mouse.click(*to)
         self._mouse = to
 
+    def drag(self, share: float, seconds: float) -> None:
+        """Walks around the shape by dragging the sky to the side, by a share of the page's width."""
+        size = self.page.viewport_size
+        assert size
+        start, y, count = (
+            self._mouse[0] or size["width"] / 2,
+            size["height"] * 0.42,
+            round(seconds * self.fps),
+        )
+        if not any(self._mouse):
+            self.page.mouse.move(start, y)
+            self.page.mouse.down()
+        for i in range(1, count + 1):
+            k = (i / count) ** 2 * (3 - 2 * i / count)
+            x = start + share * size["width"] * k
+            self.page.evaluate(POINT, [x, y])
+            self.page.mouse.move(x, y)
+            self.frame()
+        self._mouse = (x, y)
+
     def hide_mouse(self) -> None:
         self.page.evaluate("document.getElementById('film-mouse').style.opacity = 0")
         self._mouse = (0.0, 0.0)
@@ -163,15 +183,19 @@ def story(film: Film) -> None:
     film.wait(0.8)
     film.type("a cat with a crown on a skateboard")
     film.until_there("skateboard")
+    film.drag(0.3, 1.1)  # walk around it
+    film.wait(0.4)
+    film.drag(-0.3, 0.9)
+    film.page.mouse.up()
     film.type("add a moon above it")
-    film.wait(2)
+    film.wait(1.6)
     film.click(".tools button:first-child", 0.6)  # ride along
     film.hide_mouse()
-    film.wait(2.8)
+    film.wait(2)
     keys.down("ArrowUp")  # and fly a drone of one's own: back out of the show, right through it, and around
     film.wait(0.2)
     keys.up("ArrowUp")
-    film.wait(2)
+    film.wait(1.8)
     film.arrivals.append(film.seconds)
     keys.down("ArrowUp")
     film.wait(3.4)

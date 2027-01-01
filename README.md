@@ -6,7 +6,7 @@
 
 [![2,000 drones form a dragon, and a cat with a crown on a skateboard. Somebody flies through them with a drone of their own. Without the planner they nearly crash and turn red](docs/show.webp)](https://adriantrill.github.io/SkyPrompt/)
 
-[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (34 seconds, 1.5 times faster than on the page)
+[Watch it with sound](https://adriantrill.github.io/SkyPrompt/skyprompt.mp4) (37 seconds, 1.5 times faster than on the page)
 
 There is nothing to install and no server: everything runs in your browser. Try
 
@@ -16,6 +16,7 @@ There is nothing to install and no server: everything runs in your browser. Try
 - `"marry me"`: text in quotes is written in the sky
 - a picture: drop your logo on the page
 - [the gallery](https://adriantrill.github.io/SkyPrompt/gallery/) with nearly 10,000 shapes
+- **Walk around it**: drag the sky. Everything has depth
 - **Ride along**: click on a drone. Then press an arrow key, and you fly it yourself, out of the show, through it and around it
 - [the quiz](https://adriantrill.github.io/SkyPrompt/quiz/): ten secret shapes. How many do your friends recognize?
 - the **planner** switch: the planner decides which drone takes which place, so that no two ever meet on the way. Without it,
@@ -64,7 +65,8 @@ balls, tubes and flat outlines                the parts
    into balls, tubes, cones, rings and flat outlines. Recipes and parts are data, never code, and every number is checked
    against strict limits. So a link from a stranger can't run anything.
 3. **Parts become 2,000 places.** The [C++ core](core/src/formation.cpp) spreads the drones evenly, at least 2.2 m apart
-   at every moment of the movement. Where a turning wheel needs room, other parts give way.
+   at every moment of the movement. Where a turning wheel needs room, other parts give way. Then every drawing
+   [gets a body](core/src/relief.cpp): it bulges towards the audience, and looks the same from the shore.
 4. **The planner decides who flies where**, so that the total squared distance is as small as possible. This is exact,
    and every plan carries a proof that no other plan is shorter. By the CAPT theorem ([Turpin, Michael and Kumar,
    2014](https://doi.org/10.1177/0278364913515307)), drones that start and land 2.2 m apart then stay at least 1.55 m
@@ -77,12 +79,12 @@ page plays it at 5 times real speed, and one click switches to real speed.
 
 ## How it got better
 
-![Fourteen shapes, before and after](docs/progress/one-by-one.jpg)
+![A cat, a lion, an elephant and eleven more, before and after](docs/progress/depth.jpg)
 
 First a large language model wrote every coordinate of a shape itself. It got better with better instructions, but it
 can't see, so heads got lost and legs floated. Now the coordinates come from kits, and a recipe only says what to build. Photos of
-real shows brought bright edges, soft insides and dark gaps. In the latest step, in the picture above, more than 80 of nearly
-1,200 hand-drawn things were drawn again.
+real shows brought bright edges, soft insides and dark gaps, and more than 80 of nearly 1,200 hand-drawn things were drawn again. In the
+latest step, in the picture above, flat drawings became bodies with depth, and animals turned around to look at you.
 [All stages with their original pictures, and what did not help](docs/progress/README.md)
 
 ## Measured
@@ -132,6 +134,8 @@ sure it is that the picture clearly shows the wish. Nothing near these 100 wishe
 - **Talking cost nothing that I can measure.** Before it learned about remarks, the AI reached [82 of 100](results/final-1.json). Now 9 other wishes are
   recognized and 13 are not. A difference like that comes by chance alone in half of all cases, and 360 more wishes are drawn equally well by
   both. So I kept the version that people can talk to.
+- **Since then the page got better at drawing.** Known animals and people now play the parts that the AI writes, and everything has depth. These
+  numbers are from before that.
 - **It is weakest at single things that it has never seen,** because it knows much less about the world than a large model.
 - **The library doesn't need it.** Without the AI the page shows known shapes, puts them together, or finds the closest one.
 

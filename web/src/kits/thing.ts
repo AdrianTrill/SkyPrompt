@@ -131,9 +131,10 @@ export function readShort(lines: readonly string[], below = false): Model {
   return KITS[name]!.build(readOptions(name, words) as never);
 }
 
-const POSES: Readonly<Record<string, string>> = { ...Object.fromEntries(Object.entries(DOING).map(([pose, word]) => [word, pose])), rearing: 'rear', grazing: 'graze', howling: 'howl', kneeling: 'kneel', flying: 'fly', pointing: 'point', thinking: 'think', climbing: 'climb', punching: 'punch', praying: 'pray', lifting: 'lift', riding: 'ride', pushing: 'push', saluting: 'salute' };
+const POSES: Readonly<Record<string, string>> = { ...Object.fromEntries(Object.entries(DOING).map(([pose, word]) => [word, pose])), rearing: 'rear', grazing: 'graze', reaching: 'hold', howling: 'howl', kneeling: 'kneel', flying: 'fly', pointing: 'point', thinking: 'think', climbing: 'climb', punching: 'punch', praying: 'pray', lifting: 'lift', riding: 'ride', pushing: 'push', saluting: 'salute' };
 
-export const POSE_WORDS = Object.keys(POSES);
+/** What the small model may say about somebody from the library. */
+export const POSE_WORDS = Object.keys(POSES).filter((word) => word !== 'reaching');
 
 /** A shape of the library, perhaps in another color or pose. Colors and poses that it doesn't have are left out. */
 function readKnown(name: string, phrases: readonly string[], known: Known): [Model, rest: string[]] {

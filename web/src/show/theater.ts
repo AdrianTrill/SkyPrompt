@@ -8,6 +8,7 @@ import { Model, canRun, modelAddress } from '../designer/model.ts';
 import { DesignProblem, design } from '../live';
 import { followUp, inDetail, inOne, isRemark, readable } from '../match/change.ts';
 import type { IdeasReply, IdeasRequest } from '../match/ideas.worker.ts';
+import { cast, dressed } from '../match/cast.ts';
 import { decide } from '../match/decide.ts';
 import { greeting } from '../match/greetings.ts';
 import { Library, type Entry } from '../match/library.ts';
@@ -152,7 +153,7 @@ export class Theater {
       this.stage.top = this.speed === 1 ? REAL_SPEED : OWN_SPEED[0] + (OWN_SPEED[1] - OWN_SPEED[0]) * Math.min(1, this.ahead / 3);
       this.stage.draw(this.show.positions, this.show.flying ? this.show.flown : 1, seconds);
       this.clip?.frame();
-      if (flying && !this.show.flying) this.sound?.arrive();
+      if (flying && !this.show.flying) this.arrive();
       this.listen(played);
       if (now - measured > 90) {
         measured = now;
@@ -167,6 +168,15 @@ export class Theater {
       requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
+  }
+
+  private hinted = false;
+  private arrive(): void {
+    this.sound?.arrive();
+    const { aboard, note } = getState();
+    if (!this.touched || this.hinted || this.stage.turned || aboard !== null || note) return;
+    this.hinted = true;
+    setState({ note: `${matchMedia('(pointer: coarse)').matches ? 'Swipe' : 'Drag'} to walk around it` });
   }
 
   // --- on board, sound and clips ---
@@ -308,7 +318,7 @@ export class Theater {
     const canDesign = getState().ai !== 'none';
     const wished = this.wished;
     const signal = this.newWish();
-    const known = this.library.answer(input);
+    const known = dressed(this.library.answer(input), this.library);
     if (follow === 'again' && now && canDesign) return this.model ? this.think(now.title, signal, undefined, DARING, now.recipe) : this.offer(input);
     const remark = now !== undefined && wished && !known?.exact && isRemark(input, `${now.title} ${now.recipe}`);
     if (now && (remark || (follow === 'change' && (wished || !known?.exact)))) {
@@ -427,7 +437,7 @@ export class Theater {
           setState({ idea, message: '', ...(shape && { sketch: shape }) });
         });
         if (signal.aborted) return;
-        const { idea, recipe } = readAnswer(text, known, wish);
+        const { idea, recipe } = this.read(text, wish);
         if (recipe === there || recipe === not) continue;
         setState({ idea, sketch: cook('sketch', recipe, known) });
         const changed = now !== undefined && /^now\b/.test(idea);
@@ -462,6 +472,12 @@ export class Theater {
     return madeUp(`${text}\n`) ? this.write(asked, daring, { ...rules, names: false }, signal, say) : text;
   }
 
+  /** What the small model wrote, played by the actors of the library. Who is in the sky already stays as they are. */
+  private read(text: string, wish: string): Answer {
+    const { idea, recipe } = readAnswer(text, this.library.known, wish);
+    return { idea, recipe: /^now\b/.test(idea) ? recipe : cast(recipe, idea, wish, this.library) };
+  }
+
   /**
    * While the drones show the first idea, the model draws a few more, and a small vision model looks at all of them, and at
    * the closest shape of the library. If one shows clearly better what was asked for, the drones change into it.
@@ -476,7 +492,7 @@ export class Theater {
       for (let k = 0; k < MORE[0] || (k < MORE[1] && this.rested < LOOK); k++) {
         const text = await this.write(asked, DARING[k % DARING.length]!, { names: true, now: false }, signal);
         try {
-          const answer = readAnswer(text, known, wish);
+          const answer = this.read(text, wish);
           if (ideas.every(({ recipe }) => recipe !== answer.recipe)) ideas.push({ ...answer, shape: cook('idea', answer.recipe, known) });
         } catch {
           // This one can't be drawn.

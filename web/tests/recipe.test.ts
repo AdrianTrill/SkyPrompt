@@ -52,7 +52,7 @@ describe('recipes', () => {
 
   it('puts a hat on the head and a rider on the back', () => {
     const height = (recipe: string, name: string) => { const { low, high } = bounds(cook('x', recipe).parts.filter((part) => part.name === name)); return (low + high) / 2; };
-    expect(height('cub;wears top hat', 'brim')).toBeGreaterThan(height('cub;wears top hat', 'eyes'));
+    expect(height('cub;wears top hat', 'brim')).toBeGreaterThan(height('cub;wears top hat', 'pupils'));
     expect(height('cub;on skateboard', 'wheel')).toBeLessThan(height('cub;on skateboard', 'body'));
   });
 
@@ -143,7 +143,16 @@ it('puts somebody on a broom that lies in the air, also if the small model says 
   expect(mend('person, standing, black gown\nright the broom', known)).toBe('person, standing, black gown\nright the broom');
 });
 
-it('shows how an animal feels', () => {
-  const parts = (mood: string) => cook('x', `animal, brown body${mood && `, ${mood} face`}`).parts.map(({ name }) => name);
-  expect(['sad', 'angry', 'happy', 'surprised', 'sleepy'].map((mood) => parts(mood).filter((name) => !parts('').includes(name)))).toEqual([['frown', 'tear', 'tear'], ['brow', 'gums', 'teeth'], ['smile'], ['wide eye'], ['closed eye']]);
+it('shows how an animal feels, from the side and from the front', () => {
+  for (const animal of ['animal, walking, brown body', 'animal, brown body']) {
+    const faces = ['sad', 'angry', 'happy', 'surprised', 'sleepy'].map((mood) => JSON.stringify(cook('x', `${animal}, ${mood} face`).parts));
+    expect(new Set(faces).size, animal).toBe(5);
+  }
+});
+
+it('turns whoever stands or sits to the audience, unless somebody rides on it or its neck says what it is', () => {
+  const known = (name: string) => ({ pig: 'beast ears pointed tail curly color pink', giraffe: 'beast neck 2.3 66 .17 coat spots' })[name];
+  const eyes = (recipe: string) => cook('x', recipe, known).parts.reduce((sum, part) => sum + (part.name === 'pupils' ? (part.mirror ? 2 : 1) : 0), 0);
+  expect(['the pig', 'the pig, sitting', 'animal, white body, pink belly', 'person\nleft the pig'].map(eyes)).toEqual([2, 2, 2, 2]);
+  expect(['the pig, running', 'the giraffe', 'person, riding\non the pig', 'person pose sit;on beast color pink'].map(eyes)).toEqual([0, 0, 0, 0]);
 });

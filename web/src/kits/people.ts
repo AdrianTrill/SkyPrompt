@@ -25,6 +25,13 @@ export const HATS: Record<string, (color: string) => Piece[]> = {
   turban: (c) => [ball('turban', c || 'white', [0, 0.14], [1.24, 0.84, 0.8], 0, { weight: 1.5 }), tube('fold', c ? shade(c, 0.7) : 'silver', [[-0.56, 0.02, 0.36], [0.02, 0.44, 0.44], [0.54, 0.0, 0.36]], 0.04, 0.04, { weight: 1.9 }), ball('jewel', 'red', [0, 0.18, 0.46], [0.22, 0.26, 0.1], 0, { weight: 2.2 })],
   beret: (c) => [ball('beret', c || 'red', [-0.14, 0.2], [1.36, 0.46, 0.8], 12, { weight: 1.5 }), ball('stalk', c || 'red', [-0.1, 0.48], [0.14, 0.18, 0.1], 0, { weight: 1.8 })],
   'viking helmet': () => [panel('helmet', 'silver', flat([[-0.54, -0.06], [-0.5, 0.32], [-0.22, 0.6], [0.22, 0.6], [0.5, 0.32], [0.54, -0.06]], 0.08), { weight: 1.6 }), tube('horns', 'cream', [[0.46, 0.2, 0.1], [0.92, 0.36, 0.1], [0.94, 0.9, 0.1]], 0.16, 0.03, { mirror: 'x', weight: 1.6 }), tube('rim', 'gold', [[-0.54, 0, 0.2], [0.54, 0, 0.2]], 0.06, 0.06, { weight: 1.9 })],
+  // A glass ball around the head, so an animal keeps its face.
+  'space helmet': (c) => [
+    ring('helmet', c || 'silver', [0, -0.3, 0.1], 1.04, 0.13, { weight: 1.5 }),
+    tube('shine', 'white', [118, 132, 146, 160].map((a) => toward([0, -0.3], a, 0.86, 0.1)), 0.035, 0.035, { weight: 1.7 }),
+    ball('collar', c || 'silver', [0, -1.3, 0.14], [1.5, 0.3, 0.3], 0, { weight: 1.4 }),
+    ball('light', 'red', [0, -1.3, 0.3], [0.2, 0.16, 0.1], 0, { weight: 1.8 }),
+  ],
   // The striped cloth of a pharaoh, with a snake on the forehead.
   nemes: (c) => [
     panel('cloth', c || 'gold', flat([[0.44, -0.1], [0.62, 0.0], [0.86, -0.7], [0.96, -1.3], [0.5, -1.36], [0.46, -0.7]], 0.05), { mirror: 'x', weight: 1.5 }),

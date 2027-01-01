@@ -5,6 +5,8 @@
 #include <limits>
 
 #include "drone.h"
+#include "points.h"
+#include "relief.h"
 #include "safety.h"
 
 namespace sky {
@@ -23,77 +25,6 @@ constexpr float kApart = 0.9f;             // closest pair on a surface, compare
 // steps instead of seconds, because then every computer refuses the same shapes. Of the first 377
 // designs of the language model, none needed more than a seventh of it.
 constexpr int kMostLooks = 60'000'000, kMostPairs = 60'000'000;
-
-// Sorts points into cubes, to find the ones that are near each other.
-class Grid {
- public:
-  Grid(std::span<const Vec3> points, float cell) : cell_(cell) {
-    size_t slots = 64;
-    while (slots < points.size() * 2) slots *= 2;
-    first_.assign(slots + 1, 0);
-    std::vector<Cube> cubes;
-    for (Vec3 p : points) cubes.push_back(cube(p)), first_[slot(cubes.back()) + 1]++;
-    for (size_t s = 0; s < slots; s++) first_[s + 1] += first_[s];
-    std::vector<int> next(first_.begin(), first_.end() - 1);
-    members_.resize(points.size());
-    for (size_t i = 0; i < points.size(); i++) members_[next[slot(cubes[i])]++] = {cubes[i], int(i)};
-  }
-
-  // Calls visit(j) for every point in the 27 cubes around p.
-  template <class Visit>
-  void around(Vec3 p, Visit visit) const {
-    const Cube c = cube(p);
-    for (int k = 0; k < 27; k++) look({c.x + k % 3 - 1, c.y + k / 3 % 3 - 1, c.z + k / 9 - 1}, visit);
-  }
-
-  // Calls visit(i, j) once for every pair of points in the same or neighbouring cubes.
-  template <class Visit>
-  void pairs(Visit visit) const {
-    for (const Member& me : members_)
-      for (int k = 13; k < 27; k++)  // the other 13 cubes see this pair from their side
-        look({me.cube.x + k % 3 - 1, me.cube.y + k / 3 % 3 - 1, me.cube.z + k / 9 - 1}, [&](int j) {
-          if (k > 13 || j > me.index) visit(me.index, j);
-        });
-  }
-
- private:
-  struct Cube {
-    int x, y, z;
-    bool operator==(const Cube&) const = default;
-  };
-  struct Member {
-    Cube cube;
-    int index;
-  };
-  Cube cube(Vec3 p) const {
-    return {int(std::floor(p.x / cell_)), int(std::floor(p.y / cell_)), int(std::floor(p.z / cell_))};
-  }
-  size_t slot(Cube c) const {
-    const uint32_t h = uint32_t(c.x) * 73856093u ^ uint32_t(c.y) * 19349663u ^ uint32_t(c.z) * 83492791u;
-    return (h ^ (h >> 15)) & (first_.size() - 2);
-  }
-  template <class Visit>
-  void look(Cube c, Visit visit) const {
-    const size_t s = slot(c);
-    for (int at = first_[s]; at < first_[s + 1]; at++)
-      if (members_[at].cube == c) visit(members_[at].index);
-  }
-  float cell_;
-  std::vector<Member> members_;
-  std::vector<int> first_;
-};
-
-// Evenly spread numbers between 0 and 1 (Roberts' R3 sequence).
-struct Spread {
-  float u, v, w;
-};
-Spread spread(int k) {
-  const auto part = [&](double step) {
-    const double x = 0.5 + k * step;
-    return float(x - std::floor(x));
-  };
-  return {part(0.8191725133961645), part(0.6710436067037893), part(0.5497004779019703)};
-}
 
 int most_repeats(const Formation& f) {
   int most = 1;
@@ -138,7 +69,8 @@ class Sampler {
 
   void add(std::unique_ptr<Surface> surface, const Motion& motion, float share, int entry, bool dark = false) {
     Skin& skin = skins.emplace_back();
-    skin.surface = std::move(surface), skin.motion = motion_index(motion), skin.share = share, skin.entry = entry, skin.dark = dark;
+    skin.surface = std::move(surface), skin.motion = motion_index(motion), skin.share = share, skin.entry = entry;
+    skin.dark = dark;
   }
 
   int motion_index(const Motion& motion) {
@@ -507,7 +439,7 @@ class Sampler {
   // says what something is: the edge of every part is bright, and its inside is softer. Where one part passes in front of
   // another, a dark gap follows its edge, or a leg would melt into the body behind it. The drones make up only the surface
   // of things, so what is behind another part is nearly dark, and so is the far side of a solid one.
-  float light(Vec3 p, int me, float step) const {
+  float light(Vec3 p, int me, float step, Vec3 bulging) const {
     constexpr float kFarSide = 0.05f, kHidden = 0.005f, kInside = 0.5f, kGap = 0.08f;
     const Vec3 audience = normalize({0, -0.22f, 1});  // in front, and a little lower
     const Surface& surface = *skins[me].surface;
@@ -544,7 +476,11 @@ class Sampler {
       if (!it.dark) beside = std::min(beside, gap);  // what is dark needs no gap around it
     }
     const float edge = line ? 1 : flat ? 1 - std::clamp((surface.border(p) / step - 0.45f) / 0.5f, 0.f, 1.f) : std::pow(1 - std::max(0.f, towards), 1.5f);
-    const float shine = (kInside + (1 - kInside) * edge) * (kFarSide + (1 - kFarSide) * facing);
+    // What bulges is lit from the upper left, so that it looks as round as it is.
+    const Vec3 round = flat ? bulging : normal, lamp = normalize({-0.55f, 0.7f, 0.5f});
+    const float lit = round == Vec3{} ? 0.5f : std::max(0.f, dot(round, lamp));
+    const float inside = round == Vec3{} ? kInside : 0.14f + 0.78f * lit;
+    const float shine = (inside + (0.72f + 0.28f * std::min(1.f, 2 * lit) - inside) * edge) * (kFarSide + (1 - kFarSide) * facing);
     return shine * (kGap + (1 - kGap) * std::clamp((beside / step - 0.35f) / 0.5f, 0.f, 1.f));
   }
 
@@ -570,15 +506,21 @@ class Sampler {
     Formation f;
     f.motions = motions;
     f.spots = points;
-    for (size_t i = 0; i < points.size(); i++) {
-      f.lights.push_back(light(points[i], skin_of[i], skins[skin_of[i]].spacing));
-      f.part_of.push_back(uint8_t(skins[skin_of[i]].entry));
-      f.motion_of.push_back(uint8_t(skins[skin_of[i]].motion));
-    }
+    f.motion_of.resize(points.size());
+    for (size_t i = 0; i < points.size(); i++) f.motion_of[i] = uint8_t(skins[skin_of[i]].motion);
     if (too_much()) return {};
-    // Scale the shape until the two closest drones are far enough apart.
     f.closest = closest_in_cycle(f);
     if (!(f.closest > unit * 1e-4f)) return {};
+    std::vector<Drawing> drawings;
+    for (const Skin& skin : skins) drawings.push_back({skin.surface.get(), skin.motion, skin.middle.z});
+    const std::vector<Vec3> facing = raise(f, drawings, skin_of, unit, looks_);
+    for (size_t i = 0; i < points.size(); i++) {
+      f.lights.push_back(light(points[i], skin_of[i], skins[skin_of[i]].spacing, facing[i]));
+      f.part_of.push_back(uint8_t(skins[skin_of[i]].entry));
+    }
+    if (too_much()) return {};
+    f.closest = closest_in_cycle(f);
+    // Scale the shape until the two closest drones are far enough apart.
     const float scale = kSpacing * 1.0005f / f.closest;
     Vec3 low{kInfinity, kInfinity, kInfinity}, high{-kInfinity, -kInfinity, -kInfinity};
     const int moments = 32 * most_repeats(f);

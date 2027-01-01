@@ -371,6 +371,7 @@ class Panel final : public Surface {
     q.y = 0;
     return sky::length(q - nearest_edge(q));
   }
+  Vec3 facing() const override { return frame_.y; }
 
  private:
   bool contains(Vec3 q) const {
@@ -478,6 +479,7 @@ class Mask final : public Surface {
   Vec3 normal(Vec3) const override { return {}; }
   bool flat() const override { return true; }
   float border(Vec3 p) const override { return std::max(0.f, -distance(p)); }
+  Vec3 facing() const override { return {0, 0, 1}; }
   // Within the picture's own plane.
   float distance(Vec3 p) const override {
     const float x = std::clamp(p.x + width_ * 0.5f - 0.5f, 0.f, width_ - 1.001f);
